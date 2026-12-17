@@ -1,0 +1,510 @@
+[
+  {
+    "slug": "hyundai-vin-check",
+    "name": "Hyundai",
+    "kr": "현대자동차",
+    "origin": "kr",
+    "sample": "KMHL14JA8PA123456",
+    "wmi": [
+      "KMH",
+      "KM8"
+    ],
+    "models": [
+      [
+        "Avante",
+        "아반떼"
+      ],
+      [
+        "Sonata",
+        "쏘나타"
+      ],
+      [
+        "Grandeur",
+        "그랜저"
+      ],
+      [
+        "Tucson",
+        "투싼"
+      ],
+      [
+        "Santa Fe",
+        "싼타페"
+      ],
+      [
+        "Palisade",
+        "팰리세이드"
+      ],
+      [
+        "Kona",
+        "코나"
+      ],
+      [
+        "Staria",
+        "스타리아"
+      ],
+      [
+        "Ioniq 5",
+        "아이오닉 5"
+      ]
+    ]
+  },
+  {
+    "slug": "kia-vin-check",
+    "name": "Kia",
+    "kr": "기아",
+    "origin": "kr",
+    "sample": "KNAGT41BBLA518204",
+    "wmi": [
+      "KNA",
+      "KND"
+    ],
+    "models": [
+      [
+        "K5",
+        "K5"
+      ],
+      [
+        "K8",
+        "K8"
+      ],
+      [
+        "Sportage",
+        "스포티지"
+      ],
+      [
+        "Sorento",
+        "쏘렌토"
+      ],
+      [
+        "Carnival",
+        "카니발"
+      ],
+      [
+        "Seltos",
+        "셀토스"
+      ],
+      [
+        "Morning",
+        "모닝"
+      ],
+      [
+        "Ray",
+        "레이"
+      ],
+      [
+        "EV6",
+        "EV6"
+      ]
+    ]
+  },
+  {
+    "slug": "genesis-vin-check",
+    "name": "Genesis",
+    "kr": "제네시스",
+    "origin": "kr",
+    "sample": "KMTG34LA5NU098765",
+    "wmi": [
+      "KMT"
+    ],
+    "models": [
+      [
+        "G70",
+        "G70"
+      ],
+      [
+        "G80",
+        "G80"
+      ],
+      [
+        "G90",
+        "G90"
+      ],
+      [
+        "GV60",
+        "GV60"
+      ],
+      [
+        "GV70",
+        "GV70"
+      ],
+      [
+        "GV80",
+        "GV80"
+      ]
+    ]
+  },
+  {
+    "slug": "kgm-vin-check",
+    "name": "KGM (SsangYong)",
+    "kr": "KG모빌리티 · 쌍용",
+    "origin": "kr",
+    "sample": "KPTA0B1SSPP012345",
+    "wmi": [
+      "KPT"
+    ],
+    "models": [
+      [
+        "Torres",
+        "토레스"
+      ],
+      [
+        "Tivoli",
+        "티볼리"
+      ],
+      [
+        "Korando",
+        "코란도"
+      ],
+      [
+        "Rexton",
+        "렉스턴"
+      ],
+      [
+        "Rexton Sports",
+        "렉스턴 스포츠"
+      ]
+    ]
+  },
+  {
+    "slug": "renault-korea-vin-check",
+    "name": "Renault Korea",
+    "kr": "르노코리아",
+    "origin": "kr",
+    "sample": "KNMAT2MT1MP012345",
+    "wmi": [
+      "KNM"
+    ],
+    "models": [
+      [
+        "QM6",
+        "QM6"
+      ],
+      [
+        "XM3",
+        "XM3"
+      ],
+      [
+        "SM6",
+        "SM6"
+      ],
+      [
+        "Grand Koleos",
+        "그랑 콜레오스"
+      ]
+    ]
+  },
+  {
+    "slug": "chevrolet-korea-vin-check",
+    "name": "Chevrolet Korea",
+    "kr": "쉐보레",
+    "origin": "kr",
+    "sample": "KL1JD6E58MB012345",
+    "wmi": [
+      "KL…"
+    ],
+    "models": [
+      [
+        "Trax",
+        "트랙스"
+      ],
+      [
+        "Trailblazer",
+        "트레일블레이저"
+      ],
+      [
+        "Spark",
+        "스파크"
+      ],
+      [
+        "Malibu",
+        "말리부"
+      ]
+    ]
+  },
+  {
+    "slug": "bmw-vin-check",
+    "name": "BMW",
+    "kr": "비엠더블유",
+    "origin": "imp",
+    "sample": "WBA5R1C50KA000000",
+    "wmi": [],
+    "models": [
+      [
+        "3 Series",
+        "3시리즈"
+      ],
+      [
+        "5 Series",
+        "5시리즈"
+      ],
+      [
+        "7 Series",
+        "7시리즈"
+      ],
+      [
+        "X3",
+        "X3"
+      ],
+      [
+        "X5",
+        "X5"
+      ],
+      [
+        "X7",
+        "X7"
+      ]
+    ]
+  },
+  {
+    "slug": "mercedes-benz-vin-check",
+    "name": "Mercedes-Benz",
+    "kr": "메르세데스-벤츠",
+    "origin": "imp",
+    "sample": "WDD2130421A000000",
+    "wmi": [],
+    "models": [
+      [
+        "C-Class",
+        "C클래스"
+      ],
+      [
+        "E-Class",
+        "E클래스"
+      ],
+      [
+        "S-Class",
+        "S클래스"
+      ],
+      [
+        "GLC",
+        "GLC"
+      ],
+      [
+        "GLE",
+        "GLE"
+      ],
+      [
+        "CLS",
+        "CLS"
+      ]
+    ]
+  },
+  {
+    "slug": "audi-vin-check",
+    "name": "Audi",
+    "kr": "아우디",
+    "origin": "imp",
+    "sample": "WAUZZZF20KN000000",
+    "wmi": [],
+    "models": [
+      [
+        "A4",
+        "A4"
+      ],
+      [
+        "A6",
+        "A6"
+      ],
+      [
+        "A8",
+        "A8"
+      ],
+      [
+        "Q5",
+        "Q5"
+      ],
+      [
+        "Q7",
+        "Q7"
+      ],
+      [
+        "e-tron",
+        "e-트론"
+      ]
+    ]
+  },
+  {
+    "slug": "volkswagen-vin-check",
+    "name": "Volkswagen",
+    "kr": "폭스바겐",
+    "origin": "imp",
+    "sample": "WVGZZZ5NZLW000000",
+    "wmi": [],
+    "models": [
+      [
+        "Tiguan",
+        "티구안"
+      ],
+      [
+        "Golf",
+        "골프"
+      ],
+      [
+        "Passat",
+        "파사트"
+      ],
+      [
+        "Arteon",
+        "아테온"
+      ],
+      [
+        "Touareg",
+        "투아렉"
+      ],
+      [
+        "ID.4",
+        "ID.4"
+      ]
+    ]
+  },
+  {
+    "slug": "toyota-vin-check",
+    "name": "Toyota",
+    "kr": "토요타",
+    "origin": "imp",
+    "sample": "JTNB11HK0K3000000",
+    "wmi": [],
+    "models": [
+      [
+        "Camry",
+        "캠리"
+      ],
+      [
+        "RAV4",
+        "RAV4"
+      ],
+      [
+        "Sienna",
+        "시에나"
+      ],
+      [
+        "Prius",
+        "프리우스"
+      ],
+      [
+        "Highlander",
+        "하이랜더"
+      ],
+      [
+        "Crown",
+        "크라운"
+      ]
+    ]
+  },
+  {
+    "slug": "lexus-vin-check",
+    "name": "Lexus",
+    "kr": "렉서스",
+    "origin": "imp",
+    "sample": "JTHB11B10K2000000",
+    "wmi": [],
+    "models": [
+      [
+        "ES",
+        "ES"
+      ],
+      [
+        "LS",
+        "LS"
+      ],
+      [
+        "NX",
+        "NX"
+      ],
+      [
+        "RX",
+        "RX"
+      ],
+      [
+        "UX",
+        "UX"
+      ]
+    ]
+  },
+  {
+    "slug": "volvo-vin-check",
+    "name": "Volvo",
+    "kr": "볼보",
+    "origin": "imp",
+    "sample": "YV1UZA8VCL1000000",
+    "wmi": [],
+    "models": [
+      [
+        "XC40",
+        "XC40"
+      ],
+      [
+        "XC60",
+        "XC60"
+      ],
+      [
+        "XC90",
+        "XC90"
+      ],
+      [
+        "S60",
+        "S60"
+      ],
+      [
+        "S90",
+        "S90"
+      ]
+    ]
+  },
+  {
+    "slug": "tesla-vin-check",
+    "name": "Tesla",
+    "kr": "테슬라",
+    "origin": "imp",
+    "sample": "LRW3E7EK0MC000000",
+    "wmi": [],
+    "models": [
+      [
+        "Model 3",
+        "모델 3"
+      ],
+      [
+        "Model Y",
+        "모델 Y"
+      ],
+      [
+        "Model S",
+        "모델 S"
+      ],
+      [
+        "Model X",
+        "모델 X"
+      ]
+    ]
+  },
+  {
+    "slug": "porsche-vin-check",
+    "name": "Porsche",
+    "kr": "포르쉐",
+    "origin": "imp",
+    "sample": "WP1ZZZ9YZLD000000",
+    "wmi": [],
+    "models": [
+      [
+        "Cayenne",
+        "카이엔"
+      ],
+      [
+        "Macan",
+        "마칸"
+      ],
+      [
+        "Panamera",
+        "파나메라"
+      ],
+      [
+        "911",
+        "911"
+      ],
+      [
+        "Taycan",
+        "타이칸"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,296 @@
+{
+  "b:audi-vin-check:h1": {
+    "en": "Audi VIN lookup: <g>import history in Korea</g>"
+  },
+  "b:audi-vin-check:intro": {
+    "en": "Check any Audi registered in South Korea: insured accidents, repair costs, owners, plates and mileage."
+  },
+  "b:audi-vin-check:seoTitle": {
+    "en": "Audi VIN Check · A4, A6, Q5, Q7 History in Korea"
+  },
+  "b:audi-vin-check:seoDesc": {
+    "en": "Audi VIN check for cars registered in South Korea. A4, A6, A8, Q5, Q7 and e-tron: insured accidents, repair costs, owners, plates and mileage."
+  },
+  "b:audi-vin-check:about:0": {
+    "en": "Audi’s A6 and Q-series SUVs are popular imports in Korea and appear regularly on used car and export listings."
+  },
+  "b:audi-vin-check:about:1": {
+    "en": "Each insured claim in Korea is recorded with its amount and the panels involved, which helps you judge how well the car was repaired."
+  },
+  "b:audi-vin-check:chk:0:t": {
+    "en": "Replaced vs repaired panels"
+  },
+  "b:audi-vin-check:chk:0:d": {
+    "en": "Replaced panels usually mean bigger damage. The report marks each one."
+  },
+  "b:audi-vin-check:chk:1:t": {
+    "en": "Mileage readings"
+  },
+  "b:audi-vin-check:chk:1:d": {
+    "en": "Check for any drop between readings."
+  },
+  "b:audi-vin-check:chk:2:t": {
+    "en": "Rental use"
+  },
+  "b:audi-vin-check:chk:2:d": {
+    "en": "Some premium cars are used by rental and chauffeur firms."
+  },
+  "b:audi-vin-check:faq:q": {
+    "en": "Can I check an Audi e-tron from Korea?"
+  },
+  "b:audi-vin-check:faq:a": {
+    "en": "Yes. Electric models registered in Korea are checked the same way, by VIN."
+  },
+  "b:volkswagen-vin-check:h1": {
+    "en": "Volkswagen VIN check: <g>Tiguan, Golf and Passat in Korea</g>"
+  },
+  "b:volkswagen-vin-check:intro": {
+    "en": "Check any Volkswagen registered in South Korea before you buy: claims, repair costs, rental use and mileage."
+  },
+  "b:volkswagen-vin-check:seoTitle": {
+    "en": "Volkswagen VIN Check · Tiguan, Golf, Passat in Korea"
+  },
+  "b:volkswagen-vin-check:seoDesc": {
+    "en": "Volkswagen VIN check for cars registered in Korea: Tiguan, Golf, Passat, Arteon, Touareg, ID.4. Accidents, repair costs, owners and mileage."
+  },
+  "b:volkswagen-vin-check:about:0": {
+    "en": "Volkswagen’s Tiguan, Golf and Passat have long been sold in Korea, many with diesel engines, and plenty now come up for sale abroad."
+  },
+  "b:volkswagen-vin-check:about:1": {
+    "en": "A Korean history report shows how the car was used and repaired before it left the country."
+  },
+  "b:volkswagen-vin-check:chk:0:t": {
+    "en": "Diesel mileage"
+  },
+  "b:volkswagen-vin-check:chk:0:d": {
+    "en": "Diesels often cover long distances. Compare all recorded readings."
+  },
+  "b:volkswagen-vin-check:chk:1:t": {
+    "en": "Owner changes"
+  },
+  "b:volkswagen-vin-check:chk:1:d": {
+    "en": "See how many times the car changed hands and when."
+  },
+  "b:volkswagen-vin-check:chk:2:t": {
+    "en": "Accident amounts"
+  },
+  "b:volkswagen-vin-check:chk:2:d": {
+    "en": "Claim amounts show whether damage was cosmetic or serious."
+  },
+  "b:volkswagen-vin-check:faq:q": {
+    "en": "Does the report show recall or software updates?"
+  },
+  "b:volkswagen-vin-check:faq:a": {
+    "en": "It focuses on recorded history: claims, plates, use and mileage. Ask a dealer about recall work."
+  },
+  "b:toyota-vin-check:h1": {
+    "en": "Toyota VIN check <g>for Korean-registered cars</g>"
+  },
+  "b:toyota-vin-check:intro": {
+    "en": "Check any Toyota registered in South Korea, including hybrids, for claims, repair costs, plates and mileage."
+  },
+  "b:toyota-vin-check:seoTitle": {
+    "en": "Toyota VIN Check · Camry, RAV4 Hybrid History in Korea"
+  },
+  "b:toyota-vin-check:seoDesc": {
+    "en": "Toyota VIN check for cars registered in South Korea: Camry, RAV4, Sienna, Prius and more. Accident claims, repair costs, owners and mileage."
+  },
+  "b:toyota-vin-check:about:0": {
+    "en": "Toyota in Korea is best known for its hybrids, especially the Camry and RAV4 hybrids, which are valued for reliability and resale."
+  },
+  "b:toyota-vin-check:about:1": {
+    "en": "A good reputation does not mean a clean past. The report shows every insured claim, owner change and mileage reading."
+  },
+  "b:toyota-vin-check:chk:0:t": {
+    "en": "Hybrid mileage"
+  },
+  "b:toyota-vin-check:chk:0:d": {
+    "en": "Hybrids are often bought for high-mileage use. Check all recorded readings."
+  },
+  "b:toyota-vin-check:chk:1:t": {
+    "en": "Rental use"
+  },
+  "b:toyota-vin-check:chk:1:d": {
+    "en": "See whether the car spent time in a rental fleet."
+  },
+  "b:toyota-vin-check:chk:2:t": {
+    "en": "Repair history"
+  },
+  "b:toyota-vin-check:chk:2:d": {
+    "en": "Damaged parts and amounts for each claim."
+  },
+  "b:toyota-vin-check:faq:q": {
+    "en": "Can I check a Toyota hybrid from Korea?"
+  },
+  "b:toyota-vin-check:faq:a": {
+    "en": "Yes. Hybrids are checked like any other car registered in Korea, by VIN."
+  },
+  "b:lexus-vin-check:h1": {
+    "en": "Lexus car history report <g>from Korean records</g>"
+  },
+  "b:lexus-vin-check:intro": {
+    "en": "Check any Lexus registered in South Korea. See every insured claim, repair cost, plate change and mileage reading."
+  },
+  "b:lexus-vin-check:seoTitle": {
+    "en": "Lexus VIN Check · ES300h, RX, NX History from Korea"
+  },
+  "b:lexus-vin-check:seoDesc": {
+    "en": "Lexus VIN check for cars registered in Korea. ES300h, RX, NX, LS, UX: Korean insurance claims, repair costs, owners, plates and mileage."
+  },
+  "b:lexus-vin-check:about:0": {
+    "en": "The Lexus ES hybrid has been one of the most popular imported sedans in Korea, alongside the RX and NX SUVs."
+  },
+  "b:lexus-vin-check:about:1": {
+    "en": "Because these cars hold their value, it is worth confirming that the history matches the asking price."
+  },
+  "b:lexus-vin-check:chk:0:t": {
+    "en": "Accident amounts"
+  },
+  "b:lexus-vin-check:chk:0:d": {
+    "en": "High claim amounts can affect value even after repair."
+  },
+  "b:lexus-vin-check:chk:1:t": {
+    "en": "Owner history"
+  },
+  "b:lexus-vin-check:chk:1:d": {
+    "en": "See how long each owner kept the car."
+  },
+  "b:lexus-vin-check:chk:2:t": {
+    "en": "Mileage drops"
+  },
+  "b:lexus-vin-check:chk:2:d": {
+    "en": "Any lower reading is flagged in the report."
+  },
+  "b:lexus-vin-check:faq:q": {
+    "en": "Why check a Lexus if they are reliable?"
+  },
+  "b:lexus-vin-check:faq:a": {
+    "en": "Reliability says nothing about accidents or use. The report shows the recorded history of this specific car."
+  },
+  "b:volvo-vin-check:h1": {
+    "en": "Volvo VIN check: <g>accident history in Korea</g>"
+  },
+  "b:volvo-vin-check:intro": {
+    "en": "Check any Volvo registered in South Korea: accidents, repair costs, owners and mileage."
+  },
+  "b:volvo-vin-check:seoTitle": {
+    "en": "Volvo VIN Check · XC60, XC90 History in Korea"
+  },
+  "b:volvo-vin-check:seoDesc": {
+    "en": "Volvo VIN check for cars registered in South Korea: XC40, XC60, XC90, S60, S90. Accidents, repair costs, owners, plates and mileage before you buy."
+  },
+  "b:volvo-vin-check:about:0": {
+    "en": "Volvo’s XC60 and XC90 SUVs have become popular imports in Korea, often bought by families."
+  },
+  "b:volvo-vin-check:about:1": {
+    "en": "The report shows each insured accident with the damaged panels, so you can see whether safety-critical areas were repaired."
+  },
+  "b:volvo-vin-check:chk:0:t": {
+    "en": "Front-end repairs"
+  },
+  "b:volvo-vin-check:chk:0:d": {
+    "en": "Repairs near sensors and cameras can matter. See which panels were involved."
+  },
+  "b:volvo-vin-check:chk:1:t": {
+    "en": "Owner history"
+  },
+  "b:volvo-vin-check:chk:1:d": {
+    "en": "Every plate and owner change with dates."
+  },
+  "b:volvo-vin-check:chk:2:t": {
+    "en": "Mileage consistency"
+  },
+  "b:volvo-vin-check:chk:2:d": {
+    "en": "Compare recorded readings with the odometer."
+  },
+  "b:volvo-vin-check:faq:q": {
+    "en": "Does the report show which parts were repaired?"
+  },
+  "b:volvo-vin-check:faq:a": {
+    "en": "Yes. Panels that were painted, repaired or replaced are listed for each claim when recorded."
+  },
+  "b:tesla-vin-check:h1": {
+    "en": "Tesla VIN check: <g>Korean accident and owner records</g>"
+  },
+  "b:tesla-vin-check:intro": {
+    "en": "Check any Tesla registered in South Korea. Battery and body repairs are costly, so the claim history matters."
+  },
+  "b:tesla-vin-check:seoTitle": {
+    "en": "Tesla VIN Check · Model 3 and Model Y from Korea"
+  },
+  "b:tesla-vin-check:seoDesc": {
+    "en": "Tesla VIN check for Model 3, Model Y, Model S and Model X registered in Korea. Insured accidents, repair costs, owners, plates and mileage."
+  },
+  "b:tesla-vin-check:about:0": {
+    "en": "The Model Y and Model 3 are among the most common imported EVs in Korea. Many Korean-market Teslas are built in Shanghai, so their VINs often start with LRW."
+  },
+  "b:tesla-vin-check:about:1": {
+    "en": "Body and battery-area repairs on an EV can be costly, which makes the recorded claim amounts especially useful."
+  },
+  "b:tesla-vin-check:chk:0:t": {
+    "en": "Underbody and body repairs"
+  },
+  "b:tesla-vin-check:chk:0:d": {
+    "en": "Check the panels involved and the amount paid."
+  },
+  "b:tesla-vin-check:chk:1:t": {
+    "en": "Owner changes"
+  },
+  "b:tesla-vin-check:chk:1:d": {
+    "en": "See every owner and plate change."
+  },
+  "b:tesla-vin-check:chk:2:t": {
+    "en": "Mileage readings"
+  },
+  "b:tesla-vin-check:chk:2:d": {
+    "en": "Confirm the distance driven matches the listing."
+  },
+  "b:tesla-vin-check:faq:q": {
+    "en": "Why does my Tesla VIN start with LRW?"
+  },
+  "b:tesla-vin-check:faq:a": {
+    "en": "LRW is the code for Teslas built in Shanghai, which supplies many cars sold in Korea. It can be checked here like any other VIN."
+  },
+  "b:porsche-vin-check:h1": {
+    "en": "Porsche VIN lookup: <g>Korean history and mileage</g>"
+  },
+  "b:porsche-vin-check:intro": {
+    "en": "Check any Porsche registered in South Korea before you buy. See every claim, repair cost and mileage reading."
+  },
+  "b:porsche-vin-check:seoTitle": {
+    "en": "Porsche VIN Check · Cayenne, Macan, 911 History in Korea"
+  },
+  "b:porsche-vin-check:seoDesc": {
+    "en": "Porsche VIN check for cars registered in South Korea: Cayenne, Macan, Panamera, 911, Taycan. Accidents, repair costs, owners and mileage."
+  },
+  "b:porsche-vin-check:about:0": {
+    "en": "Porsche’s Cayenne and Macan SUVs make up much of its Korean sales, with the 911, Panamera and Taycan alongside."
+  },
+  "b:porsche-vin-check:about:1": {
+    "en": "At this price, a single serious accident can change the value a lot, so check every claim and its amount before you commit."
+  },
+  "b:porsche-vin-check:chk:0:t": {
+    "en": "Claim size"
+  },
+  "b:porsche-vin-check:chk:0:d": {
+    "en": "Large amounts on a Porsche usually mean significant damage."
+  },
+  "b:porsche-vin-check:chk:1:t": {
+    "en": "Total loss and flood"
+  },
+  "b:porsche-vin-check:chk:1:d": {
+    "en": "Confirm both are clear before you pay."
+  },
+  "b:porsche-vin-check:chk:2:t": {
+    "en": "Owner and lease history"
+  },
+  "b:porsche-vin-check:chk:2:d": {
+    "en": "Many are leased first. See every change."
+  },
+  "b:porsche-vin-check:faq:q": {
+    "en": "Is the report useful for a Porsche bought abroad?"
+  },
+  "b:porsche-vin-check:faq:a": {
+    "en": "Yes, if it was registered in Korea. Korean records stay with the VIN after export."
+  }
+}

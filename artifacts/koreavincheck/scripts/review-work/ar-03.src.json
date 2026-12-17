@@ -1,0 +1,1222 @@
+{
+ "main:active": {
+  "en": "Active",
+  "cur": "نشط"
+ },
+ "main:enabled": {
+  "en": "Enabled",
+  "cur": "مفعّل"
+ },
+ "main:disabled": {
+  "en": "Disabled",
+  "cur": "معطّل"
+ },
+ "main:save": {
+  "en": "Save",
+  "cur": "حفظ"
+ },
+ "main:cancel": {
+  "en": "Cancel",
+  "cur": "إلغاء"
+ },
+ "main:base_price": {
+  "en": "Final Price",
+  "cur": "السعر النهائي"
+ },
+ "main:discounted_price": {
+  "en": "Discounted Price",
+  "cur": "السعر المخفّض"
+ },
+ "main:discount_enabled": {
+  "en": "Discount Enabled",
+  "cur": "الخصم مفعّل"
+ },
+ "main:currency": {
+  "en": "Currency",
+  "cur": "العملة"
+ },
+ "main:search": {
+  "en": "Search",
+  "cur": "بحث"
+ },
+ "main:page": {
+  "en": "Page",
+  "cur": "الصفحة"
+ },
+ "main:next": {
+  "en": "Next",
+  "cur": "التالي"
+ },
+ "main:prev": {
+  "en": "Previous",
+  "cur": "السابق"
+ },
+ "main:email": {
+  "en": "Email",
+  "cur": "البريد الإلكتروني"
+ },
+ "main:created_at": {
+  "en": "Created",
+  "cur": "تاريخ الإنشاء"
+ },
+ "main:level": {
+  "en": "Level",
+  "cur": "المستوى"
+ },
+ "main:message": {
+  "en": "Message",
+  "cur": "الرسالة"
+ },
+ "main:no_data": {
+  "en": "No data available",
+  "cur": "لا توجد بيانات"
+ },
+ "main:hero_badge": {
+  "en": "Full history report of your car",
+  "cur": "تقرير كامل لتاريخ سيارتك"
+ },
+ "main:hero_headline_1": {
+  "en": "Korean VIN check,",
+  "cur": "تحقق من الكيلومترات،"
+ },
+ "main:hero_headline_lead": {
+  "en": "Check",
+  "cur": "تحقق من"
+ },
+ "main:hero_headline_tail": {
+  "en": "Korean VIN,",
+  "cur": "الكيلومترات،"
+ },
+ "main:hero_headline_2": {
+  "en": "insurance history & car report",
+  "cur": "الحوادث والمصدومات."
+ },
+ "main:hero_vin_label": {
+  "en": "17-character VIN or chassis number",
+  "cur": "رقم VIN أو الشاسيه (17 حرفاً)"
+ },
+ "main:hero_subtext": {
+  "en": "Korean VIN check for cars from Korea — insurance accidents, repair costs, owners, plates, mileage and total-loss flags before you buy a Hyundai, Kia or Genesis.",
+  "cur": "فحص VIN لسيارات كوريا: حوادث التأمين وتكلفة الإصلاح والملاك واللوحات والكيلومترات وعلامات الخسارة الكلية قبل شراء هيونداي أو كيا أو جينيسيس."
+ },
+ "main:stats_reports": {
+  "en": "VIN checks done",
+  "cur": "فحص VIN مُنجز"
+ },
+ "main:stats_countries": {
+  "en": "Countries covered",
+  "cur": "دولة مُغطّاة"
+ },
+ "main:stats_delivery": {
+  "en": "Instant delivery",
+  "cur": "تسليم فوري"
+ },
+ "main:home_stat_usa": {
+  "en": "USA",
+  "cur": "أمريكا"
+ },
+ "main:home_stats_from": {
+  "en": "Check cars from:",
+  "cur": "تحقق من السيارات من:"
+ },
+ "main:home_stat_korea": {
+  "en": "South Korea",
+  "cur": "كوريا الجنوبية"
+ },
+ "main:home_stat_canada": {
+  "en": "Canada",
+  "cur": "كندا"
+ },
+ "main:home_stat_china": {
+  "en": "China",
+  "cur": "الصين"
+ },
+ "main:home_stat_uae": {
+  "en": "Dubai",
+  "cur": "دبي"
+ },
+ "main:live_feed_badge": {
+  "en": "Live",
+  "cur": "مباشر"
+ },
+ "main:live_feed_ping_accident": {
+  "en": "Accident",
+  "cur": "حادث"
+ },
+ "main:live_feed_ping_auction": {
+  "en": "Auction",
+  "cur": "مزاد"
+ },
+ "main:live_feed_ping_insurance": {
+  "en": "Insurance",
+  "cur": "تأمين"
+ },
+ "main:live_feed_ping_salvage": {
+  "en": "Salvage",
+  "cur": "تالف"
+ },
+ "main:live_feed_ping_theft": {
+  "en": "Theft",
+  "cur": "سرقة"
+ },
+ "main:home_stat_delivery": {
+  "en": "Instant",
+  "cur": "فوري"
+ },
+ "main:home_stat_rating": {
+  "en": "Reviews",
+  "cur": "تقييمات"
+ },
+ "main:stats_accuracy": {
+  "en": "Data accuracy",
+  "cur": "دقة البيانات"
+ },
+ "main:how_it_works": {
+  "en": "How it works",
+  "cur": "كيف يعمل"
+ },
+ "main:how_it_works_desc": {
+  "en": "Three simple steps to check accidents, mileage, owners and rental use on any Korean car before you buy.",
+  "cur": "ثلاث خطوات بسيطة للتحقق من الحوادث والمسافة المقطوعة والملاك واستخدام التأجير لأي سيارة كورية قبل الشراء."
+ },
+ "main:countries_title": {
+  "en": "Coverage across the globe",
+  "cur": "التغطية حول العالم"
+ },
+ "main:countries_subtitle": {
+  "en": "Pick a market and run a full VIN history check",
+  "cur": "اختر السوق وتحقق من تاريخ السيارة بالكامل"
+ },
+ "main:coverage_world_view": {
+  "en": "World view",
+  "cur": "عرض العالم"
+ },
+ "main:coverage_tap_to_explore": {
+  "en": "Tap a market",
+  "cur": "المس سوقاً"
+ },
+ "main:coverage_live_activity": {
+  "en": "Live activity",
+  "cur": "نشاط مباشر"
+ },
+ "main:coverage_markets_label": {
+  "en": "Markets",
+  "cur": "الأسواق"
+ },
+ "main:coverage_explore_hint": {
+  "en": "Select a market to zoom in",
+  "cur": "اختر سوقاً للتكبير"
+ },
+ "main:home_country_usa_h0": {
+  "en": "Odometer & mileage history",
+  "cur": "تاريخ العداد والكيلومترات"
+ },
+ "main:home_country_usa_h1": {
+  "en": "Accident & damage records",
+  "cur": "سجلات الحوادث والأضرار"
+ },
+ "main:home_country_usa_h2": {
+  "en": "Salvage & theft flags",
+  "cur": "علامات التالف والسرقة"
+ },
+ "main:home_country_korea_h0": {
+  "en": "Verified km readings",
+  "cur": "قراءات الكيلومترات الموثقة"
+ },
+ "main:home_country_korea_h1": {
+  "en": "Insurance & accident history",
+  "cur": "سجل التأمين والحوادث"
+ },
+ "main:home_country_korea_h2": {
+  "en": "Export & import records",
+  "cur": "سجلات التصدير والاستيراد"
+ },
+ "main:home_country_canada_h0": {
+  "en": "Provincial registration data",
+  "cur": "بيانات التسجيل الإقليمية"
+ },
+ "main:home_country_canada_h1": {
+  "en": "Insurance & collision history",
+  "cur": "سجل التأمين والتصادمات"
+ },
+ "main:home_country_canada_h2": {
+  "en": "Salvage & branded titles",
+  "cur": "علامات التالف والعناوين المصنفة"
+ },
+ "main:sample_report_title": {
+  "en": "What your VIN check includes",
+  "cur": "ما يشمله فحص VIN الخاص بك"
+ },
+ "main:sample_report_desc": {
+  "en": "A report can include mileage (km) verification, accident history, salvage & write-off status, theft records, and ownership changes when available. Coverage varies by VIN and market — usually delivered within seconds.",
+  "cur": "يمكن أن يتضمن التقرير التحقق من الكيلومترات، وتاريخ الحوادث، وحالة الإتلاف أو الخسارة الكلية، وسجلات السرقة، وتغيّر الملكية عند توفرها. تختلف التغطية حسب رقم الشاسيه والسوق — وتُسلَّم عادةً في غضون ثوانٍ."
+ },
+ "main:testimonials_title": {
+  "en": "What buyers say after checking",
+  "cur": "ماذا يقول المشترون بعد الفحص"
+ },
+ "main:cta_title": {
+  "en": "One report today. Thousands saved tomorrow.",
+  "cur": "تقرير واحد اليوم. آلاف اليورو موفَّرة غداً."
+ },
+ "main:cta_desc": {
+  "en": "Mileage verified. Accidents exposed. Salvage flagged. Instant delivery.",
+  "cur": "كيلومتر محقق. حوادث مكشوفة. مصدوم مُعلَم. تسليم فوري."
+ },
+ "main:see_whats_included": {
+  "en": "See what's included",
+  "cur": "شاهد ما يتضمنه"
+ },
+ "main:footer_tagline": {
+  "en": "Korean vehicle history for cars from Korea — accidents, owners, plates, mileage and rental use, before you buy.",
+  "cur": "سجل سيارات كوريا: الحوادث والملاك واللوحات والكيلومترات والاستخدام التجاري، قبل الشراء."
+ },
+ "main:footer_countries": {
+  "en": "By Country",
+  "cur": "حسب الدولة"
+ },
+ "main:footer_company": {
+  "en": "Other",
+  "cur": "أخرى"
+ },
+ "main:footer_check_vin": {
+  "en": "Check VIN",
+  "cur": "تحقق من رقم الشاسيه"
+ },
+ "main:footer_legal": {
+  "en": "Legal",
+  "cur": "قانوني"
+ },
+ "main:terms": {
+  "en": "Terms of Service",
+  "cur": "شروط الخدمة"
+ },
+ "main:privacy": {
+  "en": "Privacy Policy",
+  "cur": "سياسة الخصوصية"
+ },
+ "main:cookies": {
+  "en": "Cookie Policy",
+  "cur": "سياسة ملفات تعريف الارتباط"
+ },
+ "main:sec_payment": {
+  "en": "PayPal-secured payment",
+  "cur": "دفع آمن بواسطة PayPal"
+ },
+ "main:instant_report": {
+  "en": "Be sure before buying a car",
+  "cur": "تأكد قبل شراء السيارة"
+ },
+ "main:browse_countries": {
+  "en": "Browse by Country",
+  "cur": "تصفّح حسب البلد"
+ },
+ "main:vin_check_for": {
+  "en": "VIN Check for",
+  "cur": "فحص شاسيه لـ"
+ },
+ "main:step_1_title": {
+  "en": "Enter the VIN",
+  "cur": "أدخل رقم الشاسيه"
+ },
+ "main:step_1_desc": {
+  "en": "Find the 17-character VIN on the dashboard or door frame and enter it.",
+  "cur": "ابحث عن رقم الشاسيه المكوّن من 17 حرفاً على لوحة القيادة أو إطار الباب وأدخله."
+ },
+ "main:step_2_title": {
+  "en": "Secure Payment",
+  "cur": "الدفع الآمن"
+ },
+ "main:step_2_desc": {
+  "en": "Pay with any card or digital wallet, securely processed by PayPal.",
+  "cur": "ادفع بأي بطاقة أو محفظة رقمية، معالجة بأمان عبر PayPal."
+ },
+ "main:step_3_title": {
+  "en": "Get Your Check",
+  "cur": "احصل على فحصك"
+ },
+ "main:step_3_desc": {
+  "en": "Mileage, accidents, salvage & theft — usually on your dashboard within seconds. Rare database checks may take longer; we'll email you when ready.",
+  "cur": "الكيلومتر والحوادث والمصدومات والسرقة — عادةً على لوحتك في غضون ثوانٍ. قد تستغرق فحوصات قواعد البيانات النادرة وقتاً أطول؛ سنرسل إليك بريداً عند الجاهزية."
+ },
+ "main:report_mileage": {
+  "en": "Mileage (KM) verification",
+  "cur": "التحقق من المسافة (كم)"
+ },
+ "main:report_accidents": {
+  "en": "Accident & damage history",
+  "cur": "تاريخ الحوادث والأضرار"
+ },
+ "main:report_salvage": {
+  "en": "Salvage & write-off status",
+  "cur": "حالة المصدوم والمرمم"
+ },
+ "main:report_theft": {
+  "en": "Theft & police records",
+  "cur": "سجلات السرقة والشرطة"
+ },
+ "main:report_ownership": {
+  "en": "Ownership chain",
+  "cur": "سلسلة الملكية"
+ },
+ "main:report_specs": {
+  "en": "VIN & technical specs",
+  "cur": "VIN والمواصفات الفنية"
+ },
+ "main:pricing_limited_time": {
+  "en": "Limited Time Offer",
+  "cur": "عرض لفترة محدودة"
+ },
+ "main:pricing_report_title": {
+  "en": "Full VIN Report",
+  "cur": "تقرير VIN الكامل"
+ },
+ "main:pricing_plan_pack3_title": {
+  "en": "3 Reports",
+  "cur": "3 تقارير"
+ },
+ "main:pricing_plan_pack5_title": {
+  "en": "5 Reports",
+  "cur": "5 تقارير"
+ },
+ "main:pricing_plan_pack10_title": {
+  "en": "10 Reports",
+  "cur": "10 تقارير"
+ },
+ "main:pricing_plan_reports_included": {
+  "en": "{n} full VIN reports included",
+  "cur": "{n} تقارير VIN كاملة مشمولة"
+ },
+ "main:pricing_per_n_reports": {
+  "en": "for {n} reports",
+  "cur": "مقابل {n} تقارير"
+ },
+ "main:pricing_plan_credits_count": {
+  "en": "{n} reports included",
+  "cur": "{n} تقارير مشمولة"
+ },
+ "main:pricing_credits_each": {
+  "en": "{price} each",
+  "cur": "{price} للتقرير"
+ },
+ "main:pricing_credits_never_expire": {
+  "en": "Use anytime — no expiry",
+  "cur": "استخدمها في أي وقت — بلا انتهاء صلاحية"
+ },
+ "main:pricing_credits_use_any_vin": {
+  "en": "Unlock any VIN when you need",
+  "cur": "استخدمها لأي تقرير VIN"
+ },
+ "main:pricing_buy_credits": {
+  "en": "Get reports",
+  "cur": "احصل على تقارير"
+ },
+ "main:pricing_buy_pack": {
+  "en": "Get {n} reports",
+  "cur": "احصل على {n} تقارير"
+ },
+ "main:pricing_best_value": {
+  "en": "Popular",
+  "cur": "الأكثر طلباً"
+ },
+ "main:credits_checkout_title": {
+  "en": "Complete your purchase",
+  "cur": "أكمل عملية الشراء"
+ },
+ "main:credits_checkout_desc": {
+  "en": "Unlock reports any time you need them.",
+  "cur": "افتح التقارير في أي وقت تحتاجها."
+ },
+ "main:credits_checkout_badge": {
+  "en": "Reports pack",
+  "cur": "باقة التقارير"
+ },
+ "main:credits_checkout_credits": {
+  "en": "Reports included",
+  "cur": "التقارير مشمولة"
+ },
+ "main:credits_checkout_unit": {
+  "en": "Per report",
+  "cur": "لكل تقرير"
+ },
+ "main:credits_checkout_success": {
+  "en": "Your reports are ready to use!",
+  "cur": "تقاريرك جاهزة للاستخدام!"
+ },
+ "main:credits_checkout_invalid_pack": {
+  "en": "Invalid pack. Choose a plan from pricing.",
+  "cur": "حزمة غير صالحة. اختر خطة من الأسعار."
+ },
+ "main:credits_checkout_back_pricing": {
+  "en": "Back to pricing",
+  "cur": "العودة إلى الأسعار"
+ },
+ "main:credits_checkout_secure_note": {
+  "en": "Encrypted checkout · Instant delivery to your account",
+  "cur": "دفع مشفّر · إضافة فورية إلى حسابك"
+ },
+ "main:credits_checkout_what_you_get": {
+  "en": "What you get",
+  "cur": "ما ستحصل عليه"
+ },
+ "main:credits_available": {
+  "en": "Credits available: {n}",
+  "cur": "الرصيد المتاح: {n}"
+ },
+ "main:checkout_pay_with_credits": {
+  "en": "Unlock with 1 credit",
+  "cur": "فتح بتقرير واحد (رصيد)"
+ },
+ "main:checkout_insufficient_credits": {
+  "en": "Not enough reports left. Buy a pack or pay with PayPal.",
+  "cur": "رصيد غير كافٍ. اشترِ حزمة أو ادفع عبر PayPal."
+ },
+ "main:dashboard_stat_credits": {
+  "en": "Credits available",
+  "cur": "الرصيد المتاح"
+ },
+ "main:dashboard_stat_credits_hint": {
+  "en": "1 credit = 1 report",
+  "cur": "1 رصيد = 1 تقرير"
+ },
+ "main:loyalty_nav": {
+  "en": "Loyalty discounts",
+  "cur": "خصومات الولاء"
+ },
+ "main:loyalty_title": {
+  "en": "Loyalty discounts",
+  "cur": "خصومات الولاء"
+ },
+ "main:loyalty_subtitle": {
+  "en": "The more you buy, the less you pay — forever.",
+  "cur": "كلّما اشتريت أكثر، دفعت أقل — إلى الأبد."
+ },
+ "main:loyalty_next_report": {
+  "en": "Your next report is {price}",
+  "cur": "تقريرك التالي بسعر {price}"
+ },
+ "main:loyalty_first_report": {
+  "en": "Your first report is {price}",
+  "cur": "تقريرك الأول بسعر {price}"
+ },
+ "main:loyalty_first_label": {
+  "en": "Your first report",
+  "cur": "تقريرك الأول"
+ },
+ "main:loyalty_saving_vs_start": {
+  "en": "You're saving {amount} vs the starting price",
+  "cur": "أنت توفّر {amount} مقارنة بالسعر الابتدائي"
+ },
+ "main:loyalty_you_are_here": {
+  "en": "Now",
+  "cur": "الآن"
+ },
+ "main:loyalty_timeline_hint": {
+  "en": "Each paid report (and each credit in a pack) drops your price $1 until {floor}.",
+  "cur": "كل تقرير مدفوع (وكل رصيد في الباقة) يخفض السعر بمقدار $1 حتى {floor}."
+ },
+ "main:loyalty_floor_locked": {
+  "en": "Best price unlocked",
+  "cur": "أفضل سعر مفتوح"
+ },
+ "main:loyalty_pricing_tooltip": {
+  "en": "Three prices: $13.99 on your first report, $12.99 on the second, then $11.99 from the third report on.",
+  "cur": "ثلاثة أسعار: $13.99 للتقرير الأول، $12.99 للثاني، ثم $11.99 من التقرير الثالث فصاعداً."
+ },
+ "main:loyalty_member_price": {
+  "en": "Member Level {level}",
+  "cur": "مستوى العضو {level}"
+ },
+ "main:loyalty_discount": {
+  "en": "Loyalty discount",
+  "cur": "خصم الولاء"
+ },
+ "main:checkout_coupon_discount": {
+  "en": "Coupon",
+  "cur": "قسيمة"
+ },
+ "main:loyalty_strip_cta": {
+  "en": "How it works",
+  "cur": "كيف يعمل"
+ },
+ "main:loyalty_progress_label": {
+  "en": "Your levels",
+  "cur": "مستوياتك"
+ },
+ "main:loyalty_path_title": {
+  "en": "Your level path",
+  "cur": "مسار مستوياتك"
+ },
+ "main:loyalty_path_subtitle": {
+  "en": "Each paid report or pack credit drops your next single-report price by $1.",
+  "cur": "كل تقرير مدفوع أو رصيد في الباقة يخفض سعر التقرير التالي بمقدار $1."
+ },
+ "main:loyalty_overall_progress": {
+  "en": "{have} of {need} purchases to best price",
+  "cur": "{have} من {need} مشتريات حتى أفضل سعر"
+ },
+ "main:loyalty_overall_hint": {
+  "en": "{left} more to unlock your forever rate.",
+  "cur": "يتبقى {left} لفتح سعرك الدائم."
+ },
+ "main:loyalty_next_purchase_hint": {
+  "en": "Next purchase unlocks {level} at {price}. {left} left to the forever rate.",
+  "cur": "عملية الشراء التالية تفتح {level} بسعر {price}. يتبقى {left} حتى السعر الدائم."
+ },
+ "main:loyalty_step_to_unlock": {
+  "en": "To unlock",
+  "cur": "للفتح"
+ },
+ "main:loyalty_step_to_max": {
+  "en": "Path to Max",
+  "cur": "الطريق إلى الأعلى"
+ },
+ "main:loyalty_step_unlocked": {
+  "en": "Unlocked",
+  "cur": "مفتوح"
+ },
+ "main:loyalty_step_start_hint": {
+  "en": "Everyone starts here — buy a report or credit pack to climb.",
+  "cur": "الجميع يبدأ هنا — اشترِ تقريراً أو باقة أرصدة للتقدّم."
+ },
+ "main:loyalty_demo_label": {
+  "en": "Demo",
+  "cur": "تجريبي"
+ },
+ "main:loyalty_how_title": {
+  "en": "How loyalty works",
+  "cur": "كيف يعمل الولاء"
+ },
+ "main:loyalty_how_1_title": {
+  "en": "Start at the standard price",
+  "cur": "ابدأ بالسعر القياسي"
+ },
+ "main:loyalty_how_1_body": {
+  "en": "Your first single report begins at the regular sale price.",
+  "cur": "يبدأ تقريرك الفردي الأول بسعر العرض المعتاد."
+ },
+ "main:loyalty_how_2_title": {
+  "en": "Each purchase drops $1",
+  "cur": "كل عملية شراء تخفض $1"
+ },
+ "main:loyalty_how_2_body": {
+  "en": "Every paid report, and every credit in a pack you buy, moves you one step down the ladder.",
+  "cur": "كل تقرير مدفوع وكل رصيد في باقة ينقلك درجة واحدة للأسفل."
+ },
+ "main:loyalty_how_3_title": {
+  "en": "Lock in your best price",
+  "cur": "ثبّت أفضل سعر"
+ },
+ "main:loyalty_how_3_body": {
+  "en": "Reach {floor} and keep that rate forever — no expiry, no reset.",
+  "cur": "اوصل إلى {floor} واحتفظ بهذا السعر إلى الأبد — بلا انتهاء أو إعادة تعيين."
+ },
+ "main:loyalty_forever_title": {
+  "en": "Forever savings",
+  "cur": "توفير دائم"
+ },
+ "main:loyalty_forever_body": {
+  "en": "Your member price never goes back up. Buy more, pay less on every future single report.",
+  "cur": "سعر عضويتك لا يرتفع أبداً. اشترِ أكثر وادفع أقل على كل تقرير مستقبلي."
+ },
+ "main:loyalty_cta_check": {
+  "en": "Check a VIN",
+  "cur": "تحقق من VIN"
+ },
+ "main:loyalty_cta_pricing": {
+  "en": "See pricing",
+  "cur": "عرض الأسعار"
+ },
+ "main:go_to_dashboard": {
+  "en": "Go to dashboard",
+  "cur": "الانتقال إلى لوحة التحكم"
+ },
+ "main:pricing_report_desc": {
+  "en": "Complete vehicle history in seconds",
+  "cur": "التاريخ الكامل للسيارة في ثوانٍ"
+ },
+ "main:pricing_subtitle": {
+  "en": "Simple, transparent pricing. One report, everything you need.",
+  "cur": "أسعار بسيطة وشفافة. تقرير واحد، كل ما تحتاجه."
+ },
+ "main:pricing_hero_title": {
+  "en": "Simple, transparent pricing",
+  "cur": "أسعار بسيطة وشفافة"
+ },
+ "main:pricing_hero_title_1": {
+  "en": "One payment.",
+  "cur": "دفعة واحدة."
+ },
+ "main:pricing_hero_title_2": {
+  "en": "Get vehicle history.",
+  "cur": "احصل على تاريخ السيارة."
+ },
+ "main:pricing_hero_eyebrow": {
+  "en": "One report · No subscription",
+  "cur": "تقرير واحد · بدون اشتراك"
+ },
+ "main:pricing_hero_lead": {
+  "en": "Know the full story before you buy — mileage, accidents, title status, and more in one check.",
+  "cur": "اعرف القصة كاملة قبل الشراء — الكيلومترات والحوادث وحالة الملكية والمزيد في فحص واحد."
+ },
+ "main:pricing_included_label": {
+  "en": "Everything in one report",
+  "cur": "كل شيء في تقرير واحد"
+ },
+ "main:pricing_seo_title": {
+  "en": "What's included in your VIN history report",
+  "cur": "ما الذي يتضمنه تقرير تاريخ VIN الخاص بك"
+ },
+ "main:pricing_seo_sub": {
+  "en": "One flat price per vehicle — no monthly fees and no hidden upsells. Pay once and get mileage, accident records, title status, and more before you buy.",
+  "cur": "سعر ثابت لكل مركبة — بدون رسوم شهرية أو تكاليف مخفية. ادفع مرة واحدة واحصل على الكيلومترات وسجلات الحوادث وحالة العنوان والمزيد قبل الشراء."
+ },
+ "main:pricing_seo_value_pay_title": {
+  "en": "One payment per report",
+  "cur": "دفعة واحدة لكل سيارة"
+ },
+ "main:pricing_seo_value_pay_desc": {
+  "en": "Run a full VIN check with a single report. No tiers to compare and no recurring subscription.",
+  "cur": "فحص VIN كامل بتقرير واحد. بدون باقات للمقارنة وبدون اشتراك متكرر."
+ },
+ "main:pricing_seo_value_account_title": {
+  "en": "Free account, no subscription",
+  "cur": "حساب مجاني، بدون اشتراك"
+ },
+ "main:pricing_seo_value_account_desc": {
+  "en": "Sign up free to save your reports. You only pay when you order a full vehicle history check.",
+  "cur": "سجّل مجاناً لحفظ تقاريرك. تدفع فقط عند طلب فحص تاريخ مركبة كامل."
+ },
+ "main:pricing_seo_value_delivery_title": {
+  "en": "Instant digital delivery",
+  "cur": "تسليم رقمي فوري"
+ },
+ "main:pricing_seo_value_delivery_desc": {
+  "en": "Your report is ready in seconds after payment — view online anytime from your account.",
+  "cur": "تقريرك جاهز خلال ثوانٍ بعد الدفع — متاح عبر الإنترنت من حسابك في أي وقت."
+ },
+ "main:pricing_seo_product_name": {
+  "en": "Full VIN History Report",
+  "cur": "تقرير تاريخ VIN كامل"
+ },
+ "main:pricing_compare_heading": {
+  "en": "How KoreaVinCheck compares",
+  "cur": "كيف يقارن koreavincheck"
+ },
+ "main:pricing_compare_sub": {
+  "en": "Dealer reports cost more and take longer. Seller claims are free — and risky.",
+  "cur": "تقارير الوكلاء أغلى وتستغرق وقتاً أطول. ادعاءات البائع مجانية — وخطيرة."
+ },
+ "main:pricing_guarantee_band_title": {
+  "en": "Buy with confidence",
+  "cur": "اشترِ بثقة"
+ },
+ "main:pricing_guarantee_band_sub": {
+  "en": "If we can't find data for your VIN, you get a full refund. No questions asked.",
+  "cur": "إذا لم نجد بيانات لرقم VIN الخاص بك، تحصل على استرداد كامل. بدون أسئلة."
+ },
+ "main:trust_secure_payment": {
+  "en": "Secure Payment",
+  "cur": "دفع آمن"
+ },
+ "main:trust_instant_report": {
+  "en": "Be sure before buying a car",
+  "cur": "تأكد قبل شراء السيارة"
+ },
+ "main:trust_money_back": {
+  "en": "Money Back",
+  "cur": "ضمان الاسترداد"
+ },
+ "main:desc_vehicle_history": {
+  "en": "Every event recorded from manufacturer to current owner.",
+  "cur": "كل حدث مسجّل من المصنّع حتى المالك الحالي."
+ },
+ "main:desc_accident_records": {
+  "en": "Verified accident reports from insurance and police databases.",
+  "cur": "تقارير الحوادث الموثّقة من قواعد بيانات التأمين والشرطة."
+ },
+ "main:desc_mileage_verification": {
+  "en": "Detect odometer fraud with historical mileage records.",
+  "cur": "كشف التلاعب بعداد الكيلومترات من خلال سجلات المسافة التاريخية."
+ },
+ "main:desc_auction_history": {
+  "en": "Full auction and sale history across major markets — auctions, archives, and marketplace listings together.",
+  "cur": "سجل كامل للمزادات والمبيعات عبر الأسواق الرئيسية — المزادات والأرشيف والإعلانات معًا."
+ },
+ "main:dashboard_subtitle": {
+  "en": "Your vehicle history reports",
+  "cur": "تقارير تاريخ سياراتك"
+ },
+ "main:dashboard_stat_total_reports": {
+  "en": "Total reports",
+  "cur": "إجمالي التقارير"
+ },
+ "main:dashboard_stat_total_reports_hint": {
+  "en": "All time",
+  "cur": "منذ البداية"
+ },
+ "main:dashboard_stat_month_reports": {
+  "en": "This month",
+  "cur": "هذا الشهر"
+ },
+ "main:dashboard_stat_month_reports_hint": {
+  "en": "Current calendar month",
+  "cur": "الشهر الحالي"
+ },
+ "main:dashboard_last_checked": {
+  "en": "Last checked",
+  "cur": "آخر فحص"
+ },
+ "main:this_month": {
+  "en": "This Month",
+  "cur": "هذا الشهر"
+ },
+ "main:previous_owners": {
+  "en": "Previous owners recorded",
+  "cur": "مالك سابق مسجّل"
+ },
+ "main:no_ownership_data": {
+  "en": "No ownership data available",
+  "cur": "لا توجد بيانات ملكية"
+ },
+ "main:vin_error_length": {
+  "en": "VIN must be exactly 17 characters",
+  "cur": "يجب أن يتكوّن رقم الشاسيه من 17 حرفاً بالضبط"
+ },
+ "main:vin_error_invalid_chars": {
+  "en": "VIN cannot contain the letters I, O, or Q",
+  "cur": "لا يمكن أن يحتوي رقم الشاسيه على الحروف I أو O أو Q"
+ },
+ "main:vin_error_required": {
+  "en": "Please enter a VIN number",
+  "cur": "يرجى إدخال رقم الشاسيه"
+ },
+ "main:client_load_failed": {
+  "en": "Couldn't load your data",
+  "cur": "تعذّر تحميل البيانات"
+ },
+ "main:client_load_failed_desc": {
+  "en": "Please check your connection and try again.",
+  "cur": "تحقق من الاتصال وحاول مرة أخرى."
+ },
+ "main:client_load_auth_failed": {
+  "en": "Session expired",
+  "cur": "انتهت الجلسة"
+ },
+ "main:client_load_auth_failed_desc": {
+  "en": "Please sign in again to continue.",
+  "cur": "سجّل الدخول مرة أخرى للمتابعة."
+ },
+ "main:report_load_failed": {
+  "en": "Couldn't load this report",
+  "cur": "تعذّر تحميل التقرير"
+ },
+ "main:report_load_failed_desc": {
+  "en": "Our servers had trouble loading this report. Please try again in a moment.",
+  "cur": "واجه الخادم مشكلة. حاول مرة أخرى بعد قليل."
+ },
+ "main:report_access_denied": {
+  "en": "Access denied",
+  "cur": "تم رفض الوصول"
+ },
+ "main:report_access_denied_desc": {
+  "en": "You don't have permission to view this report.",
+  "cur": "ليس لديك إذن لعرض هذا التقرير."
+ },
+ "main:report_sign_in_required": {
+  "en": "Sign in required",
+  "cur": "يلزم تسجيل الدخول"
+ },
+ "main:report_sign_in_required_desc": {
+  "en": "Sign in to view this vehicle report.",
+  "cur": "سجّل الدخول لعرض تقرير هذه المركبة."
+ },
+ "main:error_try_again": {
+  "en": "We couldn't complete that request. Please try again.",
+  "cur": "تعذّر إكمال الطلب. يرجى المحاولة مرة أخرى."
+ },
+ "main:error_request_failed": {
+  "en": "We couldn't complete that request. Please try again or refresh the page.",
+  "cur": "تعذّر إكمال الطلب. يرجى المحاولة مرة أخرى أو تحديث الصفحة."
+ },
+ "main:error_server_busy": {
+  "en": "Our servers are busy right now. Please try again in a moment.",
+  "cur": "خوادمنا مشغولة حاليًا. يرجى المحاولة بعد قليل."
+ },
+ "main:error_rate_limit": {
+  "en": "Too many requests",
+  "cur": "طلبات كثيرة جداً"
+ },
+ "main:error_rate_limit_desc": {
+  "en": "You're sending requests too quickly. Please wait a moment and try again.",
+  "cur": "أنت ترسل الطلبات بسرعة كبيرة. يرجى الانتظار قليلاً والمحاولة مرة أخرى."
+ },
+ "main:error_recaptcha_failed": {
+  "en": "Security verification failed. Please reload the page and try again.",
+  "cur": "فشل التحقق الأمني. يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى."
+ },
+ "main:error_forgot_rate_limit": {
+  "en": "Too many reset requests. Please try again in an hour.",
+  "cur": "طلبات إعادة تعيين كثيرة جداً. حاول مرة أخرى بعد ساعة."
+ },
+ "main:error_recaptcha_loading": {
+  "en": "Loading security check… please wait a moment.",
+  "cur": "جاري تحميل التحقق الأمني… يرجى الانتظار لحظة."
+ },
+ "main:free_decoder_daily_limit": {
+  "en": "Daily free decode limit reached. Try again tomorrow or unlock the full report.",
+  "cur": "تم الوصول إلى الحد اليومي لفك تشفير VIN المجاني. حاول غدًا أو افتح التقرير الكامل."
+ },
+ "main:free_decoder_disabled": {
+  "en": "The free VIN decoder is temporarily unavailable.",
+  "cur": "مفكك رقم VIN المجاني غير متاح مؤقتًا."
+ },
+ "main:stats_countries_badge": {
+  "en": "50+ countries",
+  "cur": "50+ دولة"
+ },
+ "main:mock_label_mileage": {
+  "en": "Mileage",
+  "cur": "المسافة المقطوعة"
+ },
+ "main:mock_label_accidents": {
+  "en": "Accidents",
+  "cur": "الحوادث"
+ },
+ "main:mock_label_salvage": {
+  "en": "Salvage / Write-off",
+  "cur": "مصدوم / مرمم"
+ },
+ "main:mock_label_stolen": {
+  "en": "Stolen",
+  "cur": "مسروق"
+ },
+ "main:mock_label_owners": {
+  "en": "Owners",
+  "cur": "الملاك"
+ },
+ "main:mock_label_score": {
+  "en": "Overall Score",
+  "cur": "التقييم الإجمالي"
+ },
+ "main:back_to_home": {
+  "en": "Back to home",
+  "cur": "العودة إلى الرئيسية"
+ },
+ "main:page_not_found_title": {
+  "en": "Page not found",
+  "cur": "الصفحة غير موجودة"
+ },
+ "main:page_not_found_desc": {
+  "en": "The page you're looking for doesn't exist or has been moved.",
+  "cur": "الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها."
+ },
+ "main:error_boundary_title": {
+  "en": "This page couldn't load",
+  "cur": "تعذّر تحميل هذه الصفحة"
+ },
+ "main:error_boundary_desc": {
+  "en": "Something interrupted this page. Refresh or return home to continue.",
+  "cur": "حدث انقطاع في هذه الصفحة. حدّث الصفحة أو ارجع إلى الرئيسية للمتابعة."
+ },
+ "main:error_boundary_refresh": {
+  "en": "Refresh page",
+  "cur": "تحديث الصفحة"
+ },
+ "main:error_boundary_home": {
+  "en": "Back to home",
+  "cur": "العودة إلى الرئيسية"
+ },
+ "main:error_chunk_title": {
+  "en": "Please refresh this page",
+  "cur": "يرجى تحديث هذه الصفحة"
+ },
+ "main:error_chunk_desc": {
+  "en": "The site was updated while this tab was open. Refresh to load the latest version and continue.",
+  "cur": "تم تحديث الموقع أثناء فتح هذه العلامة. حدّث الصفحة لتحميل أحدث إصدار والمتابعة."
+ },
+ "main:vin_check": {
+  "en": "VIN Check",
+  "cur": "فحص الشاسيه"
+ },
+ "main:theme_light": {
+  "en": "Light",
+  "cur": "فاتح"
+ },
+ "main:theme_dark": {
+  "en": "Dark",
+  "cur": "داكن"
+ },
+ "main:theme_system": {
+  "en": "System",
+  "cur": "النظام"
+ },
+ "main:footer_rights": {
+  "en": "All rights reserved.",
+  "cur": "جميع الحقوق محفوظة."
+ },
+ "main:footer_data_source": {
+  "en": "PayPal-secured payments · Auction, marketplace & insurance records",
+  "cur": "مدفوعات آمنة عبر PayPal · بيانات من المزادات والأسواق وسجلات التأمين"
+ },
+ "main:mock_vehicle_name": {
+  "en": "2021 Honda Civic",
+  "cur": "هوندا سيفيك 2021"
+ },
+ "main:mock_vehicle_condition": {
+  "en": "CLEAN",
+  "cur": "نظيفة"
+ },
+ "main:mock_value_mileage": {
+  "en": "22,400 km — Verified ✓",
+  "cur": "22,400 كم — تم التحقق ✓"
+ },
+ "main:mock_value_accidents": {
+  "en": "0 recorded",
+  "cur": "0 مسجّل"
+ },
+ "main:mock_value_salvage": {
+  "en": "Not flagged",
+  "cur": "غير مُبلَّغ عنه"
+ },
+ "main:mock_value_stolen": {
+  "en": "Not reported",
+  "cur": "غير مُبلَّغ عنه"
+ },
+ "main:mock_value_owners": {
+  "en": "1 previous owner",
+  "cur": "مالك سابق واحد"
+ },
+ "main:stripe_secured": {
+  "en": "PayPal secured",
+  "cur": "مدفوعات مؤمّنة عبر PayPal"
+ },
+ "main:toggle_theme": {
+  "en": "Toggle theme",
+  "cur": "تبديل المظهر"
+ },
+ "main:limited_time": {
+  "en": "Limited Time",
+  "cur": "عرض محدود"
+ },
+ "main:what_we_check": {
+  "en": "What We Check",
+  "cur": "ما الذي نفحصه"
+ },
+ "main:what_we_check_sub": {
+  "en": "Every report includes a car mileage check, accident and damage history, salvage or write-off status, and theft screening — the same layout you see after checkout, built from live data for your VIN.",
+  "cur": "نفس تخطيط المستند الذي تستلمه بعد الدفع — ببيانات مباشرة لرقم VIN."
+ },
+ "main:seo_home_body": {
+  "en": "KoreaVinCheck.com is a Korean VIN check and Korea car history report. Enter a 17-character VIN to see Korean insurance accidents and repair costs, owners and plates, mileage records, rental or taxi use, and total loss, flood or theft flags — before you buy a car from Korea.",
+  "cur": "koreavincheck.com خدمة لفحص الكيلومترات وتاريخ السيارة. أدخل رقم VIN المكوّن من 17 خانة للتحقق من الكيلومترات والحوادث والإتلاف والسرقة — لسيارات من الولايات المتحدة وكوريا الجنوبية وكندا والصين واليابان ودبي."
+ },
+ "main:seo_home_markets": {
+  "en": "Vehicle history for cars from the USA, Korea, Canada, China, Japan and Dubai — mileage, accidents, salvage and theft in one report.",
+  "cur": "سجل سيارات من الولايات المتحدة وكوريا الجنوبية وكندا والصين واليابان ودبي — كيلومترات وحوادث وإتلاف وسرقة في تقرير واحد."
+ },
+ "main:what_we_check_report_shows": {
+  "en": "What your report shows",
+  "cur": "ما يظهره تقريرك"
+ },
+ "main:what_we_check_real_example": {
+  "en": "Real-world example",
+  "cur": "مثال واقعي"
+ },
+ "main:feature_mileage_desc": {
+  "en": "Km readings cross-checked for rollbacks.",
+  "cur": "مقارنة الكيلومترات لكشف التلاعب."
+ },
+ "main:feature_mileage_seo": {
+  "en": "We cross-check odometer readings across auction listings, dealership records, and import history to spot rollbacks and inconsistent km before you pay.",
+  "cur": "نقارن قراءات العداد مع مزادات السيارات وسجلات الوكلاء وتاريخ الاستيراد لاكتشاف التلاعب قبل الدفع."
+ },
+ "main:feature_mileage_include_0": {
+  "en": "Full odometer timeline",
+  "cur": "جدول زمني كامل للكيلومترات"
+ },
+ "main:feature_mileage_include_1": {
+  "en": "Cross-market km comparison",
+  "cur": "مقارنة الكيلومترات بين الأسواق"
+ },
+ "main:feature_mileage_include_2": {
+  "en": "Rollback & tampering flags",
+  "cur": "علامات التلاعب والتراجع"
+ },
+ "main:feature_mileage_include_3": {
+  "en": "Service record mileage",
+  "cur": "كيلومترات من سجلات الصيانة"
+ },
+ "main:feature_accidents_desc": {
+  "en": "Collisions, airbags, and structural damage on record.",
+  "cur": "اصطدامات، وسائد هوائية، وأضرار هيكلية."
+ },
+ "main:feature_accidents_seo": {
+  "en": "Collisions, airbag deployments, and structural repairs from insurance and auction sources — including accidents sellers never disclosed.",
+  "cur": "الاصطدامات وتفعيل الوسائد والإصلاحات الهيكلية من التأمين والمزادات — بما في ذلك حوادث لم يذكرها البائع."
+ },
+ "main:feature_accidents_include_0": {
+  "en": "Crash & impact records",
+  "cur": "سجلات الاصطدام والصدمات"
+ },
+ "main:feature_accidents_include_1": {
+  "en": "Airbag deployment history",
+  "cur": "تاريخ تفعيل الوسائد الهوائية"
+ },
+ "main:feature_accidents_include_2": {
+  "en": "Insurance repair claims",
+  "cur": "مطالبات إصلاح التأمين"
+ },
+ "main:feature_accidents_include_3": {
+  "en": "Frame & structural damage",
+  "cur": "أضرار الهيكل والهيكل الإنشائي"
+ },
+ "main:feature_salvage_desc": {
+  "en": "Write-offs, total-loss, and rebuilt titles.",
+  "cur": "شطب، خسارة كلية، وصكوك مُعاد بناؤها."
+ },
+ "main:feature_salvage_seo": {
+  "en": "Write-offs, total-loss declarations, and rebuilt titles are verified so a clean-looking car cannot hide a salvage or insurance-loss past.",
+  "cur": "نتحقق من الشطب والخسارة الكلية والصكوك المُعاد بناؤها حتى لا تخفي سيارة «نظيفة» ماضياً تأمينياً أو salvage."
+ },
+ "main:feature_salvage_include_0": {
+  "en": "Total-loss & write-off status",
+  "cur": "حالة الخسارة الكلية والشطب"
+ },
+ "main:feature_salvage_include_1": {
+  "en": "Rebuilt or salvage title flags",
+  "cur": "علامات صك salvage أو إعادة بناء"
+ },
+ "main:feature_salvage_include_2": {
+  "en": "Insurance auction history",
+  "cur": "تاريخ مزادات التأمين"
+ },
+ "main:feature_salvage_include_3": {
+  "en": "Cross-state title transfer patterns",
+  "cur": "أنماط نقل الصك بين الولايات"
+ },
+ "main:feature_theft_desc": {
+  "en": "Checked across 50+ countries.",
+  "cur": "فحص في أكثر من 50 دولة."
+ },
+ "main:feature_theft_seo": {
+  "en": "Every VIN is screened against theft registries and insurance filings in 50+ countries — critical for imports and cross-border purchases.",
+  "cur": "يُفحص كل رقم VIN مقابل سجلات السرقة ووثائق التأمين في أكثر من 50 دولة — ضروري للاستيراد والشراء عبر الحدود."
+ },
+ "main:feature_theft_include_0": {
+  "en": "Stolen vehicle registry checks",
+  "cur": "فحص سجلات السيارات المسروقة"
+ },
+ "main:feature_theft_include_1": {
+  "en": "Interpol & police theft flags",
+  "cur": "علامات الإنتربول والشرطة"
+ },
+ "main:feature_theft_include_2": {
+  "en": "Import/export theft records",
+  "cur": "سجلات سرقة الاستيراد/التصدير"
+ },
+ "main:feature_theft_include_3": {
+  "en": "Recovery & lien alerts",
+  "cur": "تنبيهات الاسترداد والرهن"
+ },
+ "main:hero_checks_today": {
+  "en": "checks completed today",
+  "cur": "فحص مكتمل اليوم"
+ },
+ "main:report_clean": {
+  "en": "Clean",
+  "cur": "نظيف"
+ },
+ "main:report_caution": {
+  "en": "Caution",
+  "cur": "تحذير"
+ },
+ "main:report_risk": {
+  "en": "Risk Detected",
+  "cur": "خطر مكتشف"
+ },
+ "main:dashboard_good_morning": {
+  "en": "Good morning",
+  "cur": "صباح الخير"
+ },
+ "main:dashboard_good_afternoon": {
+  "en": "Good afternoon",
+  "cur": "مساء الخير"
+ },
+ "main:dashboard_good_evening": {
+  "en": "Good evening",
+  "cur": "مساء النور"
+ },
+ "main:dashboard_quick_check": {
+  "en": "Quick VIN Check",
+  "cur": "فحص VIN سريع"
+ },
+ "main:dashboard_total_spent": {
+  "en": "Total Spent",
+  "cur": "إجمالي الإنفاق"
+ },
+ "main:account": {
+  "en": "Account",
+  "cur": "حسابي"
+ },
+ "main:account_subtitle": {
+  "en": "Manage your profile and preferences",
+  "cur": "إدارة ملفك الشخصي وتفضيلاتك"
+ },
+ "main:popular_brands": {
+  "en": "Popular Brands",
+  "cur": "الماركات الشائعة"
+ },
+ "main:help": {
+  "en": "Help",
+  "cur": "مساعدة"
+ },
+ "main:vin_anatomy_title": {
+  "en": "Understanding the VIN",
+  "cur": "فهم رقم الشاسيه (VIN)"
+ },
+ "main:vin_segment_country": {
+  "en": "Country",
+  "cur": "البلد"
+ },
+ "main:vin_segment_maker": {
+  "en": "Maker",
+  "cur": "الصانع"
+ },
+ "main:vin_segment_model": {
+  "en": "Model",
+  "cur": "الطراز"
+ },
+ "main:vin_segment_check": {
+  "en": "Check",
+  "cur": "رقم التحقق"
+ },
+ "main:vin_segment_serial": {
+  "en": "Serial",
+  "cur": "الرقم التسلسلي"
+ },
+ "main:sample_report_preview_label": {
+  "en": "Your next report could look like this",
+  "cur": "تقريرك التالي قد يبدو هكذا"
+ },
+ "main:checkout_badge": {
+  "en": "Checkout",
+  "cur": "إتمام الطلب"
+ },
+ "main:checkout_title": {
+  "en": "Complete Your Order",
+  "cur": "أتمم طلبك"
+ },
+ "main:checkout_subtitle": {
+  "en": "Unlock report history for your car",
+  "cur": "افتح سجل تقرير سيارتك"
+ },
+ "main:checkout_standard_price": {
+  "en": "Standard price",
+  "cur": "السعر الأساسي"
+ },
+ "main:order_summary": {
+  "en": "Order Summary",
+  "cur": "ملخص الطلب"
+ }
+}

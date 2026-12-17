@@ -1,0 +1,734 @@
+{
+ "lst:kcar-vin-check.cards.2.d": {
+  "en": "The dealer reads the odometer on arrival.",
+  "cur": "المعرض يقرأ العداد عند الوصول."
+ },
+ "lst:kcar-vin-check.cards.2.r": {
+  "en": "Readings from years before, with drops flagged.",
+  "cur": "قراءات من سنوات سابقة، مع الإشارة إلى أي انخفاض."
+ },
+ "lst:kcar-vin-check.findSub": {
+  "en": "Dealer pages usually list the VIN. If not, the dealer can send it to you.",
+  "cur": "صفحات المعارض تذكر رقم الهيكل عادةً. وإن لم يظهر، يمكن للمعرض إرساله لك."
+ },
+ "lst:kcar-vin-check.steps.0.t": {
+  "en": "Open the car page",
+  "cur": "افتح صفحة السيارة"
+ },
+ "lst:kcar-vin-check.steps.0.d": {
+  "en": "Look in the vehicle details or documents section.",
+  "cur": "ابحث في بيانات السيارة أو قسم المستندات."
+ },
+ "lst:kcar-vin-check.steps.1.t": {
+  "en": "Find 차대번호",
+  "cur": "ابحث عن 차대번호"
+ },
+ "lst:kcar-vin-check.steps.1.d": {
+  "en": "Or ask the dealer to send the VIN by message.",
+  "cur": "أو اطلب من المعرض إرسال رقم VIN برسالة."
+ },
+ "lst:kcar-vin-check.steps.2.t": {
+  "en": "Check it before you visit",
+  "cur": "افحصه قبل الزيارة"
+ },
+ "lst:kcar-vin-check.steps.2.d": {
+  "en": "Paste it here. You don’t need to see the car first.",
+  "cur": "الصقه هنا. لا تحتاج إلى رؤية السيارة أولًا."
+ },
+ "lst:kcar-vin-check.faqs.0.q": {
+  "en": "K Car already inspects its cars. Why check?",
+  "cur": "K Car تفحص سياراتها أصلًا. فلماذا أفحص أنا؟"
+ },
+ "lst:kcar-vin-check.faqs.0.a": {
+  "en": "An inspection describes the car on the day it is done. The report adds insured claims with amounts, plate changes, rental use and mileage readings from before the dealer bought it.",
+  "cur": "الفحص يصف السيارة في يوم إجرائه. أما التقرير فيضيف مطالبات التأمين مع مبالغها، وتغييرات اللوحة، والاستخدام للتأجير، وقراءات العداد من قبل أن يشتريها المعرض."
+ },
+ "lst:kcar-vin-check.faqs.1.q": {
+  "en": "Can I check a K Car vehicle before visiting?",
+  "cur": "هل أستطيع فحص سيارة K Car قبل زيارتها؟"
+ },
+ "lst:kcar-vin-check.faqs.1.a": {
+  "en": "Yes. You only need the VIN.",
+  "cur": "نعم. كل ما تحتاجه هو رقم الهيكل."
+ },
+ "lst:kcar-vin-check.faqs.2.q": {
+  "en": "Is the report useful for export?",
+  "cur": "هل التقرير مفيد للتصدير؟"
+ },
+ "lst:kcar-vin-check.faqs.2.a": {
+  "en": "Yes. The Korean records stay linked to the VIN, so buyers abroad can see the same history.",
+  "cur": "نعم. السجلات الكورية تبقى مرتبطة برقم الهيكل، فيرى المشتري في الخارج التاريخ نفسه."
+ },
+ "lst:kcar-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:kcar-vin-check.facts.0.v": {
+  "en": "K Car, from its own stock",
+  "cur": "K Car من مخزونها"
+ },
+ "lst:kcar-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:kcar-vin-check.facts.1.v": {
+  "en": "On the car page, or ask",
+  "cur": "في صفحة السيارة، أو اطلبه"
+ },
+ "lst:kcar-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:kcar-vin-check.facts.2.v": {
+  "en": "Dealer-backed purchases",
+  "cur": "الشراء بضمان المعرض"
+ },
+ "lst:kcar-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:kcar-vin-check.facts.3.v": {
+  "en": "History before the dealer",
+  "cur": "السجل قبل المعرض"
+ },
+ "lst:kcar-vin-check.finds.0.t": {
+  "en": "4 insured accidents",
+  "cur": "4 حوادث مؤمَّنة"
+ },
+ "lst:kcar-vin-check.finds.0.d": {
+  "en": "₩4.44M, front bumper replaced",
+  "cur": "₩4.44M، استبدال المصد الأمامي"
+ },
+ "lst:kcar-vin-check.finds.1.t": {
+  "en": "18 months as a rental",
+  "cur": "18 شهرًا للتأجير"
+ },
+ "lst:kcar-vin-check.finds.1.d": {
+  "en": "May 2021 – Nov 2022",
+  "cur": "مايو 2021 – نوفمبر 2022"
+ },
+ "lst:kcar-vin-check.finds.2.t": {
+  "en": "Mileage drop",
+  "cur": "انخفاض في العداد"
+ },
+ "lst:kcar-vin-check.ask.0": {
+  "en": "Did your inspection find the 2022 front repair?",
+  "cur": "هل اكتشف فحصكم إصلاح الواجهة الأمامية في 2022؟"
+ },
+ "lst:kcar-vin-check.ask.1": {
+  "en": "How was the car used before you bought it?",
+  "cur": "كيف استُخدمت السيارة قبل أن تشتروها؟"
+ },
+ "lst:kcar-vin-check.ask.2": {
+  "en": "Can you explain the 2023 mileage drop?",
+  "cur": "هل يمكنكم تفسير انخفاض العداد في 2023؟"
+ },
+ "lst:kcar-vin-check.carSub": {
+  "en": "Dealer stock · 117,319 km",
+  "cur": "من مخزون المعرض · 117,319 km"
+ },
+ "lst:bobaedream-vin-check.type": {
+  "en": "Community market",
+  "cur": "سوق مجتمعي"
+ },
+ "lst:bobaedream-vin-check.title": {
+  "en": "Bobaedream Accident Check · Verify “No Accident” Ads by VIN",
+  "cur": "فحص حوادث Bobaedream: تحقق من «بدون حوادث» بالـ VIN"
+ },
+ "lst:bobaedream-vin-check.desc": {
+  "en": "Ads on Bobaedream (보배드림) are written by sellers. Check the VIN to see if “no accident”, “one owner” and “real mileage” hold up.",
+  "cur": "إعلانات Bobaedream (보배드림) يكتبها البائعون. افحص رقم الهيكل لتعرف هل «بدون حوادث» و«مالك واحد» و«عداد أصلي» صحيحة فعلًا."
+ },
+ "lst:bobaedream-vin-check.h1": {
+  "en": "Bobaedream accident check: <g>is it really accident-free?</g>",
+  "cur": "فحص حوادث Bobaedream: <g>هل هي بلا حوادث حقًا؟</g>"
+ },
+ "lst:bobaedream-vin-check.lead": {
+  "en": "“No accident.” “One owner from new.” “Genuine mileage.” Classic ad lines, written by the seller. The VIN shows whether the records agree.",
+  "cur": "«بدون حوادث». «مالك واحد منذ الجديد». «عداد أصلي». عبارات إعلانات معتادة، يكتبها البائع. رقم الهيكل يبيّن هل تتفق معها السجلات."
+ },
+ "lst:bobaedream-vin-check.hub": {
+  "en": "A car community with private and dealer ads. Check what the seller wrote.",
+  "cur": "مجتمع سيارات فيه إعلانات أفراد ومعارض. تحقق مما كتبه البائع."
+ },
+ "lst:bobaedream-vin-check.angleK": {
+  "en": "Reading Korean ads",
+  "cur": "قراءة الإعلانات الكورية"
+ },
+ "lst:bobaedream-vin-check.angleH": {
+  "en": "Three words sellers love, and what the records say.",
+  "cur": "ثلاث عبارات يحبها البائعون، وما تقوله السجلات."
+ },
+ "lst:bobaedream-vin-check.angleP": {
+  "en": "Community markets mix private sellers and dealers, and ads are free text. Here’s what the most common lines mean and how to verify them.",
+  "cur": "الأسواق المجتمعية تجمع الأفراد والمعارض، ونص الإعلان فيها حر. إليك معنى أشهر العبارات وكيف تتحقق منها."
+ },
+ "lst:bobaedream-vin-check.cards.0.t": {
+  "en": "“No accident”",
+  "cur": "«بدون حوادث»"
+ },
+ "lst:bobaedream-vin-check.cards.0.d": {
+  "en": "Often means no major frame damage, not “never repaired”.",
+  "cur": "كثيرًا ما تعني عدم وجود ضرر كبير في الهيكل، لا أن السيارة «لم تُصلَّح قط»."
+ },
+ "lst:bobaedream-vin-check.cards.0.r": {
+  "en": "Every insured claim, with panels and amounts.",
+  "cur": "كل مطالبة تأمين، مع الأجزاء والمبالغ."
+ },
+ "lst:bobaedream-vin-check.cards.1.t": {
+  "en": "“One owner from new”",
+  "cur": "«مالك واحد منذ الجديد»"
+ },
+ "lst:bobaedream-vin-check.cards.1.d": {
+  "en": "Easy to write, hard to prove from photos.",
+  "cur": "سهلة الكتابة، وصعبة الإثبات من الصور."
+ },
+ "lst:bobaedream-vin-check.cards.1.r": {
+  "en": "Owner and plate changes since first registration.",
+  "cur": "تغييرات المالك واللوحة منذ أول تسجيل."
+ },
+ "lst:bobaedream-vin-check.cards.2.t": {
+  "en": "“Genuine mileage”",
+  "cur": "«عداد أصلي»"
+ },
+ "lst:bobaedream-vin-check.cards.2.d": {
+  "en": "A promise, not a record.",
+  "cur": "وعد وليس سجلًا."
+ },
+ "lst:bobaedream-vin-check.cards.2.r": {
+  "en": "Every recorded reading, with any drop flagged.",
+  "cur": "كل قراءة مسجلة للعداد، مع الإشارة إلى أي انخفاض."
+ },
+ "lst:bobaedream-vin-check.findSub": {
+  "en": "Ad layouts vary on community sites. The VIN may be in the details or not shown at all.",
+  "cur": "تختلف تصاميم الإعلانات في المواقع المجتمعية. قد يظهر رقم الهيكل في التفاصيل وقد لا يظهر أبدًا."
+ },
+ "lst:bobaedream-vin-check.steps.0.t": {
+  "en": "Check the vehicle details",
+  "cur": "راجع بيانات السيارة"
+ },
+ "lst:bobaedream-vin-check.steps.0.d": {
+  "en": "Some ads show 차대번호 in the spec table.",
+  "cur": "بعض الإعلانات تعرض 차대번호 في جدول المواصفات."
+ },
+ "lst:bobaedream-vin-check.steps.1.t": {
+  "en": "Ask the seller",
+  "cur": "اسأل البائع"
+ },
+ "lst:bobaedream-vin-check.steps.1.d": {
+  "en": "If it is not there, ask for the VIN or a photo of the registration document.",
+  "cur": "إن لم يكن موجودًا، اطلب رقم VIN أو صورة من وثيقة التسجيل."
+ },
+ "lst:bobaedream-vin-check.steps.2.t": {
+  "en": "Paste it here",
+  "cur": "الصقه هنا"
+ },
+ "lst:bobaedream-vin-check.steps.2.d": {
+  "en": "A seller who won’t share the VIN is a signal in itself.",
+  "cur": "البائع الذي يرفض مشاركة الرقم، هذا بحد ذاته إشارة."
+ },
+ "lst:bobaedream-vin-check.faqs.0.q": {
+  "en": "The ad says “no accident”. Is that enough?",
+  "cur": "الإعلان يقول «بدون حوادث». هل يكفي هذا؟"
+ },
+ "lst:bobaedream-vin-check.faqs.0.a": {
+  "en": "Not on its own. In Korean ads the phrase often means no frame damage. The report shows every insured claim with amounts and damaged panels.",
+  "cur": "لا يكفي وحده. في الإعلانات الكورية تعني العبارة غالبًا عدم وجود ضرر في الهيكل. أما التقرير فيعرض كل مطالبة تأمين مع المبالغ والأجزاء المتضررة."
+ },
+ "lst:bobaedream-vin-check.faqs.1.q": {
+  "en": "What if the seller won’t give the VIN?",
+  "cur": "ماذا لو رفض البائع إعطائي رقم الهيكل؟"
+ },
+ "lst:bobaedream-vin-check.faqs.1.a": {
+  "en": "Treat it as a warning. A genuine seller can share it or a photo of the registration document.",
+  "cur": "اعتبره تحذيرًا. البائع الصادق يستطيع مشاركته أو إرسال صورة من وثيقة التسجيل."
+ },
+ "lst:bobaedream-vin-check.faqs.2.q": {
+  "en": "Can I check dealer ads on Bobaedream too?",
+  "cur": "هل يمكن فحص إعلانات المعارض على Bobaedream أيضًا؟"
+ },
+ "lst:bobaedream-vin-check.faqs.2.a": {
+  "en": "Yes. Any car registered in Korea can be checked, whoever is selling it.",
+  "cur": "نعم. يمكن فحص أي سيارة مسجلة في كوريا، أيًّا كان بائعها."
+ },
+ "lst:bobaedream-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:bobaedream-vin-check.facts.0.v": {
+  "en": "Private sellers and dealers",
+  "cur": "أفراد ومعارض"
+ },
+ "lst:bobaedream-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:bobaedream-vin-check.facts.1.v": {
+  "en": "Not always shown",
+  "cur": "لا يظهر دائمًا"
+ },
+ "lst:bobaedream-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:bobaedream-vin-check.facts.2.v": {
+  "en": "Private deals",
+  "cur": "الصفقات بين الأفراد"
+ },
+ "lst:bobaedream-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:bobaedream-vin-check.facts.3.v": {
+  "en": "Promises in the ad text",
+  "cur": "الوعود في نص الإعلان"
+ },
+ "lst:bobaedream-vin-check.finds.0.t": {
+  "en": "2 insured claims",
+  "cur": "مطالبتا تأمين"
+ },
+ "lst:bobaedream-vin-check.finds.0.d": {
+  "en": "Ad said “no accident”",
+  "cur": "والإعلان يقول «بدون حوادث»"
+ },
+ "lst:bobaedream-vin-check.finds.1.t": {
+  "en": "3 owners",
+  "cur": "3 ملاك"
+ },
+ "lst:bobaedream-vin-check.finds.1.d": {
+  "en": "Ad said “one owner from new”",
+  "cur": "والإعلان يقول «مالك واحد منذ الجديد»"
+ },
+ "lst:bobaedream-vin-check.finds.2.t": {
+  "en": "Mileage consistent",
+  "cur": "قراءات العداد متسقة"
+ },
+ "lst:bobaedream-vin-check.finds.2.d": {
+  "en": "The one claim that held up",
+  "cur": "الادعاء الوحيد الذي ثبتت صحته"
+ },
+ "lst:bobaedream-vin-check.ask.0": {
+  "en": "Can you send a photo of the registration document?",
+  "cur": "هل يمكنك إرسال صورة من وثيقة التسجيل؟"
+ },
+ "lst:bobaedream-vin-check.ask.1": {
+  "en": "What were the two insurance claims for?",
+  "cur": "ما سبب مطالبتي التأمين؟"
+ },
+ "lst:bobaedream-vin-check.ask.2": {
+  "en": "When did you buy the car?",
+  "cur": "متى اشتريت السيارة؟"
+ },
+ "lst:bobaedream-vin-check.carSub": {
+  "en": "Private ad · ₩16,900,000",
+  "cur": "إعلان فردي · ₩16,900,000"
+ },
+ "lst:mango-car-vin-check.type": {
+  "en": "Export platform",
+  "cur": "منصة تصدير"
+ },
+ "lst:mango-car-vin-check.title": {
+  "en": "Mango Car Mileage and History Check · Before Export to Europe",
+  "cur": "فحص عداد وتاريخ سيارات Mango Car قبل التصدير إلى أوروبا"
+ },
+ "lst:mango-car-vin-check.desc": {
+  "en": "Buying a Korean car through Mango Car (망고카) for Albania, Kosovo or elsewhere in Europe? Check the VIN first: accidents, repair costs, owners and mileage.",
+  "cur": "تشتري سيارة كورية عبر Mango Car (망고카) لألبانيا أو كوسوفو أو أي بلد أوروبي؟ افحص رقم الهيكل أولًا: الحوادث وتكلفة الإصلاح والملاك والعداد."
+ },
+ "lst:mango-car-vin-check.h1": {
+  "en": "Mango Car mileage and history check <g>before export.</g>",
+  "cur": "فحص عداد وتاريخ سيارات Mango Car <g>قبل التصدير.</g>"
+ },
+ "lst:mango-car-vin-check.lead": {
+  "en": "Mango Car connects Korean sellers with buyers abroad, from the Balkans to Eastern Europe. You’ll see photos and a price. The VIN shows you the years behind them.",
+  "cur": "Mango Car تربط البائعين الكوريين بالمشترين في الخارج، من البلقان إلى أوروبا الشرقية. ترى صورًا وسعرًا. ورقم الهيكل يريك السنوات التي وراءهما."
+ },
+ "lst:mango-car-vin-check.hub": {
+  "en": "Export platform for buyers in the Balkans and Eastern Europe. Check the car before it ships.",
+  "cur": "منصة تصدير للمشترين في البلقان وأوروبا الشرقية. افحص السيارة قبل شحنها."
+ },
+ "lst:mango-car-vin-check.angleK": {
+  "en": "Importing to Europe",
+  "cur": "الاستيراد إلى أوروبا"
+ },
+ "lst:mango-car-vin-check.angleH": {
+  "en": "Thousands of kilometres from the seller. One VIN away from the truth.",
+  "cur": "آلاف الكيلومترات تفصلك عن البائع. ورقم VIN واحد يفصلك عن الحقيقة."
+ },
+ "lst:mango-car-vin-check.angleP": {
+  "en": "When you import, you can’t drive the car, call the first owner or visit the garage. The Korean records do that part for you.",
+  "cur": "عند الاستيراد لا تستطيع قيادة السيارة ولا الاتصال بمالكها الأول ولا زيارة الورشة. السجلات الكورية تقوم بهذا عنك."
+ },
+ "lst:mango-car-vin-check.cards.0.t": {
+  "en": "Bought on photos",
+  "cur": "شراء بالصور"
+ },
+ "lst:mango-car-vin-check.cards.0.d": {
+  "en": "Export listings are built to sell. Good light hides repaired panels.",
+  "cur": "إعلانات التصدير مصمَّمة للبيع. الإضاءة الجيدة تخفي الأجزاء المُصلَحة."
+ },
+ "lst:mango-car-vin-check.cards.0.r": {
+  "en": "Insured claims with amounts and damaged panels.",
+  "cur": "مطالبات التأمين مع المبالغ والأجزاء المتضررة."
+ },
+ "lst:mango-car-vin-check.cards.1.t": {
+  "en": "Many hands",
+  "cur": "أيادٍ كثيرة"
+ },
+ "lst:mango-car-vin-check.cards.1.d": {
+  "en": "Older export cars often had several owners and plates.",
+  "cur": "سيارات التصدير الأقدم مرّت غالبًا على عدة ملاك ولوحات."
+ },
+ "lst:mango-car-vin-check.cards.1.r": {
+  "en": "Every owner and plate change, with dates.",
+  "cur": "كل تغيير للمالك واللوحة، مع التواريخ."
+ },
+ "lst:mango-car-vin-check.cards.2.t": {
+  "en": "Registration at home",
+  "cur": "التسجيل في بلدك"
+ },
+ "lst:mango-car-vin-check.cards.2.d": {
+  "en": "Your local registration will rely on the mileage and history you declare.",
+  "cur": "تسجيلك المحلي سيعتمد على العداد والتاريخ الذي تصرّح بهما."
+ },
+ "lst:mango-car-vin-check.cards.2.r": {
+  "en": "Every Korean mileage reading, drops flagged.",
+  "cur": "كل قراءات العداد في كوريا، مع الإشارة إلى الانخفاض."
+ },
+ "lst:mango-car-vin-check.findSub": {
+  "en": "Export listings usually show the chassis number. If not, ask the seller before you pay a deposit.",
+  "cur": "إعلانات التصدير تعرض رقم الهيكل عادةً. وإن لم يظهر، اسأل البائع قبل دفع العربون."
+ },
+ "lst:mango-car-vin-check.steps.0.t": {
+  "en": "Find the chassis number",
+  "cur": "ابحث عن رقم الهيكل"
+ },
+ "lst:mango-car-vin-check.steps.0.d": {
+  "en": "In the car’s details, as VIN or chassis no.",
+  "cur": "في بيانات السيارة، باسم VIN أو chassis no."
+ },
+ "lst:mango-car-vin-check.steps.1.t": {
+  "en": "Ask if it’s missing",
+  "cur": "اطلبه إن لم يظهر"
+ },
+ "lst:mango-car-vin-check.steps.1.d": {
+  "en": "The seller can share it or send a photo of the registration document.",
+  "cur": "يستطيع البائع مشاركته أو إرسال صورة من وثيقة التسجيل."
+ },
+ "lst:mango-car-vin-check.steps.2.t": {
+  "en": "Check before you pay",
+  "cur": "افحص قبل الدفع"
+ },
+ "lst:mango-car-vin-check.steps.2.d": {
+  "en": "Paste it here and read the report before any deposit or shipping booking.",
+  "cur": "الصقه هنا واقرأ التقرير قبل أي عربون أو حجز شحن."
+ },
+ "lst:mango-car-vin-check.faqs.0.q": {
+  "en": "Can I check a car I found on Mango Car?",
+  "cur": "هل أستطيع فحص سيارة وجدتها على Mango Car؟"
+ },
+ "lst:mango-car-vin-check.faqs.0.a": {
+  "en": "Yes. If the car was registered in South Korea, its insurance, owner and mileage records are linked to the VIN.",
+  "cur": "نعم. إذا كانت السيارة مسجلة في كوريا الجنوبية، فإن سجلات التأمين والملاك والعداد مرتبطة برقم الهيكل."
+ },
+ "lst:mango-car-vin-check.faqs.1.q": {
+  "en": "I’m importing to Albania or Kosovo. Is the report useful there?",
+  "cur": "أستورد إلى ألبانيا أو كوسوفو. هل يفيدني التقرير هناك؟"
+ },
+ "lst:mango-car-vin-check.faqs.1.a": {
+  "en": "Yes. The report shows the car’s Korean history in English, which helps you decide and gives you facts to discuss with the seller.",
+  "cur": "نعم. التقرير يعرض تاريخ السيارة الكوري بالإنجليزية، فيساعدك على القرار ويمنحك حقائق تناقشها مع البائع."
+ },
+ "lst:mango-car-vin-check.faqs.2.q": {
+  "en": "Does it work for electric cars?",
+  "cur": "هل يعمل مع السيارات الكهربائية؟"
+ },
+ "lst:mango-car-vin-check.faqs.2.a": {
+  "en": "Yes, for history records such as accidents, owners and mileage. The report does not measure battery health.",
+  "cur": "نعم، في سجلات التاريخ مثل الحوادث والملاك والعداد. أما صحة البطارية فلا يقيسها التقرير."
+ },
+ "lst:mango-car-vin-check.faqs.3.q": {
+  "en": "When is the best time to check?",
+  "cur": "ما أفضل وقت للفحص؟"
+ },
+ "lst:mango-car-vin-check.faqs.3.a": {
+  "en": "Before you pay a deposit or book shipping. Problems are far harder to solve once the car has left Korea.",
+  "cur": "قبل دفع العربون أو حجز الشحن. حل المشكلات أصعب بكثير بعد أن تغادر السيارة كوريا."
+ },
+ "lst:mango-car-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:mango-car-vin-check.facts.0.v": {
+  "en": "Korean sellers, for export",
+  "cur": "بائعون كوريون للتصدير"
+ },
+ "lst:mango-car-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:mango-car-vin-check.facts.1.v": {
+  "en": "Chassis number shown",
+  "cur": "رقم الهيكل ظاهر"
+ },
+ "lst:mango-car-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:mango-car-vin-check.facts.2.v": {
+  "en": "Balkans and Eastern Europe",
+  "cur": "البلقان وأوروبا الشرقية"
+ },
+ "lst:mango-car-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:mango-car-vin-check.facts.3.v": {
+  "en": "Buying on photos only",
+  "cur": "الشراء بالصور فقط"
+ },
+ "lst:mango-car-vin-check.finds.0.t": {
+  "en": "2 insured claims",
+  "cur": "مطالبتا تأمين"
+ },
+ "lst:mango-car-vin-check.finds.0.d": {
+  "en": "Front and right side",
+  "cur": "الأمام والجانب الأيمن"
+ },
+ "lst:mango-car-vin-check.finds.1.t": {
+  "en": "3 owners in Korea",
+  "cur": "3 ملاك في كوريا"
+ },
+ "lst:mango-car-vin-check.finds.1.d": {
+  "en": "Last change in 2025",
+  "cur": "آخر تغيير في 2025"
+ },
+ "lst:mango-car-vin-check.finds.2.t": {
+  "en": "No flood or total loss",
+  "cur": "لا غمر ولا خسارة كلية"
+ },
+ "lst:mango-car-vin-check.finds.2.d": {
+  "en": "Clear to ship",
+  "cur": "جاهزة للشحن"
+ },
+ "lst:mango-car-vin-check.ask.0": {
+  "en": "Can you send close-up photos of the repaired areas?",
+  "cur": "هل يمكنك إرسال صور مقرّبة للأجزاء المُصلَحة؟"
+ },
+ "lst:mango-car-vin-check.ask.1": {
+  "en": "Is the timing belt or chain service documented?",
+  "cur": "هل صيانة سير التوقيت أو سلسلته موثّقة؟"
+ },
+ "lst:mango-car-vin-check.ask.2": {
+  "en": "Who pays if the car arrives damaged?",
+  "cur": "من يتحمل التكلفة إذا وصلت السيارة متضررة؟"
+ },
+ "lst:mango-car-vin-check.carSub": {
+  "en": "Export listing · $6,400",
+  "cur": "إعلان تصدير · $6,400"
+ },
+ "lst:autowini-vin-check.type": {
+  "en": "Export marketplace",
+  "cur": "سوق تصدير"
+ },
+ "lst:autowini-vin-check.title": {
+  "en": "Autowini Chassis Number Check · Korean Records Before Shipping",
+  "cur": "فحص رقم هيكل Autowini: السجلات الكورية قبل الشحن"
+ },
+ "lst:autowini-vin-check.desc": {
+  "en": "Buying a car on Autowini (오토위니) for export? Check the VIN before it ships: insured accidents, repair costs, flood, rental use and mileage.",
+  "cur": "تشتري سيارة من Autowini (오토위니) للتصدير؟ افحص رقم الهيكل قبل الشحن: الحوادث المؤمَّنة وتكلفة الإصلاح والغمر بالمياه والتأجير والعداد."
+ },
+ "lst:autowini-vin-check.h1": {
+  "en": "Autowini chassis number check: <g>Korean records before shipping.</g>",
+  "cur": "فحص رقم هيكل Autowini: <g>السجلات الكورية قبل الشحن.</g>"
+ },
+ "lst:autowini-vin-check.lead": {
+  "en": "You’re buying from abroad, from photos, and the car crosses an ocean. Once it’s on the ship, there’s no going back. Check the Korean history first.",
+  "cur": "أنت تشتري من الخارج، من الصور، والسيارة ستعبر المحيط. وبعد أن تصعد السفينة لا رجعة. افحص تاريخها الكوري أولًا."
+ },
+ "lst:autowini-vin-check.hub": {
+  "en": "Export marketplace for buyers abroad. Check the history before the car ships.",
+  "cur": "سوق تصدير للمشترين في الخارج. افحص السجل قبل شحن السيارة."
+ },
+ "lst:autowini-vin-check.angleK": {
+  "en": "Buying for export",
+  "cur": "الشراء للتصدير"
+ },
+ "lst:autowini-vin-check.angleH": {
+  "en": "You won’t see the car until it lands. Read its history before it leaves.",
+  "cur": "لن ترى السيارة حتى تصل. اقرأ تاريخها قبل أن تغادر."
+ },
+ "lst:autowini-vin-check.angleP": {
+  "en": "Export buyers rarely get a test drive. The Korean records are the closest thing to standing next to the car in Incheon.",
+  "cur": "مشترو التصدير نادرًا ما يجرّبون السيارة. والسجلات الكورية أقرب ما يكون إلى الوقوف بجانبها في إنتشون."
+ },
+ "lst:autowini-vin-check.cards.0.t": {
+  "en": "Flood and total loss",
+  "cur": "الغمر والخسارة الكلية"
+ },
+ "lst:autowini-vin-check.cards.0.d": {
+  "en": "The costliest surprises, and the hardest to spot in photos.",
+  "cur": "أغلى المفاجآت، وأصعبها كشفًا في الصور."
+ },
+ "lst:autowini-vin-check.cards.0.r": {
+  "en": "Flood, theft and total-loss records checked.",
+  "cur": "فحص سجلات الغمر والسرقة والخسارة الكلية."
+ },
+ "lst:autowini-vin-check.cards.1.t": {
+  "en": "Repairs in photos",
+  "cur": "إصلاحات في الصور"
+ },
+ "lst:autowini-vin-check.cards.1.d": {
+  "en": "Fresh paint and new panels look perfect in a listing.",
+  "cur": "الطلاء الجديد والأجزاء المستبدلة تبدو مثالية في الإعلان."
+ },
+ "lst:autowini-vin-check.cards.1.r": {
+  "en": "Insured claims with amounts and damaged panels.",
+  "cur": "مطالبات التأمين مع المبالغ والأجزاء المتضررة."
+ },
+ "lst:autowini-vin-check.cards.2.t": {
+  "en": "Mileage on arrival",
+  "cur": "العداد عند الوصول"
+ },
+ "lst:autowini-vin-check.cards.2.d": {
+  "en": "Disputes about mileage are hard to win across borders.",
+  "cur": "الخلاف على العداد يصعب كسبه عبر الحدود."
+ },
+ "lst:autowini-vin-check.cards.2.r": {
+  "en": "Every Korean reading, so you know what to expect.",
+  "cur": "كل قراءة كورية، لتعرف ما تتوقعه."
+ },
+ "lst:autowini-vin-check.findSub": {
+  "en": "Export listings usually show the VIN or chassis number. If not, ask the seller before you pay.",
+  "cur": "إعلانات التصدير تعرض رقم VIN أو رقم الهيكل عادةً. وإن لم يظهر، اسأل البائع قبل الدفع."
+ },
+ "lst:autowini-vin-check.steps.0.t": {
+  "en": "Find the chassis number",
+  "cur": "ابحث عن رقم الهيكل"
+ },
+ "lst:autowini-vin-check.steps.0.d": {
+  "en": "Look for VIN or chassis no. in the car’s details.",
+  "cur": "ابحث عن VIN أو chassis no. في بيانات السيارة."
+ },
+ "lst:autowini-vin-check.steps.1.t": {
+  "en": "Ask if it’s hidden",
+  "cur": "اطلبه إن كان مخفيًا"
+ },
+ "lst:autowini-vin-check.steps.1.d": {
+  "en": "Sellers can share it, or a photo of the Korean registration document.",
+  "cur": "يستطيع البائع مشاركته، أو إرسال صورة من وثيقة التسجيل الكورية."
+ },
+ "lst:autowini-vin-check.steps.2.t": {
+  "en": "Check before payment",
+  "cur": "افحص قبل الدفع"
+ },
+ "lst:autowini-vin-check.steps.2.d": {
+  "en": "Paste it here and read the report before you send any money.",
+  "cur": "الصقه هنا واقرأ التقرير قبل أن ترسل أي مبلغ."
+ },
+ "lst:autowini-vin-check.faqs.0.q": {
+  "en": "Can I check a car I’m buying on Autowini?",
+  "cur": "هل أستطيع فحص سيارة أشتريها من Autowini؟"
+ },
+ "lst:autowini-vin-check.faqs.0.a": {
+  "en": "Yes. If the car was registered in South Korea, its insurance, plate and mileage records are linked to the VIN.",
+  "cur": "نعم. إذا كانت السيارة مسجلة في كوريا الجنوبية، فإن سجلات التأمين واللوحات والعداد مرتبطة برقم الهيكل."
+ },
+ "lst:autowini-vin-check.faqs.1.q": {
+  "en": "Is the chassis number the same as the VIN?",
+  "cur": "هل رقم الهيكل هو نفسه VIN؟"
+ },
+ "lst:autowini-vin-check.faqs.1.a": {
+  "en": "For cars sold in Korea, yes. It is the 17-character number, also written 차대번호.",
+  "cur": "في السيارات المباعة في كوريا، نعم. هو الرقم المكوَّن من 17 خانة، ويُكتب أيضًا 차대번호."
+ },
+ "lst:autowini-vin-check.faqs.2.q": {
+  "en": "When should I check?",
+  "cur": "متى أفحص؟"
+ },
+ "lst:autowini-vin-check.faqs.2.a": {
+  "en": "Before you pay. Once a car is shipped, problems are much harder and more expensive to solve.",
+  "cur": "قبل الدفع. بعد شحن السيارة تصبح المشكلات أصعب وأغلى في الحل."
+ },
+ "lst:autowini-vin-check.faqs.3.q": {
+  "en": "Does it work for trucks and vans?",
+  "cur": "هل يعمل مع الشاحنات والفانات؟"
+ },
+ "lst:autowini-vin-check.faqs.3.a": {
+  "en": "If the vehicle was registered in Korea and has a 17-character VIN, it can be checked.",
+  "cur": "إذا كانت المركبة مسجلة في كوريا ولها VIN من 17 خانة، فيمكن فحصها."
+ },
+ "lst:autowini-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:autowini-vin-check.facts.0.v": {
+  "en": "Korean exporters",
+  "cur": "مصدّرون كوريون"
+ },
+ "lst:autowini-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:autowini-vin-check.facts.1.v": {
+  "en": "Chassis number shown",
+  "cur": "رقم الهيكل ظاهر"
+ },
+ "lst:autowini-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:autowini-vin-check.facts.2.v": {
+  "en": "Traders buying in volume",
+  "cur": "التجار الذين يشترون بكميات"
+ },
+ "lst:autowini-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:autowini-vin-check.facts.3.v": {
+  "en": "Flood and hidden repairs",
+  "cur": "الغمر والإصلاحات المخفية"
+ },
+ "lst:autowini-vin-check.finds.0.t": {
+  "en": "3 insured accidents",
+  "cur": "3 حوادث مؤمَّنة"
+ },
+ "lst:autowini-vin-check.finds.0.d": {
+  "en": "₩5.27M in repairs",
+  "cur": "₩5.27M تكلفة إصلاح"
+ },
+ "lst:autowini-vin-check.finds.1.t": {
+  "en": "No flood records",
+  "cur": "لا سجلات غمر"
+ },
+ "lst:autowini-vin-check.finds.1.d": {
+  "en": "Checked before shipping",
+  "cur": "تم الفحص قبل الشحن"
+ },
+ "lst:autowini-vin-check.finds.2.t": {
+  "en": "Mileage consistent",
+  "cur": "قراءات العداد متسقة"
+ },
+ "lst:autowini-vin-check.finds.2.d": {
+  "en": "8 readings",
+  "cur": "8 قراءات"
+ },
+ "lst:autowini-vin-check.ask.0": {
+  "en": "Can the yard send fresh photos of the repaired side?",
+  "cur": "هل تستطيع الساحة إرسال صور حديثة للجانب المُصلَح؟"
+ },
+ "lst:autowini-vin-check.ask.1": {
+  "en": "Is the export inspection report available?",
+  "cur": "هل يتوفر تقرير فحص التصدير؟"
+ },
+ "lst:autowini-vin-check.ask.2": {
+  "en": "Which port and vessel, and when?",
+  "cur": "أي ميناء وأي سفينة، ومتى؟"
+ },
+ "lst:autowini-vin-check.carSub": {
+  "en": "Export listing · Incheon yard",
+  "cur": "إعلان تصدير · ساحة إنتشون"
+ }
+}

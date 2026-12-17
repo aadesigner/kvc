@@ -1,0 +1,1222 @@
+{
+ "main:discount": {
+  "en": "Discount",
+  "cur": "İndirim"
+ },
+ "main:total": {
+  "en": "Total",
+  "cur": "Toplam"
+ },
+ "main:free": {
+  "en": "FREE",
+  "cur": "ÜCRETSİZ"
+ },
+ "main:coupon_code": {
+  "en": "Have a coupon?",
+  "cur": "Kuponunuz var mı?"
+ },
+ "main:coupon_placeholder": {
+  "en": "Enter code",
+  "cur": "Kodu girin"
+ },
+ "main:apply": {
+  "en": "Apply",
+  "cur": "Uygula"
+ },
+ "main:proceed_to_payment": {
+  "en": "Proceed to Payment",
+  "cur": "Ödemeye Geç"
+ },
+ "main:get_free_report": {
+  "en": "Get Free Report",
+  "cur": "Ücretsiz Rapor Al"
+ },
+ "main:paypal_secure_note": {
+  "en": "Payments are securely processed by",
+  "cur": "Ödemeler güvenli şekilde şu aracılığıyla işlenir:"
+ },
+ "main:vin_not_in_db": {
+  "en": "VIN not found in our database. Please try a different VIN.",
+  "cur": "VIN veri tabanımızda bulunamadı. Lütfen farklı bir VIN deneyin."
+ },
+ "main:help_title": {
+  "en": "Help Center",
+  "cur": "Yardım Merkezi"
+ },
+ "main:help_subtitle": {
+  "en": "Quick answers about KoreaVinCheck and Korean vehicle history reports.",
+  "cur": "KoreaVinCheck hakkinda sik sorulan sorular."
+ },
+ "main:help_faq_1_q": {
+  "en": "Where do I find my VIN number?",
+  "cur": "VIN numaramı nerede bulabilirim?"
+ },
+ "main:help_faq_1_a": {
+  "en": "Your 17-character VIN is on the driver's side dashboard (visible through the windshield), the driver's door jamb sticker, your vehicle title, insurance card, or registration documents.",
+  "cur": "17 karakterlik VIN numaranız sürücü tarafındaki gösterge panelinde (ön camdan görünür), sürücü kapısı eşiğindeki etikette, araç tescil belgesinde, sigorta kartında veya ruhsat belgelerinde yer alır."
+ },
+ "main:help_faq_2_q": {
+  "en": "What does a report include?",
+  "cur": "Bir rapor neleri içerir?"
+ },
+ "main:help_faq_2_a": {
+  "en": "What appears in a report depends on the VIN and market. Some reports include a wide range of records — mileage history, accidents, salvage or title brands, theft records, ownership changes, and photos when available. Others include fewer sections; many still show at least mileage and/or accident records when those exist in our sources. A report is not the car's full lifetime history — it shows what we could find from our data providers for that VIN at the time of your check.",
+  "cur": "Raporda neyin yer alacağı VIN'e ve pazara göre değişir. Bazı raporlar geniş bir kayıt yelpazesi içerir — kilometre geçmişi, kazalar, pert veya tescil işaretleri, çalıntı kayıtları, sahiplik değişiklikleri ve mümkünse fotoğraflar. Diğerleri daha az bölüm içerir; birçoğu kaynaklarımızda mevcutsa en azından kilometre ve/veya kaza kayıtlarını gösterir. Rapor aracın tüm yaşam geçmişi değildir — sorgulama anında veri sağlayıcılarımızdan o VIN için bulabildiklerimizi gösterir."
+ },
+ "main:help_faq_credits_q": {
+  "en": "What are credits?",
+  "cur": "Kredi nedir?"
+ },
+ "main:help_faq_credits_a": {
+  "en": "Credits are prepaid report unlocks on your account. 1 credit = 1 VIN report. At checkout, you can use a credit instead of paying again — the report unlocks with no extra card charge.",
+  "cur": "Krediler, hesabınızdaki önceden ödenmiş rapor kilidi açma haklarıdır. 1 kredi = 1 VIN raporu. Ödeme sırasında tekrar ödemek yerine kredi kullanabilirsiniz — rapor, karttan ek ücret alınmadan açılır."
+ },
+ "main:help_faq_3_q": {
+  "en": "How long does a report take?",
+  "cur": "Rapor ne kadar sürede hazır olur?"
+ },
+ "main:help_faq_3_a": {
+  "en": "Most reports are delivered within seconds after payment is confirmed. In rare cases, while our system is still checking available databases, delivery may take longer — we'll email you when your report is ready.",
+  "cur": "Çoğu rapor, ödeme onaylandıktan sonra saniyeler içinde teslim edilir. Nadiren, sistemimiz mevcut veri tabanlarını kontrol etmeye devam ederken teslimat daha uzun sürebilir — raporunuz hazır olduğunda size e-posta göndeririz."
+ },
+ "main:help_faq_4_q": {
+  "en": "What countries and vehicles are supported?",
+  "cur": "Hangi ülkeler ve araçlar destekleniyor?"
+ },
+ "main:help_faq_4_a": {
+  "en": "Any car registered in South Korea — domestic brands like Hyundai, Kia and Genesis, and imported brands sold there. Enter a valid 17-character VIN; if the VIN has no Korean record, the check is refunded.",
+  "cur": "Güney Kore'de tescilli tüm araçlar — Hyundai, Kia ve Genesis gibi yerli markalar ile orada satılan ithal markalar. Geçerli 17 karakterlik bir VIN girin; VIN'in Kore'de kaydı yoksa sorgulama ücreti iade edilir."
+ },
+ "main:help_faq_5_q": {
+  "en": "Can I get a refund if no data is found?",
+  "cur": "Veri bulunamazsa iade alabilir miyim?"
+ },
+ "main:help_faq_5_a": {
+  "en": "Yes. If we find no information for your VIN across our partner networks and databases, you are entitled to a full refund. Contact support with your VIN and order details and we will process it promptly.",
+  "cur": "Evet. VIN'iniz için iş ortağı ağlarımızda ve veri tabanlarımızda hiçbir bilgi bulamazsak tam iade almaya hak kazanırsınız. VIN'inizi ve sipariş bilgilerinizi içeren bir mesajla destek ekibiyle iletişime geçin, iadenizi hızla işleme alalım."
+ },
+ "main:help_contact_title": {
+  "en": "Still need help?",
+  "cur": "Hâlâ yardıma mı ihtiyacınız var?"
+ },
+ "main:help_contact_desc": {
+  "en": "Our support team is available Monday–Friday, 9:00–18:00. Send us an email and we'll get back to you within a day.",
+  "cur": "Destek ekibimiz Pazartesi–Cuma, 9:00–18:00 saatleri arasında hizmetinizde. Bize e-posta gönderin, bir gün içinde size dönüş yapalım."
+ },
+ "main:auth_welcome_back": {
+  "en": "Welcome back",
+  "cur": "Tekrar hoş geldiniz"
+ },
+ "main:auth_create_account": {
+  "en": "Create your account",
+  "cur": "Hesabınızı oluşturun"
+ },
+ "main:auth_signin_subtitle": {
+  "en": "Sign in to view your reports and run new checks.",
+  "cur": "Raporlarınızı görüntülemek ve yeni sorgulamalar yapmak için giriş yapın."
+ },
+ "main:auth_signup_subtitle": {
+  "en": "Get started in seconds — instant VIN reports.",
+  "cur": "Saniyeler içinde başlayın — anında VIN raporları."
+ },
+ "main:auth_name_label": {
+  "en": "Name",
+  "cur": "Ad"
+ },
+ "main:auth_name_optional": {
+  "en": "(optional)",
+  "cur": "(isteğe bağlı)"
+ },
+ "main:auth_name_placeholder": {
+  "en": "Your name",
+  "cur": "Adınız"
+ },
+ "main:auth_email_placeholder": {
+  "en": "you@example.com",
+  "cur": "you@example.com"
+ },
+ "main:auth_password_label": {
+  "en": "Password",
+  "cur": "Şifre"
+ },
+ "main:auth_password_placeholder_signin": {
+  "en": "Your password",
+  "cur": "Şifreniz"
+ },
+ "main:auth_password_placeholder_signup": {
+  "en": "6+ chars, letter and number",
+  "cur": "6+ karakter, harf ve rakam"
+ },
+ "main:auth_signing_in": {
+  "en": "Signing in…",
+  "cur": "Giriş yapılıyor…"
+ },
+ "main:auth_creating_account": {
+  "en": "Creating account…",
+  "cur": "Hesap oluşturuluyor…"
+ },
+ "main:auth_no_account": {
+  "en": "Don't have an account?",
+  "cur": "Hesabınız yok mu?"
+ },
+ "main:auth_sign_up_free": {
+  "en": "Sign up free",
+  "cur": "Ücretsiz kayıt ol"
+ },
+ "main:auth_have_account": {
+  "en": "Already have an account?",
+  "cur": "Zaten hesabınız var mı?"
+ },
+ "main:auth_accept_terms_lead": {
+  "en": "I agree to the",
+  "cur": "Şunları kabul ediyorum:"
+ },
+ "main:auth_accept_terms_and": {
+  "en": "and",
+  "cur": "ve"
+ },
+ "main:auth_privacy_link": {
+  "en": "Privacy Policy",
+  "cur": "Gizlilik Politikası"
+ },
+ "main:auth_error_terms_required": {
+  "en": "Please accept the Terms of Service and Privacy Policy to continue.",
+  "cur": "Devam etmek için lütfen Hizmet Şartları'nı ve Gizlilik Politikası'nı kabul edin."
+ },
+ "main:auth_country_label": {
+  "en": "Country / Nationality",
+  "cur": "Ülke / Uyruk"
+ },
+ "main:auth_country_placeholder": {
+  "en": "Select your country / nationality",
+  "cur": "Ülkenizi / uyruğunuzu seçin"
+ },
+ "main:auth_country_search": {
+  "en": "Search country…",
+  "cur": "Ülke ara…"
+ },
+ "main:auth_country_search_empty": {
+  "en": "No country found.",
+  "cur": "Ülke bulunamadı."
+ },
+ "main:auth_error_country_required": {
+  "en": "Please select your country / nationality.",
+  "cur": "Lütfen ülkeni / uyruğunu seç."
+ },
+ "main:account_country_label": {
+  "en": "Country / Nationality",
+  "cur": "Ülke / Uyruk"
+ },
+ "main:account_country_choose": {
+  "en": "Update selection",
+  "cur": "Seçimi güncelle"
+ },
+ "main:account_country_save": {
+  "en": "Save",
+  "cur": "Kaydet"
+ },
+ "main:account_country_saved": {
+  "en": "Country / nationality updated.",
+  "cur": "Ülke / uyruk güncellendi."
+ },
+ "main:account_country_unset": {
+  "en": "Not set",
+  "cur": "Belirlenmedi"
+ },
+ "main:account_country_change_limit": {
+  "en": "Daily limit reached (2/day). Try again tomorrow.",
+  "cur": "Günlük sınıra ulaşıldı (günde 2). Lütfen yarın tekrar deneyin."
+ },
+ "main:account_country_one_left": {
+  "en": "1 change left today",
+  "cur": "Bugün 1 değişiklik hakkınız kaldı"
+ },
+ "main:account_country_changes_left": {
+  "en": "{n} changes left today",
+  "cur": "Bugün {n} değişiklik hakkınız kaldı"
+ },
+ "main:account_country_prompt_title": {
+  "en": "Unlock coupons & offers",
+  "cur": "Kuponların ve tekliflerin kilidini açın"
+ },
+ "main:account_country_prompt_body": {
+  "en": "Add your country and phone number below — don't lose promotion offers when available.",
+  "cur": "Ülkenizi ve telefon numaranızı aşağıya ekleyin — mevcut olduğunda promosyon tekliflerini kaçırmayın."
+ },
+ "main:account_phone_label": {
+  "en": "Phone number",
+  "cur": "Telefon numarası"
+ },
+ "main:account_phone_choose": {
+  "en": "Update phone number",
+  "cur": "Telefon numarasını güncelle"
+ },
+ "main:account_phone_placeholder": {
+  "en": "Insert your phone number...",
+  "cur": "Telefon numaranızı girin..."
+ },
+ "main:account_phone_prefix_search": {
+  "en": "Search prefix…",
+  "cur": "Alan kodu ara…"
+ },
+ "main:account_phone_prefix_empty": {
+  "en": "No prefix found.",
+  "cur": "Alan kodu bulunamadı."
+ },
+ "main:account_phone_save": {
+  "en": "Save",
+  "cur": "Kaydet"
+ },
+ "main:account_phone_saved": {
+  "en": "Phone number updated.",
+  "cur": "Telefon numarası güncellendi."
+ },
+ "main:account_phone_unset": {
+  "en": "Not set",
+  "cur": "Belirlenmedi"
+ },
+ "main:account_phone_required": {
+  "en": "Enter a dialing prefix and phone number.",
+  "cur": "Bir alan kodu ve telefon numarası girin."
+ },
+ "main:account_phone_invalid": {
+  "en": "Enter a valid phone number (digits only).",
+  "cur": "Geçerli bir telefon numarası girin (yalnızca rakam)."
+ },
+ "main:account_phone_change_limit": {
+  "en": "Daily limit reached (2/day). Try again tomorrow.",
+  "cur": "Günlük sınıra ulaşıldı (günde 2). Lütfen yarın tekrar deneyin."
+ },
+ "main:auth_verified_purchase": {
+  "en": "Verified Purchase",
+  "cur": "Doğrulanmış Satın Alma"
+ },
+ "main:auth_headline": {
+  "en": "Know the truth about any vehicle.",
+  "cur": "Her aracın gerçeğini öğrenin."
+ },
+ "main:auth_tagline": {
+  "en": "Full accident history, mileage verification, theft records — delivered in seconds.",
+  "cur": "Tam kaza geçmişi, kilometre doğrulama, çalıntı kayıtları — saniyeler içinde elinizde."
+ },
+ "main:auth_one_report": {
+  "en": "One report",
+  "cur": "Tek rapor"
+ },
+ "main:auth_reports_count": {
+  "en": "120,000+ reports delivered",
+  "cur": "120.000+ rapor teslim edildi"
+ },
+ "main:auth_reports_short": {
+  "en": "120K+ reports",
+  "cur": "120 bin+ rapor"
+ },
+ "main:auth_testimonial_text": {
+  "en": "Almost wired money on a truck that had 100k more miles than advertised. Checked first — glad I did.",
+  "cur": "İlanda yazandan 100 bin mil daha fazla yapmış bir kamyona neredeyse para gönderiyordum. Önce kontrol ettim, iyi ki ettim."
+ },
+ "main:pending_vin_banner": {
+  "en": "You have a pending VIN check:",
+  "cur": "Bekleyen bir VIN sorgulamanız var:"
+ },
+ "main:complete_purchase": {
+  "en": "Complete Purchase",
+  "cur": "Satın Almayı Tamamla"
+ },
+ "main:member_since": {
+  "en": "Member since",
+  "cur": "Üyelik başlangıcı"
+ },
+ "main:account_settings": {
+  "en": "Account Settings",
+  "cur": "Hesap Ayarları"
+ },
+ "main:payments_by_paypal": {
+  "en": "Payments processed by PayPal",
+  "cur": "Ödemeler PayPal ile işlenir"
+ },
+ "main:checkout_vin_label": {
+  "en": "VIN Number",
+  "cur": "VIN Numarası"
+ },
+ "main:checkout_origin": {
+  "en": "Origin:",
+  "cur": "Menşe:"
+ },
+ "main:checkout_enter_vin_prompt": {
+  "en": "Enter a 17-character VIN to preview vehicle details",
+  "cur": "Araç bilgilerini önizlemek için 17 karakterlik bir VIN girin"
+ },
+ "main:checkout_vin_ready_title": {
+  "en": "VIN confirmed",
+  "cur": "VIN onaylandı"
+ },
+ "main:checkout_vin_ready_desc": {
+  "en": "Make sure to double-check the VIN characters. You can still unlock the full report if records exist.",
+  "cur": "VIN karakterlerini mutlaka tekrar kontrol edin. Kayıt varsa raporun tamamının kilidini yine de açabilirsiniz."
+ },
+ "main:checkout_vin_char_count": {
+  "en": "{count}/17",
+  "cur": "{count}/17"
+ },
+ "main:checkout_vin_remove": {
+  "en": "Change VIN",
+  "cur": "VIN'i değiştir"
+ },
+ "main:checkout_vin_remove_hint": {
+  "en": "Unlock VIN to edit",
+  "cur": "Düzenlemek için VIN kilidini açın"
+ },
+ "main:checkout_preview_unavailable": {
+  "en": "Preview unavailable",
+  "cur": "Önizleme kullanılamıyor"
+ },
+ "main:checkout_preview_unavailable_desc": {
+  "en": "Could not load a preview — you can still purchase and we'll fetch the data directly.",
+  "cur": "Önizleme yüklenemedi — yine de satın alabilirsiniz, verileri doğrudan biz getiririz."
+ },
+ "main:checkout_no_data_title": {
+  "en": "No data available for this VIN",
+  "cur": "Bu VIN için veri bulunamadı"
+ },
+ "main:checkout_no_data_desc": {
+  "en": "We checked our database and the provider — no vehicle history records were found for this VIN. Payment is disabled.",
+  "cur": "Veritabanımızı ve veri sağlayıcıyı kontrol ettik — bu VIN için araç geçmişi kaydı bulunamadı. Ödeme devre dışı."
+ },
+ "main:checkout_vehicle_too_old_title": {
+  "en": "No data found for this vehicle",
+  "cur": "Bu araç için veri bulunamadı"
+ },
+ "main:checkout_vehicle_too_old_desc": {
+  "en": "Please try another VIN.",
+  "cur": "Lütfen başka bir VIN deneyin."
+ },
+ "main:checkout_manual_pending_title": {
+  "en": "Delivered within seconds in most cases",
+  "cur": "Çoğu durumda saniyeler içinde teslim edilir"
+ },
+ "main:checkout_manual_pending_desc": {
+  "en": "If the system is still checking information from our partners, we'll email you when it's ready.",
+  "cur": "Sistem iş ortaklarımızdan bilgi kontrol etmeye devam ediyorsa, hazır olduğunda size e-posta göndereceğiz."
+ },
+ "main:pending_report_title": {
+  "en": "Our system is checking all available databases. You'll receive an email when it's done.",
+  "cur": "Sistemimiz tüm mevcut veri tabanlarını kontrol ediyor. İşlem tamamlandığında e-posta alacaksınız."
+ },
+ "main:pending_report_top_notice": {
+  "en": "We're searching",
+  "cur": "Şunu arıyoruz:"
+ },
+ "main:pending_report_top_notice_tail": {
+  "en": "in all our databases.",
+  "cur": "tüm veritabanlarımızda."
+ },
+ "main:pending_report_top_notice_sub": {
+  "en": "If you typed a digit wrong, send us the correct VIN by email at {{email}}.",
+  "cur": "Bir rakamı yanlış yazdıysanız, doğru VIN'i bize {{email}} adresine e-postayla gönderin."
+ },
+ "main:pending_report_desc": {
+  "en": "If the system does not find any data, we will refund you the amount.",
+  "cur": "Sistem herhangi bir veri bulamazsa, ödediğiniz tutarı iade ederiz."
+ },
+ "main:pending_report_badge": {
+  "en": "In progress",
+  "cur": "Devam ediyor"
+ },
+ "main:pending_report_eta_title": {
+  "en": "The search can take several hours",
+  "cur": "Arama birkaç saat sürebilir"
+ },
+ "main:pending_report_eta_body": {
+  "en": "Sit back and relax — we will email you as soon as your report is ready. No need to keep this page open.",
+  "cur": "Arkanıza yaslanın — raporunuz hazır olur olmaz size e-posta göndereceğiz. Bu sayfayı açık tutmanıza gerek yok."
+ },
+ "main:pending_coffee_popup_title": {
+  "en": "Time for a coffee break",
+  "cur": "Kahve molası zamanı"
+ },
+ "main:pending_coffee_popup_body": {
+  "en": "We're still gathering data from archives and our partners — this usually takes a few hours. Grab a coffee, relax, and come back later.",
+  "cur": "Arşivlerden ve iş ortaklarımızdan veri toplamaya devam ediyoruz — bu genellikle birkaç saat sürer. Bir kahve alın, rahatlayın ve daha sonra tekrar gelin."
+ },
+ "main:pending_coffee_popup_cta": {
+  "en": "Sounds good",
+  "cur": "Olur"
+ },
+ "main:report_no_photo_found": {
+  "en": "No photo found",
+  "cur": "Fotoğraf bulunamadı"
+ },
+ "main:pending_mileage_searching_title": {
+  "en": "Searching all available databases…",
+  "cur": "Tüm mevcut veri tabanları aranıyor…"
+ },
+ "main:pending_mileage_searching_desc": {
+  "en": "Mileage and odometer history are still being collected. This section will update automatically once your report is complete.",
+  "cur": "Kilometre ve kilometre sayacı geçmişi hâlâ toplanıyor. Raporunuz tamamlanınca bu bölüm otomatik olarak güncellenecek."
+ },
+ "main:pending_search_title": {
+  "en": "Searching all available databases",
+  "cur": "Tüm mevcut veritabanları aranıyor"
+ },
+ "main:pending_search_subtitle": {
+  "en": "Report sections will appear here when information is found.",
+  "cur": "Bilgi bulunduğunda rapor bölümleri burada görünecek."
+ },
+ "main:pending_search_active": {
+  "en": "Currently scanning",
+  "cur": "Şu anda taranıyor"
+ },
+ "main:pending_search_partner_label": {
+  "en": "Active source",
+  "cur": "Aktif kaynak"
+ },
+ "main:pending_scan_waiting": {
+  "en": "Queued",
+  "cur": "Sırada"
+ },
+ "main:pending_scan_scanning": {
+  "en": "Searching…",
+  "cur": "Aranıyor…"
+ },
+ "main:pending_scan_vehicle": {
+  "en": "Vehicle information",
+  "cur": "Araç bilgileri"
+ },
+ "main:pending_scan_mileage": {
+  "en": "Mileage & odometer records",
+  "cur": "Kilometre ve sayaç kayıtları"
+ },
+ "main:pending_scan_accidents": {
+  "en": "Accident & damage history",
+  "cur": "Kaza ve hasar geçmişi"
+ },
+ "main:pending_scan_insurance": {
+  "en": "Insurance claims",
+  "cur": "Sigorta hasar kayıtları"
+ },
+ "main:pending_scan_registry": {
+  "en": "Government registry",
+  "cur": "Resmi sicil"
+ },
+ "main:pending_scan_safety": {
+  "en": "Salvage & theft records",
+  "cur": "Hurda ve çalıntı kayıtları"
+ },
+ "main:pending_scan_auction": {
+  "en": "Auction listings",
+  "cur": "Açık artırma ilanları"
+ },
+ "main:pending_scan_photos": {
+  "en": "Vehicle photos",
+  "cur": "Araç fotoğrafları"
+ },
+ "main:pending_photos_searching": {
+  "en": "Searching photo archive…",
+  "cur": "Fotoğraf arşivi aranıyor…"
+ },
+ "main:pending_partner_encar": {
+  "en": "Encar · Korean marketplace",
+  "cur": "Encar · Kore pazar yeri"
+ },
+ "main:pending_partner_insurance": {
+  "en": "Insurance bureau filings",
+  "cur": "Sigorta bürosu kayıtları"
+ },
+ "main:pending_partner_auction": {
+  "en": "Copart · IAAI · Manheim",
+  "cur": "Copart · IAAI · Manheim"
+ },
+ "main:pending_partner_registry": {
+  "en": "National vehicle registry",
+  "cur": "Ulusal araç sicili"
+ },
+ "main:pending_partner_nmvtis": {
+  "en": "NMVTIS · Title history",
+  "cur": "NMVTIS · Tapu geçmişi"
+ },
+ "main:pending_partner_marketplace": {
+  "en": "Partner listing databases",
+  "cur": "Ortak ilan veri tabanları"
+ },
+ "main:vin_no_history_data": {
+  "en": "No vehicle history data found for this VIN.",
+  "cur": "Bu VIN için araç geçmişi verisi bulunamadı."
+ },
+ "main:checkout_check_unavailable_title": {
+  "en": "Unable to verify this VIN right now",
+  "cur": "Bu VIN şu anda doğrulanamıyor"
+ },
+ "main:checkout_check_unavailable_desc": {
+  "en": "We could not confirm whether history data exists for this VIN. Please try again in a few minutes or contact support.",
+  "cur": "Bu VIN için geçmiş verisi olup olmadığını doğrulayamadık. Lütfen birkaç dakika sonra tekrar deneyin veya destekle iletişime geçin."
+ },
+ "main:checkout_payment_not_configured": {
+  "en": "Payment is temporarily unavailable. Please try again in a moment.",
+  "cur": "Ödeme geçici olarak kullanılamıyor. Lütfen biraz sonra tekrar deneyin."
+ },
+ "main:checkout_vin_no_access_desc": {
+  "en": "This VIN is in the provider database, but your current data subscription does not include auction records for it. Try a different VIN or contact support.",
+  "cur": "Bu VIN sağlayıcı veritabanında mevcut, ancak mevcut veri aboneliğiniz bu VIN için müzayede kayıtlarını kapsamıyor. Farklı bir VIN deneyin veya destekle iletişime geçin."
+ },
+ "main:checkout_error_invalid_coupon": {
+  "en": "Invalid coupon",
+  "cur": "Geçersiz kupon"
+ },
+ "main:checkout_error_coupon_inactive": {
+  "en": "Invalid or inactive coupon code",
+  "cur": "Geçersiz veya etkin olmayan kupon kodu"
+ },
+ "main:checkout_error_coupon_format": {
+  "en": "Invalid coupon code format",
+  "cur": "Geçersiz kupon kodu biçimi"
+ },
+ "main:checkout_error_coupon_rate_limit": {
+  "en": "Too many coupon attempts. Please try again in 15 minutes.",
+  "cur": "Çok fazla kupon denemesi yapıldı. Lütfen 15 dakika sonra tekrar deneyin."
+ },
+ "main:checkout_error_coupon_failed": {
+  "en": "Failed to validate coupon. Please try again.",
+  "cur": "Kupon doğrulanamadı. Lütfen tekrar deneyin."
+ },
+ "main:checkout_error_payment_create": {
+  "en": "Failed to create payment. Please try again.",
+  "cur": "Ödeme oluşturulamadı. Lütfen tekrar deneyin."
+ },
+ "main:checkout_error_payment_fetch": {
+  "en": "Failed to fetch VIN data. Your payment was received — contact support.",
+  "cur": "VIN verileri alınamadı. Ödemeniz alındı — lütfen destekle iletişime geçin."
+ },
+ "main:checkout_error_free_coupon_fetch": {
+  "en": "We couldn't deliver your report yet. Your free coupon is still valid — please try again in a moment.",
+  "cur": "Raporunuzu henüz teslim edemedik. Ücretsiz kuponunuz hâlâ geçerli — lütfen biraz sonra tekrar deneyin."
+ },
+ "main:checkout_error_paypal_load": {
+  "en": "PayPal failed to load. Please refresh and try again.",
+  "cur": "PayPal yüklenemedi. Lütfen sayfayı yenileyip tekrar deneyin."
+ },
+ "main:checkout_error_capture": {
+  "en": "Payment capture failed. Please try again or contact support.",
+  "cur": "Ödeme tahsilatı başarısız oldu. Lütfen tekrar deneyin veya destekle iletişime geçin."
+ },
+ "main:checkout_error_payment_failed": {
+  "en": "Payment failed. Please try again.",
+  "cur": "Ödeme başarısız oldu. Lütfen tekrar deneyin."
+ },
+ "main:checkout_already_unlocked": {
+  "en": "You already have access to this report.",
+  "cur": "Bu rapora zaten erişiminiz var."
+ },
+ "main:checkout_error_card_not_ready": {
+  "en": "Card fields not ready. Please try again.",
+  "cur": "Kart alanları hazır değil. Lütfen tekrar deneyin."
+ },
+ "main:checkout_error_card_declined": {
+  "en": "Your card was declined. Please try another card, or pay with PayPal.",
+  "cur": "Kartınız reddedildi. Lütfen başka bir kart deneyin veya PayPal ile ödeyin."
+ },
+ "main:checkout_error_card_failed": {
+  "en": "We could not process this card. Please try again.",
+  "cur": "Bu kart işlenemedi. Lütfen tekrar deneyin."
+ },
+ "main:checkout_pay_method_paypal": {
+  "en": "PayPal",
+  "cur": "PayPal"
+ },
+ "main:checkout_pay_method_card": {
+  "en": "Card",
+  "cur": "Kart"
+ },
+ "main:checkout_payment_methods": {
+  "en": "Payment methods:",
+  "cur": "Ödeme yöntemleri:"
+ },
+ "main:checkout_pay_by_card": {
+  "en": "Pay by Card",
+  "cur": "Kartla öde"
+ },
+ "main:checkout_pay_with_paypal": {
+  "en": "Pay with PayPal",
+  "cur": "PayPal ile öde"
+ },
+ "main:checkout_pok_secure_note": {
+  "en": "Card details are encrypted and sent only to our partner (POK). We do not store credit cards on our end.",
+  "cur": "Kart bilgileri şifrelenir ve yalnızca iş ortağımız POK'a iletilir. Kredi kartlarını sistemimizde saklamıyoruz."
+ },
+ "main:checkout_processed_by_paypal": {
+  "en": "Payments are processed securely by:",
+  "cur": "Ödemeler güvenli şekilde şu şirket tarafından işlenir:"
+ },
+ "main:checkout_processed_by_pok": {
+  "en": "Credit card payments are processed securely by:",
+  "cur": "Kredi kartı ödemeleri güvenli şekilde şu şirket tarafından işlenir:"
+ },
+ "main:checkout_card_not_available": {
+  "en": "Credit card payments are not available on this account. Please use PayPal.",
+  "cur": "Bu hesapta kredi kartı ödemesi kullanılamıyor. Lütfen PayPal'ı kullanın."
+ },
+ "main:checkout_card_number": {
+  "en": "Card Number",
+  "cur": "Kart Numarası"
+ },
+ "main:checkout_card_expiry": {
+  "en": "Expiry",
+  "cur": "Son Kullanma"
+ },
+ "main:checkout_card_cvv": {
+  "en": "CVV",
+  "cur": "CVV"
+ },
+ "main:checkout_card_loading": {
+  "en": "Loading secure card fields…",
+  "cur": "Güvenli kart alanları yükleniyor…"
+ },
+ "main:checkout_card_invalid_field": {
+  "en": "Invalid value",
+  "cur": "Geçersiz değer"
+ },
+ "main:checkout_unknown_vehicle": {
+  "en": "Unknown vehicle",
+  "cur": "Bilinmeyen araç"
+ },
+ "main:checkout_mock_not_flagged": {
+  "en": "Not flagged",
+  "cur": "İşaretlenmedi"
+ },
+ "main:checkout_mock_not_reported": {
+  "en": "Not reported",
+  "cur": "Bildirilmedi"
+ },
+ "main:retry": {
+  "en": "Retry",
+  "cur": "Tekrar dene"
+ },
+ "main:vin_result_screenshot_notice": {
+  "en": "Screenshots are permitted; right-click saving is disabled for this report.",
+  "cur": "Ekran görüntüsü alabilirsiniz; bu raporda sağ tıkla kaydetme devre dışıdır."
+ },
+ "main:auth_error_google_failed": {
+  "en": "Google sign-in failed. Please try again.",
+  "cur": "Google ile giriş başarısız oldu. Lütfen tekrar deneyin."
+ },
+ "main:auth_error_google_unverified": {
+  "en": "Your Google account email is not verified.",
+  "cur": "Google hesabınızın e-postası doğrulanmamış."
+ },
+ "main:auth_error_facebook_failed": {
+  "en": "Facebook sign-in failed. Please try again.",
+  "cur": "Facebook ile giriş başarısız oldu. Lütfen tekrar deneyin."
+ },
+ "main:auth_error_facebook_no_email": {
+  "en": "Your Facebook account has no verified email. Please use email sign-in.",
+  "cur": "Facebook hesabınızda doğrulanmış e-posta yok. Lütfen e-posta ile giriş yapın."
+ },
+ "main:auth_error_linkedin_failed": {
+  "en": "LinkedIn sign-in failed. Please try again.",
+  "cur": "LinkedIn ile giriş başarısız oldu. Lütfen tekrar deneyin."
+ },
+ "main:auth_error_linkedin_no_email": {
+  "en": "Your LinkedIn account has no verified email. Please use email sign-in.",
+  "cur": "LinkedIn hesabınızda doğrulanmış e-posta yok. Lütfen e-posta ile giriş yapın."
+ },
+ "main:auth_error_linkedin_unverified": {
+  "en": "Your LinkedIn account email is not verified.",
+  "cur": "LinkedIn hesabınızın e-postası doğrulanmamış."
+ },
+ "main:auth_error_banned": {
+  "en": "Your account has been suspended.",
+  "cur": "Hesabınız askıya alındı."
+ },
+ "main:auth_error_invalid_credentials": {
+  "en": "Invalid email or password.",
+  "cur": "E-posta veya şifre hatalı."
+ },
+ "main:auth_error_login_lockout": {
+  "en": "Too many failed attempts. Please wait and try again.",
+  "cur": "Çok fazla başarısız deneme. Lütfen bekleyip tekrar deneyin."
+ },
+ "main:auth_error_signin_failed": {
+  "en": "Sign-in failed. Please try again.",
+  "cur": "Giriş başarısız oldu. Lütfen tekrar deneyin."
+ },
+ "main:auth_error_signup_failed": {
+  "en": "Couldn't create your account. Please try again.",
+  "cur": "Hesabınız oluşturulamadı. Lütfen tekrar deneyin."
+ },
+ "main:auth_error_email_exists": {
+  "en": "An account with this email already exists. Try signing in instead.",
+  "cur": "Bu e-posta ile kayıtlı bir hesap zaten var. Bunun yerine giriş yapmayı deneyin."
+ },
+ "main:dashboard_mileage_verified": {
+  "en": "Mileage verified",
+  "cur": "Kilometre doğrulandı"
+ },
+ "main:dashboard_mileage_unavailable": {
+  "en": "Mileage unavailable",
+  "cur": "Kilometre bilgisi yok"
+ },
+ "main:dashboard_accidents_found": {
+  "en": "Accidents found",
+  "cur": "Kaza bulundu"
+ },
+ "main:dashboard_no_accidents": {
+  "en": "No accidents",
+  "cur": "Kaza yok"
+ },
+ "main:report_no_accidents_header": {
+  "en": "No accidents found",
+  "cur": "Kaza bulunamadı"
+ },
+ "main:dashboard_filter_label": {
+  "en": "Sort by",
+  "cur": "Sırala"
+ },
+ "main:dashboard_filter_newest": {
+  "en": "Recently checked",
+  "cur": "Son sorgulananlar"
+ },
+ "main:dashboard_filter_oldest": {
+  "en": "Oldest first",
+  "cur": "Önce en eski"
+ },
+ "main:dashboard_filter_year_new": {
+  "en": "Newest year",
+  "cur": "En yeni model yılı"
+ },
+ "main:dashboard_filter_year_old": {
+  "en": "Oldest year",
+  "cur": "En eski model yılı"
+ },
+ "main:checkout_instant_delivery": {
+  "en": "Delivered within seconds in most cases. If database checks are still running, we'll email you when your report is ready.",
+  "cur": "Çoğu durumda saniyeler içinde teslim edilir. Veritabanı kontrolleri hâlâ sürüyorsa, raporunuz hazır olduğunda size e-posta göndeririz."
+ },
+ "main:checkout_checks_badge": {
+  "en": "{n} checks",
+  "cur": "{n} kontrol"
+ },
+ "main:checkout_report_title": {
+  "en": "Car History Report",
+  "cur": "Araç Geçmişi Raporu"
+ },
+ "main:desc_salvage": {
+  "en": "Identifies total-loss, flood damage, and rebuilt title vehicles.",
+  "cur": "Pert, sel hasarlı ve yeniden inşa edilmiş tapulu araçları belirler."
+ },
+ "main:desc_theft_records": {
+  "en": "Cross-checks insurance filings and private marketplace data for stolen vehicle flags.",
+  "cur": "Çalıntı araç işaretleri için sigorta kayıtlarını ve özel pazar yeri verilerini çapraz kontrol eder."
+ },
+ "main:desc_ownership": {
+  "en": "Number of previous owners and estimated time between transfers.",
+  "cur": "Önceki sahip sayısı ve devirler arasındaki tahmini süre."
+ },
+ "main:desc_title_registration": {
+  "en": "Title status, lien records, and registration history by state/country.",
+  "cur": "Eyalet/ülke bazında tapu durumu, rehin kayıtları ve tescil geçmişi."
+ },
+ "main:desc_technical_specs": {
+  "en": "Engine, transmission, trim level, and factory options direct from VIN.",
+  "cur": "Motor, şanzıman, donanım seviyesi ve fabrika opsiyonları doğrudan VIN'den."
+ },
+ "main:pricing_title_registration": {
+  "en": "Title & Registration",
+  "cur": "Tapu ve Tescil"
+ },
+ "main:dashboard_mileage_label": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "main:dashboard_salvage_label": {
+  "en": "Salvage",
+  "cur": "Hurda"
+ },
+ "main:dashboard_stolen_label": {
+  "en": "Stolen",
+  "cur": "Çalıntı"
+ },
+ "main:dashboard_salvage_val": {
+  "en": "Not flagged ✓",
+  "cur": "İşaretli değil ✓"
+ },
+ "main:dashboard_stolen_val": {
+  "en": "Not reported ✓",
+  "cur": "Bildirilmemiş ✓"
+ },
+ "main:what_you_get_sub": {
+  "en": "Everything included in one report — no upsells, no subscriptions.",
+  "cur": "Her şey tek raporda — ek satış yok, abonelik yok."
+ },
+ "main:pricing_no_subscription": {
+  "en": "Free account · No subscription · Delivery in seconds",
+  "cur": "Ücretsiz hesap · Abonelik yok · Saniyeler içinde teslimat"
+ },
+ "main:pricing_hero_account": {
+  "en": "Free account · No subscription",
+  "cur": "Ücretsiz hesap · Abonelik yok"
+ },
+ "main:pricing_feature_accidents": {
+  "en": "Accident records",
+  "cur": "Kaza kayıtları"
+ },
+ "main:pricing_customers_say": {
+  "en": "From people who checked first",
+  "cur": "Önce kontrol edenlerden"
+ },
+ "main:pricing_compare_feature": {
+  "en": "Feature",
+  "cur": "Özellik"
+ },
+ "main:pricing_compare_price": {
+  "en": "Price",
+  "cur": "Fiyat"
+ },
+ "main:pricing_compare_instant": {
+  "en": "Delivery in seconds in most cases",
+  "cur": "Çoğu durumda saniyeler içinde teslimat"
+ },
+ "main:pricing_compare_official": {
+  "en": "Multi-source records",
+  "cur": "Çok kaynaklı kayıtlar"
+ },
+ "main:pricing_compare_odometer": {
+  "en": "Odometer check",
+  "cur": "Kilometre sayacı kontrolü"
+ },
+ "main:pricing_compare_countries": {
+  "en": "50+ countries",
+  "cur": "50+ ülke"
+ },
+ "main:pricing_compare_dealer": {
+  "en": "Dealer",
+  "cur": "Satıcı firma"
+ },
+ "main:pricing_compare_seller": {
+  "en": "Seller",
+  "cur": "Satıcı"
+ },
+ "main:pricing_compare_free_risky": {
+  "en": "Free (risky)",
+  "cur": "Ücretsiz (riskli)"
+ },
+ "main:pricing_compare_sometimes": {
+  "en": "sometimes",
+  "cur": "bazen"
+ },
+ "main:testimonials_subtitle": {
+  "en": "Some walked away, some bought with ease. Nobody paid without knowing.",
+  "cur": "Kimi vazgeçti, kimi kolayca satın aldı. Kimse bilmeden ödeme yapmadı."
+ },
+ "main:testimonials_trust_badge": {
+  "en": "4.9/5 average rating",
+  "cur": "4.9/5 ortalama puan"
+ },
+ "main:market_value": {
+  "en": "Market value",
+  "cur": "Piyasa değeri"
+ },
+ "main:layout_language": {
+  "en": "Language",
+  "cur": "Dil"
+ },
+ "main:layout_theme": {
+  "en": "Theme",
+  "cur": "Tema"
+ },
+ "main:severity_high": {
+  "en": "High Risk",
+  "cur": "Yüksek Risk"
+ },
+ "main:severity_medium": {
+  "en": "Medium",
+  "cur": "Orta"
+ },
+ "main:severity_low": {
+  "en": "Low",
+  "cur": "Düşük"
+ },
+ "main:vin_result_share": {
+  "en": "Save or share this report",
+  "cur": "Bu raporu kaydedin veya paylaşın"
+ },
+ "main:vin_result_share_desc": {
+  "en": "Print it as PDF or share the link directly.",
+  "cur": "PDF olarak yazdırın veya bağlantıyı doğrudan paylaşın."
+ },
+ "main:vin_result_print": {
+  "en": "Print / Save PDF",
+  "cur": "Yazdır / PDF olarak kaydet"
+ },
+ "main:vin_result_copy_link": {
+  "en": "Copy Link",
+  "cur": "Bağlantıyı Kopyala"
+ },
+ "main:salvage_clear_desc": {
+  "en": "No salvage, total-loss, or rebuilt title records found.",
+  "cur": "Pert, ağır hasar veya yeniden inşa edilmiş tescil kaydı bulunamadı."
+ },
+ "main:salvage_flagged": {
+  "en": "Salvage / Write-off flagged",
+  "cur": "Pert / hurda işaretli"
+ },
+ "main:salvage_flagged_desc": {
+  "en": "Total-loss or salvage title on record.",
+  "cur": "Kayıtlarda pert veya hurda tescili var."
+ },
+ "main:theft_clear_desc": {
+  "en": "No theft reports found across checked sources.",
+  "cur": "Kontrol edilen kaynaklarda çalıntı bildirimi bulunamadı."
+ },
+ "main:theft_flagged": {
+  "en": "Vehicle reported as stolen",
+  "cur": "Araç çalıntı olarak bildirilmiş"
+ },
+ "main:theft_flagged_desc": {
+  "en": "Flagged in checked marketplace & insurance sources.",
+  "cur": "Kontrol edilen pazar yeri ve sigorta kaynaklarında işaretlendi."
+ },
+ "main:owner_single": {
+  "en": "Single owner — excellent",
+  "cur": "Tek sahip — mükemmel"
+ },
+ "main:owner_low": {
+  "en": "Low owner count",
+  "cur": "Düşük sahip sayısı"
+ },
+ "main:owner_many_suffix": {
+  "en": "owners — recorded",
+  "cur": "sahip — kayıtlı"
+ },
+ "main:contact_support": {
+  "en": "Contact Support",
+  "cur": "Destekle İletişime Geç"
+ },
+ "main:checkout_step_vin": {
+  "en": "Enter VIN",
+  "cur": "VIN gir"
+ },
+ "main:checkout_step_pay": {
+  "en": "Payment",
+  "cur": "Ödeme"
+ },
+ "main:checkout_step_done": {
+  "en": "Done",
+  "cur": "Tamamlandı"
+ },
+ "main:pw_req_min_length": {
+  "en": "At least 6 characters",
+  "cur": "En az 6 karakter"
+ },
+ "main:pw_req_letter": {
+  "en": "At least one letter",
+  "cur": "En az bir harf"
+ },
+ "main:pw_req_number": {
+  "en": "At least one number",
+  "cur": "En az bir rakam"
+ },
+ "main:pw_strength_weak": {
+  "en": "Weak",
+  "cur": "Zayıf"
+ },
+ "main:pw_strength_fair": {
+  "en": "Fair",
+  "cur": "Orta"
+ },
+ "main:pw_strength_good": {
+  "en": "Good",
+  "cur": "İyi"
+ },
+ "main:pw_strength_strong": {
+  "en": "Strong",
+  "cur": "Güçlü"
+ },
+ "main:error_password_weak": {
+  "en": "Use at least 6 characters with a letter and a number.",
+  "cur": "Bir harf ve bir rakam içeren en az 6 karakter kullanın."
+ },
+ "main:error_password_needs_letter": {
+  "en": "Password must include a letter.",
+  "cur": "Şifre bir harf içermelidir."
+ },
+ "main:error_password_needs_lowercase": {
+  "en": "Password must include a lowercase letter.",
+  "cur": "Şifre bir küçük harf içermelidir."
+ },
+ "main:error_password_needs_uppercase": {
+  "en": "Password must include an uppercase letter.",
+  "cur": "Şifre bir büyük harf içermelidir."
+ },
+ "main:error_password_needs_number": {
+  "en": "Password must include a number.",
+  "cur": "Şifre bir rakam içermelidir."
+ },
+ "main:error_password_already_set": {
+  "en": "A password is already set for this account.",
+  "cur": "Bu hesap için zaten bir şifre belirlenmiş."
+ },
+ "main:auth_password_show": {
+  "en": "Show password",
+  "cur": "Şifreyi göster"
+ },
+ "main:auth_password_hide": {
+  "en": "Hide password",
+  "cur": "Şifreyi gizle"
+ },
+ "main:set_password_title": {
+  "en": "Create a password",
+  "cur": "Şifre oluşturun"
+ },
+ "main:set_password_subtitle": {
+  "en": "Add a password so you can also sign in with your email.",
+  "cur": "E-postanızla da giriş yapabilmek için bir şifre ekleyin."
+ },
+ "main:set_password_submit": {
+  "en": "Save password",
+  "cur": "Şifreyi kaydet"
+ },
+ "main:set_password_submitting": {
+  "en": "Saving password…",
+  "cur": "Şifre kaydediliyor…"
+ },
+ "main:set_password_done_title": {
+  "en": "Password saved",
+  "cur": "Şifre kaydedildi"
+ },
+ "main:set_password_done_desc": {
+  "en": "You can now sign in with email or continue using Google.",
+  "cur": "Artık e-posta ile giriş yapabilir veya Google ile devam edebilirsiniz."
+ },
+ "main:pricing_save": {
+  "en": "Save {n}%",
+  "cur": "%{n} tasarruf edin"
+ },
+ "main:free_decoder_badge": {
+  "en": "100% Free — No Registration",
+  "cur": "%100 Ücretsiz — Kayıt Gerekmez"
+ },
+ "main:nav_purchases": {
+  "en": "Purchases",
+  "cur": "Satın Alımlar"
+ },
+ "main:free_decoder_title": {
+  "en": "Free VIN Decoder",
+  "cur": "Ücretsiz VIN Çözücü"
+ },
+ "main:free_decoder_title_lead": {
+  "en": "Free",
+  "cur": "Ücretsiz"
+ },
+ "main:free_decoder_title_highlight": {
+  "en": "VIN decoder",
+  "cur": "VIN çözücü"
+ },
+ "main:free_decoder_subtitle": {
+  "en": "Decode any VIN free — year, make, model, engine. Then unlock a full vehicle history report for accidents, salvage and theft.",
+  "cur": "Her VIN'i ücretsiz çözün — yıl, marka, model, motor. Ardından kaza, hurda ve hırsızlık kayıtlarını içeren tam araç geçmişi raporunun kilidini açın."
+ },
+ "main:free_decoder_decode_btn": {
+  "en": "Decode",
+  "cur": "Çöz"
+ },
+ "main:free_decoder_register_required": {
+  "en": "Register for a free account to use the free VIN decoder.",
+  "cur": "Ücretsiz VIN çözücüyü kullanmak için ücretsiz bir hesaba kaydolun."
+ },
+ "main:free_decoder_trust_no_reg": {
+  "en": "No registration",
+  "cur": "Kayıt gerekmez"
+ },
+ "main:free_decoder_decoded_vin": {
+  "en": "Decoded VIN",
+  "cur": "Çözülen VIN"
+ },
+ "main:free_decoder_check_valid": {
+  "en": "Check digit valid",
+  "cur": "Kontrol hanesi geçerli"
+ },
+ "main:free_decoder_check_invalid": {
+  "en": "Check digit invalid",
+  "cur": "Kontrol hanesi geçersiz"
+ },
+ "main:free_decoder_source_nhtsa": {
+  "en": "Source: NHTSA (North America)",
+  "cur": "Kaynak: NHTSA (Kuzey Amerika)"
+ },
+ "main:free_decoder_source_local": {
+  "en": "Source: Local decoder",
+  "cur": "Kaynak: Yerel çözücü"
+ },
+ "main:free_decoder_instant_preview": {
+  "en": "Instant preview",
+  "cur": "Anlık önizleme"
+ },
+ "main:free_decoder_enriching": {
+  "en": "Enriching with provider data",
+  "cur": "Sağlayıcı verileriyle zenginleştiriliyor"
+ },
+ "main:free_decoder_enriching_btn": {
+  "en": "Enriching…",
+  "cur": "Zenginleştiriliyor…"
+ },
+ "main:free_decoder_results_title": {
+  "en": "Decoded Specifications",
+  "cur": "Çözülen Özellikler"
+ },
+ "main:free_decoder_field_year": {
+  "en": "Model Year",
+  "cur": "Model Yılı"
+ },
+ "main:free_decoder_field_manufacture_year": {
+  "en": "Manufacture Year",
+  "cur": "Üretim Yılı"
+ },
+ "main:free_decoder_manufacture_year_not_in_vin": {
+  "en": "Not encoded in VIN",
+  "cur": "VIN içinde kodlanmamış"
+ },
+ "main:free_decoder_field_make": {
+  "en": "Make",
+  "cur": "Marka"
+ },
+ "main:free_decoder_field_model": {
+  "en": "Model",
+  "cur": "Model"
+ },
+ "main:free_decoder_field_manufacturer": {
+  "en": "Manufacturer",
+  "cur": "Üretici"
+ },
+ "main:free_decoder_field_body": {
+  "en": "Body Style",
+  "cur": "Kasa Tipi"
+ },
+ "main:free_decoder_field_cylinders": {
+  "en": "Engine Cylinders",
+  "cur": "Motor Silindir Sayısı"
+ },
+ "main:free_decoder_field_displacement": {
+  "en": "Displacement",
+  "cur": "Motor Hacmi"
+ },
+ "main:free_decoder_field_fuel": {
+  "en": "Fuel Type",
+  "cur": "Yakıt Türü"
+ },
+ "main:free_decoder_field_drive": {
+  "en": "Drive Type",
+  "cur": "Çekiş Tipi"
+ },
+ "main:free_decoder_field_transmission": {
+  "en": "Transmission",
+  "cur": "Şanzıman"
+ },
+ "main:free_decoder_field_vehicle_type": {
+  "en": "Vehicle Type",
+  "cur": "Araç Tipi"
+ },
+ "main:free_decoder_field_origin": {
+  "en": "Country of Origin",
+  "cur": "Menşe Ülke"
+ }
+}

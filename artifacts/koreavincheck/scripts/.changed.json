@@ -1,0 +1,40 @@
+{
+ "main": [
+  "faq_a2",
+  "help_faq_4_a",
+  "vin_report_data_disclaimer",
+  "hiw_subtitle",
+  "how_it_works_desc",
+  "hiw_step1_desc",
+  "hiw_step2_desc",
+  "hiw_step3_desc",
+  "hiw_report_item1",
+  "hiw_report_item2",
+  "hiw_report_item3",
+  "hiw_report_item4",
+  "free_decoder_seo_sub"
+ ],
+ "legal": [
+  "legal_terms_s3_body",
+  "legal_privacy_s1_account_body",
+  "legal_privacy_s3_oauth"
+ ],
+ "kvd": [],
+ "seo": [
+  "pricing",
+  "dashboard",
+  "vin_result",
+  "free_decoder",
+  "how_it_works",
+  "faq",
+  "auth",
+  "sign_up",
+  "checkout",
+  "purchases",
+  "forgot_password",
+  "reset_password",
+  "terms",
+  "privacy",
+  "not_found"
+ ]
+}

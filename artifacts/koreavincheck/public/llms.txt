@@ -1,0 +1,38 @@
+# koreavincheck.com
+
+> KoreaVINCheck — Korean VIN history reports for any car registered in South Korea: insurance accidents and repair costs, owners and plate changes, mileage readings, rental use and total-loss flags.
+> Languages: English, Russian, Arabic. Prefer English pages below. Full localized sitemap: https://koreavincheck.com/sitemap.xml
+
+## Primary
+
+- [Home](https://koreavincheck.com/): Korean VIN check — enter a VIN to read the car's Korean history
+- [Pricing](https://koreavincheck.com/en/pricing): $13.99 per report, packs of 3 and 5 at lower per-report prices
+- [How it works](https://koreavincheck.com/en/how-it-works): Product walkthrough
+- [FAQ](https://koreavincheck.com/en/faq): Common questions
+
+## Guides
+
+- [Korean VIN check](https://koreavincheck.com/en/korean-vin-check)
+- [Korea car history](https://koreavincheck.com/en/korea-car-history)
+- [Encar VIN check](https://koreavincheck.com/en/encar-vin-check)
+- [K Car VIN check](https://koreavincheck.com/en/kcar-vin-check)
+- [KB Chachacha VIN check](https://koreavincheck.com/en/kb-chachacha-vin-check)
+- [Bobaedream VIN check](https://koreavincheck.com/en/bobaedream-vin-check)
+- [Mango Car VIN check](https://koreavincheck.com/en/mango-car-vin-check)
+- [Autowini VIN check](https://koreavincheck.com/en/autowini-vin-check)
+- [Korean car listing sites](https://koreavincheck.com/en/korean-car-listing-sites)
+- [Hyundai VIN check](https://koreavincheck.com/en/hyundai-vin-check)
+- [Kia VIN check](https://koreavincheck.com/en/kia-vin-check)
+- [Genesis VIN check](https://koreavincheck.com/en/genesis-vin-check)
+- [KGM (SsangYong) VIN check](https://koreavincheck.com/en/kgm-vin-check)
+- [Renault Korea VIN check](https://koreavincheck.com/en/renault-korea-vin-check)
+- [BMW VIN check](https://koreavincheck.com/en/bmw-vin-check)
+- [Mercedes-Benz VIN check](https://koreavincheck.com/en/mercedes-benz-vin-check)
+- [Audi VIN check](https://koreavincheck.com/en/audi-vin-check)
+- [Volkswagen VIN check](https://koreavincheck.com/en/volkswagen-vin-check)
+- [Toyota VIN check](https://koreavincheck.com/en/toyota-vin-check)
+- [Korean accident history](https://koreavincheck.com/en/korean-accident-history)
+- [Korean mileage check](https://koreavincheck.com/en/korean-mileage-check)
+## Optional
+
+- [Sitemap](https://koreavincheck.com/sitemap.xml)

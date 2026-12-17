@@ -1,0 +1,1222 @@
+{
+ "main:sev_major": {
+  "en": "Major Damage",
+  "cur": "Серьёзный ущерб"
+ },
+ "main:sev_total_loss": {
+  "en": "Total Loss",
+  "cur": "Полная гибель"
+ },
+ "main:sev_unknown": {
+  "en": "Accident recorded",
+  "cur": "Авария зафиксирована"
+ },
+ "main:report_score_title": {
+  "en": "Vehicle Condition Score",
+  "cur": "Оценка состояния авто"
+ },
+ "main:report_no_salvage": {
+  "en": "Not salvage flagged",
+  "cur": "Не отмечен как аварийный / списанный"
+ },
+ "main:report_salvage_flag": {
+  "en": "Salvage / Write-off flagged",
+  "cur": "Тотал / списан"
+ },
+ "main:report_clean_flag": {
+  "en": "Clean title",
+  "cur": "Чистый статус"
+ },
+ "main:report_not_stolen": {
+  "en": "Not reported stolen",
+  "cur": "Не числится украденным"
+ },
+ "main:report_not_taxi": {
+  "en": "No taxi or rental use",
+  "cur": "Не использовался как такси или аренда"
+ },
+ "main:taxi_flagged": {
+  "en": "Taxi or rental use recorded",
+  "cur": "Зафиксировано использование как такси или аренда"
+ },
+ "main:report_not_flooded": {
+  "en": "No flood record found",
+  "cur": "Записей о затоплении не найдено"
+ },
+ "main:report_not_flooded_header": {
+  "en": "No flood record found",
+  "cur": "Записей о затоплении не найдено"
+ },
+ "main:flood_flagged": {
+  "en": "Flood damage recorded",
+  "cur": "Зафиксированы повреждения от затопления"
+ },
+ "main:report_flood": {
+  "en": "Flood damage",
+  "cur": "Повреждения от затопления"
+ },
+ "main:report_flood_section": {
+  "en": "Flood history",
+  "cur": "История затопления"
+ },
+ "main:report_flood_count": {
+  "en": "{count} flood record(s)",
+  "cur": "{count} запись(ей) о затоплении"
+ },
+ "main:report_flood_body": {
+  "en": "Korean insurance records list flood (water) damage for this vehicle.",
+  "cur": "Корейские страховые записи указывают на повреждения от воды / затопления для этого автомобиля."
+ },
+ "main:report_flood_body_generic": {
+  "en": "Records list flood (water) damage for this vehicle.",
+  "cur": "Записи указывают на повреждения от воды / затопления для этого автомобиля."
+ },
+ "main:report_taxi": {
+  "en": "Taxi & Rental",
+  "cur": "Такси и аренда"
+ },
+ "main:report_stolen_flag": {
+  "en": "Reported stolen",
+  "cur": "Числится в угоне"
+ },
+ "main:report_accidents_recorded": {
+  "en": "accidents recorded",
+  "cur": "ДТП зафиксировано"
+ },
+ "main:accident_no_desc": {
+  "en": "No description for this accident",
+  "cur": "Описание отсутствует"
+ },
+ "main:report_market_data": {
+  "en": "Market Data",
+  "cur": "Рыночные данные"
+ },
+ "main:report_estimated_value": {
+  "en": "Estimated Value",
+  "cur": "Оценочная стоимость"
+ },
+ "main:report_last_auction": {
+  "en": "Last Auction Price",
+  "cur": "Последняя цена аукциона"
+ },
+ "main:report_auction_date": {
+  "en": "Auction Date",
+  "cur": "Дата аукциона"
+ },
+ "main:report_details": {
+  "en": "Details",
+  "cur": "Подробности"
+ },
+ "main:free_decoder_field_fuel_type": {
+  "en": "Fuel Type",
+  "cur": "Тип топлива"
+ },
+ "main:free_decoder_field_body_type": {
+  "en": "Body Type",
+  "cur": "Тип кузова"
+ },
+ "main:vin_result_owners_title": {
+  "en": "Ownership History",
+  "cur": "История владельцев"
+ },
+ "main:auth_continue_with_google": {
+  "en": "Continue with Google",
+  "cur": "Продолжить через Google"
+ },
+ "main:auth_signup_with_google": {
+  "en": "Sign up with Google",
+  "cur": "Зарегистрироваться через Google"
+ },
+ "main:auth_continue_with_facebook": {
+  "en": "Continue with Facebook",
+  "cur": "Продолжить через Facebook"
+ },
+ "main:auth_signup_with_facebook": {
+  "en": "Sign up with Facebook",
+  "cur": "Зарегистрироваться через Facebook"
+ },
+ "main:auth_continue_with_linkedin": {
+  "en": "Continue with LinkedIn",
+  "cur": "Продолжить через LinkedIn"
+ },
+ "main:auth_signup_with_linkedin": {
+  "en": "Sign up with LinkedIn",
+  "cur": "Зарегистрироваться через LinkedIn"
+ },
+ "main:auction_record_n": {
+  "en": "Auction Record",
+  "cur": "Запись аукциона"
+ },
+ "main:auction_opening_bid": {
+  "en": "Opening Bid",
+  "cur": "Начальная ставка"
+ },
+ "main:auction_buy_now": {
+  "en": "Buy Now",
+  "cur": "Купить сейчас"
+ },
+ "main:auction_final_price": {
+  "en": "Sold For",
+  "cur": "Продано за"
+ },
+ "main:auction_no_records": {
+  "en": "No auction records available",
+  "cur": "Записей аукциона не найдено"
+ },
+ "main:home_badge_most_checked": {
+  "en": "Report preview",
+  "cur": "Предпросмотр отчёта"
+ },
+ "main:home_badge_3_steps": {
+  "en": "3 simple steps",
+  "cur": "3 простых шага"
+ },
+ "main:feature_mileage_example": {
+  "en": "140,000 km rollback caught on a 2018 Toyota",
+  "cur": "Откат 140 000 км на Toyota 2018"
+ },
+ "main:feature_mileage_stat_label": {
+  "en": "of used cars have mileage issues",
+  "cur": "подержанных авто с проблемами пробега"
+ },
+ "main:feature_accidents_example": {
+  "en": "3 undisclosed crashes found",
+  "cur": "3 скрытых ДТП"
+ },
+ "main:feature_accidents_stat_label": {
+  "en": "vehicles have a hidden accident",
+  "cur": "авто со скрытым ДТП"
+ },
+ "main:feature_salvage_example": {
+  "en": "Hidden rebuilt title via state transfer",
+  "cur": "Скрытый восстановленный титул"
+ },
+ "main:feature_salvage_stat_label": {
+  "en": "higher repair costs on salvage",
+  "cur": "выше затраты на ремонт"
+ },
+ "main:feature_theft_example": {
+  "en": "Interpol flag stopped the purchase",
+  "cur": "Метка Интерпола — сделка остановлена"
+ },
+ "main:feature_theft_stat_label": {
+  "en": "stolen annually in the US",
+  "cur": "угоняют в год в США"
+ },
+ "main:purchases_title": {
+  "en": "My Purchases",
+  "cur": "Мои покупки"
+ },
+ "main:purchases_subtitle": {
+  "en": "Your payment history",
+  "cur": "История платежей"
+ },
+ "main:payment_history": {
+  "en": "Payment History",
+  "cur": "История платежей"
+ },
+ "main:purchases_loading": {
+  "en": "Loading…",
+  "cur": "Загрузка…"
+ },
+ "main:payments": {
+  "en": "payments",
+  "cur": "платежей"
+ },
+ "main:payment_singular": {
+  "en": "payment",
+  "cur": "платёж"
+ },
+ "main:no_purchases": {
+  "en": "No purchases yet",
+  "cur": "Покупок ещё нет"
+ },
+ "main:no_purchases_desc": {
+  "en": "Your purchase history will appear here once you buy a VIN report.",
+  "cur": "История покупок появится здесь, как только вы купите отчёт по VIN."
+ },
+ "main:check_a_vin": {
+  "en": "Check a VIN",
+  "cur": "Проверить VIN"
+ },
+ "main:unknown_vin": {
+  "en": "Unknown VIN",
+  "cur": "Неизвестный VIN"
+ },
+ "main:coupon": {
+  "en": "Coupon",
+  "cur": "Купон"
+ },
+ "main:discount_suffix": {
+  "en": "discount",
+  "cur": "скидка"
+ },
+ "main:purchase_detail_date": {
+  "en": "Date",
+  "cur": "Дата"
+ },
+ "main:purchase_detail_time": {
+  "en": "Time",
+  "cur": "Время"
+ },
+ "main:purchase_detail_vin": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:purchase_detail_status": {
+  "en": "Status",
+  "cur": "Статус"
+ },
+ "main:purchase_detail_list_price": {
+  "en": "Price",
+  "cur": "Цена"
+ },
+ "main:purchase_detail_amount_paid": {
+  "en": "Amount paid",
+  "cur": "Сумма оплаты"
+ },
+ "main:purchase_detail_payment_method": {
+  "en": "Payment method",
+  "cur": "Способ оплаты"
+ },
+ "main:purchase_pay_method_coupon": {
+  "en": "Coupon (100% off)",
+  "cur": "Купон (100% скидка)"
+ },
+ "main:purchase_pay_method_free": {
+  "en": "Free",
+  "cur": "Бесплатно"
+ },
+ "main:refunded": {
+  "en": "Refunded",
+  "cur": "Возвращено"
+ },
+ "main:revoked": {
+  "en": "Revoked",
+  "cur": "Отозвано"
+ },
+ "main:free_decoder_group_identity": {
+  "en": "Identity",
+  "cur": "Идентификация"
+ },
+ "main:free_decoder_group_powertrain": {
+  "en": "Powertrain",
+  "cur": "Силовая установка"
+ },
+ "main:free_decoder_group_origin": {
+  "en": "Origin",
+  "cur": "Происхождение"
+ },
+ "main:free_decoder_group_technical": {
+  "en": "Technical",
+  "cur": "Технические данные"
+ },
+ "main:free_decoder_group_safety": {
+  "en": "Safety & Assistance",
+  "cur": "Безопасность и помощь"
+ },
+ "main:free_decoder_diagnostics_title": {
+  "en": "Factory & VIN Breakdown",
+  "cur": "Заводская комплектация и разбор VIN"
+ },
+ "main:free_decoder_diagnostics_note": {
+  "en": "Derived from VIN structure and manufacturer coding patterns. Factory option detail is inferred from the VIN — not a full OEM equipment manifest.",
+  "cur": "Выводится из структуры VIN и кодов производителя. Опции завода — оценочные, а не полный OEM-список."
+ },
+ "main:free_decoder_source_hybrid": {
+  "en": "Source: NHTSA + local decoder",
+  "cur": "Источник: NHTSA + локальный декодер"
+ },
+ "main:free_decoder_diag_cat_structure": {
+  "en": "VIN Structure",
+  "cur": "Структура VIN"
+ },
+ "main:free_decoder_diag_cat_identity": {
+  "en": "Factory Identity",
+  "cur": "Заводская идентификация"
+ },
+ "main:free_decoder_diag_cat_powertrain": {
+  "en": "Powertrain",
+  "cur": "Силовая установка"
+ },
+ "main:free_decoder_diag_cat_body": {
+  "en": "Body & Trim",
+  "cur": "Кузов и комплектация"
+ },
+ "main:free_decoder_diag_cat_drivetrain": {
+  "en": "Drivetrain",
+  "cur": "Привод"
+ },
+ "main:free_decoder_diag_cat_safety": {
+  "en": "Safety & Restraints",
+  "cur": "Безопасность"
+ },
+ "main:free_decoder_diag_cat_plant": {
+  "en": "Assembly",
+  "cur": "Сборка"
+ },
+ "main:free_decoder_diag_cat_options": {
+  "en": "Factory Options",
+  "cur": "Заводские опции"
+ },
+ "main:free_decoder_diag_series": {
+  "en": "Series / Line",
+  "cur": "Серия / линейка"
+ },
+ "main:free_decoder_diag_model_line": {
+  "en": "Model Line",
+  "cur": "Модельная линия"
+ },
+ "main:free_decoder_diag_vds_descriptor": {
+  "en": "VDS Descriptor",
+  "cur": "Дескриптор VDS"
+ },
+ "main:free_decoder_diag_restraint_system": {
+  "en": "Restraint System",
+  "cur": "Система удержания"
+ },
+ "main:free_decoder_diag_body_variant": {
+  "en": "Body Variant",
+  "cur": "Вариант кузова"
+ },
+ "main:free_decoder_diag_engine_family": {
+  "en": "Engine Family",
+  "cur": "Семейство двигателя"
+ },
+ "main:free_decoder_diag_electrification": {
+  "en": "Electrification",
+  "cur": "Электрификация"
+ },
+ "main:free_decoder_diag_performance_line": {
+  "en": "Performance Line",
+  "cur": "Спортивная линейка"
+ },
+ "main:free_decoder_diag_chassis_platform": {
+  "en": "Chassis Platform",
+  "cur": "Платформа шасси"
+ },
+ "main:free_decoder_diag_body_style": {
+  "en": "Body Style",
+  "cur": "Тип кузова"
+ },
+ "main:free_decoder_diag_model_code": {
+  "en": "Model / Type Code",
+  "cur": "Код модели / типа"
+ },
+ "main:free_decoder_diag_vds_format": {
+  "en": "VDS Format",
+  "cur": "Формат VDS"
+ },
+ "main:free_decoder_diag_drivetrain_badge": {
+  "en": "Drivetrain Badge",
+  "cur": "Маркировка привода"
+ },
+ "main:free_decoder_diag_market_line": {
+  "en": "Market Line",
+  "cur": "Рыночная линейка"
+ },
+ "main:free_decoder_diag_product_line": {
+  "en": "Product Line",
+  "cur": "Продуктовая линейка"
+ },
+ "main:free_decoder_diag_battery_pack": {
+  "en": "Battery Pack",
+  "cur": "Батарейный блок"
+ },
+ "main:free_decoder_diag_assembly_hint": {
+  "en": "Assembly Hint",
+  "cur": "Завод сборки"
+ },
+ "main:free_decoder_diag_wmi": {
+  "en": "WMI",
+  "cur": "WMI"
+ },
+ "main:free_decoder_diag_vds": {
+  "en": "VDS",
+  "cur": "VDS"
+ },
+ "main:free_decoder_diag_vis": {
+  "en": "VIS",
+  "cur": "VIS"
+ },
+ "main:free_decoder_diag_serial_number": {
+  "en": "Serial Number",
+  "cur": "Серийный номер"
+ },
+ "main:free_decoder_diag_model_year_code": {
+  "en": "Model Year Code",
+  "cur": "Код года модели"
+ },
+ "main:free_decoder_diag_vehicle_descriptor": {
+  "en": "Vehicle Descriptor",
+  "cur": "Дескриптор автомобиля"
+ },
+ "main:free_decoder_diag_doors": {
+  "en": "Doors",
+  "cur": "Двери"
+ },
+ "main:free_decoder_diag_engine_hp": {
+  "en": "Engine Power",
+  "cur": "Мощность двигателя"
+ },
+ "main:free_decoder_diag_turbo": {
+  "en": "Turbo",
+  "cur": "Турбо"
+ },
+ "main:free_decoder_diag_transmission_speeds": {
+  "en": "Transmission Speeds",
+  "cur": "Передачи"
+ },
+ "main:free_decoder_diag_abs": {
+  "en": "ABS",
+  "cur": "ABS"
+ },
+ "main:free_decoder_diag_esc": {
+  "en": "Electronic Stability Control",
+  "cur": "Электронная система стабилизации"
+ },
+ "main:free_decoder_diag_tpms": {
+  "en": "Tire Pressure Monitoring",
+  "cur": "Контроль давления в шинах"
+ },
+ "main:free_decoder_diag_seat_belts": {
+  "en": "Seat Belts",
+  "cur": "Ремни безопасности"
+ },
+ "main:free_decoder_diag_airbags": {
+  "en": "Airbag Locations",
+  "cur": "Расположение подушек"
+ },
+ "main:free_decoder_diag_gvwr": {
+  "en": "GVWR",
+  "cur": "GVWR"
+ },
+ "main:free_decoder_diag_check_digit": {
+  "en": "Check Digit",
+  "cur": "Контрольная цифра"
+ },
+ "main:free_decoder_diag_plant_code": {
+  "en": "Plant Code",
+  "cur": "Код завода"
+ },
+ "main:free_decoder_diag_manufacturer_family": {
+  "en": "Manufacturer Family",
+  "cur": "Семейство производителя"
+ },
+ "main:free_decoder_diag_transmission": {
+  "en": "Transmission",
+  "cur": "Трансмиссия"
+ },
+ "main:free_decoder_diag_engine_from_vin": {
+  "en": "Engine (from VIN)",
+  "cur": "Двигатель (из VIN)"
+ },
+ "main:free_decoder_diag_fuel_type": {
+  "en": "Fuel Type",
+  "cur": "Тип топлива"
+ },
+ "main:free_decoder_diag_drive_type": {
+  "en": "Drive Type",
+  "cur": "Тип привода"
+ },
+ "main:free_decoder_diag_assembly_plant": {
+  "en": "Assembly Plant",
+  "cur": "Завод сборки"
+ },
+ "main:free_decoder_teaser_mileage_sample": {
+  "en": "22,400 km · 3 records",
+  "cur": "22 400 км · 3 записи"
+ },
+ "main:free_decoder_teaser_accidents_sample": {
+  "en": "1 minor incident",
+  "cur": "1 незначительный инцидент"
+ },
+ "main:free_decoder_teaser_salvage_sample": {
+  "en": "No salvage title",
+  "cur": "Нет утилизационного статуса"
+ },
+ "main:photo_view_full_size": {
+  "en": "View full size",
+  "cur": "Полный размер"
+ },
+ "main:owner_privacy_note": {
+  "en": "Owner identities not disclosed",
+  "cur": "Личности владельцев не раскрываются"
+ },
+ "main:vin_result_share_title": {
+  "en": "Save or share this report",
+  "cur": "Сохранить или поделиться отчётом"
+ },
+ "main:vin_report_data_disclaimer": {
+  "en": "Data comes from Korean insurance, registration and mileage records. koreavincheck compiles and presents this information but is not its original provider, so we cannot guarantee its accuracy or completeness.",
+  "cur": "Данные берутся из корейских страховых, регистрационных записей и записей о пробеге. koreavincheck собирает и представляет эту информацию, но не является её первоисточником, поэтому мы не можем гарантировать её точность и полноту."
+ },
+ "main:vin_result_share_card_desc": {
+  "en": "Download or share a PDF of this vehicle's full report.",
+  "cur": "Скачайте или поделитесь PDF полного отчёта по этому авто."
+ },
+ "main:vin_result_pdf_hint": {
+  "en": "Save a full PDF report with photos and vehicle history details.",
+  "cur": "Сохраните полный PDF-отчёт с фото и деталями истории авто."
+ },
+ "main:vin_result_share_native_text": {
+  "en": "Check {vehicle} — mileage, accidents, owners & full history on KoreaVinCheck.com",
+  "cur": "Проверьте {vehicle} — пробег, аварии, владельцы и полная история на koreavincheck.com"
+ },
+ "main:vin_share_social_message": {
+  "en": "Check {vehicle} — mileage, accidents, owners & full history on KoreaVinCheck.com",
+  "cur": "Проверьте {vehicle} — пробег, аварии, владельцы и полная история на koreavincheck.com"
+ },
+ "main:vin_share_email_subject": {
+  "en": "Check {vehicle} — mileage, accidents & owners",
+  "cur": "Проверьте {vehicle} — пробег, аварии и владельцы"
+ },
+ "main:print_brand_top_line": {
+  "en": "Vehicle history report · Generated by KoreaVinCheck.com",
+  "cur": "Отчёт об истории авто · Создан на koreavincheck.com"
+ },
+ "main:print_brand_tagline": {
+  "en": "Vehicle History Reports",
+  "cur": "Отчёты по истории авто"
+ },
+ "main:print_brand_generated_label": {
+  "en": "Report generated",
+  "cur": "Дата создания"
+ },
+ "main:print_brand_data_source": {
+  "en": "Data source",
+  "cur": "Источник данных"
+ },
+ "main:print_brand_headline": {
+  "en": "This vehicle was checked at KoreaVinCheck.com",
+  "cur": "Этот автомобиль проверен на koreavincheck.com"
+ },
+ "main:print_brand_subline": {
+  "en": "Trusted mileage, accident, salvage & theft checks for any VIN — in seconds.",
+  "cur": "Надёжная проверка пробега, ДТП, утилизации и угона для любого VIN — за секунды."
+ },
+ "main:print_brand_cta": {
+  "en": "Check another vehicle",
+  "cur": "Проверьте другое авто"
+ },
+ "main:print_brand_disclaimer": {
+  "en": "This report is provided for informational purposes only.",
+  "cur": "Отчёт предоставлен только в информационных целях."
+ },
+ "main:print_summary_title": {
+  "en": "Vehicle History Report",
+  "cur": "Отчёт об истории авто"
+ },
+ "main:print_summary_subtitle": {
+  "en": "KoreaVinCheck.com Korean vehicle history report — mileage, accidents, ownership and more.",
+  "cur": "Отчёт koreavincheck.com — пробег, ДТП, статус утилизации, владельцы и другое."
+ },
+ "main:print_summary_specs": {
+  "en": "Vehicle details",
+  "cur": "Данные об автомобиле"
+ },
+ "main:print_summary_findings": {
+  "en": "Key findings",
+  "cur": "Ключевые выводы"
+ },
+ "main:print_summary_history_title": {
+  "en": "History records",
+  "cur": "История записей"
+ },
+ "main:print_summary_no_accidents": {
+  "en": "No accident records found",
+  "cur": "Записей о ДТП не найдено"
+ },
+ "main:print_summary_no_insurance": {
+  "en": "No insurance claims found",
+  "cur": "Страховых выплат не найдено"
+ },
+ "main:print_summary_no_mileage": {
+  "en": "No mileage records found",
+  "cur": "Записей пробега не найдено"
+ },
+ "main:print_summary_no_owners": {
+  "en": "No ownership records found",
+  "cur": "Записей о владельцах не найдено"
+ },
+ "main:print_summary_no_photos": {
+  "en": "No photo archive available",
+  "cur": "Фотоархив недоступен"
+ },
+ "main:print_summary_photos": {
+  "en": "Vehicle photos",
+  "cur": "Фото автомобиля"
+ },
+ "main:print_summary_mileage_history": {
+  "en": "Mileage history",
+  "cur": "История пробега"
+ },
+ "main:print_summary_ownership": {
+  "en": "Ownership history",
+  "cur": "История владельцев"
+ },
+ "main:print_summary_registry": {
+  "en": "Registry timeline",
+  "cur": "Хронология реестра"
+ },
+ "main:print_summary_latest_mileage": {
+  "en": "Latest recorded mileage",
+  "cur": "Последний зафиксированный пробег"
+ },
+ "main:print_summary_owners": {
+  "en": "Previous owners",
+  "cur": "Предыдущие владельцы"
+ },
+ "main:print_summary_full_report": {
+  "en": "Verify this report online — scan the QR code",
+  "cur": "Проверьте отчёт онлайн — отсканируйте QR-код"
+ },
+ "main:vin_result_save_pdf": {
+  "en": "Save as PDF",
+  "cur": "Сохранить как PDF"
+ },
+ "main:vin_result_download_pdf": {
+  "en": "Download PDF",
+  "cur": "Скачать PDF"
+ },
+ "main:vin_result_share_pdf": {
+  "en": "Share report",
+  "cur": "Поделиться отчётом"
+ },
+ "main:vin_share_pdf_copied": {
+  "en": "Report link copied — paste it to share this vehicle's PDF report.",
+  "cur": "Ссылка на отчёт скопирована — вставьте, чтобы поделиться PDF этого авто."
+ },
+ "main:vin_share_pdf_failed": {
+  "en": "Could not share the report. Try Download PDF instead.",
+  "cur": "Не удалось поделиться отчётом. Попробуйте Скачать PDF."
+ },
+ "main:vin_result_share_btn": {
+  "en": "Share",
+  "cur": "Поделиться"
+ },
+ "main:vin_share_system": {
+  "en": "Share via device",
+  "cur": "Поделиться через устройство"
+ },
+ "main:vin_share_whatsapp": {
+  "en": "WhatsApp",
+  "cur": "WhatsApp"
+ },
+ "main:vin_share_facebook": {
+  "en": "Facebook",
+  "cur": "Facebook"
+ },
+ "main:vin_share_telegram": {
+  "en": "Telegram",
+  "cur": "Telegram"
+ },
+ "main:vin_share_x": {
+  "en": "X (Twitter)",
+  "cur": "X (Twitter)"
+ },
+ "main:vin_share_instagram": {
+  "en": "Instagram — copy link",
+  "cur": "Instagram — копировать ссылку"
+ },
+ "main:vin_share_copy_link": {
+  "en": "Copy link",
+  "cur": "Копировать ссылку"
+ },
+ "main:vin_share_social_label": {
+  "en": "Share on",
+  "cur": "Поделиться в"
+ },
+ "main:vin_share_link_label": {
+  "en": "Shareable link",
+  "cur": "Ссылка для доступа"
+ },
+ "main:vin_share_preparing": {
+  "en": "Preparing link…",
+  "cur": "Подготовка ссылки…"
+ },
+ "main:vin_share_link_error": {
+  "en": "Could not create share link. Try again.",
+  "cur": "Не удалось создать ссылку. Попробуйте снова."
+ },
+ "main:vin_share_retry": {
+  "en": "Retry",
+  "cur": "Повторить"
+ },
+ "main:vin_share_panel_desc": {
+  "en": "Send the link or save a PDF copy of this report.",
+  "cur": "Отправьте ссылку или сохраните PDF-копию отчёта."
+ },
+ "main:vin_share_panel_badge": {
+  "en": "PDF & sharing",
+  "cur": "PDF и ссылка"
+ },
+ "main:vin_share_email": {
+  "en": "Email",
+  "cur": "Эл. почта"
+ },
+ "main:demo_odometer": {
+  "en": "Odometer",
+  "cur": "Одометр"
+ },
+ "main:demo_mileage_last_recorded": {
+  "en": "Recorded",
+  "cur": "Записано"
+ },
+ "main:demo_none_found": {
+  "en": "None found",
+  "cur": "Не найдено"
+ },
+ "main:demo_found": {
+  "en": "found",
+  "cur": "найдено"
+ },
+ "main:demo_flagged": {
+  "en": "Flagged",
+  "cur": "Отмечен"
+ },
+ "main:demo_registry_usa": {
+  "en": "Auction & Marketplace · 50 States",
+  "cur": "Аукционы и маркетплейсы · 50 штатов"
+ },
+ "main:demo_registry_korea": {
+  "en": "Auction Markets · Insurance Filings",
+  "cur": "Аукционные площадки · Страховые записи"
+ },
+ "main:demo_registry_germany": {
+  "en": "EU Import · German Records",
+  "cur": "Импорт из ЕС · Немецкие записи"
+ },
+ "main:demo_registry_canada": {
+  "en": "Provincial Records · Insurance Claims",
+  "cur": "Провинциальные записи · Страховые случаи"
+ },
+ "main:demo_card_origin_usa": {
+  "en": "United States",
+  "cur": "США"
+ },
+ "main:demo_card_origin_korea": {
+  "en": "South Korea",
+  "cur": "Южная Корея"
+ },
+ "main:demo_card_origin_germany": {
+  "en": "Germany",
+  "cur": "Германия"
+ },
+ "main:demo_live_preview": {
+  "en": "Live preview",
+  "cur": "Живой предпросмотр"
+ },
+ "main:demo_trust_score": {
+  "en": "Trust Score",
+  "cur": "Рейтинг доверия"
+ },
+ "main:trust_rating": {
+  "en": "4.9 / 5 rating",
+  "cur": "Рейтинг 4.9 / 5"
+ },
+ "main:footer_language": {
+  "en": "Language",
+  "cur": "Язык"
+ },
+ "main:footer_official_db": {
+  "en": "Auction & marketplace data sources",
+  "cur": "Данные аукционов и маркетплейсов"
+ },
+ "main:instant_digital_report": {
+  "en": "Instant digital report",
+  "cur": "Мгновенный цифровой отчёт"
+ },
+ "main:footer_usa_heading": {
+  "en": "USA",
+  "cur": "США"
+ },
+ "main:footer_usa_link_1": {
+  "en": "US vehicle history report",
+  "cur": "Отчёт об истории авто из США"
+ },
+ "main:footer_usa_link_2": {
+  "en": "Salvage & rebuilt title lookup",
+  "cur": "Поиск salvage и rebuilt титула"
+ },
+ "main:footer_usa_link_3": {
+  "en": "Accident history by VIN",
+  "cur": "История ДТП по VIN"
+ },
+ "main:footer_usa_link_4": {
+  "en": "Odometer rollback history",
+  "cur": "История скручивания пробега"
+ },
+ "main:footer_korea_heading": {
+  "en": "South Korea",
+  "cur": "Южная Корея"
+ },
+ "main:footer_korea_link_1": {
+  "en": "Korea used car history",
+  "cur": "История подержанного авто из Кореи"
+ },
+ "main:footer_korea_link_2": {
+  "en": "Import mileage verification",
+  "cur": "Проверка пробега при импорте"
+ },
+ "main:footer_korea_link_3": {
+  "en": "KOTSA accident records",
+  "cur": "Записи аварий KOTSA"
+ },
+ "main:footer_korea_link_4": {
+  "en": "Encar & auction records",
+  "cur": "Записи Encar и аукционов"
+ },
+ "main:footer_canada_heading": {
+  "en": "Canada",
+  "cur": "Канада"
+ },
+ "main:footer_canada_link_1": {
+  "en": "Canadian vehicle history report",
+  "cur": "Отчёт об истории авто из Канады"
+ },
+ "main:footer_canada_link_2": {
+  "en": "Branded & salvage title lookup",
+  "cur": "Поиск branded и salvage титула"
+ },
+ "main:footer_canada_link_3": {
+  "en": "Accident & insurance claims",
+  "cur": "ДТП и страховые выплаты"
+ },
+ "main:footer_canada_link_4": {
+  "en": "Lien & theft records",
+  "cur": "Залог и угон — записи"
+ },
+ "main:nav_search_by_country": {
+  "en": "Search by Country",
+  "cur": "Поиск по стране"
+ },
+ "main:nav_how_it_works": {
+  "en": "How It Works",
+  "cur": "Как это работает"
+ },
+ "main:nav_faq": {
+  "en": "FAQ",
+  "cur": "Частые вопросы"
+ },
+ "main:nav_open_menu": {
+  "en": "Open menu",
+  "cur": "Открыть меню"
+ },
+ "main:nav_close_menu": {
+  "en": "Close menu",
+  "cur": "Закрыть меню"
+ },
+ "main:hiw_badge": {
+  "en": "Simple & Transparent",
+  "cur": "Просто и прозрачно"
+ },
+ "main:hiw_title": {
+  "en": "How It Works",
+  "cur": "Как это работает"
+ },
+ "main:hiw_subtitle": {
+  "en": "Enter a VIN to read a car's Korean history: insurance accidents and repair costs, owners and plate changes, mileage readings, rental use and total-loss flags — delivered in seconds.",
+  "cur": "Введите VIN, чтобы узнать историю автомобиля в Корее: страховые аварии и стоимость ремонта, владельцы и смена номеров, показания пробега, использование в аренде и отметки о полной гибели — за считаные секунды."
+ },
+ "main:hiw_step1_label": {
+  "en": "Step 1",
+  "cur": "Шаг 1"
+ },
+ "main:hiw_step1_title": {
+  "en": "Enter the VIN",
+  "cur": "Введите VIN"
+ },
+ "main:hiw_step1_desc": {
+  "en": "Type or paste the 17-character VIN. You’ll find it on the dashboard, the door frame, or the registration papers.",
+  "cur": "Введите или вставьте 17-значный VIN. Его можно найти на приборной панели, на дверной стойке или в регистрационных документах."
+ },
+ "main:hiw_step2_label": {
+  "en": "Step 2",
+  "cur": "Шаг 2"
+ },
+ "main:hiw_step2_title": {
+  "en": "We check the records",
+  "cur": "Проверяем записи"
+ },
+ "main:hiw_step2_desc": {
+  "en": "Korean insurance claims, plate and owner changes, odometer readings and rental or total-loss flags for that VIN.",
+  "cur": "Корейские страховые выплаты, смена номеров и владельцев, показания одометра, отметки об аренде и полной гибели по этому VIN."
+ },
+ "main:hiw_step3_label": {
+  "en": "Step 3",
+  "cur": "Шаг 3"
+ },
+ "main:hiw_step3_title": {
+  "en": "Open the report",
+  "cur": "Откройте отчёт"
+ },
+ "main:hiw_step3_desc": {
+  "en": "Insurance accidents, repair costs, owners, plates and mileage readings. Most reports are ready in a few seconds.",
+  "cur": "Страховые аварии, стоимость ремонта, владельцы, номера и показания пробега. Большинство отчётов готовы за несколько секунд."
+ },
+ "main:hiw_trust_speed": {
+  "en": "Usually within seconds",
+  "cur": "Обычно за секунды"
+ },
+ "main:hiw_trust_official": {
+  "en": "Third-party data sources",
+  "cur": "Сторонние источники данных"
+ },
+ "main:hiw_trust_refund": {
+  "en": "Money-back if no data found",
+  "cur": "Возврат средств, если данных нет"
+ },
+ "main:hiw_report_title": {
+  "en": "What's Inside Every Report",
+  "cur": "Что есть в каждом отчёте"
+ },
+ "main:hiw_report_subtitle": {
+  "en": "Report contents vary by vehicle — we show provider data when it's available.",
+  "cur": "Содержание зависит от автомобиля — мы показываем данные поставщика, когда они доступны."
+ },
+ "main:hiw_report_item1": {
+  "en": "Mileage readings over time",
+  "cur": "Показания одометра во времени"
+ },
+ "main:hiw_report_item2": {
+  "en": "Insurance accidents & repair costs",
+  "cur": "Страховые аварии и стоимость ремонта"
+ },
+ "main:hiw_report_item3": {
+  "en": "Total-loss, flood & rental flags",
+  "cur": "Отметки о полной гибели, затоплении и аренде"
+ },
+ "main:hiw_report_item4": {
+  "en": "Plate & owner changes",
+  "cur": "Смена номеров и владельцев"
+ },
+ "main:hiw_report_item5": {
+  "en": "Owner count history",
+  "cur": "История числа владельцев"
+ },
+ "main:hiw_report_item6": {
+  "en": "Vehicle photos (where available)",
+  "cur": "Фото авто (где доступны)"
+ },
+ "main:hiw_cta_title": {
+  "en": "Ready to check a vehicle?",
+  "cur": "Готовы проверить автомобиль?"
+ },
+ "main:hiw_cta_subtitle": {
+  "en": "Buyers checking Encar and Korea export cars use KoreaVinCheck before they pay.",
+  "cur": "Тысячи покупателей используют koreavincheck, чтобы избежать дорогостоящих ошибок."
+ },
+ "main:hiw_cta_btn": {
+  "en": "Check a VIN Now",
+  "cur": "Проверить VIN сейчас"
+ },
+ "main:hiw_mock_scanning": {
+  "en": "Scanning databases",
+  "cur": "Сканирование баз данных"
+ },
+ "main:hiw_vin_anatomy_desc": {
+  "en": "Every vehicle has a unique 17-character VIN — here's how to read it.",
+  "cur": "У каждого автомобиля есть уникальный 17-значный VIN — вот как его читать."
+ },
+ "main:faq_badge": {
+  "en": "Got Questions?",
+  "cur": "Есть вопросы?"
+ },
+ "main:faq_title": {
+  "en": "Frequently Asked Questions",
+  "cur": "Частые вопросы"
+ },
+ "main:faq_subtitle": {
+  "en": "Clear answers on coverage, delivery, and what shows up in your report — before you pay.",
+  "cur": "Понятные ответы о покрытии, доставке и том, что может появиться в отчёте — до оплаты."
+ },
+ "main:faq_cat_basics": {
+  "en": "Getting started",
+  "cur": "С чего начать"
+ },
+ "main:faq_cat_report": {
+  "en": "Report & data",
+  "cur": "Отчёт и данные"
+ },
+ "main:faq_cat_account": {
+  "en": "Payment & account",
+  "cur": "Оплата и аккаунт"
+ },
+ "main:faq_highlight_speed": {
+  "en": "Most reports in seconds",
+  "cur": "Большинство отчётов за секунды"
+ },
+ "main:faq_highlight_markets": {
+  "en": "USA, Korea & Canada focus",
+  "cur": "США, Корея и Канада"
+ },
+ "main:faq_highlight_refund": {
+  "en": "Refund if no data found",
+  "cur": "Возврат, если нет данных"
+ },
+ "main:faq_report_photos": {
+  "en": "Vehicle photos",
+  "cur": "Фото автомобиля"
+ },
+ "main:faq_a5_note": {
+  "en": "Not every section appears on every report. We only show what our data providers return for that VIN and market — never invented or estimated records.",
+  "cur": "Не в каждом отчёте есть все разделы. Мы показываем только то, что возвращают поставщики для этого VIN и рынка — без выдуманных или оценочных записей."
+ },
+ "main:faq_still_help": {
+  "en": "Still need help?",
+  "cur": "Нужна помощь?"
+ },
+ "main:faq_still_help_desc": {
+  "en": "Our support team can answer questions about a specific VIN or order.",
+  "cur": "Поддержка ответит на вопросы по конкретному VIN или заказу."
+ },
+ "main:faq_q1": {
+  "en": "What is a VIN check?",
+  "cur": "Что такое проверка VIN?"
+ },
+ "main:faq_a1": {
+  "en": "A VIN check searches third-party databases — auctions, insurance filings, and marketplace listings — using a vehicle's unique 17-character identification number to surface its recorded history.",
+  "cur": "Проверка VIN выполняет поиск в сторонних базах данных — аукционы, страховые документы и торговые площадки — по уникальному 17-значному идентификатору автомобиля, чтобы показать зафиксированную историю."
+ },
+ "main:faq_q2": {
+  "en": "Which cars can I check?",
+  "cur": "Какие машины можно проверить?"
+ },
+ "main:faq_a2": {
+  "en": "Any car registered in South Korea: Hyundai, Kia, Genesis, KG Mobility, Renault Korea and Chevrolet Korea, plus imported brands such as BMW, Mercedes-Benz and Audi sold there. A car that was never registered in Korea has no Korean record.",
+  "cur": "Любой автомобиль, зарегистрированный в Южной Корее: Hyundai, Kia, Genesis, KG Mobility, Renault Korea и Chevrolet Korea, а также импортные марки, такие как BMW, Mercedes-Benz и Audi, продаваемые там. У автомобиля, который никогда не регистрировался в Корее, корейских записей нет."
+ },
+ "main:faq_q3": {
+  "en": "How fast is the report?",
+  "cur": "Как быстро готовится отчёт?"
+ },
+ "main:faq_a3": {
+  "en": "Most reports are delivered within seconds after payment. In rare cases, while our system is still checking available databases, delivery may take longer — we'll email you when your report is ready.",
+  "cur": "Большинство отчётов доставляется в течение секунд после оплаты. В редких случаях, пока наша система ещё проверяет доступные базы данных, доставка может занять больше времени — мы отправим email, когда отчёт будет готов."
+ },
+ "main:faq_q4": {
+  "en": "How accurate is the data?",
+  "cur": "Насколько точны данные?"
+ },
+ "main:faq_a4": {
+  "en": "We aggregate data from auctions, insurance providers, and marketplace databases. We do not estimate or generate data — every field in your report comes from a provider source.",
+  "cur": "Мы агрегируем данные с аукционов, страховых компаний и торговых площадок. Мы не оцениваем и не генерируем данные — каждое поле в отчёте поступает от поставщика."
+ },
+ "main:faq_q5": {
+  "en": "What can appear in the report?",
+  "cur": "Что может появиться в отчёте?"
+ },
+ "main:faq_a5": {
+  "en": "Depending on availability, a report may include:",
+  "cur": "В зависимости от наличия, отчёт может включать:"
+ },
+ "main:faq_q6": {
+  "en": "Is my payment secure?",
+  "cur": "Безопасна ли оплата?"
+ },
+ "main:faq_a6": {
+  "en": "Yes. All payments are processed through PayPal's secure checkout. We never store card details on our servers.",
+  "cur": "Да. Все платежи обрабатываются через защищённую систему PayPal. Мы никогда не храним данные карты на наших серверах."
+ },
+ "main:faq_q7": {
+  "en": "Is there a money-back guarantee?",
+  "cur": "Есть ли гарантия возврата денег?"
+ },
+ "main:faq_a7": {
+  "en": "Yes. If no history data is found for your VIN, we offer a full refund — no questions asked.",
+  "cur": "Да. Если для вашего VIN не найдено данных, мы предлагаем полный возврат — без лишних вопросов."
+ },
+ "main:faq_q8": {
+  "en": "Do I need an account to buy a report?",
+  "cur": "Нужен ли аккаунт для покупки отчёта?"
+ },
+ "main:faq_a8": {
+  "en": "Yes — a free account is required so your reports are saved and accessible any time from your dashboard.",
+  "cur": "Да — необходим бесплатный аккаунт, чтобы ваши отчёты сохранялись и были доступны в любое время из вашей панели."
+ },
+ "main:faq_cta_eyebrow": {
+  "en": "All clear?",
+  "cur": "Всё ясно?"
+ },
+ "main:faq_cta_title": {
+  "en": "Ready to check a vehicle?",
+  "cur": "Готовы проверить автомобиль?"
+ },
+ "main:faq_cta_subtitle": {
+  "en": "Enter the 17-digit VIN below — most reports arrive in seconds after payment.",
+  "cur": "Введите 17-значный VIN ниже — большинство отчётов приходят в течение нескольких секунд после оплаты."
+ },
+ "main:label_run_and_drives": {
+  "en": "Run & Drives",
+  "cur": "На ходу"
+ },
+ "main:label_sold": {
+  "en": "Sold",
+  "cur": "Продано"
+ },
+ "main:label_sale": {
+  "en": "Sale",
+  "cur": "Продажа"
+ },
+ "main:label_for_sale": {
+  "en": "For Sale",
+  "cur": "В продаже"
+ },
+ "main:label_upcoming": {
+  "en": "Upcoming",
+  "cur": "Предстоящий"
+ },
+ "main:label_on_approval": {
+  "en": "On Approval",
+  "cur": "На согласовании"
+ },
+ "main:label_not_sold": {
+  "en": "Not Sold",
+  "cur": "Не продано"
+ },
+ "main:label_live": {
+  "en": "Live",
+  "cur": "В эфире"
+ },
+ "main:label_active": {
+  "en": "Active",
+  "cur": "Активный"
+ },
+ "main:label_cancelled": {
+  "en": "Cancelled",
+  "cur": "Отменён"
+ },
+ "main:label_wait": {
+  "en": "Waiting",
+  "cur": "Ожидание"
+ },
+ "main:label_pending": {
+  "en": "Pending",
+  "cur": "В обработке"
+ },
+ "main:label_closed": {
+  "en": "Closed",
+  "cur": "Закрыт"
+ },
+ "main:label_ended": {
+  "en": "Ended",
+  "cur": "Завершён"
+ },
+ "main:label_available": {
+  "en": "Available",
+  "cur": "Доступен"
+ },
+ "main:label_listed": {
+  "en": "Listed",
+  "cur": "В листинге"
+ },
+ "main:label_pure_sale": {
+  "en": "Pure Sale",
+  "cur": "Чистая продажа"
+ },
+ "main:label_no_bid": {
+  "en": "No Bid",
+  "cur": "Без ставки"
+ }
+}

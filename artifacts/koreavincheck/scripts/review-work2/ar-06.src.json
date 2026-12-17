@@ -1,0 +1,754 @@
+{
+ "main:home_quote_2": {
+  "en": "Mileage went down between two readings. That was enough not to buy the Genesis.",
+  "cur": "انخفض العداد بين قراءتين. هذا كان كافيًا لألا أشتري الجينيسيس."
+ },
+ "main:home_quote_2_who": {
+  "en": "Buyer · Genesis",
+  "cur": "مشتري · Genesis"
+ },
+ "main:home_quote_3": {
+  "en": "Hyundai from Encar. Accidents, owners and the rental flag were on one page.",
+  "cur": "هيونداي من إنكار. الحوادث والملاك وعلامة التأجير كانت في صفحة واحدة."
+ },
+ "main:home_quote_3_who": {
+  "en": "Buyer · Hyundai",
+  "cur": "مشتري · Hyundai"
+ },
+ "main:home_faq_title": {
+  "en": "Questions buyers ask",
+  "cur": "أسئلة المشترين"
+ },
+ "main:home_faq_sub": {
+  "en": "This check is only for cars from Korea.",
+  "cur": "هذا الفحص لسيارات كوريا فقط."
+ },
+ "main:home_close_title": {
+  "en": "Check the Korean record before you pay the seller.",
+  "cur": "راجع السجل الكوري قبل أن تدفع للبائع."
+ },
+ "main:home_close_sub": {
+  "en": "Flood cars, rental fleet cars and rolled-back odometers show up here.",
+  "cur": "سيارات الغرق وأساطيل التأجير والعدادات المرتجعة تظهر هنا."
+ },
+ "main:nav_korean_vin": {
+  "en": "Korean VIN",
+  "cur": "VIN كوري"
+ },
+ "main:nav_encar": {
+  "en": "Encar",
+  "cur": "إنكار"
+ },
+ "main:nav_mileage": {
+  "en": "Mileage",
+  "cur": "العداد"
+ },
+ "main:nav_import": {
+  "en": "Importing",
+  "cur": "الاستيراد"
+ },
+ "main:nav_accidents": {
+  "en": "Accidents",
+  "cur": "الحوادث"
+ },
+ "main:nav_kcar": {
+  "en": "K Car",
+  "cur": "كي كار"
+ },
+ "main:vin_find_help_kicker": {
+  "en": "Where to look",
+  "cur": "أين تبحث"
+ },
+ "main:vin_find_help_close": {
+  "en": "Close",
+  "cur": "إغلاق"
+ },
+ "seo:home:title": {
+  "en": "Korean VIN Check — Car History from Korea | koreavincheck.com",
+  "cur": "فحص VIN الكوري — تاريخ السيارة من كوريا | koreavincheck.com"
+ },
+ "seo:home:description": {
+  "en": "Korean car history by VIN. See insurance accidents, repair costs, owners, plates, mileage, rental use and total-loss flags before you buy a car from Korea.",
+  "cur": "تاريخ سيارات كوريا برقم الهيكل: حوادث التأمين وتكلفة الإصلاح والملاك واللوحات والكيلومترات والتأجير والخسارة الكلية قبل الشراء."
+ },
+ "seo:pricing:title": {
+  "en": "Korean VIN Check Pricing — $13.99 per Report | koreavincheck.com",
+  "cur": "أسعار فحص VIN الكوري — 13.99$ للتقرير | koreavincheck.com"
+ },
+ "seo:pricing:description": {
+  "en": "One Korean VIN history report is $13.99, or 3 reports at $11.99 each and 5 at $9.99 each. Insurance accidents, owners, plates and mileage. No subscription.",
+  "cur": "تقرير تاريخ VIN كوري واحد بسعر 13.99$، أو 3 تقارير بسعر 11.99$ للتقرير و5 بسعر 9.99$ للتقرير. حوادث التأمين والملاك واللوحات والمسافة المقطوعة. بلا اشتراك."
+ },
+ "seo:auth:title": {
+  "en": "Sign In — koreavincheck.com",
+  "cur": "تسجيل الدخول — koreavincheck.com"
+ },
+ "seo:auth:description": {
+  "en": "Sign in to your koreavincheck account to run Korean VIN checks, open your vehicle history reports and manage your purchases.",
+  "cur": "سجّل الدخول إلى حسابك في koreavincheck لإجراء فحوصات VIN الكورية وفتح تقارير تاريخ المركبات وإدارة مشترياتك."
+ },
+ "seo:dashboard:title": {
+  "en": "My Reports — Korean VIN History | koreavincheck.com",
+  "cur": "تقاريري — تاريخ VIN الكوري | koreavincheck.com"
+ },
+ "seo:dashboard:description": {
+  "en": "Open your Korean VIN history reports, track loyalty discounts and purchases, or check a new car by VIN from your account.",
+  "cur": "افتح تقارير تاريخ VIN الكوري، وتابع خصومات الولاء والمشتريات، أو افحص سيارة جديدة برقم VIN من حسابك."
+ },
+ "seo:vin_result:title": {
+  "en": "Korean VIN Report | koreavincheck.com",
+  "cur": "تقرير VIN الكوري | koreavincheck.com"
+ },
+ "seo:vin_result:description": {
+  "en": "Korean vehicle history report: insurance accidents, repair costs, owners, plates and mileage readings for the VIN. Instant delivery at koreavincheck.com.",
+  "cur": "تقرير تاريخ مركبة كورية: حوادث التأمين وتكاليف الإصلاح والملاك واللوحات وقراءات المسافة لرقم VIN. تسليم فوري عبر koreavincheck.com."
+ },
+ "seo:free_decoder:title": {
+  "en": "Free VIN Decoder — Year, Make & Model | koreavincheck.com",
+  "cur": "فك رموز VIN مجانًا — السنة والشركة والطراز | koreavincheck.com"
+ },
+ "seo:free_decoder:description": {
+  "en": "Free VIN decoder for any 17-character VIN: year, make, model and engine. Then unlock the Korean insurance, owner and mileage history with one full report.",
+  "cur": "فك رموز VIN مجانًا لأي رقم من 17 خانة: السنة والشركة والطراز والمحرك. ثم اطلع على تاريخ التأمين والملاك والمسافة الكوري بتقرير كامل."
+ },
+ "seo:how_it_works:title": {
+  "en": "How a Korean VIN Check Works — 3 Steps | koreavincheck.com",
+  "cur": "كيف يعمل فحص VIN الكوري — 3 خطوات | koreavincheck.com"
+ },
+ "seo:how_it_works:description": {
+  "en": "Enter the 17-character VIN, we pull the Korean records, you read the insurance accidents, owners, plates and mileage readings — most reports in seconds.",
+  "cur": "أدخل رقم VIN من 17 خانة، نجلب السجلات الكورية، وتطلع على حوادث التأمين والملاك واللوحات وقراءات المسافة — أغلب التقارير في ثوانٍ."
+ },
+ "seo:faq:title": {
+  "en": "FAQ — Korean VIN Check & Car History | koreavincheck.com",
+  "cur": "الأسئلة الشائعة — فحص VIN الكوري وتاريخ السيارة | koreavincheck.com"
+ },
+ "seo:faq:description": {
+  "en": "Answers on Korean VIN checks: which cars are covered, what a report shows, data accuracy, delivery time, payment security and refunds.",
+  "cur": "إجابات حول فحص VIN الكوري: السيارات المشمولة، ومحتوى التقرير، ودقة البيانات، ووقت التسليم، وأمان الدفع، واسترداد المبلغ."
+ },
+ "seo:terms:title": {
+  "en": "Terms of Service | koreavincheck.com",
+  "cur": "شروط الخدمة | koreavincheck.com"
+ },
+ "seo:terms:description": {
+  "en": "Terms of Service for koreavincheck.com Korean VIN history reports: accounts, payments, refunds, data availability and your responsibilities.",
+  "cur": "شروط الخدمة لتقارير تاريخ VIN الكوري على koreavincheck.com: الحسابات والمدفوعات واسترداد المبلغ وتوفر البيانات ومسؤولياتك."
+ },
+ "seo:privacy:title": {
+  "en": "Privacy Policy & Cookie Policy | koreavincheck.com",
+  "cur": "سياسة الخصوصية وملفات تعريف الارتباط | koreavincheck.com"
+ },
+ "seo:privacy:description": {
+  "en": "How koreavincheck.com collects, uses, shares and protects your personal data, including cookies, payments and your privacy rights.",
+  "cur": "كيف يجمع koreavincheck.com بياناتك الشخصية ويستخدمها ويشاركها ويحميها، بما في ذلك ملفات تعريف الارتباط والمدفوعات وحقوق الخصوصية."
+ },
+ "seo:not_found:title": {
+  "en": "Page Not Found | koreavincheck.com",
+  "cur": "الصفحة غير موجودة | koreavincheck.com"
+ },
+ "seo:not_found:description": {
+  "en": "The page you are looking for does not exist or may have been moved. Go back to the home page to check a Korean VIN.",
+  "cur": "الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها. عد إلى الصفحة الرئيسية لفحص VIN كوري."
+ },
+ "seo:sign_up:title": {
+  "en": "Create Account — koreavincheck.com",
+  "cur": "إنشاء حساب — koreavincheck.com"
+ },
+ "seo:sign_up:description": {
+  "en": "Create a free koreavincheck account to run Korean VIN checks, save your vehicle history reports and unlock loyalty discounts.",
+  "cur": "أنشئ حساب koreavincheck مجانًا لإجراء فحوصات VIN الكورية وحفظ تقارير تاريخ المركبات والاستفادة من خصومات الولاء."
+ },
+ "seo:checkout:title": {
+  "en": "Checkout — koreavincheck.com",
+  "cur": "الدفع — koreavincheck.com"
+ },
+ "seo:checkout:description": {
+  "en": "Complete your Korean VIN history report purchase securely with PayPal. Your report is delivered to your account right after payment.",
+  "cur": "أكمل شراء تقرير تاريخ VIN الكوري بأمان عبر PayPal. يصل تقريرك إلى حسابك فور إتمام الدفع."
+ },
+ "seo:purchases:title": {
+  "en": "Purchase History — koreavincheck.com",
+  "cur": "سجل المشتريات — koreavincheck.com"
+ },
+ "seo:purchases:description": {
+  "en": "View your Korean VIN report purchases, receipts and payment status, and open any report you have bought.",
+  "cur": "اطلع على مشتريات تقارير VIN الكورية والإيصالات وحالة الدفع، وافتح أي تقرير اشتريته."
+ },
+ "seo:forgot_password:title": {
+  "en": "Forgot Password — koreavincheck.com",
+  "cur": "نسيت كلمة المرور — koreavincheck.com"
+ },
+ "seo:forgot_password:description": {
+  "en": "Reset your koreavincheck account password. Enter your email and we will send you a secure link to choose a new one.",
+  "cur": "أعد تعيين كلمة مرور حسابك في koreavincheck. أدخل بريدك الإلكتروني وسنرسل لك رابطًا آمنًا لاختيار كلمة مرور جديدة."
+ },
+ "seo:reset_password:title": {
+  "en": "Reset Password — koreavincheck.com",
+  "cur": "إعادة تعيين كلمة المرور — koreavincheck.com"
+ },
+ "seo:reset_password:description": {
+  "en": "Choose a new password for your koreavincheck account and get back to your Korean vehicle history reports.",
+  "cur": "اختر كلمة مرور جديدة لحسابك في koreavincheck وعد إلى تقارير تاريخ المركبات الكورية."
+ },
+ "seo:korean_vin_check:title": {
+  "en": "Korean VIN Check — Insurance File for Cars from Korea",
+  "cur": "فحص VIN كوري — ملف التأمين لا الإعلان"
+ },
+ "seo:korean_vin_check:description": {
+  "en": "Check a Korean VIN before you buy. Insurance claims, plate changes, mileage readings and rental use for Hyundai, Kia and Genesis — not the Encar advert.",
+  "cur": "افحص رقم VIN لسيارة من كوريا قبل الشراء: مطالبات التأمين، تغيير اللوحات، العداد والتأجير لهيونداي وكيا وجينيسيس. ليس إعلان إنكار."
+ },
+ "seo:korea_car_history:title": {
+  "en": "Korea Car History by VIN — Owners, Plates, Rental Use",
+  "cur": "تاريخ السيارة الكورية برقم VIN — الملاك واللوحات والتأجير"
+ },
+ "seo:korea_car_history:description": {
+  "en": "Korea car history from registration and insurance: who owned the car, which plates it wore, whether it was a rental, then the claims.",
+  "cur": "تاريخ السيارة من كوريا: من ملكها، أي لوحات حملت، هل كانت تأجيرًا، ثم مطالبات التأمين."
+ },
+ "seo:encar_vin_check:title": {
+  "en": "Encar VIN Lookup · Accident and Owner History of Encar Cars",
+  "cur": "فحص VIN لسيارات Encar: سجل الحوادث والملاك"
+ },
+ "seo:encar_vin_check:description": {
+  "en": "Found a car on Encar (엔카)? Check its VIN for insured accidents, repair costs, rental use, plate changes and every mileage reading before you pay.",
+  "cur": "وجدت سيارة على Encar (엔카)؟ افحص رقم الهيكل لمعرفة الحوادث المؤمَّنة وتكلفة الإصلاح والاستخدام للتأجير وتغيير اللوحة وكل قراءات العداد قبل الدفع."
+ },
+ "seo:korean_accident_history:title": {
+  "en": "Korean Accident History by VIN — Claims, Not a Badge",
+  "cur": "تاريخ الحوادث الكوري — قائمة مطالبات لا شارة"
+ },
+ "seo:korean_accident_history:description": {
+  "en": "Korean accident history lists each insurance claim: date, parts and won paid. A listing that says accident-free is only the seller’s sentence.",
+  "cur": "تاريخ الحوادث في كوريا يذكر كل مطالبة تأمين: التاريخ والقطع والوون. «بدون حوادث» في الإعلان جملة البائع فقط."
+ },
+ "seo:korean_mileage_check:title": {
+  "en": "Korean Mileage Check — Compare Odometer Readings",
+  "cur": "فحص العداد الكوري — قارن القراءات المؤرخة"
+ },
+ "seo:korean_mileage_check:description": {
+  "en": "A Korean mileage check lines up dated odometer readings from the insurance file. A later reading lower than an earlier one is the rollback flag.",
+  "cur": "فحص العداد الكوري يصف قراءات مؤرخة من ملف التأمين. قراءة لاحقة أقل من قراءة أقدم علامة على التلاعب."
+ },
+ "seo:import_car_from_korea:title": {
+  "en": "Importing a Car from Korea — Read the VIN File First",
+  "cur": "استيراد سيارة من كوريا — اقرأ ملف VIN أولًا"
+ },
+ "seo:import_car_from_korea:description": {
+  "en": "Before you pay a deposit or a freight quote, read the Korean VIN file: claims, rental use and mileage. A local history report will not contain the years in Korea.",
+  "cur": "قبل العربون أو عرض الشحن اقرأ الملف الكوري: المطالبات والتأجير والعداد. تقرير التاريخ المحلي لن يحتوي سنوات كوريا."
+ },
+ "seo:kcar_vin_check:title": {
+  "en": "K Car Used Car Report by VIN · History Before the Dealer",
+  "cur": "تقرير سيارة K Car بالـ VIN: ما قبل المعرض"
+ },
+ "seo:kcar_vin_check:description": {
+  "en": "K Car (케이카) inspects its own stock. Check the VIN too and see the years before the dealer: insured claims, rental use, plates and mileage.",
+  "cur": "K Car (케이카) تفحص سياراتها بنفسها. افحص رقم الهيكل أيضًا لترى سنوات ما قبل المعرض: المطالبات المؤمَّنة والتأجير واللوحات والعداد."
+ },
+ "seo:kb_chachacha_vin_check:title": {
+  "en": "KB Chachacha Car History Check · Accidents, Rental Use, Mileage",
+  "cur": "تقرير تاريخ سيارات KB Chachacha: الحوادث والتأجير والعداد"
+ },
+ "seo:kb_chachacha_vin_check:description": {
+  "en": "The price on KB Chachacha (KB차차차) looks fair. Check the VIN to see if the history is too: accidents, repair costs, rental use and mileage.",
+  "cur": "سعر السيارة على KB Chachacha (KB차차차) يبدو عادلًا. افحص رقم الهيكل لتعرف هل سجلها كذلك: الحوادث وتكلفة الإصلاح والتأجير وقراءات العداد."
+ },
+ "seo:bobaedream_vin_check:title": {
+  "en": "Bobaedream Accident Check · Verify “No Accident” Ads by VIN",
+  "cur": "فحص حوادث Bobaedream: تحقق من «بدون حوادث» بالـ VIN"
+ },
+ "seo:bobaedream_vin_check:description": {
+  "en": "Ads on Bobaedream (보배드림) are written by sellers. Check the VIN to see if “no accident”, “one owner” and “real mileage” hold up.",
+  "cur": "إعلانات Bobaedream (보배드림) يكتبها البائعون. افحص رقم الهيكل لتعرف هل «بدون حوادث» و«مالك واحد» و«عداد أصلي» صحيحة فعلًا."
+ },
+ "seo:mango_car_vin_check:title": {
+  "en": "Mango Car Mileage and History Check · Before Export to Europe",
+  "cur": "فحص عداد وتاريخ سيارات Mango Car قبل التصدير إلى أوروبا"
+ },
+ "seo:mango_car_vin_check:description": {
+  "en": "Buying a Korean car through Mango Car (망고카) for Albania, Kosovo or elsewhere in Europe? Check the VIN first: accidents, repair costs, owners and mileage.",
+  "cur": "تشتري سيارة كورية عبر Mango Car (망고카) لألبانيا أو كوسوفو أو أي بلد أوروبي؟ افحص رقم الهيكل أولًا: الحوادث وتكلفة الإصلاح والملاك والعداد."
+ },
+ "seo:autowini_vin_check:title": {
+  "en": "Autowini Chassis Number Check · Korean Records Before Shipping",
+  "cur": "فحص رقم هيكل Autowini: السجلات الكورية قبل الشحن"
+ },
+ "seo:autowini_vin_check:description": {
+  "en": "Buying a car on Autowini (오토위니) for export? Check the VIN before it ships: insured accidents, repair costs, flood, rental use and mileage.",
+  "cur": "تشتري سيارة من Autowini (오토위니) للتصدير؟ افحص رقم الهيكل قبل الشحن: الحوادث المؤمَّنة وتكلفة الإصلاح والغمر بالمياه والتأجير والعداد."
+ },
+ "seo:korean_car_listing_sites:title": {
+  "en": "VIN Check for Korean Car Sites · Encar, KB Chachacha, K Car",
+  "cur": "فحص VIN لمواقع السيارات الكورية: Encar وKB Chachacha وK Car"
+ },
+ "seo:korean_car_listing_sites:description": {
+  "en": "Check any car from Korean listing sites by VIN: Encar, KB Chachacha, K Car, Bobaedream, Mango Car and Autowini. Accidents, photos, mileage and owners in one report.",
+  "cur": "افحص أي سيارة من مواقع الإعلانات الكورية برقم VIN: Encar وKB Chachacha وK Car وBobaedream وMango Car وAutowini. الحوادث والصور والمسافة والملاك في تقرير واحد."
+ },
+ "lst:encar-vin-check.type": {
+  "en": "Marketplace",
+  "cur": "سوق إعلانات"
+ },
+ "lst:encar-vin-check.title": {
+  "en": "Encar VIN Lookup · Accident and Owner History of Encar Cars",
+  "cur": "فحص VIN لسيارات Encar: سجل الحوادث والملاك"
+ },
+ "lst:encar-vin-check.desc": {
+  "en": "Found a car on Encar (엔카)? Check its VIN for insured accidents, repair costs, rental use, plate changes and every mileage reading before you pay.",
+  "cur": "وجدت سيارة على Encar (엔카)؟ افحص رقم الهيكل لمعرفة الحوادث المؤمَّنة وتكلفة الإصلاح والاستخدام للتأجير وتغيير اللوحة وكل قراءات العداد قبل الدفع."
+ },
+ "lst:encar-vin-check.h1": {
+  "en": "Encar VIN lookup: <g>accident and owner history.</g>",
+  "cur": "فحص VIN على Encar: <g>سجل الحوادث والملاك.</g>"
+ },
+ "lst:encar-vin-check.lead": {
+  "en": "Encar has thousands of near-identical cars. Same model, same year, same price. The VIN tells you which one has the clean past.",
+  "cur": "تعرض Encar آلاف السيارات المتشابهة. الموديل نفسه والسنة نفسها والسعر نفسه. رقم الهيكل (VIN) يكشف لك أي واحدة منها ماضيها نظيف."
+ },
+ "lst:encar-vin-check.hub": {
+  "en": "Korea’s biggest used car marketplace. Endless choice, so shortlist by history.",
+  "cur": "أكبر سوق للسيارات المستعملة في كوريا. الخيارات لا تنتهي، فاختر بحسب السجل."
+ },
+ "lst:encar-vin-check.angleK": {
+  "en": "Shopping on Encar",
+  "cur": "التسوق على Encar"
+ },
+ "lst:encar-vin-check.angleH": {
+  "en": "Three 520ds, one price. Only one is worth flying for.",
+  "cur": "ثلاث سيارات 520d بسعر واحد. واحدة فقط تستحق السفر من أجلها."
+ },
+ "lst:encar-vin-check.angleP": {
+  "en": "Big marketplaces are great for choice and terrible for telling look-alikes apart. Run each VIN on your shortlist and let the records rank them.",
+  "cur": "الأسواق الكبيرة ممتازة في تنوع الخيارات، لكنها لا تساعدك في التفريق بين سيارات متشابهة. افحص رقم الهيكل لكل سيارة في قائمتك ودع السجلات ترتّبها لك."
+ },
+ "lst:encar-vin-check.cards.0.t": {
+  "en": "Look-alike listings",
+  "cur": "إعلانات متشابهة"
+ },
+ "lst:encar-vin-check.cards.0.d": {
+  "en": "Same trim, same colour, same price band. Photos rarely show what makes one car different.",
+  "cur": "الفئة نفسها واللون نفسه ونطاق السعر نفسه. نادرًا ما تُظهر الصور ما يميّز سيارة عن أخرى."
+ },
+ "lst:encar-vin-check.cards.0.r": {
+  "en": "Each car’s own claims, owners and use, side by side.",
+  "cur": "مطالبات كل سيارة وملاكها واستخدامها جنبًا إلى جنب."
+ },
+ "lst:encar-vin-check.cards.1.t": {
+  "en": "A snapshot, not a story",
+  "cur": "لقطة ليوم واحد"
+ },
+ "lst:encar-vin-check.cards.1.d": {
+  "en": "An inspection sheet shows the car on one day. Repairs before that day can look invisible.",
+  "cur": "ورقة الفحص تصف السيارة في يوم الفحص فقط. وقد لا يظهر أي إصلاح سبقه."
+ },
+ "lst:encar-vin-check.cards.1.r": {
+  "en": "Every insured claim since new, with amounts and panels.",
+  "cur": "كل مطالبة تأمين منذ أول يوم، مع المبالغ والأجزاء المتضررة."
+ },
+ "lst:encar-vin-check.cards.2.t": {
+  "en": "The number on the dash",
+  "cur": "الرقم على لوحة العدادات"
+ },
+ "lst:encar-vin-check.cards.2.d": {
+  "en": "The listing shows today’s mileage. You can’t see what it said two years ago.",
+  "cur": "الإعلان يعرض قراءة اليوم. أما ما كان يظهر قبل سنتين فلا تعرفه."
+ },
+ "lst:encar-vin-check.cards.2.r": {
+  "en": "All recorded readings, with any drop flagged.",
+  "cur": "كل قراءات العداد المسجلة، مع الإشارة إلى أي انخفاض."
+ },
+ "lst:encar-vin-check.findSub": {
+  "en": "On Encar the VIN usually sits in the vehicle details. Here’s how to grab it in ten seconds.",
+  "cur": "على Encar يوجد رقم الهيكل عادةً في بيانات السيارة. تستخرجه في عشر ثوانٍ."
+ },
+ "lst:encar-vin-check.steps.0.t": {
+  "en": "Open the car’s page",
+  "cur": "افتح صفحة السيارة"
+ },
+ "lst:encar-vin-check.steps.0.d": {
+  "en": "Scroll down to the vehicle information block.",
+  "cur": "انزل إلى قسم معلومات السيارة."
+ },
+ "lst:encar-vin-check.steps.1.t": {
+  "en": "Copy 차대번호",
+  "cur": "انسخ 차대번호"
+ },
+ "lst:encar-vin-check.steps.1.d": {
+  "en": "Seventeen letters and numbers. Not shown? Ask the dealer for it before any deposit.",
+  "cur": "سبعة عشر حرفًا ورقمًا. غير ظاهر؟ اطلبه من المعرض قبل دفع أي عربون."
+ },
+ "lst:encar-vin-check.steps.2.t": {
+  "en": "Paste it here",
+  "cur": "الصقه هنا"
+ },
+ "lst:encar-vin-check.steps.2.d": {
+  "en": "Repeat for every car on your shortlist and compare the reports.",
+  "cur": "كرّر الأمر لكل سيارة في قائمتك وقارن بين التقارير."
+ },
+ "lst:encar-vin-check.faqs.0.q": {
+  "en": "Where is the VIN on an Encar listing?",
+  "cur": "أين أجد رقم الهيكل في إعلان Encar؟"
+ },
+ "lst:encar-vin-check.faqs.0.a": {
+  "en": "In the vehicle information, labelled 차대번호. If it is hidden, ask the seller for it before you pay a deposit.",
+  "cur": "في معلومات السيارة، تحت اسم 차대번호. إذا كان مخفيًا، اطلبه من البائع قبل دفع العربون."
+ },
+ "lst:encar-vin-check.faqs.1.q": {
+  "en": "Encar shows an inspection record. Why check the VIN as well?",
+  "cur": "Encar تعرض سجل فحص. فلماذا أفحص رقم الهيكل أيضًا؟"
+ },
+ "lst:encar-vin-check.faqs.1.a": {
+  "en": "The inspection describes the car on the day it was checked. The report adds every insured claim with amounts, plate changes, rental use and all mileage readings over the car’s life.",
+  "cur": "الفحص يصف السيارة في يوم إجرائه فقط. أما التقرير فيضيف كل مطالبات التأمين مع مبالغها، وتغييرات اللوحة، والاستخدام للتأجير، وكل قراءات العداد على مدى عمر السيارة."
+ },
+ "lst:encar-vin-check.faqs.2.q": {
+  "en": "How do I compare several Encar cars?",
+  "cur": "كيف أقارن بين عدة سيارات على Encar؟"
+ },
+ "lst:encar-vin-check.faqs.2.a": {
+  "en": "Check each VIN on your shortlist. Reports use the same layout, so the cleanest history stands out quickly.",
+  "cur": "افحص رقم الهيكل لكل سيارة في قائمتك. التقارير بتنسيق واحد، فيظهر أنظف سجل بسرعة."
+ },
+ "lst:encar-vin-check.faqs.3.q": {
+  "en": "Can I check imported cars listed on Encar?",
+  "cur": "هل يمكن فحص السيارات المستوردة المعروضة على Encar؟"
+ },
+ "lst:encar-vin-check.faqs.3.a": {
+  "en": "Yes. A BMW, Mercedes-Benz or Tesla registered in Korea has the same insurance, plate and mileage records as a Korean car.",
+  "cur": "نعم. سيارة BMW أو Mercedes-Benz أو Tesla المسجلة في كوريا لها سجلات التأمين واللوحات والعداد نفسها التي للسيارة الكورية."
+ },
+ "lst:encar-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:encar-vin-check.facts.0.v": {
+  "en": "Dealers and private sellers",
+  "cur": "معارض وبائعون أفراد"
+ },
+ "lst:encar-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:encar-vin-check.facts.1.v": {
+  "en": "Usually shown",
+  "cur": "يظهر غالبًا"
+ },
+ "lst:encar-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:encar-vin-check.facts.2.v": {
+  "en": "The widest choice",
+  "cur": "أوسع خيارات"
+ },
+ "lst:encar-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:encar-vin-check.facts.3.v": {
+  "en": "Look-alike listings",
+  "cur": "الإعلانات المتشابهة"
+ },
+ "lst:encar-vin-check.finds.0.t": {
+  "en": "3 insured accidents",
+  "cur": "3 حوادث مؤمَّنة"
+ },
+ "lst:encar-vin-check.finds.0.d": {
+  "en": "₩5.27M in repairs, rear door replaced",
+  "cur": "₩5.27M تكلفة إصلاح، واستبدال الباب الخلفي"
+ },
+ "lst:encar-vin-check.finds.1.t": {
+  "en": "2 plate changes",
+  "cur": "تغييرا لوحة"
+ },
+ "lst:encar-vin-check.finds.1.d": {
+  "en": "Sold twice in 14 months",
+  "cur": "بيعت مرتين في 14 شهرًا"
+ },
+ "lst:encar-vin-check.finds.2.t": {
+  "en": "Mileage consistent",
+  "cur": "قراءات العداد متسقة"
+ },
+ "lst:encar-vin-check.finds.2.d": {
+  "en": "8 readings, no drop",
+  "cur": "8 قراءات دون أي انخفاض"
+ },
+ "lst:encar-vin-check.ask.0": {
+  "en": "Which panels were replaced in the 2023 claim?",
+  "cur": "ما الأجزاء التي استُبدلت في مطالبة 2023؟"
+ },
+ "lst:encar-vin-check.ask.1": {
+  "en": "Why was the car sold twice in a year?",
+  "cur": "لماذا بيعت السيارة مرتين في سنة واحدة؟"
+ },
+ "lst:encar-vin-check.ask.2": {
+  "en": "Can you share the last service invoice?",
+  "cur": "هل يمكنك إرسال فاتورة آخر صيانة؟"
+ },
+ "lst:encar-vin-check.carSub": {
+  "en": "Listed at ₩31,900,000 · 74,200 km",
+  "cur": "معروضة بسعر ₩31,900,000 · 74,200 km"
+ },
+ "lst:kb-chachacha-vin-check.type": {
+  "en": "Marketplace",
+  "cur": "سوق إعلانات"
+ },
+ "lst:kb-chachacha-vin-check.title": {
+  "en": "KB Chachacha Car History Check · Accidents, Rental Use, Mileage",
+  "cur": "تقرير تاريخ سيارات KB Chachacha: الحوادث والتأجير والعداد"
+ },
+ "lst:kb-chachacha-vin-check.desc": {
+  "en": "The price on KB Chachacha (KB차차차) looks fair. Check the VIN to see if the history is too: accidents, repair costs, rental use and mileage.",
+  "cur": "سعر السيارة على KB Chachacha (KB차차차) يبدو عادلًا. افحص رقم الهيكل لتعرف هل سجلها كذلك: الحوادث وتكلفة الإصلاح والتأجير وقراءات العداد."
+ },
+ "lst:kb-chachacha-vin-check.h1": {
+  "en": "KB Chachacha car history check: <g>fair price, clean past?</g>",
+  "cur": "تقرير تاريخ سيارات KB Chachacha: <g>سعر عادل، وماضٍ نظيف؟</g>"
+ },
+ "lst:kb-chachacha-vin-check.lead": {
+  "en": "A fair price tells you what the market pays for a car like it. It says nothing about this car’s accidents, rental years or mileage. The VIN does.",
+  "cur": "السعر العادل يخبرك بما يدفعه السوق في سيارة مماثلة. لكنه لا يقول شيئًا عن حوادث هذه السيارة أو سنوات تأجيرها أو عدادها. رقم الهيكل يقول."
+ },
+ "lst:kb-chachacha-vin-check.hub": {
+  "en": "A big marketplace with strong price data. Check that the history matches the price.",
+  "cur": "سوق كبير ببيانات أسعار قوية. تأكد أن السجل يوافق السعر."
+ },
+ "lst:kb-chachacha-vin-check.angleK": {
+  "en": "Price vs history",
+  "cur": "السعر مقابل السجل"
+ },
+ "lst:kb-chachacha-vin-check.angleH": {
+  "en": "The price is the easy part. The past is what costs you later.",
+  "cur": "السعر هو الجزء السهل. الماضي هو ما يكلّفك لاحقًا."
+ },
+ "lst:kb-chachacha-vin-check.angleP": {
+  "en": "A car can be priced right for its model and year and still hide a big repair or a rental past. Check both before you agree.",
+  "cur": "قد يكون سعر السيارة مناسبًا لموديلها وسنتها، وتخفي مع ذلك إصلاحًا كبيرًا أو ماضيًا في التأجير. تحقق من الأمرين قبل أن تتفق."
+ },
+ "lst:kb-chachacha-vin-check.cards.0.t": {
+  "en": "Priced like a clean car",
+  "cur": "سعر سيارة نظيفة"
+ },
+ "lst:kb-chachacha-vin-check.cards.0.d": {
+  "en": "Asking prices follow model, year and mileage. Past repairs rarely move them enough.",
+  "cur": "الأسعار المطلوبة تتبع الموديل والسنة والعداد. والإصلاحات السابقة نادرًا ما تخفضها بما يكفي."
+ },
+ "lst:kb-chachacha-vin-check.cards.0.r": {
+  "en": "Repair amounts per claim, so you can judge the discount.",
+  "cur": "تكلفة الإصلاح لكل مطالبة، لتقدّر حجم الخصم المناسب."
+ },
+ "lst:kb-chachacha-vin-check.cards.1.t": {
+  "en": "Rental years",
+  "cur": "سنوات التأجير"
+ },
+ "lst:kb-chachacha-vin-check.cards.1.d": {
+  "en": "Ex-rental cars are common and often priced like private ones.",
+  "cur": "السيارات المؤجَّرة سابقًا كثيرة، وتُسعَّر غالبًا كأنها سيارات أفراد."
+ },
+ "lst:kb-chachacha-vin-check.cards.1.r": {
+  "en": "Recorded rental and business use, with dates.",
+  "cur": "الاستخدام المسجل للتأجير والأعمال، مع التواريخ."
+ },
+ "lst:kb-chachacha-vin-check.cards.2.t": {
+  "en": "New plate, new story",
+  "cur": "لوحة جديدة، قصة جديدة"
+ },
+ "lst:kb-chachacha-vin-check.cards.2.d": {
+  "en": "A fresh plate can make a car look like it had one easy owner.",
+  "cur": "اللوحة الجديدة قد توحي بأن للسيارة مالكًا واحدًا مرتاحًا."
+ },
+ "lst:kb-chachacha-vin-check.cards.2.r": {
+  "en": "Every plate and owner change since first registration.",
+  "cur": "كل تغيير للوحة وللمالك منذ أول تسجيل."
+ },
+ "lst:kb-chachacha-vin-check.findSub": {
+  "en": "KB Chachacha listings usually show the VIN in the vehicle information.",
+  "cur": "إعلانات KB Chachacha تعرض رقم الهيكل عادةً ضمن معلومات السيارة."
+ },
+ "lst:kb-chachacha-vin-check.steps.0.t": {
+  "en": "Open the listing",
+  "cur": "افتح الإعلان"
+ },
+ "lst:kb-chachacha-vin-check.steps.0.d": {
+  "en": "Find the vehicle information section.",
+  "cur": "ابحث عن قسم معلومات السيارة."
+ },
+ "lst:kb-chachacha-vin-check.steps.1.t": {
+  "en": "Copy 차대번호",
+  "cur": "انسخ 차대번호"
+ },
+ "lst:kb-chachacha-vin-check.steps.1.d": {
+  "en": "The 17-character VIN. If it is missing, ask the seller.",
+  "cur": "رقم VIN من 17 خانة. إن لم يظهر، اطلبه من البائع."
+ },
+ "lst:kb-chachacha-vin-check.steps.2.t": {
+  "en": "Check before you negotiate",
+  "cur": "افحص قبل أن تفاوض"
+ },
+ "lst:kb-chachacha-vin-check.steps.2.d": {
+  "en": "Paste it here. Use the report to agree a fair price.",
+  "cur": "الصقه هنا. واستخدم التقرير للاتفاق على سعر عادل."
+ },
+ "lst:kb-chachacha-vin-check.faqs.0.q": {
+  "en": "Where is the VIN on KB Chachacha?",
+  "cur": "أين أجد رقم الهيكل على KB Chachacha؟"
+ },
+ "lst:kb-chachacha-vin-check.faqs.0.a": {
+  "en": "In the vehicle information, as 차대번호. If you can’t see it, ask the seller for it.",
+  "cur": "في معلومات السيارة، تحت اسم 차대번호. إذا لم تجده، اطلبه من البائع."
+ },
+ "lst:kb-chachacha-vin-check.faqs.1.q": {
+  "en": "The price is in line with the market. Do I still need a report?",
+  "cur": "السعر مناسب لسعر السوق. هل أحتاج تقريرًا مع ذلك؟"
+ },
+ "lst:kb-chachacha-vin-check.faqs.1.a": {
+  "en": "Yes. Market prices are based on model, year and mileage. They don’t show insured accidents, rental use or mileage drops for one specific car.",
+  "cur": "نعم. أسعار السوق تُبنى على الموديل والسنة والعداد. ولا تُظهر الحوادث المؤمَّنة أو الاستخدام للتأجير أو انخفاض العداد في سيارة بعينها."
+ },
+ "lst:kb-chachacha-vin-check.faqs.2.q": {
+  "en": "Can a report help me negotiate?",
+  "cur": "هل يساعدني التقرير في التفاوض؟"
+ },
+ "lst:kb-chachacha-vin-check.faqs.2.a": {
+  "en": "It can. Repair amounts, rental use and plate changes are concrete facts to discuss with the seller.",
+  "cur": "نعم. تكلفة الإصلاح والاستخدام للتأجير وتغييرات اللوحة حقائق واضحة يمكنك مناقشتها مع البائع."
+ },
+ "lst:kb-chachacha-vin-check.facts.0.k": {
+  "en": "Who sells",
+  "cur": "من يبيع"
+ },
+ "lst:kb-chachacha-vin-check.facts.0.v": {
+  "en": "Mostly dealers",
+  "cur": "معارض في الغالب"
+ },
+ "lst:kb-chachacha-vin-check.facts.1.k": {
+  "en": "VIN on listing",
+  "cur": "VIN في الإعلان"
+ },
+ "lst:kb-chachacha-vin-check.facts.1.v": {
+  "en": "In vehicle details",
+  "cur": "ضمن بيانات السيارة"
+ },
+ "lst:kb-chachacha-vin-check.facts.2.k": {
+  "en": "Best for",
+  "cur": "الأنسب لـ"
+ },
+ "lst:kb-chachacha-vin-check.facts.2.v": {
+  "en": "Comparing prices",
+  "cur": "مقارنة الأسعار"
+ },
+ "lst:kb-chachacha-vin-check.facts.3.k": {
+  "en": "Watch for",
+  "cur": "انتبه إلى"
+ },
+ "lst:kb-chachacha-vin-check.facts.3.v": {
+  "en": "Clean-car prices on repaired cars",
+  "cur": "سعر سيارة نظيفة لسيارة تم إصلاحها"
+ },
+ "lst:kb-chachacha-vin-check.finds.0.t": {
+  "en": "2 insured accidents",
+  "cur": "حادثان مؤمَّنان"
+ },
+ "lst:kb-chachacha-vin-check.finds.0.d": {
+  "en": "₩6.12M in repairs, front left",
+  "cur": "₩6.12M تكلفة إصلاح، الجهة الأمامية اليسرى"
+ },
+ "lst:kb-chachacha-vin-check.finds.1.t": {
+  "en": "Lease company car",
+  "cur": "سيارة شركة تأجير تمويلي"
+ },
+ "lst:kb-chachacha-vin-check.finds.1.d": {
+  "en": "3 years with a leasing firm",
+  "cur": "3 سنوات لدى شركة تأجير"
+ },
+ "lst:kb-chachacha-vin-check.finds.2.t": {
+  "en": "No flood or theft",
+  "cur": "لا غمر ولا سرقة"
+ },
+ "lst:kb-chachacha-vin-check.finds.2.d": {
+  "en": "All registries clear",
+  "cur": "كل السجلات سليمة"
+ },
+ "lst:kb-chachacha-vin-check.ask.0": {
+  "en": "Does the price reflect the ₩6.12M repair?",
+  "cur": "هل يراعي السعر إصلاح ₩6.12M؟"
+ },
+ "lst:kb-chachacha-vin-check.ask.1": {
+  "en": "Who serviced it during the lease years?",
+  "cur": "من تولّى صيانتها في سنوات التأجير؟"
+ },
+ "lst:kb-chachacha-vin-check.ask.2": {
+  "en": "Were original Mercedes parts used?",
+  "cur": "هل استُخدمت قطع Mercedes الأصلية؟"
+ },
+ "lst:kb-chachacha-vin-check.carSub": {
+  "en": "Listed at ₩41,800,000 · 68,400 km",
+  "cur": "معروضة بسعر ₩41,800,000 · 68,400 km"
+ },
+ "lst:kcar-vin-check.type": {
+  "en": "Direct dealer",
+  "cur": "معرض مباشر"
+ },
+ "lst:kcar-vin-check.title": {
+  "en": "K Car Used Car Report by VIN · History Before the Dealer",
+  "cur": "تقرير سيارة K Car بالـ VIN: ما قبل المعرض"
+ },
+ "lst:kcar-vin-check.desc": {
+  "en": "K Car (케이카) inspects its own stock. Check the VIN too and see the years before the dealer: insured claims, rental use, plates and mileage.",
+  "cur": "K Car (케이카) تفحص سياراتها بنفسها. افحص رقم الهيكل أيضًا لترى سنوات ما قبل المعرض: المطالبات المؤمَّنة والتأجير واللوحات والعداد."
+ },
+ "lst:kcar-vin-check.h1": {
+  "en": "K Car used car report by VIN, <g>beyond the dealer inspection.</g>",
+  "cur": "تقرير سيارة K Car بالـ VIN، <g>ما وراء فحص المعرض.</g>"
+ },
+ "lst:kcar-vin-check.lead": {
+  "en": "K Car buys, inspects and sells its own stock. The inspection shows the car now. The VIN shows everything that happened before the dealer got it.",
+  "cur": "K Car تشتري سياراتها وتفحصها وتبيعها. الفحص يصف السيارة اليوم. أما رقم الهيكل فيكشف كل ما جرى قبل أن تصل إلى المعرض."
+ },
+ "lst:kcar-vin-check.hub": {
+  "en": "A direct dealer that sells its own inspected stock. See the years before it arrived.",
+  "cur": "معرض مباشر يبيع سياراته بعد فحصها. اطّلع على السنوات التي سبقت وصولها."
+ },
+ "lst:kcar-vin-check.angleK": {
+  "en": "Before the dealer",
+  "cur": "قبل المعرض"
+ },
+ "lst:kcar-vin-check.angleH": {
+  "en": "A dealer knows the car since it arrived. The records know it since day one.",
+  "cur": "المعرض يعرف السيارة منذ وصولها. والسجلات تعرفها منذ يومها الأول."
+ },
+ "lst:kcar-vin-check.angleP": {
+  "en": "Dealer inspections are useful. They just start late. The report covers the first owner, the claims and the years nobody on the lot saw.",
+  "cur": "فحص المعرض مفيد، لكنه يبدأ متأخرًا. التقرير يغطي المالك الأول والمطالبات والسنوات التي لم يرها أحد في المعرض."
+ },
+ "lst:kcar-vin-check.cards.0.t": {
+  "en": "Inspection starts on arrival",
+  "cur": "الفحص يبدأ عند الوصول"
+ },
+ "lst:kcar-vin-check.cards.0.d": {
+  "en": "The dealer checks the car when it comes in. Earlier repairs may be done well and hard to spot.",
+  "cur": "المعرض يفحص السيارة حين تدخل إليه. والإصلاحات السابقة قد تكون متقنة ويصعب كشفها."
+ },
+ "lst:kcar-vin-check.cards.0.r": {
+  "en": "Every insured claim from first registration.",
+  "cur": "كل مطالبة تأمين منذ أول تسجيل."
+ },
+ "lst:kcar-vin-check.cards.1.t": {
+  "en": "Where it came from",
+  "cur": "من أين جاءت"
+ },
+ "lst:kcar-vin-check.cards.1.d": {
+  "en": "Dealer stock comes from trade-ins, auctions and fleets.",
+  "cur": "سيارات المعارض تأتي من التبديل والمزادات وأساطيل الشركات."
+ },
+ "lst:kcar-vin-check.cards.1.r": {
+  "en": "Previous rental or business use, with dates.",
+  "cur": "الاستخدام السابق للتأجير أو للأعمال، مع التواريخ."
+ },
+ "lst:kcar-vin-check.cards.2.t": {
+  "en": "Mileage before the lot",
+  "cur": "العداد قبل المعرض"
+ }
+}

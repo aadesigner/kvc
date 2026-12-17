@@ -1,0 +1,161 @@
+{
+  "hub": [
+    {
+      "h": "How Korean used cars are sold, and where each site is weak",
+      "p": [
+        "Korean used cars are sold in a few different ways. Marketplaces like Encar and KB Chachacha are mostly dealers. K Car buys cars and sells them from its own stock. Bobaedream mixes private sellers with dealers. Export sites like Autowini and Mango Car sell to buyers abroad.",
+        "Each has its own weak spot. A marketplace has look-alike cars, a direct dealer has the years before it bought the car, a community site has promises written by the seller, and an export site has distance. None of them show you what the insurers have on record, and that is the same everywhere."
+      ]
+    },
+    {
+      "h": "One check, any site",
+      "p": [
+        "The VIN works the same on every site. Copy it from the listing or ask the seller for it, and the report lists claims, owners, plate and usage changes and mileage readings, with the Korean terms translated. If a seller refuses to give you the number, that tells you something too."
+      ]
+    }
+  ],
+  "encar-vin-check": [
+    {
+      "h": "How Encar works and who is on the other end",
+      "p": [
+        "Encar is mostly dealers. Most of the stock is listed by dealers from the used-car markets around Seoul, Incheon and other cities, with a smaller number of private sellers. A listing normally shows an inspection summary, the mileage, the year and the price, and some link to an insurance history summary. A dealer selling in Korea has to hand over a performance and condition inspection sheet when the car changes hands, so one will exist even if the ad doesn't show it.",
+        "That sheet is useful, but it describes one day. It tells you what the inspector saw, not what an insurer paid out two years earlier."
+      ]
+    },
+    {
+      "h": "Things that trip up buyers on Encar",
+      "items": [
+        ["Cheap listings that aren't there", "If a price is far below the rest, the car is often already sold, or the ad is bait for a phone call. Ask for the VIN before you ask for anything else."],
+        ["Photos that look the same", "Dealers shoot in the same lot, in good light. A close photo of the dashboard with the odometer is worth a look, but it only shows one day."],
+        ["Dealer guarantees", "Some cars carry the platform's inspection or a dealer guarantee. Read what it covers in the Korean text, because translation tools mangle the details."],
+        ["Foreign buyers", "If you can't visit the dealer you are buying through an exporter or a friend in Korea. The report is the one document you can read yourself."]
+      ]
+    },
+    {
+      "h": "A sensible way to use the report with Encar",
+      "p": [
+        "Save three or four listings you like. Get the VIN from each, run the reports, and drop anything with a repair you can't explain. Then use what the record says when you talk price: a claim, a plate change, a rental year. Sellers usually know where the weak points are, and they come down faster when they see that you know too."
+      ]
+    }
+  ],
+  "kb-chachacha-vin-check": [
+    {
+      "h": "What makes KB Chachacha different",
+      "p": [
+        "KB Chachacha is run by the car-finance side of KB, one of the big Korean banks, so the site is built around prices and financing. Listings come mostly from dealers. The site shows an estimated market price and tells you whether a car is cheap or expensive for its model, year and mileage. For many buyers that is the main reason to use it.",
+        "The catch is that a price guide works from the specification of the car, not from its history. A car with an accident behind it can still come up as fairly priced."
+      ]
+    },
+    {
+      "h": "What to look at on KB Chachacha",
+      "items": [
+        ["The price signal", "Treat a good-price tag as a statement about the model, not about this car. Two cars with the same flag can have very different records."],
+        ["Financing offers", "Loan offers are often attached to listings. Read the total cost, and don't let a monthly figure hide what the car is really worth."],
+        ["Certified listings", "Some cars are marked as inspected or certified. Ask what was inspected and by whom, then check the record yourself."],
+        ["Rental and lease returns", "A lot of ex-rental and lease cars come through here. They can be perfectly good, but check how many years it was in a fleet and how many plates it has had."]
+      ]
+    },
+    {
+      "h": "Using the report to bargain",
+      "p": [
+        "Because the site shows market prices, you already have a number to point at. The report gives you the reason to ask for less: a claim, a rental year, a quick resale. A price comparison and a history report together are a stronger position than either one alone."
+      ]
+    }
+  ],
+  "kcar-vin-check": [
+    {
+      "h": "Buying from K Car",
+      "p": [
+        "K Car is a dealer that buys cars from private owners, inspects and reconditions them, and sells them itself. Because it holds the stock, prices are fixed and there is no haggling with a separate dealer. It also offers a refund window and a warranty on many cars. Read the current terms on the car page, since they change.",
+        "That is a very different experience from a marketplace, and a lot of buyers feel safer for it."
+      ]
+    },
+    {
+      "h": "Where the history still matters",
+      "items": [
+        ["Before K Car bought it", "The car had a life before it arrived. Claims, previous owners and rental use all happened before the inspection."],
+        ["Auction and trade-in stock", "Part of the stock comes from auctions and fleets. Ask where a given car was sourced."],
+        ["Repairs done well", "K Car reconditions its cars. A good repair can leave nothing to see, but the insurance record still lists it."],
+        ["Mileage", "The dealer reads the odometer when the car arrives. Earlier readings from inspections and servicing are in the report."]
+      ]
+    },
+    {
+      "h": "Do you still need a report?",
+      "p": [
+        "Yes, and it is cheap compared with the price of the car. A dealer-backed car is lower risk, but you are paying a premium for that backing. The report shows whether the premium is buying you a clean car or just the badge."
+      ]
+    }
+  ],
+  "bobaedream-vin-check": [
+    {
+      "h": "A community first, a market second",
+      "p": [
+        "Bobaedream started as a community for car enthusiasts and still has busy forums. The used-car section sits next to it, with listings from private sellers and dealers. That mix is the appeal: you can find individual owners selling a car they've looked after, sometimes with a long write-up.",
+        "It is also the reason to be careful. Private ads are free text, there is usually no platform inspection behind them, and the seller decides what to mention."
+      ]
+    },
+    {
+      "h": "Reading Bobaedream ads",
+      "items": [
+        ["The long write-up", "A seller who explains every service and every part is often genuinely careful. It is still a story. Check it against the service history and the report."],
+        ["Photos from the owner", "Real-life photos are good for judging wear. They can also hide the repaired side of the car, so ask for pictures of every panel."],
+        ["Deposit requests", "Never send a deposit before you have the VIN and have read the record. Scams on community sites often begin with a request for a quick deposit."],
+        ["Dealers posing as owners", "Some dealer ads read like private ones. Ask for the name on the registration; the report shows the number of owners and plate changes."]
+      ]
+    },
+    {
+      "h": "Questions to ask a private seller",
+      "p": [
+        "Ask why they are selling, when they last serviced the car, whether they have the receipts, and whether you can take it to an inspection centre. A genuine owner usually says yes to all of it. Ask for the VIN in your first message, and read the report before you reply."
+      ]
+    }
+  ],
+  "mango-car-vin-check": [
+    {
+      "h": "How buying through an export platform works",
+      "p": [
+        "With an export platform the seller is usually a Korean exporter or dealer, and you are the buyer abroad. You pick a car from photos, agree a price and pay. The seller handles deregistration, packing and shipping, and you cover freight and import duties at your end.",
+        "Everything happens before you see the car. So the paperwork you can read yourself, the Korean history, matters more than it does for a local buyer."
+      ]
+    },
+    {
+      "h": "Things to check before you pay",
+      "items": [
+        ["What the price includes", "Is it the car only, or does it include inspection, delivery to the port and shipping? Ask for a written breakdown."],
+        ["The chassis number", "Ask for the 17-character VIN from the registration certificate, not one typed from memory. The report checks it against Korean records."],
+        ["Photos and condition", "Ask for the engine bay, the underbody, the dashboard with the odometer showing, and the sticker in the door frame."],
+        ["Import rules at home", "Many countries limit the age of imported cars or require emissions standards. Check the rules at your end before you buy a car that ends up stuck at the border."]
+      ]
+    },
+    {
+      "h": "When to run the report",
+      "p": [
+        "Before the deposit, not after. If the record shows a flood claim, a hidden repair or a mileage drop, you can walk away for free. After you pay, all you can do is argue."
+      ]
+    }
+  ],
+  "autowini-vin-check": [
+    {
+      "h": "What Autowini is for",
+      "p": [
+        "Autowini is an export marketplace. Korean exporters list cars, trucks and buses, and buyers abroad contact them. Many buyers are traders who take several cars at a time and resell them at home, so the listings are written for people who know cars and read English.",
+        "Listings usually show chassis numbers. That's good for you, because the history can be checked before anything is agreed."
+      ]
+    },
+    {
+      "h": "Risks for export buyers",
+      "items": [
+        ["Flood and total-loss cars", "Korea gets heavy monsoon rain in summer. Flood cars exist, and they are a frequent cause of export disputes. The insurance record flags flood claims."],
+        ["The exporter's own inspection", "A report from the exporter's inspector is useful but not independent. Check it against the insurer's record."],
+        ["Mileage you can't dispute", "A mileage argument after the car has shipped is very hard to win. Check the readings before you pay."],
+        ["Trucks, vans and buses", "Commercial vehicles often have long histories and heavy mileage. Look at the usage type and the number of plates."]
+      ]
+    },
+    {
+      "h": "A routine that saves money",
+      "p": [
+        "List the cars you are interested in, run each chassis number, drop any with a major problem, then compare the survivors on price and condition. If you buy in volume, the same routine keeps one bad car from spoiling a container of good ones."
+      ]
+    }
+  ]
+}

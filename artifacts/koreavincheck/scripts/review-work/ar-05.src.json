@@ -1,0 +1,1222 @@
+{
+ "main:free_decoder_field_plant_country": {
+  "en": "Plant Country",
+  "cur": "بلد المصنع"
+ },
+ "main:free_decoder_field_plant_city": {
+  "en": "Plant City",
+  "cur": "مدينة المصنع"
+ },
+ "main:free_decoder_field_trim": {
+  "en": "Trim / Grade",
+  "cur": "الطراز / الدرجة"
+ },
+ "main:free_decoder_field_series": {
+  "en": "Series / Platform",
+  "cur": "السلسلة / المنصة"
+ },
+ "main:free_decoder_field_doors": {
+  "en": "Doors",
+  "cur": "الأبواب"
+ },
+ "main:free_decoder_field_engine_hp": {
+  "en": "Engine Power",
+  "cur": "قوة المحرك"
+ },
+ "main:free_decoder_field_turbo": {
+  "en": "Turbo",
+  "cur": "تيربو"
+ },
+ "main:free_decoder_field_electrification": {
+  "en": "Electrification",
+  "cur": "الكهربة"
+ },
+ "main:free_decoder_field_gvwr": {
+  "en": "GVWR Class",
+  "cur": "فئة GVWR"
+ },
+ "main:free_decoder_field_abs": {
+  "en": "ABS",
+  "cur": "ABS"
+ },
+ "main:free_decoder_field_esc": {
+  "en": "Stability Control",
+  "cur": "نظام الثبات"
+ },
+ "main:free_decoder_field_airbags": {
+  "en": "Airbags",
+  "cur": "وسائد الهواء"
+ },
+ "main:free_decoder_field_engine": {
+  "en": "Engine",
+  "cur": "المحرك"
+ },
+ "main:free_decoder_field_engine_code": {
+  "en": "Engine Code",
+  "cur": "رمز المحرك"
+ },
+ "main:free_decoder_field_plant": {
+  "en": "Assembly Plant",
+  "cur": "مصنع التجميع"
+ },
+ "main:free_decoder_field_plant_code": {
+  "en": "Plant Code",
+  "cur": "رمز المصنع"
+ },
+ "main:free_decoder_field_wmi": {
+  "en": "WMI Code",
+  "cur": "رمز WMI"
+ },
+ "main:free_decoder_locked_section": {
+  "en": "Full Report — Locked",
+  "cur": "التقرير الكامل — مقفل"
+ },
+ "main:free_decoder_teaser_mileage": {
+  "en": "Mileage History",
+  "cur": "سجل الكيلومترات"
+ },
+ "main:free_decoder_teaser_accidents": {
+  "en": "Accident Records",
+  "cur": "سجلات الحوادث"
+ },
+ "main:free_decoder_teaser_salvage": {
+  "en": "Salvage Title",
+  "cur": "لقب الإنقاذ"
+ },
+ "main:free_decoder_locked": {
+  "en": "Unlock to view",
+  "cur": "افتح لعرض"
+ },
+ "main:free_decoder_cta_title": {
+  "en": "Want the full picture?",
+  "cur": "تريد الصورة كاملة؟"
+ },
+ "main:free_decoder_cta_desc": {
+  "en": "Unlock real mileage records, accident history, salvage status, and theft checks.",
+  "cur": "افتح سجلات الكيلومترات الحقيقية وتاريخ الحوادث وحالة الخسارة وفحوصات السرقة."
+ },
+ "main:free_decoder_unlock_btn": {
+  "en": "Unlock Full Report",
+  "cur": "فتح التقرير الكامل"
+ },
+ "main:free_decoder_nav_link": {
+  "en": "Free VIN Decoder",
+  "cur": "فك تشفير VIN مجاناً"
+ },
+ "main:footer_api_b2b": {
+  "en": "API & B2B Reseller",
+  "cur": "API وB2B لإعادة البيع"
+ },
+ "main:free_decoder_what_decode": {
+  "en": "What's decoded free",
+  "cur": "ما يُفكَّر مجاناً"
+ },
+ "main:free_decoder_what_decode_desc": {
+  "en": "Year, make, model, engine, body style, plant location, check digit, and brand-specific factory breakdown — all from the VIN structure.",
+  "cur": "السنة والماركة والموديل والمحرك والهيكل وموقع المصنع ورقم الفحص — كلها من بنية رقم VIN."
+ },
+ "main:free_decoder_what_locked": {
+  "en": "What's locked",
+  "cur": "ما هو مقفل"
+ },
+ "main:free_decoder_what_locked_desc": {
+  "en": "Actual odometer records, accident history, salvage or total-loss title, and theft databases require the full report.",
+  "cur": "سجلات العداد الحقيقية وتاريخ الحوادث والخسارة الكلية وقواعد بيانات السرقة تتطلب التقرير الكامل."
+ },
+ "main:free_decoder_what_full": {
+  "en": "Full report — within seconds",
+  "cur": "التقرير الكامل — في ثوانٍ"
+ },
+ "main:free_decoder_what_full_desc": {
+  "en": "Pay once for the complete vehicle history report — usually ready within seconds; rare database checks may take longer.",
+  "cur": "ادفع مرة واحدة للتقرير الكامل — عادةً جاهز في غضون ثوانٍ؛ قد تستغرق فحوصات قواعد البيانات النادرة وقتاً أطول."
+ },
+ "main:cycling_mileage_rollbacks": {
+  "en": "mileage rollbacks",
+  "cur": "تلاعب بالكيلومتر"
+ },
+ "main:cycling_vehicle_history": {
+  "en": "vehicle history",
+  "cur": "تاريخ المركبة"
+ },
+ "main:cycling_hidden_accidents": {
+  "en": "hidden accidents",
+  "cur": "حوادث مخفية"
+ },
+ "main:cycling_salvage_titles": {
+  "en": "salvage titles",
+  "cur": "سجلات الخردة"
+ },
+ "main:cycling_theft_records": {
+  "en": "theft records",
+  "cur": "سجلات السرقة"
+ },
+ "main:forgot_password_link": {
+  "en": "Forgot password?",
+  "cur": "نسيت كلمة المرور؟"
+ },
+ "main:forgot_title": {
+  "en": "Forgot your password?",
+  "cur": "نسيت كلمة المرور؟"
+ },
+ "main:forgot_subtitle": {
+  "en": "Enter your email and we'll send you a link to reset it.",
+  "cur": "أدخل بريدك الإلكتروني وسنرسل لك رابطاً لإعادة تعيينها."
+ },
+ "main:forgot_send_button": {
+  "en": "Send reset link",
+  "cur": "إرسال رابط الاسترداد"
+ },
+ "main:forgot_sending": {
+  "en": "Sending…",
+  "cur": "جارٍ الإرسال…"
+ },
+ "main:forgot_sent_title": {
+  "en": "Check your inbox",
+  "cur": "تحقق من بريدك الوارد"
+ },
+ "main:forgot_sent_desc": {
+  "en": "If {email} has an account, we've sent a password reset link. It expires in 1 hour.",
+  "cur": "إذا كان {email} مرتبطاً بحساب، فقد أرسلنا رابط إعادة تعيين كلمة المرور. تنتهي صلاحيته خلال ساعة."
+ },
+ "main:back_to_sign_in": {
+  "en": "Back to sign in",
+  "cur": "العودة إلى تسجيل الدخول"
+ },
+ "main:reset_title": {
+  "en": "Set new password",
+  "cur": "تعيين كلمة مرور جديدة"
+ },
+ "main:reset_subtitle": {
+  "en": "Choose a strong password for your account.",
+  "cur": "اختر كلمة مرور قوية لحسابك."
+ },
+ "main:reset_new_password_label": {
+  "en": "New password",
+  "cur": "كلمة المرور الجديدة"
+ },
+ "main:reset_new_password_placeholder": {
+  "en": "At least 6 characters, letter and number",
+  "cur": "6 أحرف على الأقل، حرف ورقم"
+ },
+ "main:reset_confirm_label": {
+  "en": "Confirm password",
+  "cur": "تأكيد كلمة المرور"
+ },
+ "main:reset_confirm_placeholder": {
+  "en": "Repeat your new password",
+  "cur": "كرر كلمة المرور الجديدة"
+ },
+ "main:reset_submit": {
+  "en": "Set new password",
+  "cur": "تعيين كلمة مرور جديدة"
+ },
+ "main:reset_submitting": {
+  "en": "Updating password…",
+  "cur": "جارٍ التحديث…"
+ },
+ "main:reset_done_title": {
+  "en": "Password updated!",
+  "cur": "تم تحديث كلمة المرور!"
+ },
+ "main:reset_done_desc": {
+  "en": "Redirecting you to sign in…",
+  "cur": "سيتم تحويلك إلى تسجيل الدخول…"
+ },
+ "main:reset_expired": {
+  "en": "This reset link has expired.",
+  "cur": "انتهت صلاحية رابط الاسترداد هذا."
+ },
+ "main:reset_invalid": {
+  "en": "Invalid reset link.",
+  "cur": "رابط استرداد غير صالح."
+ },
+ "main:reset_request_new": {
+  "en": "Request a new one",
+  "cur": "طلب رابط جديد"
+ },
+ "main:reset_passwords_mismatch": {
+  "en": "Passwords do not match.",
+  "cur": "كلمتا المرور غير متطابقتين."
+ },
+ "main:reset_password_too_short": {
+  "en": "Password must be at least 6 characters.",
+  "cur": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل."
+ },
+ "main:error_generic": {
+  "en": "We couldn't complete that request. Please try again.",
+  "cur": "تعذّر إكمال الطلب. يرجى المحاولة مرة أخرى."
+ },
+ "main:error_network": {
+  "en": "Network error. Please try again.",
+  "cur": "خطأ في الشبكة. يرجى المحاولة مرة أخرى."
+ },
+ "main:vin_public_not_found": {
+  "en": "This VIN hasn't been checked yet",
+  "cur": "لم يتم فحص هذا الرقم التعريفي بعد"
+ },
+ "main:vin_public_not_found_desc": {
+  "en": "We don't have history data for this vehicle yet. Run a full check to unlock the complete report.",
+  "cur": "ليس لدينا بيانات تاريخية لهذه المركبة بعد. قم بإجراء فحص كامل لإلغاء قفل التقرير الكامل."
+ },
+ "main:vin_public_check_cta": {
+  "en": "Check This VIN",
+  "cur": "تحقق من هذا الـ VIN"
+ },
+ "main:vin_public_unlock_title": {
+  "en": "Unlock the Full Report",
+  "cur": "افتح التقرير الكامل"
+ },
+ "main:vin_public_unlock_desc": {
+  "en": "Get mileage history, accident records, salvage status, and owner count.",
+  "cur": "احصل على تاريخ العداد وسجلات الحوادث وحالة الشطب وعدد المالكين."
+ },
+ "main:vin_public_paid_login_hint": {
+  "en": "To view this report, sign in to the account you paid with.",
+  "cur": "لعرض هذا التقرير، سجّل الدخول إلى الحساب الذي دفعت به."
+ },
+ "main:vin_public_paid_login_hint_cta": {
+  "en": "Sign in",
+  "cur": "تسجيل الدخول"
+ },
+ "main:vin_public_paid_login_hint_dismiss": {
+  "en": "Dismiss",
+  "cur": "إغلاق"
+ },
+ "main:vin_public_locked_hint": {
+  "en": "Unlock to view",
+  "cur": "افتح للعرض"
+ },
+ "main:vin_public_gallery_locked": {
+  "en": "Gallery locked",
+  "cur": "المعرض مقفل"
+ },
+ "main:vin_public_timeline_locked": {
+  "en": "Timeline locked",
+  "cur": "الجدول الزمني مقفل"
+ },
+ "main:vin_public_timeline_locked_title": {
+  "en": "Full history timeline",
+  "cur": "الجدول الزمني الكامل"
+ },
+ "main:vin_public_timeline_locked_desc": {
+  "en": "Mileage curve, accidents, auctions, and ownership events — unlock to explore every date on the graph.",
+  "cur": "عداد المسافات والحوادث والمزادات والملكية — افتح لاستكشاف كل تاريخ."
+ },
+ "main:vin_public_mileage_section": {
+  "en": "Mileage History",
+  "cur": "تاريخ المسافة المقطوعة"
+ },
+ "main:vin_public_accidents_section": {
+  "en": "Accident Records",
+  "cur": "سجلات الحوادث"
+ },
+ "main:vin_public_safety_section": {
+  "en": "Salvage & Theft Status",
+  "cur": "حالة الإلغاء والسرقة"
+ },
+ "main:vin_public_no_accidents": {
+  "en": "No accidents on record",
+  "cur": "لا توجد حوادث مسجلة"
+ },
+ "main:vin_public_owners_label": {
+  "en": "Previous owners",
+  "cur": "المالكون السابقون"
+ },
+ "main:vin_public_unlocked_badge": {
+  "en": "Full Report — Unlocked",
+  "cur": "التقرير الكامل — مفتوح"
+ },
+ "main:vin_public_share_copied": {
+  "en": "Link copied!",
+  "cur": "تم نسخ الرابط!"
+ },
+ "main:vin_public_found_count": {
+  "en": "{count} found",
+  "cur": "{count} موجود"
+ },
+ "main:vin_public_preview_eyebrow": {
+  "en": "What we found",
+  "cur": "ما وجدناه"
+ },
+ "main:vin_public_preview_locked_badge": {
+  "en": "Preview",
+  "cur": "معاينة"
+ },
+ "main:vin_public_preview_for_vin": {
+  "en": "For VIN",
+  "cur": "لـ VIN"
+ },
+ "main:vin_public_preview_unlock_hint": {
+  "en": "Unlock the full report for dates, values, and complete details.",
+  "cur": "افتح التقرير الكامل للتواريخ والقيم وجميع التفاصيل."
+ },
+ "main:safety_status": {
+  "en": "Safety Status",
+  "cur": "حالة السلامة"
+ },
+ "main:all_clear": {
+  "en": "All Clear",
+  "cur": "كل شيء سليم"
+ },
+ "main:issue_found": {
+  "en": "Issue Found",
+  "cur": "تم العثور على مشكلة"
+ },
+ "main:title_status": {
+  "en": "Title Status",
+  "cur": "حالة الملكية"
+ },
+ "main:photos_count_suffix": {
+  "en": "photos",
+  "cur": "صور"
+ },
+ "main:share_report_title": {
+  "en": "Vehicle History Report",
+  "cur": "تقرير تاريخ المركبة"
+ },
+ "main:chart_est_value": {
+  "en": "Est. Value",
+  "cur": "القيمة التقديرية"
+ },
+ "main:chart_price_low": {
+  "en": "Low",
+  "cur": "أدنى"
+ },
+ "main:chart_price_high": {
+  "en": "High",
+  "cur": "أعلى"
+ },
+ "main:market_price_low": {
+  "en": "Lowest price",
+  "cur": "أقل سعر"
+ },
+ "main:market_price_high": {
+  "en": "Highest price",
+  "cur": "أعلى سعر"
+ },
+ "main:report_equip_group_safety": {
+  "en": "Safety",
+  "cur": "السلامة"
+ },
+ "main:report_equip_group_driver_assist": {
+  "en": "Driver assist",
+  "cur": "المساعدة"
+ },
+ "main:report_equip_group_comfort": {
+  "en": "Comfort",
+  "cur": "الراحة"
+ },
+ "main:report_equip_group_lighting": {
+  "en": "Lighting",
+  "cur": "الإضاءة"
+ },
+ "main:report_equip_group_other": {
+  "en": "Other",
+  "cur": "أخرى"
+ },
+ "main:chart_last_auction": {
+  "en": "Last Auction",
+  "cur": "آخر مزاد"
+ },
+ "main:owner_current": {
+  "en": "Current",
+  "cur": "الحالي"
+ },
+ "main:owner_more": {
+  "en": "more",
+  "cur": "المزيد"
+ },
+ "main:photo_gallery": {
+  "en": "Vehicle Photos",
+  "cur": "صور المركبة"
+ },
+ "main:mileage_history": {
+  "en": "Mileage History",
+  "cur": "تاريخ المسافة المقطوعة"
+ },
+ "main:mileage_km_miles": {
+  "en": "{km} km ({miles} miles)",
+  "cur": "{km} كم ({miles} ميل)"
+ },
+ "main:mileage_miles_in_parens": {
+  "en": "({miles} miles)",
+  "cur": "({miles} ميل)"
+ },
+ "main:mileage_latest_reading": {
+  "en": "Latest recorded reading: {km} km",
+  "cur": "آخر قراءة مسجلة: {km} كم"
+ },
+ "main:mileage_history_consistent": {
+  "en": "{count} mileage records on file — no rollback detected",
+  "cur": "{count} سجلات للمسافة — لم يُكتشف تلاعب"
+ },
+ "main:mileage_rollback_warning": {
+  "en": "Warning: manipulated mileage detected — readings are not consistent across this car's history",
+  "cur": "تحذير: تم اكتشاف تلاعب بالكيلومترات — القراءات غير متسقة عبر تاريخ السيارة"
+ },
+ "main:trim_generation": {
+  "en": "Trim / Generation",
+  "cur": "الإصدار / الجيل"
+ },
+ "main:market_data": {
+  "en": "Market Data",
+  "cur": "بيانات السوق"
+ },
+ "main:estimated_value": {
+  "en": "Estimated Value",
+  "cur": "القيمة التقديرية"
+ },
+ "main:last_auction_price": {
+  "en": "Last Auction Price",
+  "cur": "آخر سعر مزاد"
+ },
+ "main:last_auction_date": {
+  "en": "Auction Date",
+  "cur": "تاريخ المزاد"
+ },
+ "main:owner_transfer": {
+  "en": "Transfer / Auction",
+  "cur": "نقل الملكية / مزاد"
+ },
+ "main:vin_warning_unknown_vehicle": {
+  "en": "This VIN doesn't look right — please double-check it.",
+  "cur": "يبدو أن هذا الرقم التعريفي غير صحيح — يرجى التحقق منه مرة أخرى."
+ },
+ "main:vin_warning_unknown_vehicle_sub": {
+  "en": "We couldn't identify the make or model. The VIN may be incorrect.",
+  "cur": "لم نتمكن من تحديد الشركة المصنعة أو الموديل. قد يكون رقم الشاسيه غير صحيح."
+ },
+ "main:vin_hint_recheck": {
+  "en": "Make sure to double-check the VIN characters.",
+  "cur": "تأكد من التحقق من أحرف رقم الشاسيه."
+ },
+ "main:vin_warning_check_digit": {
+  "en": "Check digit doesn't match — double-check the VIN.",
+  "cur": "الرقم الضابط غير متطابق — يرجى التحقق من رقم الشاسيه مجدداً."
+ },
+ "main:vin_warning_check_digit_sub": {
+  "en": "The vehicle data above may still be correct; verify the VIN you entered carefully.",
+  "cur": "قد تكون بيانات المركبة أعلاه صحيحة؛ تحقق بعناية من الرقم التعريفي الذي أدخلته."
+ },
+ "main:vin_warning_pending_double_check": {
+  "en": "Make sure your VIN is correct",
+  "cur": "تأكد من أن رقم الشاسيه صحيح"
+ },
+ "main:date_not_recorded": {
+  "en": "Date not recorded",
+  "cur": "التاريخ غير مسجل"
+ },
+ "main:latest": {
+  "en": "Latest",
+  "cur": "الأحدث"
+ },
+ "main:condition": {
+  "en": "Condition",
+  "cur": "الحالة"
+ },
+ "main:mileage_services": {
+  "en": "Description",
+  "cur": "الوصف"
+ },
+ "main:mileage_title": {
+  "en": "Title",
+  "cur": "العنوان"
+ },
+ "main:mileage_description": {
+  "en": "Description",
+  "cur": "الوصف"
+ },
+ "main:report_service_history": {
+  "en": "Service history",
+  "cur": "سجل الصيانة"
+ },
+ "main:service_history_default_title": {
+  "en": "Service",
+  "cur": "صيانة"
+ },
+ "main:damage": {
+  "en": "Damage",
+  "cur": "الضرر"
+ },
+ "main:auction_price": {
+  "en": "Auction Price",
+  "cur": "سعر المزاد"
+ },
+ "main:hp": {
+  "en": "Horsepower",
+  "cur": "حصان"
+ },
+ "main:cylinders": {
+  "en": "Cylinders",
+  "cur": "أسطوانات"
+ },
+ "main:accident_type": {
+  "en": "Type",
+  "cur": "النوع"
+ },
+ "main:primary_damage": {
+  "en": "Primary Damage",
+  "cur": "الضرر الرئيسي"
+ },
+ "main:secondary_damage": {
+  "en": "Secondary Damage",
+  "cur": "الضرر الثانوي"
+ },
+ "main:damage_location": {
+  "en": "Damage location",
+  "cur": "موقع الضرر"
+ },
+ "main:accident_type_auction": {
+  "en": "Insurance auction",
+  "cur": "مزاد تأمين"
+ },
+ "main:accident_type_salvage": {
+  "en": "Salvage / write-off",
+  "cur": "إتلاف / شطب"
+ },
+ "main:accident_type_insurance": {
+  "en": "Insurance claim",
+  "cur": "مطالبة تأمين"
+ },
+ "main:accident_type_registry": {
+  "en": "Registry damage record",
+  "cur": "سجل أضرار"
+ },
+ "main:accident_type_inspection": {
+  "en": "Structural inspection",
+  "cur": "فحص هيكلي"
+ },
+ "main:badge_salvage": {
+  "en": "Salvage",
+  "cur": "شطب"
+ },
+ "main:damage_val_front_end": {
+  "en": "Front End",
+  "cur": "المقدمة"
+ },
+ "main:damage_val_rear_end": {
+  "en": "Rear End",
+  "cur": "الخلف"
+ },
+ "main:damage_val_side": {
+  "en": "Side",
+  "cur": "الجانب"
+ },
+ "main:damage_val_minor_dent_scratches": {
+  "en": "Minor Dent / Scratches",
+  "cur": "خدوش / انبعاجات طفيفة"
+ },
+ "main:damage_val_all_over": {
+  "en": "All Over",
+  "cur": "في كل مكان"
+ },
+ "main:damage_val_mechanical": {
+  "en": "Mechanical",
+  "cur": "ميكانيكي"
+ },
+ "main:damage_val_hail": {
+  "en": "Hail",
+  "cur": "برد"
+ },
+ "main:damage_val_water_flood": {
+  "en": "Water / Flood",
+  "cur": "ماء / فيضان"
+ },
+ "main:damage_val_burn": {
+  "en": "Burn",
+  "cur": "حريق"
+ },
+ "main:damage_val_rollover": {
+  "en": "Rollover",
+  "cur": "انقلاب"
+ },
+ "main:damage_val_undercarriage": {
+  "en": "Undercarriage",
+  "cur": "أسفل الهيكل"
+ },
+ "main:damage_val_frame_damage": {
+  "en": "Frame Damage",
+  "cur": "تلف الهيكل"
+ },
+ "main:damage_val_unknown": {
+  "en": "Unknown",
+  "cur": "غير معروف"
+ },
+ "main:title_word_salvage": {
+  "en": "Salvage",
+  "cur": "خسارة كلية"
+ },
+ "main:title_word_rebuilt": {
+  "en": "Rebuilt",
+  "cur": "معاد بناؤه"
+ },
+ "main:title_word_junk": {
+  "en": "Junk",
+  "cur": "خردة"
+ },
+ "main:title_word_clean": {
+  "en": "Clean",
+  "cur": "نظيف"
+ },
+ "main:title_phrase_salvage_title": {
+  "en": "Salvage Title",
+  "cur": "سند خسارة كلية"
+ },
+ "main:title_phrase_rebuilt_title": {
+  "en": "Rebuilt Title",
+  "cur": "سند معاد بناؤه"
+ },
+ "main:title_phrase_clean_title": {
+  "en": "Clean Title",
+  "cur": "سند نظيف"
+ },
+ "main:title_phrase_certificate_of_title": {
+  "en": "Certificate of Title",
+  "cur": "شهادة ملكية"
+ },
+ "main:title_phrase_parts_only": {
+  "en": "Parts Only",
+  "cur": "قطع فقط"
+ },
+ "main:title_val_ab_bos_salvage": {
+  "en": "Ab - Bos - Salvage",
+  "cur": "Ab - Bos - خسارة كلية"
+ },
+ "main:title_val_bv_salvage_title": {
+  "en": "Bv - Salvage Title",
+  "cur": "Bv - سند خسارة كلية"
+ },
+ "main:airbag_deployed": {
+  "en": "Airbag Deployed",
+  "cur": "انتشار الوسادة الهوائية"
+ },
+ "main:airbag_yes": {
+  "en": "Yes — Deployed",
+  "cur": "نعم — انتشرت"
+ },
+ "main:odometer_at_loss": {
+  "en": "Odometer at Loss",
+  "cur": "قراءة العداد عند الضرر"
+ },
+ "main:loss_amount": {
+  "en": "Loss Amount",
+  "cur": "مبلغ الخسارة"
+ },
+ "main:report_insurance_claims": {
+  "en": "Insurance Claims",
+  "cur": "مطالبات التأمين"
+ },
+ "main:report_insurance_claims_note": {
+  "en": "Regional insurance payout records — not the same as structural accident history.",
+  "cur": "سجلات دفع التأمين الإقليمية — ليست مثل تاريخ الحوادث الهيكلية."
+ },
+ "main:report_insurance_claims_krw_usd_note": {
+  "en": "Korean amounts are shown in USD with original won (₩) in parentheses; USD is approximate using the admin exchange rate.",
+  "cur": "المبالغ الكورية تُعرض بالدولار مع الوون الأصلي (₩) بين قوسين؛ الدولار تقريبي حسب سعر الصرف في الإعدادات."
+ },
+ "main:report_other_images_documents": {
+  "en": "Other images & documents",
+  "cur": "صور ومستندات أخرى"
+ },
+ "main:report_other_images_documents_note": {
+  "en": "Inspection and insurance dossier media from the vehicle history report.",
+  "cur": "وسائط ملف الفحص والتأمين من تقرير سجل المركبة."
+ },
+ "main:report_other_media_count": {
+  "en": "{count} items",
+  "cur": "{count} عناصر"
+ },
+ "main:report_other_media_document": {
+  "en": "Document",
+  "cur": "مستند"
+ },
+ "main:report_other_media_source_inspection": {
+  "en": "Inspection",
+  "cur": "فحص"
+ },
+ "main:report_other_media_source_insurance": {
+  "en": "Insurance",
+  "cur": "تأمين"
+ },
+ "main:insurance_claim_type_own_damage": {
+  "en": "Own damage claim",
+  "cur": "مطالبة أضرار الذات"
+ },
+ "main:insurance_claim_type_third_party": {
+  "en": "Third-party claim",
+  "cur": "مطالبة طرف ثالث"
+ },
+ "main:insurance_claim_type_third_party_own_damage": {
+  "en": "Third-party & own damage claim",
+  "cur": "مطالبة طرف ثالث وأضرار الذات"
+ },
+ "main:insurance_claim_payout": {
+  "en": "Insurance payout",
+  "cur": "دفع التأمين"
+ },
+ "main:insurance_claim_part_cost": {
+  "en": "Parts cost",
+  "cur": "تكلفة القطع"
+ },
+ "main:insurance_claim_labor_cost": {
+  "en": "Labor cost",
+  "cur": "تكلفة العمالة"
+ },
+ "main:insurance_claim_painting_cost": {
+  "en": "Painting cost",
+  "cur": "تكلفة الطلاء"
+ },
+ "main:insurance_claims_count": {
+  "en": "{count} claims",
+  "cur": "{count} مطالبات"
+ },
+ "main:report_registry_history": {
+  "en": "Korean Registry Timeline",
+  "cur": "السجل الزمني الكوري"
+ },
+ "main:report_registry_history_note": {
+  "en": "Vehicle history from Korean registry sources — registration, inspections, ownership changes, and insurance events.",
+  "cur": "سجل تاريخ المركبة من مصادر التسجيل الكورية — التسجيل والفحص وتغيير الملكية وأحداث التأمين."
+ },
+ "main:report_events_history": {
+  "en": "Events",
+  "cur": "الأحداث"
+ },
+ "main:report_events_history_note": {
+  "en": "Other recorded vehicle events that are not ownership, inspections, or insurance claims.",
+  "cur": "أحداث أخرى مسجّلة للمركبة ليست ملكية أو فحوصات أو مطالبات تأمين."
+ },
+ "main:report_equipment_options": {
+  "en": "Equipment & features",
+  "cur": "التجهيزات والمزايا"
+ },
+ "main:report_equipment_options_note": {
+  "en": "Options fitted to this vehicle — safety, comfort, multimedia, and similar equipment.",
+  "cur": "خيارات المركبة — السلامة والراحة والوسائط وغيرها."
+ },
+ "main:report_listing_market_details": {
+  "en": "Listing details",
+  "cur": "تفاصيل الإعلان"
+ },
+ "main:report_listing_market_details_note": {
+  "en": "Extra details from online listings and auctions: prices, seller type, odometer status, and when the ad was seen.",
+  "cur": "بيانات إضافية من الإعلانات والمزادات: الأسعار ونوع البائع وحالة العداد ومتى ظهر الإعلان."
+ },
+ "main:report_inspection_details": {
+  "en": "Inspection findings",
+  "cur": "نتائج الفحص"
+ },
+ "main:report_inspection_details_note": {
+  "en": "Measurements and condition notes from inspections that are not already on the timeline.",
+  "cur": "قياسات وملاحظات الحالة من الفحوصات غير الظاهرة أصلاً في الخط الزمني."
+ },
+ "main:report_repair_body_diagram": {
+  "en": "Repair body diagram",
+  "cur": "مخطط إصلاح الهيكل"
+ },
+ "main:report_repair_body_diagram_note": {
+  "en": "Painted, repaired, replaced, or sheet-metal body panels — damage map above, then parts grouped by type.",
+  "cur": "أجزاء الهيكل المطلية أو المصلحة أو المستبدلة أو الصاجية — خريطة الأضرار أعلاه، ثم القطع مجمعة حسب النوع."
+ },
+ "main:report_korean_insurance_details": {
+  "en": "Korea insurance summary",
+  "cur": "تأمين كوريا (ملخص)"
+ },
+ "main:report_korean_insurance_details_note": {
+  "en": "Claim totals, plate/registration, uninsured periods, and other Korea insurance flags not already on the timeline.",
+  "cur": "إجمالي المطالبات واللوحة/التسجيل وفترات بلا تأمين وأعلام أخرى غير ظاهرة في الخط الزمني."
+ },
+ "main:report_korean_export_record": {
+  "en": "Korea export record",
+  "cur": "سجل تصدير كوريا"
+ },
+ "main:report_korean_export_record_note": {
+  "en": "Export declaration details from the Korean insurance record.",
+  "cur": "تفاصيل إقرار التصدير من سجل التأمين الكوري."
+ },
+ "main:report_history_notes": {
+  "en": "History coverage",
+  "cur": "نطاق السجل"
+ },
+ "main:report_history_notes_note": {
+  "en": "How complete the history is, special usage (rental, business), and source limits.",
+  "cur": "مدى اكتمال السجل والاستخدام الخاص (تأجير، عمل) وحدود المصدر."
+ },
+ "main:report_vehicle_extras": {
+  "en": "Other details",
+  "cur": "تفاصيل أخرى"
+ },
+ "main:report_vehicle_extras_note": {
+  "en": "Other provider fields that do not fit the sections above.",
+  "cur": "حقول أخرى من المزوّد لا تناسب الأقسام أعلاه."
+ },
+ "main:report_vehicle_extras_attr": {
+  "en": "Attribute",
+  "cur": "الحقل"
+ },
+ "main:report_vehicle_extras_value": {
+  "en": "Value",
+  "cur": "القيمة"
+ },
+ "main:report_vehicle_extras_seen": {
+  "en": "Last seen",
+  "cur": "آخر ظهور"
+ },
+ "main:report_recall_history": {
+  "en": "Recalls",
+  "cur": "استدعاءات (Recall)"
+ },
+ "main:report_recall_history_note": {
+  "en": "Manufacturer safety recalls for specific production ranges and model years, including each recall’s status.",
+  "cur": "استدعاءات السلامة من الشركة المصنعة لنطاقات إنتاج وسنوات طراز محددة، مع حالة كل استدعاء."
+ },
+ "main:report_recall_history_note_generic": {
+  "en": "Manufacturer safety recalls for specific production ranges and model years, including each recall’s status.",
+  "cur": "استدعاءات أمان من الشركة المصنّعة لنطاقات إنتاج وسنوات طراز محددة، بما في ذلك حالة كل استدعاء."
+ },
+ "main:report_timeline_title": {
+  "en": "Vehicle history timeline",
+  "cur": "الجدول الزمني لتاريخ المركبة"
+ },
+ "main:report_timeline_production": {
+  "en": "Year of production",
+  "cur": "سنة الإنتاج"
+ },
+ "main:report_timeline_accident": {
+  "en": "Accident",
+  "cur": "حادث"
+ },
+ "main:report_timeline_insurance": {
+  "en": "Insurance Claim",
+  "cur": "مطالبة تأمين"
+ },
+ "main:report_timeline_mileage": {
+  "en": "Mileage",
+  "cur": "المسافة المقطوعة"
+ },
+ "main:report_timeline_service": {
+  "en": "Service",
+  "cur": "صيانة"
+ },
+ "main:report_timeline_auction": {
+  "en": "Auction",
+  "cur": "مزاد"
+ },
+ "main:report_timeline_owner": {
+  "en": "Ownership",
+  "cur": "ملكية"
+ },
+ "main:report_timeline_registry": {
+  "en": "Registry",
+  "cur": "سجل"
+ },
+ "main:report_timeline_events": {
+  "en": "Event",
+  "cur": "حدث"
+ },
+ "main:report_timeline_fullscreen": {
+  "en": "Open fullscreen",
+  "cur": "فتح ملء الشاشة"
+ },
+ "main:report_timeline_fullscreen_close": {
+  "en": "Close fullscreen",
+  "cur": "إغلاق ملء الشاشة"
+ },
+ "main:report_timeline_zoom_in": {
+  "en": "Zoom in",
+  "cur": "تكبير"
+ },
+ "main:report_timeline_zoom_out": {
+  "en": "Zoom out",
+  "cur": "تصغير"
+ },
+ "main:report_timeline_zoom_reset": {
+  "en": "Reset zoom",
+  "cur": "إعادة ضبط التكبير"
+ },
+ "main:registry_events_count": {
+  "en": "{count} events",
+  "cur": "{count} أحداث"
+ },
+ "main:registry_type_new_car_delivery": {
+  "en": "New car delivery",
+  "cur": "تسليم سيارة جديدة"
+ },
+ "main:registry_type_inspection": {
+  "en": "Inspection completed",
+  "cur": "اكتمل الفحص"
+ },
+ "main:registry_type_registration_change": {
+  "en": "Registration change",
+  "cur": "تغيير التسجيل"
+ },
+ "main:registry_type_owner_change": {
+  "en": "Owner change",
+  "cur": "تغيير المالك"
+ },
+ "main:registry_type_no_insurance": {
+  "en": "Uninsured period",
+  "cur": "فترة بدون تأمين"
+ },
+ "main:registry_type_insurance_event": {
+  "en": "Insurance event",
+  "cur": "حدث تأمين"
+ },
+ "main:registry_type_recall": {
+  "en": "Recall",
+  "cur": "استدعاء (Recall)"
+ },
+ "main:registry_type_export": {
+  "en": "Export declaration",
+  "cur": "إقرار التصدير"
+ },
+ "main:registry_type_other": {
+  "en": "Event",
+  "cur": "حدث في السجل"
+ },
+ "main:registry_field_production_country": {
+  "en": "Production country",
+  "cur": "بلد الإنتاج"
+ },
+ "main:registry_field_production_date": {
+  "en": "Production date",
+  "cur": "تاريخ الإنتاج"
+ },
+ "main:registry_field_first_registration": {
+  "en": "First registration",
+  "cur": "أول تسجيل"
+ },
+ "main:registry_field_list_price": {
+  "en": "New car list price",
+  "cur": "سعر قائمة السيارة الجديدة"
+ },
+ "main:registry_field_delivery_price": {
+  "en": "Delivery price",
+  "cur": "سعر التسليم"
+ },
+ "main:registry_field_shipping_price": {
+  "en": "Shipping price",
+  "cur": "سعر الشحن"
+ },
+ "main:registry_field_first_buyer": {
+  "en": "First buyer",
+  "cur": "المشتري الأول"
+ },
+ "main:registry_field_purchase_address": {
+  "en": "Address at purchase",
+  "cur": "العنوان عند الشراء"
+ },
+ "main:registry_field_occurrence_date": {
+  "en": "Date of occurrence",
+  "cur": "تاريخ الحدوث"
+ },
+ "main:registry_field_processing_type": {
+  "en": "Processing type",
+  "cur": "نوع المعالجة"
+ },
+ "main:registry_field_repair_cost": {
+  "en": "Repair cost",
+  "cur": "تكلفة الإصلاح"
+ },
+ "main:registry_field_inspection_date": {
+  "en": "Inspection date",
+  "cur": "تاريخ الفحص"
+ },
+ "main:registry_field_completion_date": {
+  "en": "Completion date",
+  "cur": "تاريخ الإتمام"
+ },
+ "main:registry_field_inspection_mileage": {
+  "en": "Mileage at inspection",
+  "cur": "المسافة عند الفحص"
+ },
+ "main:registry_field_inspection_category": {
+  "en": "Inspection type",
+  "cur": "نوع الفحص"
+ },
+ "main:registry_field_inspection_station": {
+  "en": "Inspection center",
+  "cur": "مركز الفحص"
+ },
+ "main:registry_field_change_date": {
+  "en": "Change date",
+  "cur": "تاريخ التغيير"
+ },
+ "main:registry_field_address_after": {
+  "en": "Address after change",
+  "cur": "العنوان بعد التغيير"
+ },
+ "main:registry_field_change_type": {
+  "en": "Change type",
+  "cur": "نوع التغيير"
+ },
+ "main:registry_field_change_mileage": {
+  "en": "Mileage at change",
+  "cur": "المسافة عند التغيير"
+ },
+ "main:registry_field_transaction_type": {
+  "en": "Transaction type",
+  "cur": "نوع المعاملة"
+ },
+ "main:registry_field_period": {
+  "en": "Period",
+  "cur": "الفترة"
+ },
+ "main:registry_field_recall_date": {
+  "en": "Recall date",
+  "cur": "تاريخ الاستدعاء"
+ },
+ "main:registry_field_recall_target": {
+  "en": "Affected vehicles",
+  "cur": "المركبات المتأثرة"
+ },
+ "main:registry_field_defect_details": {
+  "en": "Defect details",
+  "cur": "تفاصيل العيب"
+ },
+ "main:registry_field_target_device": {
+  "en": "Affected component",
+  "cur": "المكون المتأثر"
+ },
+ "main:registry_field_correction_method": {
+  "en": "Correction method",
+  "cur": "طريقة التصحيح"
+ },
+ "main:registry_field_correction_period": {
+  "en": "Correction period",
+  "cur": "فترة التصحيح"
+ },
+ "main:registry_field_contact": {
+  "en": "Contact",
+  "cur": "جهة اتصال"
+ },
+ "main:registry_field_sale_channel": {
+  "en": "Sale channel",
+  "cur": "قناة البيع"
+ },
+ "main:registry_field_license_plate": {
+  "en": "License plate",
+  "cur": "لوحة التسجيل"
+ },
+ "main:registry_field_diagnosis": {
+  "en": "Diagnosis",
+  "cur": "التشخيص"
+ },
+ "main:registry_field_location": {
+  "en": "Location",
+  "cur": "الموقع"
+ },
+ "main:registry_field_amount": {
+  "en": "Amount",
+  "cur": "المبلغ"
+ },
+ "main:insurance_desc_parts": {
+  "en": "Parts",
+  "cur": "قطع الغيار"
+ },
+ "main:insurance_desc_labor": {
+  "en": "Labor",
+  "cur": "العمالة"
+ },
+ "main:insurance_desc_paint": {
+  "en": "Paint",
+  "cur": "الطلاء"
+ },
+ "main:trans_automatic": {
+  "en": "Automatic",
+  "cur": "أوتوماتيكي"
+ },
+ "main:trans_manual": {
+  "en": "Manual",
+  "cur": "يدوي"
+ },
+ "main:trans_cvt": {
+  "en": "CVT",
+  "cur": "CVT"
+ },
+ "main:trans_dct": {
+  "en": "Dual-Clutch (DCT)",
+  "cur": "ناقل حركة مزدوج الترس"
+ },
+ "main:trans_amt": {
+  "en": "Automated Manual (AMT)",
+  "cur": "يدوي أوتوماتيكي"
+ },
+ "main:trans_semi": {
+  "en": "Semi-automatic",
+  "cur": "شبه أوتوماتيك"
+ },
+ "main:color_white": {
+  "en": "White",
+  "cur": "أبيض"
+ },
+ "main:color_black": {
+  "en": "Black",
+  "cur": "أسود"
+ },
+ "main:color_silver": {
+  "en": "Silver",
+  "cur": "فضي"
+ },
+ "main:color_gray": {
+  "en": "Gray",
+  "cur": "رمادي"
+ },
+ "main:color_blue": {
+  "en": "Blue",
+  "cur": "أزرق"
+ },
+ "main:color_red": {
+  "en": "Red",
+  "cur": "أحمر"
+ },
+ "main:color_green": {
+  "en": "Green",
+  "cur": "أخضر"
+ },
+ "main:color_brown": {
+  "en": "Brown",
+  "cur": "بني"
+ },
+ "main:color_beige": {
+  "en": "Beige",
+  "cur": "بيج"
+ },
+ "main:color_gold": {
+  "en": "Gold",
+  "cur": "ذهبي"
+ },
+ "main:color_orange": {
+  "en": "Orange",
+  "cur": "برتقالي"
+ },
+ "main:color_yellow": {
+  "en": "Yellow",
+  "cur": "أصفر"
+ },
+ "main:color_purple": {
+  "en": "Purple",
+  "cur": "بنفسجي"
+ },
+ "main:color_pink": {
+  "en": "Pink",
+  "cur": "وردي"
+ },
+ "main:color_bronze": {
+  "en": "Bronze",
+  "cur": "برونزي"
+ },
+ "main:color_maroon": {
+  "en": "Maroon",
+  "cur": "كستنائي"
+ },
+ "main:sev_minor": {
+  "en": "Small Accident",
+  "cur": "حادث بسيط"
+ },
+ "main:sev_moderate": {
+  "en": "Moderate Damage",
+  "cur": "ضرر متوسط"
+ }
+}

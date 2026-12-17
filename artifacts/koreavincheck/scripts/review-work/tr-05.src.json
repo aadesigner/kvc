@@ -1,0 +1,1222 @@
+{
+ "main:free_decoder_field_plant_country": {
+  "en": "Plant Country",
+  "cur": "Üretim Ülkesi"
+ },
+ "main:free_decoder_field_plant_city": {
+  "en": "Plant City",
+  "cur": "Üretim Şehri"
+ },
+ "main:free_decoder_field_trim": {
+  "en": "Trim / Grade",
+  "cur": "Donanım / Paket"
+ },
+ "main:free_decoder_field_series": {
+  "en": "Series / Platform",
+  "cur": "Seri / Platform"
+ },
+ "main:free_decoder_field_doors": {
+  "en": "Doors",
+  "cur": "Kapı Sayısı"
+ },
+ "main:free_decoder_field_engine_hp": {
+  "en": "Engine Power",
+  "cur": "Motor Gücü"
+ },
+ "main:free_decoder_field_turbo": {
+  "en": "Turbo",
+  "cur": "Turbo"
+ },
+ "main:free_decoder_field_electrification": {
+  "en": "Electrification",
+  "cur": "Elektrifikasyon"
+ },
+ "main:free_decoder_field_gvwr": {
+  "en": "GVWR Class",
+  "cur": "GVWR Sınıfı"
+ },
+ "main:free_decoder_field_abs": {
+  "en": "ABS",
+  "cur": "ABS"
+ },
+ "main:free_decoder_field_esc": {
+  "en": "Stability Control",
+  "cur": "Denge Kontrolü"
+ },
+ "main:free_decoder_field_airbags": {
+  "en": "Airbags",
+  "cur": "Hava Yastıkları"
+ },
+ "main:free_decoder_field_engine": {
+  "en": "Engine",
+  "cur": "Motor"
+ },
+ "main:free_decoder_field_engine_code": {
+  "en": "Engine Code",
+  "cur": "Motor Kodu"
+ },
+ "main:free_decoder_field_plant": {
+  "en": "Assembly Plant",
+  "cur": "Montaj Fabrikası"
+ },
+ "main:free_decoder_field_plant_code": {
+  "en": "Plant Code",
+  "cur": "Fabrika Kodu"
+ },
+ "main:free_decoder_field_wmi": {
+  "en": "WMI Code",
+  "cur": "WMI Kodu"
+ },
+ "main:free_decoder_locked_section": {
+  "en": "Full Report — Locked",
+  "cur": "Tam Rapor — Kilitli"
+ },
+ "main:free_decoder_teaser_mileage": {
+  "en": "Mileage History",
+  "cur": "Kilometre Geçmişi"
+ },
+ "main:free_decoder_teaser_accidents": {
+  "en": "Accident Records",
+  "cur": "Kaza Kayıtları"
+ },
+ "main:free_decoder_teaser_salvage": {
+  "en": "Salvage Title",
+  "cur": "Hurda Belgesi"
+ },
+ "main:free_decoder_locked": {
+  "en": "Unlock to view",
+  "cur": "Görmek için kilidi açın"
+ },
+ "main:free_decoder_cta_title": {
+  "en": "Want the full picture?",
+  "cur": "Tüm resmi görmek ister misiniz?"
+ },
+ "main:free_decoder_cta_desc": {
+  "en": "Unlock real mileage records, accident history, salvage status, and theft checks.",
+  "cur": "Gerçek kilometre kayıtlarının, kaza geçmişinin, hurda durumunun ve hırsızlık sorgularının kilidini açın."
+ },
+ "main:free_decoder_unlock_btn": {
+  "en": "Unlock Full Report",
+  "cur": "Tam Raporun Kilidini Aç"
+ },
+ "main:free_decoder_nav_link": {
+  "en": "Free VIN Decoder",
+  "cur": "Ücretsiz VIN Çözücü"
+ },
+ "main:footer_api_b2b": {
+  "en": "API & B2B Reseller",
+  "cur": "API ve B2B Bayilik"
+ },
+ "main:free_decoder_what_decode": {
+  "en": "What's decoded free",
+  "cur": "Ücretsiz çözülenler"
+ },
+ "main:free_decoder_what_decode_desc": {
+  "en": "Year, make, model, engine, body style, plant location, check digit, and brand-specific factory breakdown — all from the VIN structure.",
+  "cur": "Yıl, marka, model, motor, kasa tipi, üretim yeri, kontrol hanesi ve markaya özel fabrika detayları — hepsi VIN yapısından."
+ },
+ "main:free_decoder_what_locked": {
+  "en": "What's locked",
+  "cur": "Kilitli olanlar"
+ },
+ "main:free_decoder_what_locked_desc": {
+  "en": "Actual odometer records, accident history, salvage or total-loss title, and theft databases require the full report.",
+  "cur": "Gerçek kilometre kayıtları, kaza geçmişi, hurda veya pert belgesi ve hırsızlık veritabanları için tam rapor gerekir."
+ },
+ "main:free_decoder_what_full": {
+  "en": "Full report — within seconds",
+  "cur": "Tam rapor — saniyeler içinde"
+ },
+ "main:free_decoder_what_full_desc": {
+  "en": "Pay once for the complete vehicle history report — usually ready within seconds; rare database checks may take longer.",
+  "cur": "Eksiksiz araç geçmişi raporu için tek seferlik ödeme yapın — genellikle saniyeler içinde hazır olur; nadir veritabanı sorguları daha uzun sürebilir."
+ },
+ "main:cycling_mileage_rollbacks": {
+  "en": "mileage rollbacks",
+  "cur": "kilometre geri sarma"
+ },
+ "main:cycling_vehicle_history": {
+  "en": "vehicle history",
+  "cur": "araç geçmişi"
+ },
+ "main:cycling_hidden_accidents": {
+  "en": "hidden accidents",
+  "cur": "gizli kazalar"
+ },
+ "main:cycling_salvage_titles": {
+  "en": "salvage titles",
+  "cur": "hurda kayıtları"
+ },
+ "main:cycling_theft_records": {
+  "en": "theft records",
+  "cur": "çalıntı kayıtları"
+ },
+ "main:forgot_password_link": {
+  "en": "Forgot password?",
+  "cur": "Şifrenizi mi unuttunuz?"
+ },
+ "main:forgot_title": {
+  "en": "Forgot your password?",
+  "cur": "Şifrenizi mi unuttunuz?"
+ },
+ "main:forgot_subtitle": {
+  "en": "Enter your email and we'll send you a link to reset it.",
+  "cur": "E-posta adresinizi girin, şifrenizi sıfırlamanız için size bir bağlantı gönderelim."
+ },
+ "main:forgot_send_button": {
+  "en": "Send reset link",
+  "cur": "Sıfırlama bağlantısı gönder"
+ },
+ "main:forgot_sending": {
+  "en": "Sending…",
+  "cur": "Gönderiliyor…"
+ },
+ "main:forgot_sent_title": {
+  "en": "Check your inbox",
+  "cur": "Gelen kutunuzu kontrol edin"
+ },
+ "main:forgot_sent_desc": {
+  "en": "If {email} has an account, we've sent a password reset link. It expires in 1 hour.",
+  "cur": "{email} adresine ait bir hesap varsa, şifre sıfırlama bağlantısı gönderdik. Bağlantı 1 saat içinde geçerliliğini yitirir."
+ },
+ "main:back_to_sign_in": {
+  "en": "Back to sign in",
+  "cur": "Girişe geri dön"
+ },
+ "main:reset_title": {
+  "en": "Set new password",
+  "cur": "Yeni şifre belirle"
+ },
+ "main:reset_subtitle": {
+  "en": "Choose a strong password for your account.",
+  "cur": "Hesabınız için güçlü bir şifre seçin."
+ },
+ "main:reset_new_password_label": {
+  "en": "New password",
+  "cur": "Yeni şifre"
+ },
+ "main:reset_new_password_placeholder": {
+  "en": "At least 6 characters, letter and number",
+  "cur": "En az 6 karakter, harf ve rakam içermeli"
+ },
+ "main:reset_confirm_label": {
+  "en": "Confirm password",
+  "cur": "Şifreyi onaylayın"
+ },
+ "main:reset_confirm_placeholder": {
+  "en": "Repeat your new password",
+  "cur": "Yeni şifrenizi tekrar girin"
+ },
+ "main:reset_submit": {
+  "en": "Set new password",
+  "cur": "Yeni şifre belirle"
+ },
+ "main:reset_submitting": {
+  "en": "Updating password…",
+  "cur": "Şifre güncelleniyor…"
+ },
+ "main:reset_done_title": {
+  "en": "Password updated!",
+  "cur": "Şifre güncellendi!"
+ },
+ "main:reset_done_desc": {
+  "en": "Redirecting you to sign in…",
+  "cur": "Giriş sayfasına yönlendiriliyorsunuz…"
+ },
+ "main:reset_expired": {
+  "en": "This reset link has expired.",
+  "cur": "Bu sıfırlama bağlantısının süresi dolmuş."
+ },
+ "main:reset_invalid": {
+  "en": "Invalid reset link.",
+  "cur": "Geçersiz sıfırlama bağlantısı."
+ },
+ "main:reset_request_new": {
+  "en": "Request a new one",
+  "cur": "Yeni bir bağlantı isteyin"
+ },
+ "main:reset_passwords_mismatch": {
+  "en": "Passwords do not match.",
+  "cur": "Şifreler eşleşmiyor."
+ },
+ "main:reset_password_too_short": {
+  "en": "Password must be at least 6 characters.",
+  "cur": "Şifre en az 6 karakter olmalıdır."
+ },
+ "main:error_generic": {
+  "en": "We couldn't complete that request. Please try again.",
+  "cur": "İsteğinizi tamamlayamadık. Lütfen tekrar deneyin."
+ },
+ "main:error_network": {
+  "en": "Network error. Please try again.",
+  "cur": "Ağ hatası. Lütfen tekrar deneyin."
+ },
+ "main:vin_public_not_found": {
+  "en": "This VIN hasn't been checked yet",
+  "cur": "Bu VIN henüz sorgulanmadı"
+ },
+ "main:vin_public_not_found_desc": {
+  "en": "We don't have history data for this vehicle yet. Run a full check to unlock the complete report.",
+  "cur": "Bu araç için henüz geçmiş verimiz yok. Tam raporun kilidini açmak için eksiksiz bir sorgulama yapın."
+ },
+ "main:vin_public_check_cta": {
+  "en": "Check This VIN",
+  "cur": "Bu VIN'i Sorgula"
+ },
+ "main:vin_public_unlock_title": {
+  "en": "Unlock the Full Report",
+  "cur": "Tam Raporun Kilidini Açın"
+ },
+ "main:vin_public_unlock_desc": {
+  "en": "Get mileage history, accident records, salvage status, and owner count.",
+  "cur": "Kilometre geçmişini, kaza kayıtlarını, hurda durumunu ve sahip sayısını öğrenin."
+ },
+ "main:vin_public_paid_login_hint": {
+  "en": "To view this report, sign in to the account you paid with.",
+  "cur": "Bu raporu görüntülemek için ödeme yaptığınız hesapla giriş yapın."
+ },
+ "main:vin_public_paid_login_hint_cta": {
+  "en": "Sign in",
+  "cur": "Giriş yap"
+ },
+ "main:vin_public_paid_login_hint_dismiss": {
+  "en": "Dismiss",
+  "cur": "Kapat"
+ },
+ "main:vin_public_locked_hint": {
+  "en": "Unlock to view",
+  "cur": "Görmek için kilidi açın"
+ },
+ "main:vin_public_gallery_locked": {
+  "en": "Gallery locked",
+  "cur": "Galeri kilitli"
+ },
+ "main:vin_public_timeline_locked": {
+  "en": "Timeline locked",
+  "cur": "Zaman çizelgesi kilitli"
+ },
+ "main:vin_public_timeline_locked_title": {
+  "en": "Full history timeline",
+  "cur": "Tam geçmiş zaman çizelgesi"
+ },
+ "main:vin_public_timeline_locked_desc": {
+  "en": "Mileage curve, accidents, auctions, and ownership events — unlock to explore every date on the graph.",
+  "cur": "Kilometre eğrisi, kazalar, açık artırmalar ve sahiplik olayları — grafikteki her tarihi incelemek için kilidi açın."
+ },
+ "main:vin_public_mileage_section": {
+  "en": "Mileage History",
+  "cur": "Kilometre Geçmişi"
+ },
+ "main:vin_public_accidents_section": {
+  "en": "Accident Records",
+  "cur": "Kaza Kayıtları"
+ },
+ "main:vin_public_safety_section": {
+  "en": "Salvage & Theft Status",
+  "cur": "Hurda ve Hırsızlık Durumu"
+ },
+ "main:vin_public_no_accidents": {
+  "en": "No accidents on record",
+  "cur": "Kayıtlı kaza yok"
+ },
+ "main:vin_public_owners_label": {
+  "en": "Previous owners",
+  "cur": "Önceki sahipler"
+ },
+ "main:vin_public_unlocked_badge": {
+  "en": "Full Report — Unlocked",
+  "cur": "Tam Rapor — Kilidi Açık"
+ },
+ "main:vin_public_share_copied": {
+  "en": "Link copied!",
+  "cur": "Bağlantı kopyalandı!"
+ },
+ "main:vin_public_found_count": {
+  "en": "{count} found",
+  "cur": "{count} kayıt bulundu"
+ },
+ "main:vin_public_preview_eyebrow": {
+  "en": "What we found",
+  "cur": "Bulduklarımız"
+ },
+ "main:vin_public_preview_locked_badge": {
+  "en": "Preview",
+  "cur": "Önizleme"
+ },
+ "main:vin_public_preview_for_vin": {
+  "en": "For VIN",
+  "cur": "VIN için"
+ },
+ "main:vin_public_preview_unlock_hint": {
+  "en": "Unlock the full report for dates, values, and complete details.",
+  "cur": "Tarihler, değerler ve tüm ayrıntılar için tam raporun kilidini açın."
+ },
+ "main:safety_status": {
+  "en": "Safety Status",
+  "cur": "Güvenlik Durumu"
+ },
+ "main:all_clear": {
+  "en": "All Clear",
+  "cur": "Sorun Yok"
+ },
+ "main:issue_found": {
+  "en": "Issue Found",
+  "cur": "Sorun Bulundu"
+ },
+ "main:title_status": {
+  "en": "Title Status",
+  "cur": "Belge Durumu"
+ },
+ "main:photos_count_suffix": {
+  "en": "photos",
+  "cur": "fotoğraf"
+ },
+ "main:share_report_title": {
+  "en": "Vehicle History Report",
+  "cur": "Araç Geçmişi Raporu"
+ },
+ "main:chart_est_value": {
+  "en": "Est. Value",
+  "cur": "Tahmini Değer"
+ },
+ "main:chart_price_low": {
+  "en": "Low",
+  "cur": "Düşük"
+ },
+ "main:chart_price_high": {
+  "en": "High",
+  "cur": "Yüksek"
+ },
+ "main:market_price_low": {
+  "en": "Lowest price",
+  "cur": "En düşük fiyat"
+ },
+ "main:market_price_high": {
+  "en": "Highest price",
+  "cur": "En yüksek fiyat"
+ },
+ "main:report_equip_group_safety": {
+  "en": "Safety",
+  "cur": "Güvenlik"
+ },
+ "main:report_equip_group_driver_assist": {
+  "en": "Driver assist",
+  "cur": "Sürücü destek sistemleri"
+ },
+ "main:report_equip_group_comfort": {
+  "en": "Comfort",
+  "cur": "Konfor"
+ },
+ "main:report_equip_group_lighting": {
+  "en": "Lighting",
+  "cur": "Aydınlatma"
+ },
+ "main:report_equip_group_other": {
+  "en": "Other",
+  "cur": "Diğer"
+ },
+ "main:chart_last_auction": {
+  "en": "Last Auction",
+  "cur": "Son Açık Artırma"
+ },
+ "main:owner_current": {
+  "en": "Current",
+  "cur": "Mevcut"
+ },
+ "main:owner_more": {
+  "en": "more",
+  "cur": "daha fazla"
+ },
+ "main:photo_gallery": {
+  "en": "Vehicle Photos",
+  "cur": "Araç Fotoğrafları"
+ },
+ "main:mileage_history": {
+  "en": "Mileage History",
+  "cur": "Kilometre Geçmişi"
+ },
+ "main:mileage_km_miles": {
+  "en": "{km} km ({miles} miles)",
+  "cur": "{km} km ({miles} mil)"
+ },
+ "main:mileage_miles_in_parens": {
+  "en": "({miles} miles)",
+  "cur": "({miles} mil)"
+ },
+ "main:mileage_latest_reading": {
+  "en": "Latest recorded reading: {km} km",
+  "cur": "Son kaydedilen değer: {km} km"
+ },
+ "main:mileage_history_consistent": {
+  "en": "{count} mileage records on file — no rollback detected",
+  "cur": "Kayıtlı {count} kilometre verisi — geri sarma tespit edilmedi"
+ },
+ "main:mileage_rollback_warning": {
+  "en": "Warning: manipulated mileage detected — readings are not consistent across this car's history",
+  "cur": "Uyarı: kilometre manipülasyonu tespit edildi — bu aracın geçmişindeki değerler tutarlı değil"
+ },
+ "main:trim_generation": {
+  "en": "Trim / Generation",
+  "cur": "Donanım / Nesil"
+ },
+ "main:market_data": {
+  "en": "Market Data",
+  "cur": "Piyasa Verileri"
+ },
+ "main:estimated_value": {
+  "en": "Estimated Value",
+  "cur": "Tahmini Değer"
+ },
+ "main:last_auction_price": {
+  "en": "Last Auction Price",
+  "cur": "Son Açık Artırma Fiyatı"
+ },
+ "main:last_auction_date": {
+  "en": "Auction Date",
+  "cur": "Açık Artırma Tarihi"
+ },
+ "main:owner_transfer": {
+  "en": "Transfer / Auction",
+  "cur": "Devir / Açık Artırma"
+ },
+ "main:vin_warning_unknown_vehicle": {
+  "en": "This VIN doesn't look right — please double-check it.",
+  "cur": "Bu VIN doğru görünmüyor — lütfen tekrar kontrol edin."
+ },
+ "main:vin_warning_unknown_vehicle_sub": {
+  "en": "We couldn't identify the make or model. The VIN may be incorrect.",
+  "cur": "Marka veya modeli belirleyemedik. VIN hatalı olabilir."
+ },
+ "main:vin_hint_recheck": {
+  "en": "Make sure to double-check the VIN characters.",
+  "cur": "VIN karakterlerini mutlaka tekrar kontrol edin."
+ },
+ "main:vin_warning_check_digit": {
+  "en": "Check digit doesn't match — double-check the VIN.",
+  "cur": "Kontrol hanesi eşleşmiyor — VIN'i tekrar kontrol edin."
+ },
+ "main:vin_warning_check_digit_sub": {
+  "en": "The vehicle data above may still be correct; verify the VIN you entered carefully.",
+  "cur": "Yukarıdaki araç bilgileri yine de doğru olabilir; girdiğiniz VIN'i dikkatle doğrulayın."
+ },
+ "main:vin_warning_pending_double_check": {
+  "en": "Make sure your VIN is correct",
+  "cur": "VIN'inizin doğru olduğundan emin olun"
+ },
+ "main:date_not_recorded": {
+  "en": "Date not recorded",
+  "cur": "Tarih kaydedilmemiş"
+ },
+ "main:latest": {
+  "en": "Latest",
+  "cur": "En son"
+ },
+ "main:condition": {
+  "en": "Condition",
+  "cur": "Durum"
+ },
+ "main:mileage_services": {
+  "en": "Description",
+  "cur": "Açıklama"
+ },
+ "main:mileage_title": {
+  "en": "Title",
+  "cur": "Başlık"
+ },
+ "main:mileage_description": {
+  "en": "Description",
+  "cur": "Açıklama"
+ },
+ "main:report_service_history": {
+  "en": "Service history",
+  "cur": "Servis geçmişi"
+ },
+ "main:service_history_default_title": {
+  "en": "Service",
+  "cur": "Servis"
+ },
+ "main:damage": {
+  "en": "Damage",
+  "cur": "Hasar"
+ },
+ "main:auction_price": {
+  "en": "Auction Price",
+  "cur": "Müzayede Fiyatı"
+ },
+ "main:hp": {
+  "en": "Horsepower",
+  "cur": "Beygir gücü"
+ },
+ "main:cylinders": {
+  "en": "Cylinders",
+  "cur": "Silindir"
+ },
+ "main:accident_type": {
+  "en": "Type",
+  "cur": "Tür"
+ },
+ "main:primary_damage": {
+  "en": "Primary Damage",
+  "cur": "Birincil Hasar"
+ },
+ "main:secondary_damage": {
+  "en": "Secondary Damage",
+  "cur": "İkincil Hasar"
+ },
+ "main:damage_location": {
+  "en": "Damage location",
+  "cur": "Hasar konumu"
+ },
+ "main:accident_type_auction": {
+  "en": "Insurance auction",
+  "cur": "Sigorta açık artırması"
+ },
+ "main:accident_type_salvage": {
+  "en": "Salvage / write-off",
+  "cur": "Hurda / pert kaydı"
+ },
+ "main:accident_type_insurance": {
+  "en": "Insurance claim",
+  "cur": "Sigorta hasarı"
+ },
+ "main:accident_type_registry": {
+  "en": "Registry damage record",
+  "cur": "Sicil hasar kaydı"
+ },
+ "main:accident_type_inspection": {
+  "en": "Structural inspection",
+  "cur": "Yapısal muayene"
+ },
+ "main:badge_salvage": {
+  "en": "Salvage",
+  "cur": "Hurda"
+ },
+ "main:damage_val_front_end": {
+  "en": "Front End",
+  "cur": "Ön Kısım"
+ },
+ "main:damage_val_rear_end": {
+  "en": "Rear End",
+  "cur": "Arka Kısım"
+ },
+ "main:damage_val_side": {
+  "en": "Side",
+  "cur": "Yan"
+ },
+ "main:damage_val_minor_dent_scratches": {
+  "en": "Minor Dent / Scratches",
+  "cur": "Hafif Çökme / Çizikler"
+ },
+ "main:damage_val_all_over": {
+  "en": "All Over",
+  "cur": "Tüm Araç"
+ },
+ "main:damage_val_mechanical": {
+  "en": "Mechanical",
+  "cur": "Mekanik"
+ },
+ "main:damage_val_hail": {
+  "en": "Hail",
+  "cur": "Dolu"
+ },
+ "main:damage_val_water_flood": {
+  "en": "Water / Flood",
+  "cur": "Su / Sel"
+ },
+ "main:damage_val_burn": {
+  "en": "Burn",
+  "cur": "Yanma"
+ },
+ "main:damage_val_rollover": {
+  "en": "Rollover",
+  "cur": "Takla"
+ },
+ "main:damage_val_undercarriage": {
+  "en": "Undercarriage",
+  "cur": "Alt Takım"
+ },
+ "main:damage_val_frame_damage": {
+  "en": "Frame Damage",
+  "cur": "Şasi Hasarı"
+ },
+ "main:damage_val_unknown": {
+  "en": "Unknown",
+  "cur": "Bilinmiyor"
+ },
+ "main:title_word_salvage": {
+  "en": "Salvage",
+  "cur": "Hurda"
+ },
+ "main:title_word_rebuilt": {
+  "en": "Rebuilt",
+  "cur": "Yeniden Yapılandırılmış"
+ },
+ "main:title_word_junk": {
+  "en": "Junk",
+  "cur": "Hurda (Parça)"
+ },
+ "main:title_word_clean": {
+  "en": "Clean",
+  "cur": "Temiz"
+ },
+ "main:title_phrase_salvage_title": {
+  "en": "Salvage Title",
+  "cur": "Hurda Belgesi"
+ },
+ "main:title_phrase_rebuilt_title": {
+  "en": "Rebuilt Title",
+  "cur": "Yeniden Yapılandırılmış Belge"
+ },
+ "main:title_phrase_clean_title": {
+  "en": "Clean Title",
+  "cur": "Temiz Belge"
+ },
+ "main:title_phrase_certificate_of_title": {
+  "en": "Certificate of Title",
+  "cur": "Tescil Belgesi"
+ },
+ "main:title_phrase_parts_only": {
+  "en": "Parts Only",
+  "cur": "Yalnızca Parça"
+ },
+ "main:title_val_ab_bos_salvage": {
+  "en": "Ab - Bos - Salvage",
+  "cur": "Ab - Bos - Hurda"
+ },
+ "main:title_val_bv_salvage_title": {
+  "en": "Bv - Salvage Title",
+  "cur": "Bv - Hurda Kaydı"
+ },
+ "main:airbag_deployed": {
+  "en": "Airbag Deployed",
+  "cur": "Hava Yastığı Açıldı"
+ },
+ "main:airbag_yes": {
+  "en": "Yes — Deployed",
+  "cur": "Evet — Açıldı"
+ },
+ "main:odometer_at_loss": {
+  "en": "Odometer at Loss",
+  "cur": "Hasar Anındaki Kilometre"
+ },
+ "main:loss_amount": {
+  "en": "Loss Amount",
+  "cur": "Hasar Tutarı"
+ },
+ "main:report_insurance_claims": {
+  "en": "Insurance Claims",
+  "cur": "Sigorta Hasarları"
+ },
+ "main:report_insurance_claims_note": {
+  "en": "Regional insurance payout records — not the same as structural accident history.",
+  "cur": "Bölgesel sigorta ödeme kayıtları — yapısal kaza geçmişiyle aynı şey değildir."
+ },
+ "main:report_insurance_claims_krw_usd_note": {
+  "en": "Korean amounts are shown in USD with original won (₩) in parentheses; USD is approximate using the admin exchange rate.",
+  "cur": "Kore tutarları USD olarak, orijinal won (₩) tutarı parantez içinde gösterilir; USD, yönetici döviz kuruyla hesaplanmış yaklaşık değerdir."
+ },
+ "main:report_other_images_documents": {
+  "en": "Other images & documents",
+  "cur": "Diğer görseller ve belgeler"
+ },
+ "main:report_other_images_documents_note": {
+  "en": "Inspection and insurance dossier media from the vehicle history report.",
+  "cur": "Araç geçmişi raporundaki muayene ve sigorta dosyası medyaları."
+ },
+ "main:report_other_media_count": {
+  "en": "{count} items",
+  "cur": "{count} öğe"
+ },
+ "main:report_other_media_document": {
+  "en": "Document",
+  "cur": "Belge"
+ },
+ "main:report_other_media_source_inspection": {
+  "en": "Inspection",
+  "cur": "Muayene"
+ },
+ "main:report_other_media_source_insurance": {
+  "en": "Insurance",
+  "cur": "Sigorta"
+ },
+ "main:insurance_claim_type_own_damage": {
+  "en": "Own damage claim",
+  "cur": "Kendi hasar talebi"
+ },
+ "main:insurance_claim_type_third_party": {
+  "en": "Third-party claim",
+  "cur": "Üçüncü taraf talebi"
+ },
+ "main:insurance_claim_type_third_party_own_damage": {
+  "en": "Third-party & own damage claim",
+  "cur": "Üçüncü taraf ve kendi hasar talebi"
+ },
+ "main:insurance_claim_payout": {
+  "en": "Insurance payout",
+  "cur": "Sigorta ödemesi"
+ },
+ "main:insurance_claim_part_cost": {
+  "en": "Parts cost",
+  "cur": "Parça bedeli"
+ },
+ "main:insurance_claim_labor_cost": {
+  "en": "Labor cost",
+  "cur": "İşçilik bedeli"
+ },
+ "main:insurance_claim_painting_cost": {
+  "en": "Painting cost",
+  "cur": "Boya bedeli"
+ },
+ "main:insurance_claims_count": {
+  "en": "{count} claims",
+  "cur": "{count} hasar talebi"
+ },
+ "main:report_registry_history": {
+  "en": "Korean Registry Timeline",
+  "cur": "Kore Tescil Zaman Çizelgesi"
+ },
+ "main:report_registry_history_note": {
+  "en": "Vehicle history from Korean registry sources — registration, inspections, ownership changes, and insurance events.",
+  "cur": "Kore tescil kaynaklarından araç geçmişi — tescil, muayeneler, sahiplik değişiklikleri ve sigorta olayları."
+ },
+ "main:report_events_history": {
+  "en": "Events",
+  "cur": "Olaylar"
+ },
+ "main:report_events_history_note": {
+  "en": "Other recorded vehicle events that are not ownership, inspections, or insurance claims.",
+  "cur": "Sahiplik, muayene veya sigorta hasarı dışında kayıtlı diğer araç olayları."
+ },
+ "main:report_equipment_options": {
+  "en": "Equipment & features",
+  "cur": "Donanım ve özellikler"
+ },
+ "main:report_equipment_options_note": {
+  "en": "Options fitted to this vehicle — safety, comfort, multimedia, and similar equipment.",
+  "cur": "Bu araçta bulunan opsiyonlar — güvenlik, konfor, multimedya ve benzeri donanımlar."
+ },
+ "main:report_listing_market_details": {
+  "en": "Listing details",
+  "cur": "İlan ayrıntıları"
+ },
+ "main:report_listing_market_details_note": {
+  "en": "Extra details from online listings and auctions: prices, seller type, odometer status, and when the ad was seen.",
+  "cur": "Çevrimiçi ilan ve müzayedelerden ek bilgiler: fiyatlar, satıcı türü, kilometre durumu ve ilanın görüldüğü tarih."
+ },
+ "main:report_inspection_details": {
+  "en": "Inspection findings",
+  "cur": "Muayene bulguları"
+ },
+ "main:report_inspection_details_note": {
+  "en": "Measurements and condition notes from inspections that are not already on the timeline.",
+  "cur": "Zaman çizelgesinde yer almayan muayene ölçümleri ve durum notları."
+ },
+ "main:report_repair_body_diagram": {
+  "en": "Repair body diagram",
+  "cur": "Onarım kaporta şeması"
+ },
+ "main:report_repair_body_diagram_note": {
+  "en": "Painted, repaired, replaced, or sheet-metal body panels — damage map above, then parts grouped by type.",
+  "cur": "Boyanmış, onarılmış, değiştirilmiş veya saçı işlenmiş kaporta panelleri — üstte hasar haritası, ardından türe göre gruplanmış parçalar."
+ },
+ "main:report_korean_insurance_details": {
+  "en": "Korea insurance summary",
+  "cur": "Kore sigorta özeti"
+ },
+ "main:report_korean_insurance_details_note": {
+  "en": "Claim totals, plate/registration, uninsured periods, and other Korea insurance flags not already on the timeline.",
+  "cur": "Hasar toplamları, plaka/tescil, sigortasız dönemler ve zaman çizelgesinde yer almayan diğer Kore sigorta işaretleri."
+ },
+ "main:report_korean_export_record": {
+  "en": "Korea export record",
+  "cur": "Kore ihracat kaydı"
+ },
+ "main:report_korean_export_record_note": {
+  "en": "Export declaration details from the Korean insurance record.",
+  "cur": "Kore sigorta kaydındaki ihracat beyanı ayrıntıları."
+ },
+ "main:report_history_notes": {
+  "en": "History coverage",
+  "cur": "Geçmiş kapsamı"
+ },
+ "main:report_history_notes_note": {
+  "en": "How complete the history is, special usage (rental, business), and source limits.",
+  "cur": "Geçmişin ne kadar eksiksiz olduğu, özel kullanım (kiralık, ticari) ve kaynak sınırları."
+ },
+ "main:report_vehicle_extras": {
+  "en": "Other details",
+  "cur": "Diğer ayrıntılar"
+ },
+ "main:report_vehicle_extras_note": {
+  "en": "Other provider fields that do not fit the sections above.",
+  "cur": "Yukarıdaki bölümlere uymayan diğer sağlayıcı alanları."
+ },
+ "main:report_vehicle_extras_attr": {
+  "en": "Attribute",
+  "cur": "Özellik"
+ },
+ "main:report_vehicle_extras_value": {
+  "en": "Value",
+  "cur": "Değer"
+ },
+ "main:report_vehicle_extras_seen": {
+  "en": "Last seen",
+  "cur": "Son görülme"
+ },
+ "main:report_recall_history": {
+  "en": "Recalls",
+  "cur": "Geri çağırmalar"
+ },
+ "main:report_recall_history_note": {
+  "en": "Manufacturer safety recalls for specific production ranges and model years, including each recall’s status.",
+  "cur": "Belirli üretim aralıkları ve model yılları için üreticinin güvenlik geri çağırmaları ve her birinin durumu."
+ },
+ "main:report_recall_history_note_generic": {
+  "en": "Manufacturer safety recalls for specific production ranges and model years, including each recall’s status.",
+  "cur": "Belirli üretim aralıkları ve model yılları için üretici güvenlik geri çağırmaları ve her geri çağırmanın durumu."
+ },
+ "main:report_timeline_title": {
+  "en": "Vehicle history timeline",
+  "cur": "Araç geçmişi zaman çizelgesi"
+ },
+ "main:report_timeline_production": {
+  "en": "Year of production",
+  "cur": "Üretim yılı"
+ },
+ "main:report_timeline_accident": {
+  "en": "Accident",
+  "cur": "Kaza"
+ },
+ "main:report_timeline_insurance": {
+  "en": "Insurance Claim",
+  "cur": "Sigorta hasarı"
+ },
+ "main:report_timeline_mileage": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "main:report_timeline_service": {
+  "en": "Service",
+  "cur": "Servis"
+ },
+ "main:report_timeline_auction": {
+  "en": "Auction",
+  "cur": "Müzayede"
+ },
+ "main:report_timeline_owner": {
+  "en": "Ownership",
+  "cur": "Sahiplik"
+ },
+ "main:report_timeline_registry": {
+  "en": "Registry",
+  "cur": "Tescil"
+ },
+ "main:report_timeline_events": {
+  "en": "Event",
+  "cur": "Olay"
+ },
+ "main:report_timeline_fullscreen": {
+  "en": "Open fullscreen",
+  "cur": "Tam ekranda aç"
+ },
+ "main:report_timeline_fullscreen_close": {
+  "en": "Close fullscreen",
+  "cur": "Tam ekranı kapat"
+ },
+ "main:report_timeline_zoom_in": {
+  "en": "Zoom in",
+  "cur": "Yakınlaştır"
+ },
+ "main:report_timeline_zoom_out": {
+  "en": "Zoom out",
+  "cur": "Uzaklaştır"
+ },
+ "main:report_timeline_zoom_reset": {
+  "en": "Reset zoom",
+  "cur": "Yakınlaştırmayı sıfırla"
+ },
+ "main:registry_events_count": {
+  "en": "{count} events",
+  "cur": "{count} olay"
+ },
+ "main:registry_type_new_car_delivery": {
+  "en": "New car delivery",
+  "cur": "Sıfır araç teslimi"
+ },
+ "main:registry_type_inspection": {
+  "en": "Inspection completed",
+  "cur": "Muayene tamamlandı"
+ },
+ "main:registry_type_registration_change": {
+  "en": "Registration change",
+  "cur": "Tescil değişikliği"
+ },
+ "main:registry_type_owner_change": {
+  "en": "Owner change",
+  "cur": "Sahip değişikliği"
+ },
+ "main:registry_type_no_insurance": {
+  "en": "Uninsured period",
+  "cur": "Sigortasız dönem"
+ },
+ "main:registry_type_insurance_event": {
+  "en": "Insurance event",
+  "cur": "Sigorta olayı"
+ },
+ "main:registry_type_recall": {
+  "en": "Recall",
+  "cur": "Geri çağırma"
+ },
+ "main:registry_type_export": {
+  "en": "Export declaration",
+  "cur": "İhracat beyanı"
+ },
+ "main:registry_type_other": {
+  "en": "Event",
+  "cur": "Olay"
+ },
+ "main:registry_field_production_country": {
+  "en": "Production country",
+  "cur": "Üretim ülkesi"
+ },
+ "main:registry_field_production_date": {
+  "en": "Production date",
+  "cur": "Üretim tarihi"
+ },
+ "main:registry_field_first_registration": {
+  "en": "First registration",
+  "cur": "İlk tescil"
+ },
+ "main:registry_field_list_price": {
+  "en": "New car list price",
+  "cur": "Sıfır araç liste fiyatı"
+ },
+ "main:registry_field_delivery_price": {
+  "en": "Delivery price",
+  "cur": "Teslimat bedeli"
+ },
+ "main:registry_field_shipping_price": {
+  "en": "Shipping price",
+  "cur": "Nakliye bedeli"
+ },
+ "main:registry_field_first_buyer": {
+  "en": "First buyer",
+  "cur": "İlk alıcı"
+ },
+ "main:registry_field_purchase_address": {
+  "en": "Address at purchase",
+  "cur": "Satın alma anındaki adres"
+ },
+ "main:registry_field_occurrence_date": {
+  "en": "Date of occurrence",
+  "cur": "Meydana geliş tarihi"
+ },
+ "main:registry_field_processing_type": {
+  "en": "Processing type",
+  "cur": "İşlem türü"
+ },
+ "main:registry_field_repair_cost": {
+  "en": "Repair cost",
+  "cur": "Onarım bedeli"
+ },
+ "main:registry_field_inspection_date": {
+  "en": "Inspection date",
+  "cur": "Muayene tarihi"
+ },
+ "main:registry_field_completion_date": {
+  "en": "Completion date",
+  "cur": "Tamamlanma tarihi"
+ },
+ "main:registry_field_inspection_mileage": {
+  "en": "Mileage at inspection",
+  "cur": "Muayenedeki kilometre"
+ },
+ "main:registry_field_inspection_category": {
+  "en": "Inspection type",
+  "cur": "Muayene türü"
+ },
+ "main:registry_field_inspection_station": {
+  "en": "Inspection center",
+  "cur": "Muayene merkezi"
+ },
+ "main:registry_field_change_date": {
+  "en": "Change date",
+  "cur": "Değişiklik tarihi"
+ },
+ "main:registry_field_address_after": {
+  "en": "Address after change",
+  "cur": "Değişiklik sonrası adres"
+ },
+ "main:registry_field_change_type": {
+  "en": "Change type",
+  "cur": "Değişiklik türü"
+ },
+ "main:registry_field_change_mileage": {
+  "en": "Mileage at change",
+  "cur": "Değişiklikteki kilometre"
+ },
+ "main:registry_field_transaction_type": {
+  "en": "Transaction type",
+  "cur": "İşlem türü"
+ },
+ "main:registry_field_period": {
+  "en": "Period",
+  "cur": "Dönem"
+ },
+ "main:registry_field_recall_date": {
+  "en": "Recall date",
+  "cur": "Geri çağırma tarihi"
+ },
+ "main:registry_field_recall_target": {
+  "en": "Affected vehicles",
+  "cur": "Etkilenen araçlar"
+ },
+ "main:registry_field_defect_details": {
+  "en": "Defect details",
+  "cur": "Kusur ayrıntıları"
+ },
+ "main:registry_field_target_device": {
+  "en": "Affected component",
+  "cur": "Etkilenen parça"
+ },
+ "main:registry_field_correction_method": {
+  "en": "Correction method",
+  "cur": "Düzeltme yöntemi"
+ },
+ "main:registry_field_correction_period": {
+  "en": "Correction period",
+  "cur": "Düzeltme süresi"
+ },
+ "main:registry_field_contact": {
+  "en": "Contact",
+  "cur": "İletişim"
+ },
+ "main:registry_field_sale_channel": {
+  "en": "Sale channel",
+  "cur": "Satış kanalı"
+ },
+ "main:registry_field_license_plate": {
+  "en": "License plate",
+  "cur": "Plaka"
+ },
+ "main:registry_field_diagnosis": {
+  "en": "Diagnosis",
+  "cur": "Teşhis"
+ },
+ "main:registry_field_location": {
+  "en": "Location",
+  "cur": "Konum"
+ },
+ "main:registry_field_amount": {
+  "en": "Amount",
+  "cur": "Tutar"
+ },
+ "main:insurance_desc_parts": {
+  "en": "Parts",
+  "cur": "Parça"
+ },
+ "main:insurance_desc_labor": {
+  "en": "Labor",
+  "cur": "İşçilik"
+ },
+ "main:insurance_desc_paint": {
+  "en": "Paint",
+  "cur": "Boya"
+ },
+ "main:trans_automatic": {
+  "en": "Automatic",
+  "cur": "Otomatik"
+ },
+ "main:trans_manual": {
+  "en": "Manual",
+  "cur": "Manuel"
+ },
+ "main:trans_cvt": {
+  "en": "CVT",
+  "cur": "CVT"
+ },
+ "main:trans_dct": {
+  "en": "Dual-Clutch (DCT)",
+  "cur": "Çift Kavramalı (DCT)"
+ },
+ "main:trans_amt": {
+  "en": "Automated Manual (AMT)",
+  "cur": "Otomatikleştirilmiş Manuel (AMT)"
+ },
+ "main:trans_semi": {
+  "en": "Semi-automatic",
+  "cur": "Yarı otomatik"
+ },
+ "main:color_white": {
+  "en": "White",
+  "cur": "Beyaz"
+ },
+ "main:color_black": {
+  "en": "Black",
+  "cur": "Siyah"
+ },
+ "main:color_silver": {
+  "en": "Silver",
+  "cur": "Gümüş"
+ },
+ "main:color_gray": {
+  "en": "Gray",
+  "cur": "Gri"
+ },
+ "main:color_blue": {
+  "en": "Blue",
+  "cur": "Mavi"
+ },
+ "main:color_red": {
+  "en": "Red",
+  "cur": "Kırmızı"
+ },
+ "main:color_green": {
+  "en": "Green",
+  "cur": "Yeşil"
+ },
+ "main:color_brown": {
+  "en": "Brown",
+  "cur": "Kahverengi"
+ },
+ "main:color_beige": {
+  "en": "Beige",
+  "cur": "Bej"
+ },
+ "main:color_gold": {
+  "en": "Gold",
+  "cur": "Altın"
+ },
+ "main:color_orange": {
+  "en": "Orange",
+  "cur": "Turuncu"
+ },
+ "main:color_yellow": {
+  "en": "Yellow",
+  "cur": "Sarı"
+ },
+ "main:color_purple": {
+  "en": "Purple",
+  "cur": "Mor"
+ },
+ "main:color_pink": {
+  "en": "Pink",
+  "cur": "Pembe"
+ },
+ "main:color_bronze": {
+  "en": "Bronze",
+  "cur": "Bronz"
+ },
+ "main:color_maroon": {
+  "en": "Maroon",
+  "cur": "Bordo"
+ },
+ "main:sev_minor": {
+  "en": "Small Accident",
+  "cur": "Küçük kaza"
+ },
+ "main:sev_moderate": {
+  "en": "Moderate Damage",
+  "cur": "Orta hasar"
+ }
+}

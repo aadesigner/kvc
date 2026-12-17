@@ -1,0 +1,382 @@
+{
+  "hyundai-vin-check": {
+    "vinH": "Where to find the VIN on a Hyundai",
+    "vin": [
+      "Hyundais built for Korea carry a 17-character VIN that starts with KMH (cars and most hatchbacks) or KM8 (many SUVs and MPVs). The easiest place to read it is the plate at the lower driver-side corner of the windshield, visible from outside. The same number is on the label on the driver door pillar and on the Korean registration certificate. Many models also have a stamped copy in the engine bay or on the floor under the front passenger seat. The exact spot changes by model and year, so read at least two places and make sure they match the paperwork.",
+      "Vans such as the Staria and the Porter family often have the stamp in a different place than sedans do, and an EV like the Ioniq 5 has no conventional engine bay, so its stamped copy is elsewhere on the body structure. A ground-down, re-stamped or mismatched number is a reason to walk away."
+    ],
+    "modelsH": "Hyundai models and what the record usually shows",
+    "models": [
+      [
+        "Avante (Elantra)",
+        "The best-selling compact. Many were first registered as company or rental cars, so check the usage type and how many owners it had in the first three years. Short city trips are typical, and low-speed bumper claims are frequent."
+      ],
+      [
+        "Sonata",
+        "Huge numbers served as LPG taxis or rental cars. A private one-owner Sonata is a very different car from an ex-taxi, and the usage history shows which one you are looking at. Ex-taxi cars can pile up very high mileage in a short time."
+      ],
+      [
+        "Grandeur",
+        "Often bought by executives and chauffeur services. Expect lease returns, gaps between owners and larger repair amounts than on an Avante, because the trim and sensors cost more to replace."
+      ],
+      [
+        "Santa Fe and Tucson",
+        "Family SUVs with plenty of diesel and hybrid versions. Look for repeated rear and side claims from parking and school-run use, and for flood entries after the summer monsoon season."
+      ],
+      [
+        "Palisade and Staria",
+        "Large, popular with businesses, tour operators and camper converters. Check for structural-change (modification) entries and commercial use before you pay a private-car price."
+      ],
+      [
+        "Ioniq 5 and Kona Electric",
+        "After any underbody or front-end claim, ask for a battery health report. The insurance file shows that damage happened, not what it did to the battery."
+      ]
+    ],
+    "claimsH": "Common Korean claim patterns on Hyundai cars",
+    "claims": [
+      "Hyundai is the volume brand in Korea, so the records are dense. A typical used Hyundai shows several small own-damage claims, often bumpers, doors and mirrors, and that is not a concern on its own. What matters is the pattern. A few small claims over ten years is normal. Several big ones in a short time, or a claim followed by a quick sale, should make you ask questions.",
+      "Look out for rental or taxi history on a car sold as a one-owner private car, for flood entries on cars from low-lying areas, and for a big payout on a Sonata or Grandeur, which can mean structural repair and not just paint.",
+      "Remember that owners can pay for small repairs themselves, so a clean file is not proof that the car was never touched. Combine the record with a physical inspection."
+    ]
+  },
+  "kia-vin-check": {
+    "vinH": "Where to find the VIN on a Kia",
+    "vin": [
+      "Korean-built Kias use the prefixes KNA (passenger cars and many SUVs) and KND (many SUVs and vans). The VIN is printed on the plate at the lower driver-side windshield, on the label on the door pillar, and on the registration certificate. A stamped copy is normally in the engine bay or on the floor structure. On the Morning and Ray the cabin is small, so the floor stamp can be hidden by trim or carpet; ask the seller to lift the cover instead of guessing.",
+      "The EV6 has no engine bay, so its stamped copy is somewhere else on the body, and larger vehicles such as the Carnival and Sorento may have more than one stamped location depending on the year. Check that the plate, the label and the papers all show the same 17 characters."
+    ],
+    "modelsH": "Kia models and what the record usually shows",
+    "models": [
+      [
+        "Morning and Ray",
+        "Small city cars bought by small businesses, delivery workers and first-time drivers. High annual mileage for their size and frequent parking-lot claims are normal. The Ray is widely used commercially, so check the usage type."
+      ],
+      [
+        "K5",
+        "One of the most common cars in the country, including LPG taxi versions. A private K5 and an ex-taxi K5 can look alike in an advert, but the history shows the difference. Heavy mileage in a few years usually points to taxi or rental use."
+      ],
+      [
+        "K8",
+        "Newer, and the successor to the K7. Popular as a lease and executive car, so look for lease returns and how many owners it had in a short time."
+      ],
+      [
+        "Sportage and Seltos",
+        "Compact SUVs with many first-owner private buyers. Rear-end and side-swipe claims are common. Compare the claim amount with the likely repair: a large amount on a small SUV suggests more than a bumper."
+      ],
+      [
+        "Sorento and Carnival",
+        "The Carnival is a very common rental, shuttle and tour van, and the 9 and 11 seat versions often have commercial histories. Sorento diesels can carry high mileage. For both, check rental use and modification entries."
+      ],
+      [
+        "EV6",
+        "Check for underbody or front-end claims and ask for a battery health report. The insurance file shows the damage, not the condition of the battery."
+      ]
+    ],
+    "claimsH": "Common Korean claim patterns on Kia cars",
+    "claims": [
+      "Kia's strongest segments, small cars and vans, produce a lot of small claims. A Morning with a dozen minor claims is ordinary. A Morning with one very large claim is not, because the car is cheap enough that the insurer may have been close to writing it off.",
+      "Rental and commercial history is the biggest swing factor for Kia. The Carnival and the K5 deserve extra attention for fleet use, so check the usage type and the number of plate changes. A change from a business plate to a private one is a clue that the car was a fleet vehicle.",
+      "As with every brand, only insurance claims are recorded. A seller who paid a body shop in cash leaves no trace in the file, so combine the record with a physical inspection."
+    ]
+  },
+  "genesis-vin-check": {
+    "vinH": "Where to find the VIN on a Genesis",
+    "vin": [
+      "Genesis cars use the prefix KMT, which separates them from Hyundai's KMH and KM8. The VIN plate is at the lower driver-side corner of the windshield, with a second label on the door pillar and the same number on the registration certificate. Stamped copies sit in the engine bay or the body floor depending on the model, and the GV60, being an EV, has no engine bay.",
+      "Early cars sold as the Hyundai Genesis carry Hyundai prefixes, while the G80, G90 and later cars were sold under the Genesis brand after it was split off in late 2015. If a listing says Genesis but the VIN begins with KMH, it is probably one of the earlier Hyundai-badged cars. That is not a problem in itself, but the history should still match the advert."
+    ],
+    "modelsH": "Genesis models and what the record usually shows",
+    "models": [
+      [
+        "G70",
+        "A sport sedan aimed at younger buyers and enthusiasts. Check for aftermarket tuning entries and for damage from spirited driving on cars with the larger engines."
+      ],
+      [
+        "G80",
+        "The core executive sedan. Many are corporate and lease cars with several owners in a short time. Check how long each owner kept it and what the usage type is."
+      ],
+      [
+        "G90",
+        "The flagship chauffeur car. Repairs are costly, so one claim can be a big number. Look at claim amounts closely, and expect few owners but potentially high mileage."
+      ],
+      [
+        "GV70",
+        "A compact luxury SUV, strong in private ownership. Check side and rear claims from parking and city use."
+      ],
+      [
+        "GV80",
+        "A large SUV with many diesel and lease versions. Compare mileage readings with the service history, since long commuting and business use are common."
+      ],
+      [
+        "GV60",
+        "An electric crossover. Ask about underbody impacts and for a battery health check, because the file shows the damage claim and not the condition of the pack."
+      ]
+    ],
+    "claimsH": "Common Korean claim patterns on Genesis cars",
+    "claims": [
+      "Genesis is the premium end of the Korean market, so repair bills run higher than for the same body style from Hyundai. A claim that would be minor on an Avante can be a significant number on a G80 or GV80. Read the amount in the context of the car's price, not as a raw figure.",
+      "Lease and corporate use is the pattern to watch. Many Genesis cars are first registered to rental and lease companies and sold at two to four years. That is not a defect, but it changes the likely care and mileage, and it explains why the first owner may be a company rather than a person.",
+      "Also check recalls and software updates with Genesis directly. The Korean record covers insurance, plate and mileage events, not open service campaigns."
+    ]
+  },
+  "bmw-vin-check": {
+    "vinH": "Where to find the VIN on a BMW",
+    "vin": [
+      "A BMW sold in Korea keeps its factory VIN. Look for WBA (BMW cars), WBS (M cars) or WBY (BMW i) on German-built cars, 5UX or 5YM on SUVs built in the United States, and LBV on some China-built long-wheelbase models. The number is on the plate at the lower driver-side windshield, on the label in the driver door frame and on the registration certificate. A stamped copy is usually in the engine bay on the body structure, and many models can also show the VIN on the car's own information screen.",
+      "Because the same VIN appears in the factory build record, the service history and the Korean registry, mismatches are easy to spot. If the stamp, label and papers disagree, treat that as a serious problem."
+    ],
+    "modelsH": "BMW models and what the record usually shows",
+    "models": [
+      [
+        "3 Series",
+        "The usual way into the brand. Many are first-owner private cars, but a large share come from short leases. Check for a change of owner after 24 to 36 months and for repeated small claims."
+      ],
+      [
+        "5 Series",
+        "Korea's best-known BMW and a heavy lease and company car, especially the 520d diesel. Check usage and mileage carefully. Some diesel 5 and 3 Series cars were part of the large 2018 recall for engine-fire risk in Korea, so ask for proof that the recall work was done."
+      ],
+      [
+        "7 Series",
+        "Executive and chauffeur use. Claims tend to be large because of aluminium and sensor repairs, so look at repair totals and not just the number of claims."
+      ],
+      [
+        "X3 and X5",
+        "Popular family SUVs, often US-built. Check for tow and off-road use, and for parking-lot claims on the tall bodywork."
+      ],
+      [
+        "X7",
+        "Large, expensive and sold mostly since 2019. Few have long histories, so a short owner list is normal. A claim in the first year deserves attention."
+      ]
+    ],
+    "claimsH": "Common Korean claim patterns on BMW cars",
+    "claims": [
+      "Repair costs on premium German cars are higher, so a Korean claim of a few million won on a BMW is often a repair that would be small on a domestic car. Judge amounts against the model, and be most cautious about repeated mid-sized claims in the same area of the body.",
+      "Lease and company histories are the norm for the 5 Series and 7 Series. A car that went through a three-year lease and then two owners in a single year is worth a question: why did the second buyer sell so quickly?",
+      "Imported cars are sometimes exported again. Check the plate history and any export or deregistration entries before assuming the car is simply a used Korean car."
+    ]
+  },
+  "mercedes-benz-vin-check": {
+    "vinH": "Where to find the VIN on a Mercedes-Benz",
+    "vin": [
+      "Mercedes-Benz VINs typically start with WDD or W1K for cars, W1N or WDC for SUVs, and 4JG for SUVs built in the United States. The VIN is on the plate at the lower driver-side windshield and on the sticker in the door frame, and it appears on the Korean registration certificate. Stamped copies are on the body structure in the engine bay or under a floor cover, depending on the model, and the on-board vehicle information on many cars shows it too.",
+      "A Mercedes keeps the same VIN through its Korean life, so every owner, plate change and claim is attached to one number. Compare it with the service book and any import documents."
+    ],
+    "modelsH": "Mercedes-Benz models and what the record usually shows",
+    "models": [
+      [
+        "C-Class",
+        "The usual first Mercedes. Lots of private and short-lease cars. Check for several owners in a short period and for small repeated claims."
+      ],
+      [
+        "E-Class",
+        "The best-known Mercedes in Korea and a regular on the best-selling import lists. Many are leased, and a large share are diesel. Check lease returns, mileage per year and claims on the front end."
+      ],
+      [
+        "S-Class",
+        "Chauffeur and executive use. Mileage can be very high for the age, and repairs are expensive, so check claim amounts and service intervals together."
+      ],
+      [
+        "GLC and GLE",
+        "Popular SUVs, with many GLE units coming from the US factory. Look at tow, off-road and parking claims, and compare mileage readings across the years."
+      ],
+      [
+        "CLS and AMG",
+        "Rarer coupes and performance versions. Check for modification entries, track use and large claims around wheels, suspension and bumpers."
+      ]
+    ],
+    "claimsH": "Common Korean claim patterns on Mercedes-Benz cars",
+    "claims": [
+      "Mercedes-Benz is one of the two best-selling import brands in Korea, so there are many used cars on the market and dealers can pick the cleanest ones. That helps you. Nobody is forcing you to take a car with a murky record when a better one will turn up. If the first owner is a company, ask the seller for the original lease or fleet documents, since they explain the early mileage and service pattern.",
+      "The patterns to watch are fast resales after a lease, claims clustered in a short window, and mileage that does not progress smoothly. An odometer reading that is lower than a previous recorded reading is a serious red flag, whatever the badge.",
+      "Check for flood on any Mercedes. Modern cars are full of electronics, and a flooded one can look fine and then fail months later. Look for flood or total-loss entries even when the car looks clean."
+    ]
+  },
+  "kgm-vin-check": {
+    "vinH": "Finding the VIN on a KGM or an older SsangYong",
+    "vin": [
+      "KGM SUVs usually start with KPT, and the pickups with KPA. The number is on the plate under the windshield on the driver's side, on the sticker inside the driver door, and on the registration paper. Pickups and the bigger Rexton are built on a separate frame, so the number is often stamped on a frame rail as well. Look at it yourself, or ask the seller for a photo. A real owner won't mind.",
+      "The company was called SsangYong until 2023, when it became KGM after KG Group took it over. A car from 2022 or earlier may still be listed under the old name. Search by VIN and the difference doesn't matter."
+    ],
+    "modelsH": "KGM models and what the record usually shows",
+    "models": [
+      [
+        "Tivoli",
+        "The small SUV that kept the brand going in the 2010s. Lots of first-time buyers, so the car mostly lives in the city. Parking-lot scrapes are normal. Look at how many plates it has had."
+      ],
+      [
+        "Korando",
+        "Diesels are still around in numbers. A Korando with a very high mileage for its age was probably a commuter or a business car. The electric version needs a battery check on top of the record."
+      ],
+      [
+        "Torres",
+        "New since 2022, so the histories are short. If a two-year-old Torres already has a big claim, find out what happened. The electric EVX should get a battery report."
+      ],
+      [
+        "Rexton",
+        "The big family SUV, built on a ladder frame. Towing and rough-road use are possible. That won't show up in claims, but it does show in the mileage and under the car."
+      ],
+      [
+        "Rexton Sports and Khan",
+        "The pickups. In Korea they are generally registered as cargo vehicles, and many went to farms, building sites and small firms. Expect work use, usage entries, and modification records for canopies and lift kits."
+      ]
+    ],
+    "claimsH": "Claim patterns on KGM and SsangYong cars",
+    "claims": [
+      "The brand sells to people who want something tough and cheap to run, so the used market is full of work vehicles. A pickup with fifteen small claims on bumpers and tailgates is a pickup that worked for a living. It tells you how it was used more than whether it was abused.",
+      "Where I'd slow down is a pickup or a Rexton with one big payout and a plate change soon after. Frame damage on a ladder-frame vehicle is a serious matter, and a repair like that is hard to see from outside.",
+      "The company went through a court-supervised rescue between 2020 and 2022. Check the service book for gaps in those years. A car with no servicing for two or three years is a risk on its own."
+    ]
+  },
+  "renault-korea-vin-check": {
+    "vinH": "Finding the VIN on a Renault Korea (ex Renault Samsung)",
+    "vin": [
+      "Cars built in Busan for Renault Korea start with KNM. The VIN is on the plate at the bottom of the windshield on the driver's side, on the door pillar sticker, and on the registration certificate. There is also a stamped number in the engine bay, usually near the firewall, and a data plate under the bonnet. Match at least two of them. Imported models like the Zoe carry a French VIN starting with VF1.",
+      "The company was Renault Samsung Motors until it was renamed a few years ago, and many older cars still wear Samsung badges. An SM3 or SM5 listed as a Samsung is the same company. The VIN prefix is the same."
+    ],
+    "modelsH": "Renault Korea models and what the record usually shows",
+    "models": [
+      [
+        "SM3 and SM5",
+        "The older sedans. A great many were taxis, especially the LPG SM5. Before you believe 'private use', read the usage field and look at how the mileage climbs."
+      ],
+      [
+        "SM6",
+        "Mid-size sedan from 2016. Private and company cars, many with the LPG engine. Check the fuel type on the record, because it affects insurance and the tank."
+      ],
+      [
+        "QM6",
+        "Probably the best-known Renault Korea car. A family SUV with a popular LPG version. Look for small rear and side claims, and for ex-rental cars."
+      ],
+      [
+        "XM3",
+        "Coupe-style small SUV from 2020, aimed at younger buyers. Fairly new, so a big claim stands out. The hybrid is newer still."
+      ],
+      [
+        "Grand Koleos",
+        "The large SUV at the top of the range, new from 2024. There is almost no history out there, so each one has one or two owners at most."
+      ]
+    ],
+    "claimsH": "Claim patterns on Renault Korea cars",
+    "claims": [
+      "Renault Korea cars have a taxi and fleet past more often than most brands. The old SM5 was everywhere as a taxi, and the LPG versions of the SM6 and QM6 suited people who drive a lot. That's the first thing to find out: private use, or somebody else's work car.",
+      "LPG matters in Korea. Until 2019 LPG cars could only be bought by taxi drivers, disabled drivers and a few other groups, and since then anybody can. So an LPG car from before 2019 probably had a restricted first owner. The record shows who owned it and how it was registered.",
+      "Beyond that the claim picture is ordinary: small bumper claims, a few side impacts. The thing to watch is mileage that climbs very fast in the first two or three years."
+    ]
+  },
+  "audi-vin-check": {
+    "vinH": "Where the VIN is on an Audi",
+    "vin": [
+      "Audi VINs start with WAU for most cars, WA1 for the SUVs and WUA for the RS models. The number is on the plate at the bottom of the windshield, on the sticker in the driver door frame, and on the registration certificate. A copy is stamped in the engine bay, on the scuttle on many models. The service booklet has a data sticker as well, and many cars have another one in the boot. Compare them.",
+      "In Korea the importer is Audi Volkswagen Korea, so a car bought from an official dealer will have service entries in that network. A car with no official service at all after year three is worth a question."
+    ],
+    "modelsH": "Audi models and what the record usually shows",
+    "models": [
+      [
+        "A4",
+        "The entry-level Audi for most buyers. Plenty of private owners and plenty of short leases. Check owner changes in the first three years and small repeated claims at the rear."
+      ],
+      [
+        "A6",
+        "The core executive car and a regular on the Korean import charts. Often company or lease, and often diesel. Look at the yearly mileage and where the claims are."
+      ],
+      [
+        "A8",
+        "Chauffeur and executive use. Air suspension and sensor repairs are expensive, so claim amounts can look big. Read them against the price of the car."
+      ],
+      [
+        "Q5 and Q7",
+        "Family SUVs. Look for towing, rough-road use, and parking claims along the long body of the Q7."
+      ],
+      [
+        "e-tron",
+        "Electric, new, short histories. After any underbody or front claim ask for a battery check, because the record shows the damage and not the pack."
+      ]
+    ],
+    "claimsH": "Claim patterns on Audi cars in Korea",
+    "claims": [
+      "Most Audis in Korea are leased or company cars in the first years, and they reach the used market in numbers around the three to five year mark. So the history is often one fleet owner followed by a private buyer or a dealer. That's a normal story, and a good one if the lease car was looked after.",
+      "In 2016 the Korean government pulled the certification of dozens of Audi and Volkswagen models, and sales stopped for a while. Cars from around those years may have recall or software entries. Ask for proof they were done.",
+      "Repairs cost more than on Korean cars, so a claim of three million won is not necessarily a big accident. Several of them in a short time is another matter. Ask to see the service book, and check its stamps against the dates and mileage in the report."
+    ]
+  },
+  "volkswagen-vin-check": {
+    "vinH": "Where the VIN is on a Volkswagen",
+    "vin": [
+      "Volkswagen cars start with WVW, and the SUVs often with WVG. The plate is at the bottom of the windshield, the label is in the driver door frame, and the number is on the registration papers. VW also puts a data label in the service booklet and in the spare wheel well in the boot, a handy place to check against the plate. A stamped copy sits on the body in the engine bay.",
+      "Compare all of them. If the plate under the windshield looks scratched or re-glued, ask why."
+    ],
+    "modelsH": "Volkswagen models and what the record usually shows",
+    "models": [
+      [
+        "Tiguan",
+        "VW's best seller in Korea and usually the first one people look at. Many are diesel. Check lease returns, school-run claims, and whether the emissions recall was done."
+      ],
+      [
+        "Golf",
+        "Small, cheap to run, popular with younger drivers. Some are GTI or R with modification entries. Check for tuning and hard use."
+      ],
+      [
+        "Passat",
+        "The sensible family sedan, also a company car. Look at the mileage per year. A Passat TDI can cover a lot of kilometres quickly."
+      ],
+      [
+        "Arteon",
+        "A rarer, nicer fastback. Few on the market, so you can afford to be picky about the record."
+      ],
+      [
+        "Touareg",
+        "Big, heavy SUV with expensive electronics. Tow use and air suspension repairs are the things to check."
+      ],
+      [
+        "ID.4",
+        "Electric, with a short history. Ask for a battery health report after any underbody or front-end claim."
+      ]
+    ],
+    "claimsH": "Claim patterns on Volkswagen cars",
+    "claims": [
+      "Volkswagen is the default sensible import, so it is sold to lots of ordinary families. The records tend to be uneventful: small claims, two or three owners, steady mileage. That is why a clean one is easy to find and a dirty one is easy to spot. Used Volkswagens also lose value faster than Toyotas, so when one is priced well below the rest, find out why before you celebrate.",
+      "The diesel emissions scandal reached Korea in 2015 and 2016. Many 2.0 TDI cars from roughly 2009 to 2015 were called back for a software fix, and some models were taken off sale for a while. If you are looking at an older TDI, ask whether the recall was done.",
+      "Owners talk about DSG gearbox trouble on forums, and the insurance record will never show it. Test drive the car and feel for hesitation when pulling away."
+    ]
+  },
+  "toyota-vin-check": {
+    "vinH": "Where the VIN is on a Toyota",
+    "vin": [
+      "A Toyota sold in Korea has a 17-character VIN. The first characters tell you where it was built: JT for Japan, and things like 4T1, 5TD or 2T3 for models made in North America, such as the Sienna and some RAV4s. The number is on the plate under the windshield, on the sticker in the driver door frame, and on the registration certificate. A stamped copy is on the body or frame, in the engine bay or under the front seat on many models.",
+      "Some Toyotas reach Korea through parallel importers, mostly Japanese-market vans. Those can come with a short Japanese chassis code in the original paperwork. If that is the case, ask the seller for the number on the Korean registration certificate and check the car carries the same one."
+    ],
+    "modelsH": "Toyota models and what the record usually shows",
+    "models": [
+      [
+        "Camry",
+        "Sold mostly as a hybrid. A quiet sedan for older and company drivers, with some use as a taxi. Check the yearly mileage and the hybrid battery service."
+      ],
+      [
+        "RAV4",
+        "A very popular SUV, and the car most people buy from Toyota in Korea. Plenty of private owners. Look at claims on the rear and sides, the usual parking story."
+      ],
+      [
+        "Sienna",
+        "Hybrid minivan. Used by families but also as a chauffeur or shuttle car. Check the usage type and high mileage."
+      ],
+      [
+        "Prius",
+        "The old hybrid hatchback. Battery condition is the key point, and the record won't show it. Ask for a hybrid battery check."
+      ],
+      [
+        "Highlander",
+        "A big family SUV from the US. Check for towing, long trips and off-road use."
+      ],
+      [
+        "Crown",
+        "The Crown has changed a lot over the years, so look at the generation first, then the record. A few older ones turn up with long histories. Check the owner list and the mileage over time."
+      ]
+    ],
+    "claimsH": "Claim patterns on Toyota cars",
+    "claims": [
+      "Toyota resale values are high, so owners keep cars longer and sell them with more mileage. A seven-year-old Camry with 150,000 km is not a surprise, as long as the readings rise evenly.",
+      "The thing to be careful about is very low mileage for the age. Toyotas last, so it is tempting for a seller to wind the odometer back. Compare each reading with the date it was recorded. A drop is the red flag.",
+      "Japan-built and North American-built cars can have different equipment and service histories. If a car came through a parallel importer, there may be no official Toyota Korea service record at all."
+    ]
+  }
+}

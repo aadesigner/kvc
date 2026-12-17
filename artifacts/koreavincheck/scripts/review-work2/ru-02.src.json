@@ -1,0 +1,710 @@
+{
+ "kvd:kv_lv_jr_3d": {
+  "en": "Before you pay or book shipping",
+  "cur": "До оплаты и бронирования доставки"
+ },
+ "kvd:kv_lv_jr_4": {
+  "en": "Ships to your country",
+  "cur": "Едет в вашу страну"
+ },
+ "kvd:kv_lv_jr_4d": {
+  "en": "Albania · Kosovo · Bulgaria · and more",
+  "cur": "Албания · Косово · Болгария · и другие"
+ },
+ "legal:legal_updated": {
+  "en": "Last updated: August 2026",
+  "cur": "Последнее обновление: август 2026 г."
+ },
+ "legal:legal_operator_notice": {
+  "en": "koreavincheck (koreavincheck.com) is a website and online service operated by Armand Alimemaj P.F, business registration number M21326026K, with operations in Tirana, Albania. In these documents, \"we\", \"us\", \"our\", and \"koreavincheck\" mean this operator.",
+  "cur": "koreavincheck (koreavincheck.com) — веб-сайт и онлайн-сервис, оператором которого является Armand Alimemaj P.F, регистрационный номер предприятия M21326026K, с деятельностью в Тиране, Албания. В настоящих документах слова «мы», «нас», «наш» и «koreavincheck» означают данного оператора."
+ },
+ "legal:legal_terms_title": {
+  "en": "Terms of Service",
+  "cur": "Условия использования"
+ },
+ "legal:legal_terms_intro": {
+  "en": "These Terms of Service (\"Terms\") govern access to and use of koreavincheck.com and related services (the \"Service\"). By creating an account, making a purchase, or otherwise using the Service, you agree to these Terms. If you do not agree, do not use the Service.",
+  "cur": "Настоящие Условия использования («Условия») регулируют доступ к koreavincheck.com и связанным сервисам («Сервис») и их использование. Создавая учётную запись, совершая покупку или иным образом используя Сервис, вы соглашаетесь с настоящими Условиями. Если вы не согласны, не используйте Сервис."
+ },
+ "legal:legal_terms_s1_title": {
+  "en": "1. Acceptance of Terms",
+  "cur": "1. Принятие Условий"
+ },
+ "legal:legal_terms_s1_body": {
+  "en": "You must be at least 16 years old and able to form a binding contract to use the Service. We may update these Terms by posting a revised version on this page and updating the \"Last updated\" date. Continued use after the effective date of changes constitutes acceptance of the revised Terms. Material changes apply prospectively and do not alter completed purchases except as required by law.",
+  "cur": "Для использования Сервиса вам должно быть не менее 16 лет, и вы должны быть способны заключить обязательный договор. Мы можем обновлять настоящие Условия, публикуя пересмотренную версию на этой странице и обновляя дату «Последнее обновление». Продолжение использования после даты вступления изменений в силу означает принятие пересмотренных Условий. Существенные изменения применяются перспективно и не изменяют уже совершённые покупки, за исключением случаев, когда этого требует закон."
+ },
+ "legal:legal_terms_s2_title": {
+  "en": "2. Description of Service",
+  "cur": "2. Описание Сервиса"
+ },
+ "legal:legal_terms_s2_body1": {
+  "en": "koreavincheck provides Vehicle Identification Number (VIN) lookup and vehicle history report services. Reports are compiled from independent third-party sources, which may include auction marketplaces, insurance and claims databases, odometer registries, theft records, listing platforms, and other commercial data providers. koreavincheck aggregates and presents information. We do not create primary vehicle records, and we do not inspect vehicles.",
+  "cur": "koreavincheck предоставляет услуги поиска по идентификационному номеру транспортного средства (VIN) и отчётов об истории транспортного средства. Отчёты формируются на основе независимых сторонних источников, которые могут включать аукционные площадки, страховые базы данных и базы данных претензий, реестры одометров, записи о кражах, платформы объявлений и иных коммерческих поставщиков данных. koreavincheck агрегирует и представляет информацию. Мы не создаём первичные записи о транспортных средствах и не проводим их осмотр."
+ },
+ "legal:legal_terms_s2_body2": {
+  "en": "Descriptions on our website and in marketing materials of categories that a report may contain (for example mileage history, accident indicators, salvage or title-related flags, theft records, ownership history, specifications, or photographs) describe the scope of the Service when such information exists in the sources we query. They are not a guarantee that every category, field, or record will be available for every VIN.",
+  "cur": "Описания на нашем веб-сайте и в маркетинговых материалах категорий, которые может содержать отчёт (например, история пробега, индикаторы аварий, признаки salvage или титульные пометки, записи о кражах, история владения, характеристики или фотографии), описывают объём Сервиса, когда такая информация существует в источниках, которые мы запрашиваем. Они не являются гарантией того, что каждая категория, поле или запись будут доступны для каждого VIN."
+ },
+ "legal:legal_terms_s2_body3": {
+  "en": "Delivery may be immediate or delayed. If data is not available for automatic fulfillment at the time of purchase, we may place the order in a manual-fulfillment queue. When the report is ready, we deliver it to your account and may notify you by email at the address associated with your account.",
+  "cur": "Доставка может быть немедленной или отложенной. Если на момент покупки данные недоступны для автоматического исполнения, мы можем поместить заказ в очередь ручного исполнения. Когда отчёт готов, мы доставляем его в вашу учётную запись и можем уведомить вас по электронной почте на адрес, связанный с вашей учётной записью."
+ },
+ "legal:legal_terms_s3_title": {
+  "en": "3. User Accounts",
+  "cur": "3. Учётные записи пользователей"
+ },
+ "legal:legal_terms_s3_body": {
+  "en": "To purchase and access reports you must register an account. You may register with email and password or through Google sign-in. You must provide accurate registration information, including country or nationality where requested. You are responsible for safeguarding your credentials and for all activity under your account. Notify us promptly at {{email}} if you suspect unauthorized access.",
+  "cur": "Чтобы приобретать отчёты и получать к ним доступ, необходимо зарегистрировать аккаунт. Вы можете зарегистрироваться по эл. почте и паролю или через вход Google. Вы должны указать достоверные регистрационные данные, включая страну или гражданство, если это требуется. Вы отвечаете за сохранность своих учётных данных и за все действия в своём аккаунте. Немедленно сообщите нам по адресу {{email}}, если подозреваете несанкционированный доступ."
+ },
+ "legal:legal_terms_s4_title": {
+  "en": "4. Payments, Credits, and Refunds",
+  "cur": "4. Платежи, кредиты и возвраты"
+ },
+ "legal:legal_terms_s4_body1": {
+  "en": "You may purchase individual vehicle reports and, where offered, prepaid credit packs. Payment may be processed through PayPal and/or POK (or other processors we enable and display at checkout). We do not store full payment card numbers. Prices are those shown at checkout at the time of purchase. Credits, where purchased or granted, may be redeemed for reports according to the rules displayed in the Service; unused credits do not expire unless we state otherwise at the time of purchase or grant.",
+  "cur": "Вы можете приобретать отдельные отчёты о транспортных средствах и, где это предлагается, предоплаченные пакеты кредитов. Платежи могут обрабатываться через PayPal и/или POK (или иных процессоров, которых мы включаем и отображаем при оформлении заказа). Мы не храним полные номера платёжных карт. Цены — те, которые указаны при оформлении заказа на момент покупки. Кредиты, приобретённые или предоставленные, могут быть использованы для отчётов в соответствии с правилами, отображаемыми в Сервисе; неиспользованные кредиты не имеют срока действия, если иное не указано нами на момент покупки или предоставления."
+ },
+ "legal:legal_terms_s4_refund_label": {
+  "en": "Refunds and remedies:",
+  "cur": "Возвраты и средства правовой защиты:"
+ },
+ "legal:legal_terms_s4_refund_body": {
+  "en": "A report that is generated and made available in your account — including a report with limited, partial, or missing sections because third-party sources held little or no data for that VIN — constitutes fulfillment of that purchase. We do not refund solely because a report does not meet your expectations or because fields are empty where providers had no data. If fulfillment fails for reasons attributable to us (for example a technical failure that prevents delivery of any report), we may restore a credit to your account, grant a complimentary credit, and/or process a monetary refund upon request. Monetary refunds are handled manually; contact {{email}}. Where we offer a credit or refund for a specific no-data or failure case, the remedy we provide for that case is your exclusive remedy for that purchase, to the extent permitted by law.",
+  "cur": "Отчёт, который сформирован и доступен в вашей учётной записи — включая отчёт с ограниченными, частичными или отсутствующими разделами, поскольку сторонние источники содержали мало данных или не содержали данных по данному VIN, — является исполнением соответствующей покупки. Мы не возвращаем средства исключительно потому, что отчёт не соответствует вашим ожиданиям или потому что поля пусты, если у поставщиков не было данных. Если исполнение не удалось по причинам, относящимся к нам (например, технический сбой, препятствующий доставке какого-либо отчёта), мы можем восстановить кредит на вашу учётную запись, предоставить бесплатный кредит и/или оформить денежный возврат по запросу. Денежные возвраты обрабатываются вручную; обращайтесь по адресу {{email}}. Если мы предлагаем кредит или возврат в конкретном случае отсутствия данных или сбоя, предоставленное нами средство правовой защиты по этому случаю является вашим исключительным средством правовой защиты по данной покупке в пределах, допускаемых законом."
+ },
+ "legal:legal_terms_s5_title": {
+  "en": "5. Accuracy, Completeness, and Availability of Information",
+  "cur": "5. Точность, полнота и доступность информации"
+ },
+ "legal:legal_terms_s5_body0": {
+  "en": "koreavincheck does not create vehicle history records. We collect and present data supplied by independent third parties. We are not responsible for the accuracy, authenticity, or completeness of information supplied by those sources.",
+  "cur": "koreavincheck не создаёт записи об истории транспортных средств. Мы собираем и представляем данные, предоставленные независимыми третьими лицами. Мы не несём ответственности за точность, подлинность или полноту информации, предоставленной этими источниками."
+ },
+ "legal:legal_terms_s5_body1": {
+  "en": "Vehicle history data is outside koreavincheck's control. We do not warrant that any report is complete, accurate, current, or error-free. Reports are provided \"as is\" and \"as available\".",
+  "cur": "Данные об истории транспортного средства находятся вне контроля koreavincheck. Мы не гарантируем, что какой-либо отчёт является полным, точным, актуальным или свободным от ошибок. Отчёты предоставляются «как есть» и «по мере доступности»."
+ },
+ "legal:legal_terms_s5_body2": {
+  "en": "Data availability varies by vehicle. A report may include only a subset of categories shown in marketing or sample reports. Limited or missing information may result from factors including, without limitation:",
+  "cur": "Доступность данных зависит от транспортного средства. Отчёт может включать только часть категорий, показанных в маркетинговых или демонстрационных отчётах. Ограниченная или отсутствующая информация может быть результатом факторов, включая, без ограничения:"
+ },
+ "legal:legal_terms_s5_li1": {
+  "en": "Whether the vehicle's history was reported to insurers, auctions, marketplaces, or government agencies",
+  "cur": "Была ли история транспортного средства сообщена страховщикам, аукционам, торговым площадкам или государственным органам"
+ },
+ "legal:legal_terms_s5_li2": {
+  "en": "Country or region of registration, export, import, or prior use",
+  "cur": "Страна или регион регистрации, экспорта, импорта или предыдущего использования"
+ },
+ "legal:legal_terms_s5_li3": {
+  "en": "Vehicle age, mileage, or periods before digital record-keeping",
+  "cur": "Возраст транспортного средства, пробег или периоды до цифрового учёта"
+ },
+ "legal:legal_terms_s5_li4": {
+  "en": "Delays, gaps, or inconsistencies in third-party databases",
+  "cur": "Задержки, пробелы или несоответствия в сторонних базах данных"
+ },
+ "legal:legal_terms_s5_li5": {
+  "en": "Provider coverage limits, licensing restrictions, or source-specific rules",
+  "cur": "Ограничения охвата поставщиков, лицензионные ограничения или правила конкретных источников"
+ },
+ "legal:legal_terms_s5_li6": {
+  "en": "Privacy laws or data-retention policies that limit disclosure",
+  "cur": "Законы о конфиденциальности или политики хранения данных, ограничивающие раскрытие"
+ },
+ "legal:legal_terms_s5_body3": {
+  "en": "The absence of a negative record (for example no listed accident, salvage flag, or theft record) does not mean that no such event occurred. A flagged record reflects what a source reported at a point in time and may require independent verification.",
+  "cur": "Отсутствие негативной записи (например, отсутствие указанной аварии, признака salvage или записи о краже) не означает, что такое событие не произошло. Отмеченная запись отражает то, что источник сообщил в определённый момент времени, и может требовать независимой проверки."
+ },
+ "legal:legal_terms_s5_body4": {
+  "en": "Reports are for informational purposes only. They are not legal, mechanical, financial, or professional advice. Do not rely on a koreavincheck report as the sole basis for a purchase, sale, financing, insurance, or safety decision. Obtain an independent physical inspection, professional evaluation, and review of official documents before any transaction.",
+  "cur": "Отчёты предназначены исключительно для информационных целей. Они не являются юридической, механической, финансовой или профессиональной консультацией. Не полагайтесь на отчёт koreavincheck как на единственное основание для решения о покупке, продаже, финансировании, страховании или безопасности. Перед любой сделкой получите независимый физический осмотр, профессиональную оценку и проверку официальных документов."
+ },
+ "legal:legal_terms_s6_title": {
+  "en": "6. Prohibited Uses",
+  "cur": "6. Запрещённое использование"
+ },
+ "legal:legal_terms_s6_intro": {
+  "en": "You agree not to:",
+  "cur": "Вы обязуетесь не:"
+ },
+ "legal:legal_terms_s6_li1": {
+  "en": "Use the Service for any unlawful purpose",
+  "cur": "Использовать Сервис в каких-либо незаконных целях"
+ },
+ "legal:legal_terms_s6_li2": {
+  "en": "Resell or redistribute reports without our prior written consent",
+  "cur": "Перепродавать или распространять отчёты без нашего предварительного письменного согласия"
+ },
+ "legal:legal_terms_s6_li3": {
+  "en": "Attempt to reverse-engineer, scrape, or bulk-download our data or systems",
+  "cur": "Пытаться осуществлять обратную разработку, скрапинг или массовую загрузку наших данных или систем"
+ },
+ "legal:legal_terms_s6_li4": {
+  "en": "Use automated systems to access the Service without our authorisation",
+  "cur": "Использовать автоматизированные системы для доступа к Сервису без нашего разрешения"
+ },
+ "legal:legal_terms_s6_li5": {
+  "en": "Impersonate another person or entity, or provide false registration information",
+  "cur": "Выдавать себя за другое лицо или организацию либо предоставлять ложные регистрационные данные"
+ },
+ "legal:legal_terms_s7_title": {
+  "en": "7. Intellectual Property",
+  "cur": "7. Интеллектуальная собственность"
+ },
+ "legal:legal_terms_s7_body": {
+  "en": "The koreavincheck platform — including its design, software, branding, and the compiled presentation of reports — is owned by us or our licensors. Underlying vehicle history data may be subject to the rights and terms of third-party data providers. You may use delivered reports for your own personal or commercial due diligence. You may not reproduce the Service or systematically extract its contents except as expressly allowed in these Terms.",
+  "cur": "Платформа koreavincheck — включая её дизайн, программное обеспечение, брендинг и сводное представление отчётов — принадлежит нам или нашим лицензиарам. Базовые данные об истории транспортных средств могут подпадать под права и условия сторонних поставщиков данных. Вы можете использовать доставленные отчёты для собственной личной или коммерческой надлежащей проверки (due diligence). Вы не вправе воспроизводить Сервис или систематически извлекать его содержимое, за исключением случаев, прямо разрешённых настоящими Условиями."
+ },
+ "legal:legal_terms_s8_title": {
+  "en": "8. Limitation of Liability",
+  "cur": "8. Ограничение ответственности"
+ },
+ "legal:legal_terms_s8_body": {
+  "en": "To the maximum extent permitted by applicable law, we are not liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Service, including reliance on report data that is complete, partial, missing, or outdated. Our total liability for any claim relating to a specific purchase shall not exceed the amount you paid for that purchase (or, if paid with account credits, the credit value applied to that purchase).",
+  "cur": "В максимальной степени, допускаемой применимым правом, мы не несём ответственности за любые косвенные, случайные, особые, последующие или штрафные убытки, возникающие в связи с использованием вами Сервиса, включая полагание на данные отчёта, которые являются полными, частичными, отсутствующими или устаревшими. Наша совокупная ответственность по любому требованию, связанному с конкретной покупкой, не превышает сумму, которую вы уплатили за эту покупку (или, если оплата произведена кредитами учётной записи, стоимость кредита, применённую к этой покупке)."
+ },
+ "legal:legal_terms_s9_title": {
+  "en": "9. Governing Law and Disputes",
+  "cur": "9. Применимое право и споры"
+ },
+ "legal:legal_terms_s9_body": {
+  "en": "These Terms are governed by the laws of the Republic of Albania, without regard to conflict-of-law rules. The Service is operated in Tirana, Albania. Courts of competent jurisdiction in Tirana, Republic of Albania, shall have exclusive jurisdiction over disputes arising out of or relating to these Terms or the Service, subject to any mandatory consumer protections that apply in your country of residence.",
+  "cur": "Настоящие Условия регулируются законодательством Республики Албания без учёта норм коллизионного права. Сервис осуществляется в Тиране, Албания. Суды компетентной юрисдикции в Тиране, Республика Албания, обладают исключительной юрисдикцией в отношении споров, возникающих из настоящих Условий или Сервиса либо связанных с ними, с учётом обязательных мер защиты прав потребителей, применимых в стране вашего проживания."
+ },
+ "legal:legal_terms_s10_title": {
+  "en": "10. Contact",
+  "cur": "10. Контакты"
+ },
+ "legal:legal_terms_s10_body": {
+  "en": "Questions about these Terms: {{email}}.",
+  "cur": "Вопросы по настоящим Условиям: {{email}}."
+ },
+ "legal:legal_privacy_title": {
+  "en": "Privacy Policy",
+  "cur": "Политика конфиденциальности"
+ },
+ "legal:legal_privacy_intro": {
+  "en": "This Privacy Policy describes how we collect, use, share, and retain personal data when you use koreavincheck.com. It applies together with our Terms of Service.",
+  "cur": "Настоящая Политика конфиденциальности описывает, как мы собираем, используем, передаём и храним персональные данные при использовании вами koreavincheck.com. Она применяется совместно с нашими Условиями использования."
+ },
+ "legal:legal_privacy_s1_title": {
+  "en": "1. Data We Collect",
+  "cur": "1. Данные, которые мы собираем"
+ },
+ "legal:legal_privacy_s1_account_title": {
+  "en": "Account data",
+  "cur": "Данные учётной записи"
+ },
+ "legal:legal_privacy_s1_account_body": {
+  "en": "Email address; name (optional); country or nationality; optional phone number (prefix and national number); password stored as a one-way hash when you set a password; identifiers linked to Google if you sign in with Google; account status and credit balance.",
+  "cur": "Адрес эл. почты; имя (по желанию); страна или гражданство; номер телефона (по желанию; код и национальный номер); пароль, хранящийся в виде односторонней хеш-суммы, если вы задаёте пароль; идентификаторы, связанные с Google, если вы входите через Google; статус аккаунта и баланс кредитов."
+ },
+ "legal:legal_privacy_s1_usage_title": {
+  "en": "Transaction and usage data",
+  "cur": "Данные о транзакциях и использовании"
+ },
+ "legal:legal_privacy_s1_usage_body": {
+  "en": "VINs you look up; report and lookup timestamps and status; payment records (amount, currency, method, and processor references such as PayPal or POK transaction identifiers — we do not store full card numbers); coupon or credit redemptions; IP address and related signals used for security and abuse prevention.",
+  "cur": "VIN, которые вы ищете; метки времени и статусы отчётов и поисков; платёжные записи (сумма, валюта, способ оплаты и ссылки процессора, такие как идентификаторы транзакций PayPal или POK — мы не храним полные номера карт); погашение купонов или кредитов; IP-адрес и связанные сигналы, используемые для безопасности и предотвращения злоупотреблений."
+ },
+ "legal:legal_privacy_s1_technical_title": {
+  "en": "Technical and analytics data",
+  "cur": "Технические и аналитические данные"
+ },
+ "legal:legal_privacy_s1_technical_body": {
+  "en": "Browser and device information, language preference (including from the URL), pages visited, and similar technical logs. If we enable analytics or advertising tags in our admin settings (for example Google Tag Manager, Google Analytics, Microsoft Clarity, or Meta Pixel), those tools may collect identifiers and usage data as described by their providers.",
+  "cur": "Информация о браузере и устройстве, языковые предпочтения (в том числе из URL), посещённые страницы и аналогичные технические журналы. Если мы включаем аналитические или рекламные теги в настройках администратора (например, Google Tag Manager, Google Analytics, Microsoft Clarity или Meta Pixel), эти инструменты могут собирать идентификаторы и данные об использовании в соответствии с описаниями их поставщиков."
+ },
+ "legal:legal_privacy_s2_title": {
+  "en": "2. How We Use Your Data",
+  "cur": "2. Как мы используем ваши данные"
+ },
+ "legal:legal_privacy_s2_li1": {
+  "en": "Create and manage your account and authenticate you",
+  "cur": "Создавать и управлять вашей учётной записью и аутентифицировать вас"
+ },
+ "legal:legal_privacy_s2_li2": {
+  "en": "Process payments and credit purchases or redemptions",
+  "cur": "Обрабатывать платежи и покупки или погашение кредитов"
+ },
+ "legal:legal_privacy_s2_li3": {
+  "en": "Generate, store, and deliver vehicle history reports (including delayed / manual fulfillment)",
+  "cur": "Формировать, хранить и доставлять отчёты об истории транспортных средств (включая отложенное / ручное исполнение)"
+ },
+ "legal:legal_privacy_s2_li4": {
+  "en": "Detect and prevent fraud, abuse, and security incidents",
+  "cur": "Обнаруживать и предотвращать мошенничество, злоупотребления и инциденты безопасности"
+ },
+ "legal:legal_privacy_s2_li5": {
+  "en": "Operate, maintain, and improve the Service",
+  "cur": "Эксплуатировать, поддерживать и улучшать Сервис"
+ },
+ "legal:legal_privacy_s2_li6": {
+  "en": "Send transactional emails (for example receipts, report-ready notices, password and security messages)",
+  "cur": "Отправлять транзакционные электронные письма (например, квитанции, уведомления о готовности отчёта, сообщения о пароле и безопасности)"
+ },
+ "legal:legal_privacy_s2_li7": {
+  "en": "Measure site usage and, when enabled, support marketing measurement via configured analytics or advertising tags",
+  "cur": "Измерять использование сайта и, при включении, поддерживать маркетинговые измерения через настроенные аналитические или рекламные теги"
+ },
+ "legal:legal_privacy_s2_footer": {
+  "en": "We do not sell your personal data. We do not use your password or payment card PAN for advertising. Marketing or advertising technologies run only when we configure them in the Service and as described in this Policy.",
+  "cur": "Мы не продаём ваши персональные данные. Мы не используем ваш пароль или PAN платёжной карты для рекламы. Маркетинговые или рекламные технологии работают только тогда, когда мы настраиваем их в Сервисе и как описано в настоящей Политике."
+ },
+ "legal:legal_privacy_s3_title": {
+  "en": "3. Data Sharing",
+  "cur": "3. Передача данных"
+ },
+ "legal:legal_privacy_s3_intro": {
+  "en": "We share personal data only as needed to operate the Service:",
+  "cur": "Мы передаём персональные данные только в объёме, необходимом для работы Сервиса:"
+ },
+ "legal:legal_privacy_s3_auth": {
+  "en": "Hosting and authentication — Account credentials for email/password users are processed on our systems. Passwords are stored as one-way hashes and are not transmitted in plain text after login.",
+  "cur": "Хостинг и аутентификация — Учётные данные пользователей с электронной почтой/паролем обрабатываются в наших системах. Пароли хранятся в виде односторонних хешей и не передаются в открытом виде после входа."
+ },
+ "legal:legal_privacy_s3_oauth": {
+  "en": "Google — If you choose Google sign-in, Google authenticates you and shares limited profile data (such as name, email, and Google user id) with us according to your settings with them.",
+  "cur": "Google — если вы выбираете вход через Google, Google аутентифицирует вас и передаёт нам ограниченные данные профиля (такие как имя, адрес эл. почты и идентификатор пользователя Google) в соответствии с вашими настройками в Google."
+ },
+ "legal:legal_privacy_s3_recaptcha": {
+  "en": "reCAPTCHA — We may use Google reCAPTCHA on registration and login to reduce automated abuse. Google may process technical data under its own terms and privacy policy.",
+  "cur": "reCAPTCHA — Мы можем использовать Google reCAPTCHA при регистрации и входе для снижения автоматизированных злоупотреблений. Google может обрабатывать технические данные в соответствии со своими собственными условиями и политикой конфиденциальности."
+ },
+ "legal:legal_privacy_s3_paypal": {
+  "en": "PayPal — Payment processing for supported PayPal checkout methods. Card data entered on PayPal is handled by PayPal; we receive payment status and reference identifiers.",
+  "cur": "PayPal — Обработка платежей для поддерживаемых способов оформления заказа через PayPal. Данные карты, введённые в PayPal, обрабатываются PayPal; мы получаем статус платежа и справочные идентификаторы."
+ },
+ "legal:legal_privacy_s3_pok": {
+  "en": "POK — Card payment processing where offered at checkout. Card data is handled by POK; we receive payment status and reference identifiers.",
+  "cur": "POK — Обработка карточных платежей, где это предлагается при оформлении заказа. Данные карты обрабатываются POK; мы получаем статус платежа и справочные идентификаторы."
+ },
+ "legal:legal_privacy_s3_providers": {
+  "en": "Vehicle data providers — We send the VIN (not your name or email) to providers used to build reports. Returned content depends on what those providers hold for that VIN.",
+  "cur": "Поставщики данных о транспортных средствах — Мы отправляем VIN (не ваше имя или адрес электронной почты) поставщикам, используемым для формирования отчётов. Возвращаемое содержимое зависит от того, что эти поставщики хранят по данному VIN."
+ },
+ "legal:legal_privacy_s3_email": {
+  "en": "Email delivery — Transactional messages are sent through our configured email infrastructure to the address on your account.",
+  "cur": "Доставка электронной почты — Транзакционные сообщения отправляются через нашу настроенную инфраструктуру электронной почты на адрес вашей учётной записи."
+ },
+ "legal:legal_privacy_s3_analytics": {
+  "en": "Analytics and advertising vendors — If enabled in our settings, tools such as Google Tag Manager, Google Analytics, Microsoft Clarity, and/or Meta Pixel may receive technical and usage data as configured.",
+  "cur": "Поставщики аналитики и рекламы — Если включено в наших настройках, инструменты, такие как Google Tag Manager, Google Analytics, Microsoft Clarity и/или Meta Pixel, могут получать технические данные и данные об использовании в соответствии с конфигурацией."
+ },
+ "legal:legal_privacy_s3_footer": {
+  "en": "Vehicle history content in reports comes from third-party sources. Availability and completeness vary by vehicle and jurisdiction. This Policy governs personal data we process; it does not expand or guarantee the scope of vehicle history data from external providers.",
+  "cur": "Содержимое истории транспортных средств в отчётах поступает из сторонних источников. Доступность и полнота зависят от транспортного средства и юрисдикции. Настоящая Политика регулирует персональные данные, которые мы обрабатываем; она не расширяет и не гарантирует объём данных об истории транспортных средств от внешних поставщиков."
+ },
+ "legal:legal_privacy_s4_title": {
+  "en": "4. Vehicle Report Data",
+  "cur": "4. Данные отчётов о транспортных средствах"
+ },
+ "legal:legal_privacy_s4_body1": {
+  "en": "When you request a report, we query third-party sources and/or use catalogued data on your behalf. Categories we may present — mileage readings, accident-related records, salvage or title-related indicators, theft flags, ownership history, specifications, photographs, or other fields — depend on what those sources make available for the VIN.",
+  "cur": "Когда вы запрашиваете отчёт, мы от вашего имени запрашиваем сторонние источники и/или используем каталогизированные данные. Категории, которые мы можем представить — показания пробега, записи, связанные с авариями, индикаторы salvage или титульные пометки, признаки кражи, история владения, характеристики, фотографии или иные поля — зависят от того, что эти источники делают доступным для VIN."
+ },
+ "legal:legal_privacy_s4_body2": {
+  "en": "Some vehicles have extensive records; others have limited or no records in the databases we access. Marketing and sample reports describe typical capabilities when data exists. They are not a representation that every data point will be present for every vehicle. Report content is subject to the coverage, accuracy, and update practices of independent providers.",
+  "cur": "У одних транспортных средств имеются обширные записи; у других — ограниченные или отсутствующие записи в базах данных, к которым мы имеем доступ. Маркетинговые и демонстрационные отчёты описывают типичные возможности при наличии данных. Они не являются заявлением о том, что каждая точка данных будет присутствовать для каждого транспортного средства. Содержимое отчёта зависит от охвата, точности и практики обновления независимых поставщиков."
+ },
+ "legal:legal_privacy_s5_title": {
+  "en": "5. Data Retention",
+  "cur": "5. Хранение данных"
+ },
+ "legal:legal_privacy_s5_body": {
+  "en": "We retain account data while your account remains open and as needed for legal, accounting, and dispute purposes. VIN lookup and report records linked to your account are retained so you can re-access purchases and so we can provide support, until you ask us to delete them (where feasible) or we delete the account. Shared catalog entries for a VIN may remain after an individual account is removed, because they are not personal to one user. There is no automated self-service account deletion in the product today; to request erasure of personal data, email {{email}}. We will respond within a reasonable period and aim to do so within 30 days where applicable law requires.",
+  "cur": "Мы храним данные учётной записи, пока ваша учётная запись открыта, а также по мере необходимости для юридических, бухгалтерских целей и разрешения споров. Записи поиска VIN и отчётов, связанные с вашей учётной записью, сохраняются, чтобы вы могли повторно получать доступ к покупкам и чтобы мы могли оказывать поддержку, пока вы не попросите нас удалить их (где это возможно) или пока мы не удалим учётную запись. Общие каталожные записи для VIN могут сохраняться после удаления отдельной учётной записи, поскольку они не являются персональными для одного пользователя. На сегодняшний день в продукте нет автоматизированного самостоятельного удаления учётной записи; для запроса удаления персональных данных напишите на {{email}}. Мы ответим в разумный срок и стремимся сделать это в течение 30 дней, где этого требует применимое право."
+ },
+ "legal:legal_privacy_s6_title": {
+  "en": "6. Cookies and Similar Technologies",
+  "cur": "6. Файлы cookie и аналогичные технологии"
+ },
+ "legal:legal_privacy_cookies_intro_before": {
+  "en": "This section explains cookies and similar technologies on koreavincheck.com. They help operate authentication and preferences. They do not determine what vehicle history appears in a report — report content comes from third-party data providers as described in our",
+  "cur": "В этом разделе объясняются файлы cookie и аналогичные технологии на koreavincheck.com. Они помогают обеспечивать аутентификацию и предпочтения. Они не определяют, какая история транспортного средства появляется в отчёте — содержимое отчёта поступает от сторонних поставщиков данных, как описано в наших"
+ },
+ "legal:legal_privacy_cookies_types": {
+  "en": "We use the following categories:",
+  "cur": "Мы используем следующие категории:"
+ },
+ "legal:legal_cookie_essential_type": {
+  "en": "Essential (session)",
+  "cur": "Необходимые (сессионные)"
+ },
+ "legal:legal_cookie_essential_desc": {
+  "en": "Authentication and session cookies required to keep you signed in and to operate secure requests. These are necessary for the Service to function.",
+  "cur": "Файлы cookie аутентификации и сессии, необходимые для поддержания вашего входа и безопасных запросов. Они необходимы для функционирования Сервиса."
+ },
+ "legal:legal_cookie_storage_type": {
+  "en": "Local storage and URL preferences",
+  "cur": "Локальное хранилище и предпочтения URL"
+ },
+ "legal:legal_cookie_storage_desc": {
+  "en": "Theme preference (light/dark) is stored in your browser's local storage. Language is selected via the URL path (for example /en/…). These are not used to build vehicle history reports.",
+  "cur": "Предпочтение темы (светлая/тёмная) хранится в локальном хранилище вашего браузера. Язык выбирается через путь URL (например, /en/…). Они не используются для формирования отчётов об истории транспортных средств."
+ },
+ "legal:legal_cookie_analytics_type": {
+  "en": "Analytics and marketing (when enabled)",
+  "cur": "Аналитика и маркетинг (при включении)"
+ },
+ "legal:legal_cookie_analytics_desc": {
+  "en": "If we enable Google Tag Manager, Google Analytics, Microsoft Clarity, Meta Pixel, or similar tools in our admin settings, those vendors may set cookies or use similar identifiers to measure traffic or advertising performance. They run only when configured; we do not provide a separate in-product cookie preference panel today.",
+  "cur": "Если мы включаем Google Tag Manager, Google Analytics, Microsoft Clarity, Meta Pixel или аналогичные инструменты в настройках администратора, эти поставщики могут устанавливать файлы cookie или использовать аналогичные идентификаторы для измерения трафика или эффективности рекламы. Они работают только при настройке; на сегодняшний день мы не предоставляем отдельную панель предпочтений cookie в продукте."
+ },
+ "legal:legal_cookie_required": {
+  "en": "Required",
+  "cur": "Обязательные"
+ },
+ "legal:legal_cookie_when_enabled": {
+  "en": "When enabled",
+  "cur": "При включении"
+ },
+ "legal:legal_privacy_s7_title": {
+  "en": "7. Your Rights",
+  "cur": "7. Ваши права"
+ },
+ "legal:legal_privacy_s7_intro": {
+  "en": "Depending on applicable law (including where you reside), you may have rights to:",
+  "cur": "В зависимости от применимого права (в том числе в стране вашего проживания) вы можете иметь права на:"
+ },
+ "legal:legal_privacy_s7_access": {
+  "en": "Access — request a copy of personal data we hold about you",
+  "cur": "Доступ — запросить копию персональных данных, которые мы храним о вас"
+ },
+ "legal:legal_privacy_s7_rectification": {
+  "en": "Rectification — request correction of inaccurate personal data",
+  "cur": "Исправление — запросить исправление неточных персональных данных"
+ },
+ "legal:legal_privacy_s7_erasure": {
+  "en": "Erasure — request deletion of personal data, subject to legal retention needs",
+  "cur": "Удаление — запросить удаление персональных данных с учётом потребностей правового хранения"
+ },
+ "legal:legal_privacy_s7_portability": {
+  "en": "Portability — request personal data you provided in a commonly used machine-readable format, where applicable",
+  "cur": "Переносимость — запросить предоставленные вами персональные данные в общеупотребимом машиночитаемом формате, где это применимо"
+ },
+ "legal:legal_privacy_s7_objection": {
+  "en": "Objection or restriction — object to or request restriction of certain processing, where applicable",
+  "cur": "Возражение или ограничение — возразить против определённой обработки или запросить её ограничение, где это применимо"
+ },
+ "legal:legal_privacy_s7_footer_before": {
+  "en": "To exercise these rights, email {{email}}. We may need to verify your identity. We aim to respond within 30 days where required. For questions about vehicle report content or data availability (as opposed to your personal data), see our",
+  "cur": "Для осуществления этих прав напишите на {{email}}. Нам может потребоваться подтвердить вашу личность. Мы стремимся ответить в течение 30 дней, где это требуется. По вопросам о содержимом отчётов о транспортных средствах или доступности данных (в отличие от ваших персональных данных) см. наши"
+ },
+ "legal:legal_privacy_s8_title": {
+  "en": "8. Security",
+  "cur": "8. Безопасность"
+ },
+ "legal:legal_privacy_s8_body": {
+  "en": "We use TLS for data in transit, hashed passwords for email/password accounts, and payment processors that handle card data under their own PCI obligations. Access to personal data is limited to personnel who need it to operate the Service. No method of transmission or storage is completely secure; you use the Service at your own risk to that extent.",
+  "cur": "Мы используем TLS для данных при передаче, хешированные пароли для учётных записей с электронной почтой/паролем и платёжные процессоры, которые обрабатывают данные карт в соответствии со своими обязательствами PCI. Доступ к персональным данным ограничен персоналом, которому он необходим для работы Сервиса. Ни один метод передачи или хранения не является полностью безопасным; в этом отношении вы используете Сервис на свой страх и риск."
+ },
+ "legal:legal_privacy_s9_title": {
+  "en": "9. Children's Privacy",
+  "cur": "9. Конфиденциальность детей"
+ },
+ "legal:legal_privacy_s9_body": {
+  "en": "The Service is not directed to children under 16. We do not knowingly collect personal data from children under 16. If you believe we have collected such data, contact {{email}} and we will take appropriate steps to delete it.",
+  "cur": "Сервис не предназначен для детей младше 16 лет. Мы сознательно не собираем персональные данные детей младше 16 лет. Если вы полагаете, что мы собрали такие данные, свяжитесь с нами по адресу {{email}}, и мы примем соответствующие меры для их удаления."
+ },
+ "legal:legal_privacy_s10_title": {
+  "en": "10. Changes to This Policy",
+  "cur": "10. Изменения настоящей Политики"
+ },
+ "legal:legal_privacy_s10_body": {
+  "en": "We may update this Privacy Policy by posting a revised version on this page and updating the \"Last updated\" date. Continued use of the Service after changes take effect constitutes acceptance of the revised Policy, except where applicable law requires a different form of consent.",
+  "cur": "Мы можем обновлять настоящую Политику конфиденциальности, публикуя пересмотренную версию на этой странице и обновляя дату «Последнее обновление». Продолжение использования Сервиса после вступления изменений в силу означает принятие пересмотренной Политики, за исключением случаев, когда применимое право требует иной формы согласия."
+ },
+ "legal:legal_privacy_s11_title": {
+  "en": "11. Contact",
+  "cur": "11. Контакты"
+ },
+ "legal:legal_privacy_s11_body": {
+  "en": "Privacy requests and questions: {{email}}. Controller: Armand Alimemaj P.F (business registration M21326026K), operating koreavincheck.com.",
+  "cur": "Запросы и вопросы по конфиденциальности: {{email}}. Контролёр: Armand Alimemaj P.F (регистрационный номер предприятия M21326026K), оператор koreavincheck.com."
+ },
+ "legal:legal_link_terms": {
+  "en": "Terms of Service",
+  "cur": "Условия использования"
+ },
+ "legal:legal_link_privacy": {
+  "en": "Privacy Policy",
+  "cur": "Политика конфиденциальности"
+ },
+ "legal:legal_link_home": {
+  "en": "Back to home",
+  "cur": "На главную"
+ },
+ "main:welcome": {
+  "en": "Welcome to KoreaVinCheck",
+  "cur": "Добро пожаловать в koreavincheck"
+ },
+ "main:check_vin": {
+  "en": "Check VIN",
+  "cur": "Проверить VIN"
+ },
+ "main:check_vin_short": {
+  "en": "Check",
+  "cur": "Проверить"
+ },
+ "main:vin_find_help_link": {
+  "en": "Where can I find my VIN?",
+  "cur": "Где найти VIN-номер?"
+ },
+ "main:vin_find_help_title": {
+  "en": "Where to find your VIN",
+  "cur": "Где найти VIN-номер"
+ },
+ "main:vin_find_help_intro": {
+  "en": "Your VIN is a unique 17-character code for your vehicle. Check these four common places:",
+  "cur": "VIN — уникальный 17-значный код вашего автомобиля. Проверьте эти четыре распространённых места:"
+ },
+ "main:vin_find_tab_dashboard": {
+  "en": "Windshield",
+  "cur": "Лобовое стекло"
+ },
+ "main:vin_find_tab_door": {
+  "en": "Door sticker",
+  "cur": "Наклейка на двери"
+ },
+ "main:vin_find_tab_documents": {
+  "en": "Paperwork",
+  "cur": "Документы"
+ },
+ "main:vin_find_tab_insurance": {
+  "en": "Insurance",
+  "cur": "Страховка"
+ },
+ "main:vin_find_loc_dashboard_title": {
+  "en": "Dashboard — through the windshield",
+  "cur": "Панель приборов — через лобовое стекло"
+ },
+ "main:vin_find_loc_dashboard_desc": {
+  "en": "Stand outside on the driver's side. Look at the lower-left corner of the windshield — on the dashboard edge you'll see a small metal or plastic plate with the VIN printed on it.",
+  "cur": "Встаньте снаружи со стороны водителя. Посмотрите на нижний левый угол лобового стекла — на краю панели приборов есть небольшая металлическая или пластиковая табличка с VIN-номером."
+ },
+ "main:vin_find_loc_door_title": {
+  "en": "Driver's door frame sticker",
+  "cur": "Наклейка на стойке двери водителя"
+ },
+ "main:vin_find_loc_door_desc": {
+  "en": "Open the driver's door. On the door frame (the metal edge the door closes against) there is a white or silver sticker with the VIN, build date, and tire pressure info.",
+  "cur": "Откройте дверь водителя. На стойке двери (металлическом краю, куда закрывается дверь) есть белая или серебристая наклейка с VIN, датой выпуска и давлением в шинах."
+ },
+ "main:vin_find_loc_documents_title": {
+  "en": "Registration & title papers",
+  "cur": "Свидетельство и регистрация"
+ },
+ "main:vin_find_loc_documents_desc": {
+  "en": "Your vehicle registration, title certificate, or bill of sale lists the VIN in the vehicle identification section — look for a field labeled \"VIN\" or \"Vehicle ID Number\".",
+  "cur": "Свидетельство о регистрации, ПТС или договор купли-продажи содержат VIN в разделе идентификации — ищите поле «VIN» или «Идентификационный номер»."
+ },
+ "main:vin_find_loc_insurance_title": {
+  "en": "Insurance card or policy",
+  "cur": "Страховая карта или полис"
+ },
+ "main:vin_find_loc_insurance_desc": {
+  "en": "Your auto insurance card, policy document, or insurer app lists the VIN alongside the year, make, and model of the vehicle.",
+  "cur": "Страховая карта, полис или приложение страховой компании указывает VIN рядом с годом выпуска, маркой и моделью автомобиля."
+ },
+ "main:vin_find_scene_look_here": {
+  "en": "Look here",
+  "cur": "Смотрите здесь"
+ },
+ "main:vin_find_help_tip": {
+  "en": "A valid VIN is exactly 17 characters.",
+  "cur": "Действительный VIN содержит ровно 17 символов."
+ },
+ "main:vin_find_help_got_it": {
+  "en": "Got it",
+  "cur": "Понятно"
+ },
+ "main:image_flag_alt": {
+  "en": "{country} flag",
+  "cur": "Флаг {country}"
+ },
+ "main:vin_find_alt_dashboard": {
+  "en": "VIN plate on the dashboard viewed through the windshield",
+  "cur": "Табличка VIN на панели приборов через лобовое стекло"
+ },
+ "main:vin_find_alt_door": {
+  "en": "VIN sticker on the driver door frame",
+  "cur": "Наклейка VIN на стойке двери водителя"
+ },
+ "main:vin_find_alt_documents": {
+  "en": "Vehicle registration document showing the VIN",
+  "cur": "Документ регистрации с VIN"
+ },
+ "main:vin_placeholder": {
+  "en": "Enter VIN number...",
+  "cur": "Введите номер VIN..."
+ },
+ "main:pricing": {
+  "en": "Pricing",
+  "cur": "Цены"
+ },
+ "main:sign_in": {
+  "en": "Sign In",
+  "cur": "Войти"
+ },
+ "main:sign_up": {
+  "en": "Sign Up",
+  "cur": "Зарегистрироваться"
+ },
+ "main:dashboard": {
+  "en": "Dashboard",
+  "cur": "Панель управления"
+ },
+ "main:admin": {
+  "en": "Admin",
+  "cur": "Админ"
+ },
+ "main:logout": {
+  "en": "Log Out",
+  "cur": "Выйти"
+ },
+ "main:my_reports": {
+  "en": "My Reports",
+  "cur": "Мои отчёты"
+ },
+ "main:total_checks": {
+  "en": "Total Checks",
+  "cur": "Всего проверок"
+ },
+ "main:no_reports": {
+  "en": "No reports yet",
+  "cur": "Нет отчётов"
+ },
+ "main:no_reports_desc": {
+  "en": "Run your first VIN check to see results here.",
+  "cur": "Выполните первую проверку VIN, чтобы увидеть результаты здесь."
+ },
+ "main:run_first_check": {
+  "en": "Run Your First Check",
+  "cur": "Сделать первую проверку"
+ },
+ "main:vin": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:vin_label": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:date": {
+  "en": "Date",
+  "cur": "Дата"
+ },
+ "main:status": {
+  "en": "Status",
+  "cur": "Статус"
+ },
+ "main:actions": {
+  "en": "Actions",
+  "cur": "Действия"
+ },
+ "main:view_report": {
+  "en": "View Report",
+  "cur": "Просмотреть отчёт"
+ },
+ "main:completed": {
+  "en": "Completed",
+  "cur": "Завершено"
+ },
+ "main:pending": {
+  "en": "Pending",
+  "cur": "Ожидание"
+ },
+ "main:failed": {
+  "en": "Failed",
+  "cur": "Ошибка"
+ },
+ "main:processing": {
+  "en": "Processing",
+  "cur": "Обработка"
+ },
+ "main:pending_searching_databases": {
+  "en": "Searching databases...",
+  "cur": "Поиск по базам данных..."
+ },
+ "main:report_for": {
+  "en": "Report for",
+  "cur": "Отчёт для"
+ },
+ "main:vehicle_info": {
+  "en": "Vehicle Information",
+  "cur": "Информация об автомобиле"
+ },
+ "main:make": {
+  "en": "Make",
+  "cur": "Марка"
+ },
+ "main:model": {
+  "en": "Model",
+  "cur": "Модель"
+ },
+ "main:year": {
+  "en": "Year",
+  "cur": "Год"
+ },
+ "main:country": {
+  "en": "Country",
+  "cur": "Страна"
+ },
+ "main:engine": {
+  "en": "Engine",
+  "cur": "Двигатель"
+ },
+ "main:transmission": {
+  "en": "Transmission",
+  "cur": "Трансмиссия"
+ },
+ "main:color": {
+  "en": "Color",
+  "cur": "Цвет"
+ },
+ "main:mileage": {
+  "en": "Mileage",
+  "cur": "Пробег"
+ },
+ "main:accident_history": {
+  "en": "Accident History",
+  "cur": "История ДТП"
+ },
+ "main:no_accidents": {
+  "en": "No accidents recorded",
+  "cur": "ДТП не зафиксированы"
+ },
+ "main:accidents_found": {
+  "en": "Accidents found",
+  "cur": "Найдены ДТП"
+ },
+ "main:accidents_count": {
+  "en": "{count} accidents",
+  "cur": "{count} аварий"
+ },
+ "main:accident_count_one": {
+  "en": "{count} accident",
+  "cur": "{count} авария"
+ },
+ "main:ownership_history": {
+  "en": "Ownership History",
+  "cur": "История владельцев"
+ },
+ "main:service_records": {
+  "en": "Service Records",
+  "cur": "Записи обслуживания"
+ },
+ "main:theft_check": {
+  "en": "Theft Check",
+  "cur": "Проверка угона"
+ },
+ "main:not_stolen": {
+  "en": "Not stolen",
+  "cur": "Не в угоне"
+ }
+}

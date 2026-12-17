@@ -1,0 +1,16 @@
+{
+  "kvd": {
+    "en": { "kv_plan_save": "Save {pct}%", "kv_you_save": "You save {amount}" },
+    "ru": { "kv_plan_save": "Скидка {pct}%", "kv_you_save": "Вы экономите {amount}" },
+    "ar": { "kv_plan_save": "وفّر {pct}%", "kv_you_save": "توفّر {amount}" },
+    "tr": { "kv_plan_save": "%{pct} indirim", "kv_you_save": "{amount} tasarruf ediyorsunuz" },
+    "sq": { "kv_plan_save": "Kurseni {pct}%", "kv_you_save": "Kurseni {amount}" }
+  },
+  "main": {
+    "en": { "vin_find_help_kicker": "Where to look", "vin_find_help_close": "Close" },
+    "ru": { "vin_find_help_kicker": "Где искать", "vin_find_help_close": "Закрыть" },
+    "ar": { "vin_find_help_kicker": "أين تبحث", "vin_find_help_close": "إغلاق" },
+    "tr": { "vin_find_help_kicker": "Nerede bulunur", "vin_find_help_close": "Kapat" },
+    "sq": { "vin_find_help_kicker": "Ku të kërkosh", "vin_find_help_close": "Mbyll" }
+  }
+}

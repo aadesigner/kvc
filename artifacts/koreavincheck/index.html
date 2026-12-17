@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KoreaVINCheck | Korea Car VIN Check</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Non-blocking font CSS: text paints immediately with the system fallback, then swaps. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      id="gf-css"
+    />
+    <script>
+      (function () {
+        var l = document.getElementById("gf-css");
+        if (!l) return;
+        function on() { l.media = "all"; }
+        if (l.sheet) on(); else l.addEventListener("load", on);
+        l.addEventListener("error", on);
+      })();
+    </script>
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <meta name="theme-color" content="#0B1020" />
+    <script src="/seo-bootstrap.js" defer></script>
+    <style>
+      #root{position:relative;min-height:100vh}
+      #root:empty,.app-boot-shell{min-height:100vh;background:#F7F8FC;color:#0B1020}
+      #root .app-boot-shell{position:relative;z-index:1}
+      .dark #root:empty,.dark .app-boot-shell{background:#F7F8FC;color:#0B1020}
+      .app-boot-bar{height:4.5rem;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;max-width:75rem;margin:0 auto}
+      .app-boot-logo{display:flex;align-items:center;gap:.65rem;height:2rem}
+      .app-boot-mark{width:2rem;height:2rem;flex-shrink:0}
+      .app-boot-word{font-family:"Manrope","Segoe UI",sans-serif;font-weight:800;font-size:1.2rem;letter-spacing:-.02em;color:#0B1020}
+      .app-boot-word b{color:#2F5BEA}
+      .app-boot-pill{height:2.6rem;width:6rem;border-radius:999px;background:#0B1020;opacity:.18;animation:boot-pulse 1.4s ease-in-out infinite}
+      .app-boot-line,.app-boot-card{border-radius:.75rem;animation:boot-pulse 1.4s ease-in-out infinite}
+      .app-boot-line{height:2.5rem;width:min(66%,32rem);margin-bottom:1rem;background:#E6E8EF}
+      .app-boot-line.short{height:1.25rem;width:min(50%,24rem);opacity:.7}
+      .app-boot-card{height:10rem;width:100%;margin-top:1rem;border-radius:1.5rem;background:#EEF1F8}
+      .app-boot-body{max-width:80rem;margin:0 auto;padding:2.5rem 1rem}
+      @keyframes boot-pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    </style>
+    <script>
+      (function () {
+        var key = "koreavincheck-theme";
+        var theme = localStorage.getItem(key) || "system";
+        var dark =
+          theme === "dark" ||
+          (theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        // The public site is light-only; dark remains for the admin area.
+        if (location.pathname.indexOf("/adminx") !== 0) dark = false;
+        var resolved = dark ? "dark" : "light";
+        document.documentElement.classList.add(resolved);
+        document.documentElement.style.colorScheme = resolved;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="app-boot-shell" aria-hidden="true">
+        <div class="app-boot-bar">
+          <div class="app-boot-logo">
+            <svg class="app-boot-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="18" fill="#2F5BEA" />
+              <path d="M2 20 A18 18 0 0 1 38 20 A9 9 0 0 1 20 20 A9 9 0 0 0 2 20 Z" fill="#E63946" />
+              <path d="M38 20 A9 9 0 0 1 20 20 A9 9 0 0 0 2 20" fill="none" stroke="#fff" stroke-width="3.2" />
+              <path d="M38 20 A9 9 0 0 1 20 20 A9 9 0 0 0 2 20" fill="none" stroke="#F5B83D" stroke-width="1.1" stroke-dasharray="2.2 2.2" />
+            </svg>
+            <span class="app-boot-word">KoreaVIN<b>Check</b></span>
+          </div>
+          <div class="app-boot-pill"></div>
+        </div>
+        <div class="app-boot-body">
+          <div class="app-boot-line"></div>
+          <div class="app-boot-line short"></div>
+          <div class="app-boot-card"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

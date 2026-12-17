@@ -1,0 +1,1222 @@
+{
+ "main:sev_major": {
+  "en": "Major Damage",
+  "cur": "ضرر جسيم"
+ },
+ "main:sev_total_loss": {
+  "en": "Total Loss",
+  "cur": "خسارة كلية"
+ },
+ "main:sev_unknown": {
+  "en": "Accident recorded",
+  "cur": "حادث مسجل"
+ },
+ "main:report_score_title": {
+  "en": "Vehicle Condition Score",
+  "cur": "تقييم حالة السيارة"
+ },
+ "main:report_no_salvage": {
+  "en": "Not salvage flagged",
+  "cur": "لم يُعلَّم كإنقاذ أو خسارة كلية"
+ },
+ "main:report_salvage_flag": {
+  "en": "Salvage / Write-off flagged",
+  "cur": "مُبلَّغ عن إتلاف / شطب"
+ },
+ "main:report_clean_flag": {
+  "en": "Clean title",
+  "cur": "وثيقة نظيفة"
+ },
+ "main:report_not_stolen": {
+  "en": "Not reported stolen",
+  "cur": "لم يُبلَّغ عن سرقتها"
+ },
+ "main:report_not_taxi": {
+  "en": "No taxi or rental use",
+  "cur": "لا استخدام كتاكسي أو تأجير"
+ },
+ "main:taxi_flagged": {
+  "en": "Taxi or rental use recorded",
+  "cur": "سُجّل استخدام كتاكسي أو تأجير"
+ },
+ "main:report_not_flooded": {
+  "en": "No flood record found",
+  "cur": "لم يُعثر على سجل فيضانات"
+ },
+ "main:report_not_flooded_header": {
+  "en": "No flood record found",
+  "cur": "لا يوجد سجل فيضان"
+ },
+ "main:flood_flagged": {
+  "en": "Flood damage recorded",
+  "cur": "تم تسجيل أضرار فيضانات"
+ },
+ "main:report_flood": {
+  "en": "Flood damage",
+  "cur": "أضرار الفيضانات"
+ },
+ "main:report_flood_section": {
+  "en": "Flood history",
+  "cur": "سجل الفيضانات"
+ },
+ "main:report_flood_count": {
+  "en": "{count} flood record(s)",
+  "cur": "{count} سجل/سجلات فيضان"
+ },
+ "main:report_flood_body": {
+  "en": "Korean insurance records list flood (water) damage for this vehicle.",
+  "cur": "تُظهر سجلات التأمين الكورية أضرارًا ناتجة عن المياه / الفيضانات لهذه المركبة."
+ },
+ "main:report_flood_body_generic": {
+  "en": "Records list flood (water) damage for this vehicle.",
+  "cur": "تُظهر السجلات أضرارًا ناتجة عن المياه / الفيضانات لهذه المركبة."
+ },
+ "main:report_taxi": {
+  "en": "Taxi & Rental",
+  "cur": "تاكسي وتأجير"
+ },
+ "main:report_stolen_flag": {
+  "en": "Reported stolen",
+  "cur": "مُبلَّغ عن سرقة"
+ },
+ "main:report_accidents_recorded": {
+  "en": "accidents recorded",
+  "cur": "حوادث مسجّلة"
+ },
+ "main:accident_no_desc": {
+  "en": "No description for this accident",
+  "cur": "لا يوجد وصف لهذا الحادث"
+ },
+ "main:report_market_data": {
+  "en": "Market Data",
+  "cur": "بيانات السوق"
+ },
+ "main:report_estimated_value": {
+  "en": "Estimated Value",
+  "cur": "القيمة التقديرية"
+ },
+ "main:report_last_auction": {
+  "en": "Last Auction Price",
+  "cur": "آخر سعر مزاد"
+ },
+ "main:report_auction_date": {
+  "en": "Auction Date",
+  "cur": "تاريخ المزاد"
+ },
+ "main:report_details": {
+  "en": "Details",
+  "cur": "التفاصيل"
+ },
+ "main:free_decoder_field_fuel_type": {
+  "en": "Fuel Type",
+  "cur": "نوع الوقود"
+ },
+ "main:free_decoder_field_body_type": {
+  "en": "Body Type",
+  "cur": "نوع الهيكل"
+ },
+ "main:vin_result_owners_title": {
+  "en": "Ownership History",
+  "cur": "سجل الملكية"
+ },
+ "main:auth_continue_with_google": {
+  "en": "Continue with Google",
+  "cur": "المتابعة مع Google"
+ },
+ "main:auth_signup_with_google": {
+  "en": "Sign up with Google",
+  "cur": "التسجيل مع Google"
+ },
+ "main:auth_continue_with_facebook": {
+  "en": "Continue with Facebook",
+  "cur": "المتابعة مع Facebook"
+ },
+ "main:auth_signup_with_facebook": {
+  "en": "Sign up with Facebook",
+  "cur": "التسجيل مع Facebook"
+ },
+ "main:auth_continue_with_linkedin": {
+  "en": "Continue with LinkedIn",
+  "cur": "المتابعة مع LinkedIn"
+ },
+ "main:auth_signup_with_linkedin": {
+  "en": "Sign up with LinkedIn",
+  "cur": "التسجيل مع LinkedIn"
+ },
+ "main:auction_record_n": {
+  "en": "Auction Record",
+  "cur": "سجل المزاد"
+ },
+ "main:auction_opening_bid": {
+  "en": "Opening Bid",
+  "cur": "العطاء الافتتاحي"
+ },
+ "main:auction_buy_now": {
+  "en": "Buy Now",
+  "cur": "اشتري الآن"
+ },
+ "main:auction_final_price": {
+  "en": "Sold For",
+  "cur": "تم البيع بـ"
+ },
+ "main:auction_no_records": {
+  "en": "No auction records available",
+  "cur": "لا توجد سجلات مزاد"
+ },
+ "main:home_badge_most_checked": {
+  "en": "Report preview",
+  "cur": "معاينة التقرير"
+ },
+ "main:home_badge_3_steps": {
+  "en": "3 simple steps",
+  "cur": "3 خطوات بسيطة"
+ },
+ "main:feature_mileage_example": {
+  "en": "140,000 km rollback caught on a 2018 Toyota",
+  "cur": "تراجع 140,000 كم على تويوتا 2018"
+ },
+ "main:feature_mileage_stat_label": {
+  "en": "of used cars have mileage issues",
+  "cur": "من السيارات المستعملة بها مشاكل في العداد"
+ },
+ "main:feature_accidents_example": {
+  "en": "3 undisclosed crashes found",
+  "cur": "3 حوادث غير مُعلَنة"
+ },
+ "main:feature_accidents_stat_label": {
+  "en": "vehicles have a hidden accident",
+  "cur": "مركبات بها حادث مخفي"
+ },
+ "main:feature_salvage_example": {
+  "en": "Hidden rebuilt title via state transfer",
+  "cur": "صك مُعاد بناؤه مخفي"
+ },
+ "main:feature_salvage_stat_label": {
+  "en": "higher repair costs on salvage",
+  "cur": "تكاليف إصلاح أعلى"
+ },
+ "main:feature_theft_example": {
+  "en": "Interpol flag stopped the purchase",
+  "cur": "علامة إنتربول — توقفت الشراء"
+ },
+ "main:feature_theft_stat_label": {
+  "en": "stolen annually in the US",
+  "cur": "مسروقة سنوياً في الولايات المتحدة"
+ },
+ "main:purchases_title": {
+  "en": "My Purchases",
+  "cur": "مشترياتي"
+ },
+ "main:purchases_subtitle": {
+  "en": "Your payment history",
+  "cur": "سجل الدفعات الخاصة بك"
+ },
+ "main:payment_history": {
+  "en": "Payment History",
+  "cur": "سجل الدفعات"
+ },
+ "main:purchases_loading": {
+  "en": "Loading…",
+  "cur": "جارٍ التحميل…"
+ },
+ "main:payments": {
+  "en": "payments",
+  "cur": "دفعات"
+ },
+ "main:payment_singular": {
+  "en": "payment",
+  "cur": "دفعة"
+ },
+ "main:no_purchases": {
+  "en": "No purchases yet",
+  "cur": "لا مشتريات بعد"
+ },
+ "main:no_purchases_desc": {
+  "en": "Your purchase history will appear here once you buy a VIN report.",
+  "cur": "سيظهر سجل مشترياتك هنا بمجرد شرائك تقرير VIN."
+ },
+ "main:check_a_vin": {
+  "en": "Check a VIN",
+  "cur": "فحص رقم الشاسيه"
+ },
+ "main:unknown_vin": {
+  "en": "Unknown VIN",
+  "cur": "رقم شاسيه غير معروف"
+ },
+ "main:coupon": {
+  "en": "Coupon",
+  "cur": "قسيمة"
+ },
+ "main:discount_suffix": {
+  "en": "discount",
+  "cur": "خصم"
+ },
+ "main:purchase_detail_date": {
+  "en": "Date",
+  "cur": "التاريخ"
+ },
+ "main:purchase_detail_time": {
+  "en": "Time",
+  "cur": "الوقت"
+ },
+ "main:purchase_detail_vin": {
+  "en": "VIN",
+  "cur": "رقم الشاسيه"
+ },
+ "main:purchase_detail_status": {
+  "en": "Status",
+  "cur": "الحالة"
+ },
+ "main:purchase_detail_list_price": {
+  "en": "Price",
+  "cur": "السعر"
+ },
+ "main:purchase_detail_amount_paid": {
+  "en": "Amount paid",
+  "cur": "المبلغ المدفوع"
+ },
+ "main:purchase_detail_payment_method": {
+  "en": "Payment method",
+  "cur": "طريقة الدفع"
+ },
+ "main:purchase_pay_method_coupon": {
+  "en": "Coupon (100% off)",
+  "cur": "قسيمة (خصم 100%)"
+ },
+ "main:purchase_pay_method_free": {
+  "en": "Free",
+  "cur": "مجاني"
+ },
+ "main:refunded": {
+  "en": "Refunded",
+  "cur": "مُسترد"
+ },
+ "main:revoked": {
+  "en": "Revoked",
+  "cur": "مُلغى"
+ },
+ "main:free_decoder_group_identity": {
+  "en": "Identity",
+  "cur": "الهوية"
+ },
+ "main:free_decoder_group_powertrain": {
+  "en": "Powertrain",
+  "cur": "نظام الدفع"
+ },
+ "main:free_decoder_group_origin": {
+  "en": "Origin",
+  "cur": "المنشأ"
+ },
+ "main:free_decoder_group_technical": {
+  "en": "Technical",
+  "cur": "فني"
+ },
+ "main:free_decoder_group_safety": {
+  "en": "Safety & Assistance",
+  "cur": "السلامة والمساعدة"
+ },
+ "main:free_decoder_diagnostics_title": {
+  "en": "Factory & VIN Breakdown",
+  "cur": "تفصيل المصنع ورقم VIN"
+ },
+ "main:free_decoder_diagnostics_note": {
+  "en": "Derived from VIN structure and manufacturer coding patterns. Factory option detail is inferred from the VIN — not a full OEM equipment manifest.",
+  "cur": "مستمد من بنية VIN وأنماط ترميز الشركة المصنعة. خيارات المصنع مُستنتجة — وليست قائمة معدات OEM كاملة."
+ },
+ "main:free_decoder_source_hybrid": {
+  "en": "Source: NHTSA + local decoder",
+  "cur": "المصدر: NHTSA + فك التشفير المحلي"
+ },
+ "main:free_decoder_diag_cat_structure": {
+  "en": "VIN Structure",
+  "cur": "بنية VIN"
+ },
+ "main:free_decoder_diag_cat_identity": {
+  "en": "Factory Identity",
+  "cur": "هوية المصنع"
+ },
+ "main:free_decoder_diag_cat_powertrain": {
+  "en": "Powertrain",
+  "cur": "نظام الدفع"
+ },
+ "main:free_decoder_diag_cat_body": {
+  "en": "Body & Trim",
+  "cur": "الهيكل والفئة"
+ },
+ "main:free_decoder_diag_cat_drivetrain": {
+  "en": "Drivetrain",
+  "cur": "نقل الحركة"
+ },
+ "main:free_decoder_diag_cat_safety": {
+  "en": "Safety & Restraints",
+  "cur": "السلامة"
+ },
+ "main:free_decoder_diag_cat_plant": {
+  "en": "Assembly",
+  "cur": "التجميع"
+ },
+ "main:free_decoder_diag_cat_options": {
+  "en": "Factory Options",
+  "cur": "خيارات المصنع"
+ },
+ "main:free_decoder_diag_series": {
+  "en": "Series / Line",
+  "cur": "السلسلة / الخط"
+ },
+ "main:free_decoder_diag_model_line": {
+  "en": "Model Line",
+  "cur": "خط الطراز"
+ },
+ "main:free_decoder_diag_vds_descriptor": {
+  "en": "VDS Descriptor",
+  "cur": "واصف VDS"
+ },
+ "main:free_decoder_diag_restraint_system": {
+  "en": "Restraint System",
+  "cur": "نظام التقييد"
+ },
+ "main:free_decoder_diag_body_variant": {
+  "en": "Body Variant",
+  "cur": "نوع الهيكل"
+ },
+ "main:free_decoder_diag_engine_family": {
+  "en": "Engine Family",
+  "cur": "عائلة المحرك"
+ },
+ "main:free_decoder_diag_electrification": {
+  "en": "Electrification",
+  "cur": "الكهربة"
+ },
+ "main:free_decoder_diag_performance_line": {
+  "en": "Performance Line",
+  "cur": "خط الأداء"
+ },
+ "main:free_decoder_diag_chassis_platform": {
+  "en": "Chassis Platform",
+  "cur": "منصة الشاسيه"
+ },
+ "main:free_decoder_diag_body_style": {
+  "en": "Body Style",
+  "cur": "نوع الهيكل"
+ },
+ "main:free_decoder_diag_model_code": {
+  "en": "Model / Type Code",
+  "cur": "رمز الطراز / النوع"
+ },
+ "main:free_decoder_diag_vds_format": {
+  "en": "VDS Format",
+  "cur": "تنسيق VDS"
+ },
+ "main:free_decoder_diag_drivetrain_badge": {
+  "en": "Drivetrain Badge",
+  "cur": "شارة نقل الحركة"
+ },
+ "main:free_decoder_diag_market_line": {
+  "en": "Market Line",
+  "cur": "خط السوق"
+ },
+ "main:free_decoder_diag_product_line": {
+  "en": "Product Line",
+  "cur": "خط المنتج"
+ },
+ "main:free_decoder_diag_battery_pack": {
+  "en": "Battery Pack",
+  "cur": "حزمة البطارية"
+ },
+ "main:free_decoder_diag_assembly_hint": {
+  "en": "Assembly Hint",
+  "cur": "مصنع التجميع"
+ },
+ "main:free_decoder_diag_wmi": {
+  "en": "WMI",
+  "cur": "WMI"
+ },
+ "main:free_decoder_diag_vds": {
+  "en": "VDS",
+  "cur": "VDS"
+ },
+ "main:free_decoder_diag_vis": {
+  "en": "VIS",
+  "cur": "VIS"
+ },
+ "main:free_decoder_diag_serial_number": {
+  "en": "Serial Number",
+  "cur": "الرقم التسلسلي"
+ },
+ "main:free_decoder_diag_model_year_code": {
+  "en": "Model Year Code",
+  "cur": "رمز سنة الطراز"
+ },
+ "main:free_decoder_diag_vehicle_descriptor": {
+  "en": "Vehicle Descriptor",
+  "cur": "وصف المركبة"
+ },
+ "main:free_decoder_diag_doors": {
+  "en": "Doors",
+  "cur": "الأبواب"
+ },
+ "main:free_decoder_diag_engine_hp": {
+  "en": "Engine Power",
+  "cur": "قوة المحرك"
+ },
+ "main:free_decoder_diag_turbo": {
+  "en": "Turbo",
+  "cur": "تيربو"
+ },
+ "main:free_decoder_diag_transmission_speeds": {
+  "en": "Transmission Speeds",
+  "cur": "سرعات ناقل الحركة"
+ },
+ "main:free_decoder_diag_abs": {
+  "en": "ABS",
+  "cur": "ABS"
+ },
+ "main:free_decoder_diag_esc": {
+  "en": "Electronic Stability Control",
+  "cur": "نظام التحكم الإلكتروني بالثبات"
+ },
+ "main:free_decoder_diag_tpms": {
+  "en": "Tire Pressure Monitoring",
+  "cur": "مراقبة ضغط الإطارات"
+ },
+ "main:free_decoder_diag_seat_belts": {
+  "en": "Seat Belts",
+  "cur": "أحزمة الأمان"
+ },
+ "main:free_decoder_diag_airbags": {
+  "en": "Airbag Locations",
+  "cur": "مواقع وسائد الهواء"
+ },
+ "main:free_decoder_diag_gvwr": {
+  "en": "GVWR",
+  "cur": "GVWR"
+ },
+ "main:free_decoder_diag_check_digit": {
+  "en": "Check Digit",
+  "cur": "رقم التحقق"
+ },
+ "main:free_decoder_diag_plant_code": {
+  "en": "Plant Code",
+  "cur": "رمز المصنع"
+ },
+ "main:free_decoder_diag_manufacturer_family": {
+  "en": "Manufacturer Family",
+  "cur": "عائلة المصنع"
+ },
+ "main:free_decoder_diag_transmission": {
+  "en": "Transmission",
+  "cur": "ناقل الحركة"
+ },
+ "main:free_decoder_diag_engine_from_vin": {
+  "en": "Engine (from VIN)",
+  "cur": "المحرك (من VIN)"
+ },
+ "main:free_decoder_diag_fuel_type": {
+  "en": "Fuel Type",
+  "cur": "نوع الوقود"
+ },
+ "main:free_decoder_diag_drive_type": {
+  "en": "Drive Type",
+  "cur": "نوع الدفع"
+ },
+ "main:free_decoder_diag_assembly_plant": {
+  "en": "Assembly Plant",
+  "cur": "مصنع التجميع"
+ },
+ "main:free_decoder_teaser_mileage_sample": {
+  "en": "22,400 km · 3 records",
+  "cur": "22,400 كم · 3 سجلات"
+ },
+ "main:free_decoder_teaser_accidents_sample": {
+  "en": "1 minor incident",
+  "cur": "حادث بسيط واحد"
+ },
+ "main:free_decoder_teaser_salvage_sample": {
+  "en": "No salvage title",
+  "cur": "لا يوجد صك خردة"
+ },
+ "main:photo_view_full_size": {
+  "en": "View full size",
+  "cur": "عرض بالحجم الكامل"
+ },
+ "main:owner_privacy_note": {
+  "en": "Owner identities not disclosed",
+  "cur": "هويات المالكين غير مُفصَح عنها"
+ },
+ "main:vin_result_share_title": {
+  "en": "Save or share this report",
+  "cur": "احفظ أو شارك هذا التقرير"
+ },
+ "main:vin_report_data_disclaimer": {
+  "en": "Data comes from Korean insurance, registration and mileage records. koreavincheck compiles and presents this information but is not its original provider, so we cannot guarantee its accuracy or completeness.",
+  "cur": "تأتي البيانات من سجلات التأمين والتسجيل والمسافة المقطوعة في كوريا. تقوم koreavincheck بتجميع هذه المعلومات وعرضها لكنها ليست مصدرها الأصلي، لذلك لا يمكننا ضمان دقتها أو اكتمالها."
+ },
+ "main:vin_result_share_card_desc": {
+  "en": "Download or share a PDF of this vehicle's full report.",
+  "cur": "حمّل أو شارك ملف PDF للتقرير الكامل لهذه السيارة."
+ },
+ "main:vin_result_pdf_hint": {
+  "en": "Save a full PDF report with photos and vehicle history details.",
+  "cur": "في نافذة الطباعة، اختر حفظ بتنسيق PDF للحصول على نسخة قابلة للتنزيل."
+ },
+ "main:vin_result_share_native_text": {
+  "en": "Check {vehicle} — mileage, accidents, owners & full history on KoreaVinCheck.com",
+  "cur": "تحقق من {vehicle} — الكيلومترات، الحوادث، المالكين والتاريخ الكامل على koreavincheck.com"
+ },
+ "main:vin_share_social_message": {
+  "en": "Check {vehicle} — mileage, accidents, owners & full history on KoreaVinCheck.com",
+  "cur": "تحقق من {vehicle} — الكيلومترات، الحوادث، المالكين والتاريخ الكامل على koreavincheck.com"
+ },
+ "main:vin_share_email_subject": {
+  "en": "Check {vehicle} — mileage, accidents & owners",
+  "cur": "تحقق من {vehicle} — الكيلومترات والحوادث والمالكين"
+ },
+ "main:print_brand_top_line": {
+  "en": "Vehicle history report · Generated by KoreaVinCheck.com",
+  "cur": "تقرير تاريخ المركبة · أعدّه koreavincheck.com"
+ },
+ "main:print_brand_tagline": {
+  "en": "Vehicle History Reports",
+  "cur": "تقارير تاريخ المركبات"
+ },
+ "main:print_brand_generated_label": {
+  "en": "Report generated",
+  "cur": "تاريخ الإنشاء"
+ },
+ "main:print_brand_data_source": {
+  "en": "Data source",
+  "cur": "مصدر البيانات"
+ },
+ "main:print_brand_headline": {
+  "en": "This vehicle was checked at KoreaVinCheck.com",
+  "cur": "تم فحص هذه المركبة عبر koreavincheck.com"
+ },
+ "main:print_brand_subline": {
+  "en": "Trusted mileage, accident, salvage & theft checks for any VIN — in seconds.",
+  "cur": "تحقق موثوق من المسافة المقطوعة والحوادث والتالف والسرقة لأي رقم شاصي — في ثوانٍ."
+ },
+ "main:print_brand_cta": {
+  "en": "Check another vehicle",
+  "cur": "افحص مركبة أخرى"
+ },
+ "main:print_brand_disclaimer": {
+  "en": "This report is provided for informational purposes only.",
+  "cur": "هذا التقرير لأغراض معلوماتية فقط."
+ },
+ "main:print_summary_title": {
+  "en": "Vehicle History Report",
+  "cur": "تقرير تاريخ المركبة"
+ },
+ "main:print_summary_subtitle": {
+  "en": "KoreaVinCheck.com Korean vehicle history report — mileage, accidents, ownership and more.",
+  "cur": "تقرير koreavincheck.com لتاريخ المركبة — المسافة المقطوعة، الحوادث، حالة الإتلاف، الملكية والمزيد."
+ },
+ "main:print_summary_specs": {
+  "en": "Vehicle details",
+  "cur": "تفاصيل المركبة"
+ },
+ "main:print_summary_findings": {
+  "en": "Key findings",
+  "cur": "النتائج الرئيسية"
+ },
+ "main:print_summary_history_title": {
+  "en": "History records",
+  "cur": "سجلات التاريخ"
+ },
+ "main:print_summary_no_accidents": {
+  "en": "No accident records found",
+  "cur": "لا توجد سجلات حوادث"
+ },
+ "main:print_summary_no_insurance": {
+  "en": "No insurance claims found",
+  "cur": "لا توجد مطالبات تأمين"
+ },
+ "main:print_summary_no_mileage": {
+  "en": "No mileage records found",
+  "cur": "لا توجد سجلات مسافة"
+ },
+ "main:print_summary_no_owners": {
+  "en": "No ownership records found",
+  "cur": "لا توجد سجلات ملكية"
+ },
+ "main:print_summary_no_photos": {
+  "en": "No photo archive available",
+  "cur": "لا يتوفر أرشيف صور"
+ },
+ "main:print_summary_photos": {
+  "en": "Vehicle photos",
+  "cur": "صور المركبة"
+ },
+ "main:print_summary_mileage_history": {
+  "en": "Mileage history",
+  "cur": "سجل المسافة المقطوعة"
+ },
+ "main:print_summary_ownership": {
+  "en": "Ownership history",
+  "cur": "سجل الملكية"
+ },
+ "main:print_summary_registry": {
+  "en": "Registry timeline",
+  "cur": "الجدول الزمني للسجل"
+ },
+ "main:print_summary_latest_mileage": {
+  "en": "Latest recorded mileage",
+  "cur": "آخر مسافة مسجلة"
+ },
+ "main:print_summary_owners": {
+  "en": "Previous owners",
+  "cur": "المالكون السابقون"
+ },
+ "main:print_summary_full_report": {
+  "en": "Verify this report online — scan the QR code",
+  "cur": "تحقق من صحة هذا التقرير عبر الإنترنت — امسح رمز QR"
+ },
+ "main:vin_result_save_pdf": {
+  "en": "Save as PDF",
+  "cur": "حفظ كـ PDF"
+ },
+ "main:vin_result_download_pdf": {
+  "en": "Download PDF",
+  "cur": "تحميل PDF"
+ },
+ "main:vin_result_share_pdf": {
+  "en": "Share report",
+  "cur": "مشاركة التقرير"
+ },
+ "main:vin_share_pdf_copied": {
+  "en": "Report link copied — paste it to share this vehicle's PDF report.",
+  "cur": "تم نسخ رابط التقرير — الصقه لمشاركة تقرير PDF لهذه السيارة."
+ },
+ "main:vin_share_pdf_failed": {
+  "en": "Could not share the report. Try Download PDF instead.",
+  "cur": "تعذرت مشاركة التقرير. جرّب تحميل PDF."
+ },
+ "main:vin_result_share_btn": {
+  "en": "Share",
+  "cur": "مشاركة"
+ },
+ "main:vin_share_system": {
+  "en": "Share via device",
+  "cur": "مشاركة عبر الجهاز"
+ },
+ "main:vin_share_whatsapp": {
+  "en": "WhatsApp",
+  "cur": "واتساب"
+ },
+ "main:vin_share_facebook": {
+  "en": "Facebook",
+  "cur": "فيسبوك"
+ },
+ "main:vin_share_telegram": {
+  "en": "Telegram",
+  "cur": "تيليجرام"
+ },
+ "main:vin_share_x": {
+  "en": "X (Twitter)",
+  "cur": "X (تويتر)"
+ },
+ "main:vin_share_instagram": {
+  "en": "Instagram — copy link",
+  "cur": "إنستغرام — نسخ الرابط"
+ },
+ "main:vin_share_copy_link": {
+  "en": "Copy link",
+  "cur": "نسخ الرابط"
+ },
+ "main:vin_share_social_label": {
+  "en": "Share on",
+  "cur": "مشاركة عبر"
+ },
+ "main:vin_share_link_label": {
+  "en": "Shareable link",
+  "cur": "رابط المشاركة"
+ },
+ "main:vin_share_preparing": {
+  "en": "Preparing link…",
+  "cur": "جارٍ إعداد الرابط…"
+ },
+ "main:vin_share_link_error": {
+  "en": "Could not create share link. Try again.",
+  "cur": "تعذّر إنشاء رابط المشاركة. حاول مرة أخرى."
+ },
+ "main:vin_share_retry": {
+  "en": "Retry",
+  "cur": "إعادة المحاولة"
+ },
+ "main:vin_share_panel_desc": {
+  "en": "Send the link or save a PDF copy of this report.",
+  "cur": "أرسل الرابط أو احفظ نسخة PDF من التقرير."
+ },
+ "main:vin_share_panel_badge": {
+  "en": "PDF & sharing",
+  "cur": "PDF ومشاركة"
+ },
+ "main:vin_share_email": {
+  "en": "Email",
+  "cur": "البريد الإلكتروني"
+ },
+ "main:demo_odometer": {
+  "en": "Odometer",
+  "cur": "عداد المسافة"
+ },
+ "main:demo_mileage_last_recorded": {
+  "en": "Recorded",
+  "cur": "مسجّل"
+ },
+ "main:demo_none_found": {
+  "en": "None found",
+  "cur": "لا يوجد"
+ },
+ "main:demo_found": {
+  "en": "found",
+  "cur": "وُجد"
+ },
+ "main:demo_flagged": {
+  "en": "Flagged",
+  "cur": "مُعلَّم"
+ },
+ "main:demo_registry_usa": {
+  "en": "Auction & Marketplace · 50 States",
+  "cur": "مزادات وأسواق · 50 ولاية"
+ },
+ "main:demo_registry_korea": {
+  "en": "Auction Markets · Insurance Filings",
+  "cur": "أسواق المزادات · وثائق التأمين"
+ },
+ "main:demo_registry_germany": {
+  "en": "EU Import · German Records",
+  "cur": "استيراد أوروبي · سجلات ألمانية"
+ },
+ "main:demo_registry_canada": {
+  "en": "Provincial Records · Insurance Claims",
+  "cur": "السجلات الإقليمية · مطالبات التأمين"
+ },
+ "main:demo_card_origin_usa": {
+  "en": "United States",
+  "cur": "الولايات المتحدة"
+ },
+ "main:demo_card_origin_korea": {
+  "en": "South Korea",
+  "cur": "كوريا الجنوبية"
+ },
+ "main:demo_card_origin_germany": {
+  "en": "Germany",
+  "cur": "ألمانيا"
+ },
+ "main:demo_live_preview": {
+  "en": "Live preview",
+  "cur": "معاينة مباشرة"
+ },
+ "main:demo_trust_score": {
+  "en": "Trust Score",
+  "cur": "درجة الثقة"
+ },
+ "main:trust_rating": {
+  "en": "4.9 / 5 rating",
+  "cur": "تقييم 4.9 / 5"
+ },
+ "main:footer_language": {
+  "en": "Language",
+  "cur": "اللغة"
+ },
+ "main:footer_official_db": {
+  "en": "Auction & marketplace data sources",
+  "cur": "مصادر بيانات المزادات والأسواق"
+ },
+ "main:instant_digital_report": {
+  "en": "Instant digital report",
+  "cur": "تقرير رقمي فوري"
+ },
+ "main:footer_usa_heading": {
+  "en": "USA",
+  "cur": "الولايات المتحدة"
+ },
+ "main:footer_usa_link_1": {
+  "en": "US vehicle history report",
+  "cur": "تقرير تاريخ المركبة الأمريكية"
+ },
+ "main:footer_usa_link_2": {
+  "en": "Salvage & rebuilt title lookup",
+  "cur": "البحث عن صك salvage وإعادة البناء"
+ },
+ "main:footer_usa_link_3": {
+  "en": "Accident history by VIN",
+  "cur": "سجل الحوادث حسب VIN"
+ },
+ "main:footer_usa_link_4": {
+  "en": "Odometer rollback history",
+  "cur": "سجل التلاعب بعداد المسافات"
+ },
+ "main:footer_korea_heading": {
+  "en": "South Korea",
+  "cur": "كوريا الجنوبية"
+ },
+ "main:footer_korea_link_1": {
+  "en": "Korea used car history",
+  "cur": "تاريخ السيارة المستعملة الكورية"
+ },
+ "main:footer_korea_link_2": {
+  "en": "Import mileage verification",
+  "cur": "التحقق من عداد الاستيراد"
+ },
+ "main:footer_korea_link_3": {
+  "en": "KOTSA accident records",
+  "cur": "سجلات حوادث KOTSA"
+ },
+ "main:footer_korea_link_4": {
+  "en": "Encar & auction records",
+  "cur": "سجلات Encar والمزادات"
+ },
+ "main:footer_canada_heading": {
+  "en": "Canada",
+  "cur": "كندا"
+ },
+ "main:footer_canada_link_1": {
+  "en": "Canadian vehicle history report",
+  "cur": "تقرير تاريخ المركبة الكندية"
+ },
+ "main:footer_canada_link_2": {
+  "en": "Branded & salvage title lookup",
+  "cur": "البحث عن صك branded وsalvage"
+ },
+ "main:footer_canada_link_3": {
+  "en": "Accident & insurance claims",
+  "cur": "الحوادث ومطالبات التأمين"
+ },
+ "main:footer_canada_link_4": {
+  "en": "Lien & theft records",
+  "cur": "سجلات الرهن والسرقة"
+ },
+ "main:nav_search_by_country": {
+  "en": "Search by Country",
+  "cur": "البحث حسب الدولة"
+ },
+ "main:nav_how_it_works": {
+  "en": "How It Works",
+  "cur": "كيف يعمل"
+ },
+ "main:nav_faq": {
+  "en": "FAQ",
+  "cur": "الأسئلة الشائعة"
+ },
+ "main:nav_open_menu": {
+  "en": "Open menu",
+  "cur": "فتح القائمة"
+ },
+ "main:nav_close_menu": {
+  "en": "Close menu",
+  "cur": "إغلاق القائمة"
+ },
+ "main:hiw_badge": {
+  "en": "Simple & Transparent",
+  "cur": "بسيط وشفاف"
+ },
+ "main:hiw_title": {
+  "en": "How It Works",
+  "cur": "كيف يعمل"
+ },
+ "main:hiw_subtitle": {
+  "en": "Enter a VIN to read a car's Korean history: insurance accidents and repair costs, owners and plate changes, mileage readings, rental use and total-loss flags — delivered in seconds.",
+  "cur": "أدخل رقم VIN لقراءة تاريخ السيارة في كوريا: حوادث التأمين وتكاليف الإصلاح، والملاك وتغييرات اللوحات، وقراءات عداد المسافة، واستخدام التأجير، وعلامات الخسارة الكلية — خلال ثوانٍ."
+ },
+ "main:hiw_step1_label": {
+  "en": "Step 1",
+  "cur": "الخطوة الأولى"
+ },
+ "main:hiw_step1_title": {
+  "en": "Enter the VIN",
+  "cur": "أدخل رقم الهيكل"
+ },
+ "main:hiw_step1_desc": {
+  "en": "Type or paste the 17-character VIN. You’ll find it on the dashboard, the door frame, or the registration papers.",
+  "cur": "اكتب أو الصق رقم VIN المكون من 17 خانة. ستجده على لوحة القيادة أو إطار الباب أو أوراق التسجيل."
+ },
+ "main:hiw_step2_label": {
+  "en": "Step 2",
+  "cur": "الخطوة الثانية"
+ },
+ "main:hiw_step2_title": {
+  "en": "We check the records",
+  "cur": "نراجع السجلات"
+ },
+ "main:hiw_step2_desc": {
+  "en": "Korean insurance claims, plate and owner changes, odometer readings and rental or total-loss flags for that VIN.",
+  "cur": "مطالبات التأمين الكورية، وتغييرات اللوحات والملاك، وقراءات العداد، وعلامات التأجير أو الخسارة الكلية لرقم VIN هذا."
+ },
+ "main:hiw_step3_label": {
+  "en": "Step 3",
+  "cur": "الخطوة الثالثة"
+ },
+ "main:hiw_step3_title": {
+  "en": "Open the report",
+  "cur": "افتح التقرير"
+ },
+ "main:hiw_step3_desc": {
+  "en": "Insurance accidents, repair costs, owners, plates and mileage readings. Most reports are ready in a few seconds.",
+  "cur": "حوادث التأمين وتكاليف الإصلاح والملاك واللوحات وقراءات المسافة المقطوعة. تجهز معظم التقارير خلال بضع ثوانٍ."
+ },
+ "main:hiw_trust_speed": {
+  "en": "Usually within seconds",
+  "cur": "عادةً في غضون ثوانٍ"
+ },
+ "main:hiw_trust_official": {
+  "en": "Third-party data sources",
+  "cur": "مصادر بيانات من أطراف ثالثة"
+ },
+ "main:hiw_trust_refund": {
+  "en": "Money-back if no data found",
+  "cur": "استرداد كامل إذا لم تُوجد بيانات"
+ },
+ "main:hiw_report_title": {
+  "en": "What's Inside Every Report",
+  "cur": "ما الذي يتضمنه كل تقرير"
+ },
+ "main:hiw_report_subtitle": {
+  "en": "Report contents vary by vehicle — we show provider data when it's available.",
+  "cur": "المحتوى يختلف حسب المركبة — نعرض بيانات المزود عند توفرها."
+ },
+ "main:hiw_report_item1": {
+  "en": "Mileage readings over time",
+  "cur": "قراءات المسافة المقطوعة عبر الزمن"
+ },
+ "main:hiw_report_item2": {
+  "en": "Insurance accidents & repair costs",
+  "cur": "حوادث التأمين وتكاليف الإصلاح"
+ },
+ "main:hiw_report_item3": {
+  "en": "Total-loss, flood & rental flags",
+  "cur": "علامات الخسارة الكلية والفيضانات والتأجير"
+ },
+ "main:hiw_report_item4": {
+  "en": "Plate & owner changes",
+  "cur": "تغييرات اللوحات والملاك"
+ },
+ "main:hiw_report_item5": {
+  "en": "Owner count history",
+  "cur": "تاريخ عدد الملاك"
+ },
+ "main:hiw_report_item6": {
+  "en": "Vehicle photos (where available)",
+  "cur": "صور المركبة (عند توفرها)"
+ },
+ "main:hiw_cta_title": {
+  "en": "Ready to check a vehicle?",
+  "cur": "هل أنت مستعد للتحقق من مركبة؟"
+ },
+ "main:hiw_cta_subtitle": {
+  "en": "Buyers checking Encar and Korea export cars use KoreaVinCheck before they pay.",
+  "cur": "يستخدم آلاف المشترين koreavincheck لتجنب الأخطاء المكلفة."
+ },
+ "main:hiw_cta_btn": {
+  "en": "Check a VIN Now",
+  "cur": "تحقق من رقم الهيكل الآن"
+ },
+ "main:hiw_mock_scanning": {
+  "en": "Scanning databases",
+  "cur": "جارٍ فحص قواعد البيانات"
+ },
+ "main:hiw_vin_anatomy_desc": {
+  "en": "Every vehicle has a unique 17-character VIN — here's how to read it.",
+  "cur": "لكل مركبة رقم هيكل فريد مكوّن من 17 حرفًا — إليك كيفية قراءته."
+ },
+ "main:faq_badge": {
+  "en": "Got Questions?",
+  "cur": "لديك أسئلة؟"
+ },
+ "main:faq_title": {
+  "en": "Frequently Asked Questions",
+  "cur": "الأسئلة الشائعة"
+ },
+ "main:faq_subtitle": {
+  "en": "Clear answers on coverage, delivery, and what shows up in your report — before you pay.",
+  "cur": "إجابات واضحة عن التغطية والتسليم وما قد يظهر في تقريرك — قبل الدفع."
+ },
+ "main:faq_cat_basics": {
+  "en": "Getting started",
+  "cur": "البداية"
+ },
+ "main:faq_cat_report": {
+  "en": "Report & data",
+  "cur": "التقرير والبيانات"
+ },
+ "main:faq_cat_account": {
+  "en": "Payment & account",
+  "cur": "الدفع والحساب"
+ },
+ "main:faq_highlight_speed": {
+  "en": "Most reports in seconds",
+  "cur": "معظم التقارير في ثوانٍ"
+ },
+ "main:faq_highlight_markets": {
+  "en": "USA, Korea & Canada focus",
+  "cur": "الولايات المتحدة وكوريا وكندا"
+ },
+ "main:faq_highlight_refund": {
+  "en": "Refund if no data found",
+  "cur": "استرداد إذا لم توجد بيانات"
+ },
+ "main:faq_report_photos": {
+  "en": "Vehicle photos",
+  "cur": "صور المركبة"
+ },
+ "main:faq_a5_note": {
+  "en": "Not every section appears on every report. We only show what our data providers return for that VIN and market — never invented or estimated records.",
+  "cur": "لا تظهر كل الأقسام في كل تقرير. نعرض فقط ما يعيده مزودو البيانات لذلك VIN والسوق — دون سجلات مُختلَقة أو مُقدَّرة."
+ },
+ "main:faq_still_help": {
+  "en": "Still need help?",
+  "cur": "ما زلت بحاجة إلى مساعدة؟"
+ },
+ "main:faq_still_help_desc": {
+  "en": "Our support team can answer questions about a specific VIN or order.",
+  "cur": "يمكن لفريق الدعم الإجابة عن أسئلة تتعلق بـ VIN أو طلب محدد."
+ },
+ "main:faq_q1": {
+  "en": "What is a VIN check?",
+  "cur": "ما هو فحص رقم الهيكل VIN؟"
+ },
+ "main:faq_a1": {
+  "en": "A VIN check searches third-party databases — auctions, insurance filings, and marketplace listings — using a vehicle's unique 17-character identification number to surface its recorded history.",
+  "cur": "يبحث فحص VIN في قواعد بيانات أطراف ثالثة — المزادات ووثائق التأمين وقوائم الأسواق — باستخدام رقم تعريف المركبة المكوّن من 17 حرفًا لعرض تاريخها المسجّل."
+ },
+ "main:faq_q2": {
+  "en": "Which cars can I check?",
+  "cur": "أي سيارات يمكن فحصها؟"
+ },
+ "main:faq_a2": {
+  "en": "Any car registered in South Korea: Hyundai, Kia, Genesis, KG Mobility, Renault Korea and Chevrolet Korea, plus imported brands such as BMW, Mercedes-Benz and Audi sold there. A car that was never registered in Korea has no Korean record.",
+  "cur": "أي سيارة مسجلة في كوريا الجنوبية: Hyundai وKia وGenesis وKG Mobility وRenault Korea وChevrolet Korea، إضافة إلى العلامات المستوردة المباعة هناك مثل BMW وMercedes-Benz وAudi. السيارة التي لم تُسجل في كوريا ليس لها سجل كوري."
+ },
+ "main:faq_q3": {
+  "en": "How fast is the report?",
+  "cur": "ما سرعة التقرير؟"
+ },
+ "main:faq_a3": {
+  "en": "Most reports are delivered within seconds after payment. In rare cases, while our system is still checking available databases, delivery may take longer — we'll email you when your report is ready.",
+  "cur": "يُسلَّم معظم التقارير في غضون ثوانٍ بعد الدفع. في حالات نادرة، بينما لا يزال نظامنا يفحص قواعد البيانات المتاحة، قد يستغرق التسليم وقتاً أطول — سنرسل إليك بريداً إلكترونياً عند جاهزية التقرير."
+ },
+ "main:faq_q4": {
+  "en": "How accurate is the data?",
+  "cur": "ما مدى دقة البيانات؟"
+ },
+ "main:faq_a4": {
+  "en": "We aggregate data from auctions, insurance providers, and marketplace databases. We do not estimate or generate data — every field in your report comes from a provider source.",
+  "cur": "نجمع البيانات من المزادات وشركات التأمين وقواعد بيانات الأسواق. لا نقدّر البيانات أو نولّدها — كل حقل في تقريرك يأتي من مزود."
+ },
+ "main:faq_q5": {
+  "en": "What can appear in the report?",
+  "cur": "ما الذي قد يظهر في التقرير؟"
+ },
+ "main:faq_a5": {
+  "en": "Depending on availability, a report may include:",
+  "cur": "حسب التوفر، قد يتضمن التقرير:"
+ },
+ "main:faq_q6": {
+  "en": "Is my payment secure?",
+  "cur": "هل دفعتي آمنة؟"
+ },
+ "main:faq_a6": {
+  "en": "Yes. All payments are processed through PayPal's secure checkout. We never store card details on our servers.",
+  "cur": "نعم. تتم معالجة جميع المدفوعات عبر نظام PayPal الآمن. لا نحتفظ بأي بيانات بطاقة على خوادمنا."
+ },
+ "main:faq_q7": {
+  "en": "Is there a money-back guarantee?",
+  "cur": "هل هناك ضمان استرداد الأموال؟"
+ },
+ "main:faq_a7": {
+  "en": "Yes. If no history data is found for your VIN, we offer a full refund — no questions asked.",
+  "cur": "نعم. إذا لم يتم العثور على بيانات لرقم الهيكل الخاص بك، نقدم استردادًا كاملًا — دون أي أسئلة."
+ },
+ "main:faq_q8": {
+  "en": "Do I need an account to buy a report?",
+  "cur": "هل أحتاج إلى حساب لشراء تقرير؟"
+ },
+ "main:faq_a8": {
+  "en": "Yes — a free account is required so your reports are saved and accessible any time from your dashboard.",
+  "cur": "نعم — يلزم حساب مجاني حتى يتم حفظ تقاريرك وإمكانية الوصول إليها في أي وقت من لوحة التحكم."
+ },
+ "main:faq_cta_eyebrow": {
+  "en": "All clear?",
+  "cur": "كل شيء واضح؟"
+ },
+ "main:faq_cta_title": {
+  "en": "Ready to check a vehicle?",
+  "cur": "هل أنت مستعد للتحقق من مركبة؟"
+ },
+ "main:faq_cta_subtitle": {
+  "en": "Enter the 17-digit VIN below — most reports arrive in seconds after payment.",
+  "cur": "أدخل رقم الهيكل المكوّن من 17 رقمًا أدناه — تصل معظم التقارير خلال ثوانٍ بعد الدفع."
+ },
+ "main:label_run_and_drives": {
+  "en": "Run & Drives",
+  "cur": "يعمل وتنقل"
+ },
+ "main:label_sold": {
+  "en": "Sold",
+  "cur": "مباع"
+ },
+ "main:label_sale": {
+  "en": "Sale",
+  "cur": "بيع"
+ },
+ "main:label_for_sale": {
+  "en": "For Sale",
+  "cur": "معروض للبيع"
+ },
+ "main:label_upcoming": {
+  "en": "Upcoming",
+  "cur": "قادم"
+ },
+ "main:label_on_approval": {
+  "en": "On Approval",
+  "cur": "قيد الموافقة"
+ },
+ "main:label_not_sold": {
+  "en": "Not Sold",
+  "cur": "غير مباع"
+ },
+ "main:label_live": {
+  "en": "Live",
+  "cur": "مباشر"
+ },
+ "main:label_active": {
+  "en": "Active",
+  "cur": "نشط"
+ },
+ "main:label_cancelled": {
+  "en": "Cancelled",
+  "cur": "ملغى"
+ },
+ "main:label_wait": {
+  "en": "Waiting",
+  "cur": "في الانتظار"
+ },
+ "main:label_pending": {
+  "en": "Pending",
+  "cur": "قيد المعالجة"
+ },
+ "main:label_closed": {
+  "en": "Closed",
+  "cur": "مغلق"
+ },
+ "main:label_ended": {
+  "en": "Ended",
+  "cur": "منتهٍ"
+ },
+ "main:label_available": {
+  "en": "Available",
+  "cur": "متاح"
+ },
+ "main:label_listed": {
+  "en": "Listed",
+  "cur": "معروض"
+ },
+ "main:label_pure_sale": {
+  "en": "Pure Sale",
+  "cur": "بيع مباشر"
+ },
+ "main:label_no_bid": {
+  "en": "No Bid",
+  "cur": "بدون عطاء"
+ }
+}

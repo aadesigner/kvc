@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+
+Disallow: /adminx
+Disallow: /en/sign-in
+Disallow: /en/sign-up
+Disallow: /en/forgot-password
+Disallow: /en/reset-password
+Disallow: /en/set-password
+Disallow: /en/dashboard
+Disallow: /en/checkout
+Disallow: /en/purchases
+Disallow: /en/vin/processing
+Disallow: /ru/sign-in
+Disallow: /ru/sign-up
+Disallow: /ru/forgot-password
+Disallow: /ru/reset-password
+Disallow: /ru/set-password
+Disallow: /ru/dashboard
+Disallow: /ru/checkout
+Disallow: /ru/purchases
+Disallow: /ru/vin/processing
+Disallow: /ar/sign-in
+Disallow: /ar/sign-up
+Disallow: /ar/forgot-password
+Disallow: /ar/reset-password
+Disallow: /ar/set-password
+Disallow: /ar/dashboard
+Disallow: /ar/checkout
+Disallow: /ar/purchases
+Disallow: /ar/vin/processing
+
+# AI assistants: https://koreavincheck.com/llms.txt
+Sitemap: https://koreavincheck.com/sitemap.xml

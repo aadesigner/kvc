@@ -1,0 +1,10 @@
+import fs from "node:fs";
+const f = new URL("../src/lib/seo-data.json", import.meta.url);
+const raw = fs.readFileSync(f, "utf8");
+const crlf = raw.includes("\r\n");
+const s = JSON.parse(raw.replace(/^\uFEFF/, ""));
+s.pricing.ru.title = "Проверка корейского VIN: $13.99 за отчёт | koreavincheck";
+let out = JSON.stringify(s, null, 2) + "\n";
+if (crlf) out = out.replace(/\n/g, "\r\n");
+fs.writeFileSync(f, out);
+console.log(s.pricing.ru.title.length);

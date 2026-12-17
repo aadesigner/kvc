@@ -1,0 +1,229 @@
+{
+  "ui:kv_br_crumb_guide": {
+    "en": "Korean car VIN check"
+  },
+  "ui:kv_br_plate": {
+    "en": "{name} VIN · 17 CHARACTERS",
+    "note": "Text above a VIN input; {name} is the brand in capitals (keep Latin script for the brand, uppercase it as-is)."
+  },
+  "ui:kv_br_chk_k": {
+    "en": "What to check"
+  },
+  "ui:kv_br_chk_h": {
+    "en": "Three things to check on a used {name}"
+  },
+  "ui:kv_br_models_k": {
+    "en": "Models"
+  },
+  "ui:kv_br_models_h": {
+    "en": "Popular {name} models from Korea"
+  },
+  "ui:kv_br_models_sub": {
+    "en": "With their Korean names, as they appear in Korean records and listings."
+  },
+  "ui:kv_br_about_h": {
+    "en": "Buying a used {name} from Korea"
+  },
+  "ui:kv_br_codes_kr_h": {
+    "en": "How to tell a {name} was built in Korea"
+  },
+  "ui:kv_br_codes_kr_p": {
+    "en": "Look at the first three characters of the VIN. {name} cars made in South Korea start with these codes:"
+  },
+  "ui:kv_br_th_code": {
+    "en": "Code"
+  },
+  "ui:kv_br_th_meaning": {
+    "en": "Meaning",
+    "note": "Table column header"
+  },
+  "ui:kv_br_guide_more": {
+    "en": "Read more in the {link}.",
+    "note": "{link} is replaced by a hyperlink whose text is kv_br_guide_link; keep {link} once, in a grammatically natural spot."
+  },
+  "ui:kv_br_guide_link": {
+    "en": "Korean car VIN guide"
+  },
+  "ui:kv_br_codes_imp_h": {
+    "en": "Imported {name} cars in Korea"
+  },
+  "ui:kv_br_codes_imp_p1": {
+    "en": "A {name} sold new in South Korea keeps its maker’s VIN, but every claim, plate change and mileage reading is recorded in Korea. That history follows the car when it is exported."
+  },
+  "ui:kv_br_codes_imp_p2": {
+    "en": "Ask the seller for the Korean registration or export document to confirm the car was there. Read more in the {link}."
+  },
+  "ui:kv_br_faq_h": {
+    "en": "FAQ"
+  },
+  "ui:kv_br_others_h": {
+    "en": "Other brands"
+  },
+  "ui:kv_br_cta_h": {
+    "en": "Buying a {name} from Korea?"
+  },
+  "ui:kv_br_cta_p": {
+    "en": "Check its Korean history before you pay for the car."
+  },
+  "ui:kv_br_f1_q": {
+    "en": "How do I check a {name} from Korea?"
+  },
+  "ui:kv_br_f1_a": {
+    "en": "Enter its 17-character VIN above. The report shows its Korean accidents, repair costs, plates, rental use and mileage."
+  },
+  "ui:kv_br_f2kr_q": {
+    "en": "How can I tell a {name} was made in Korea?"
+  },
+  "ui:kv_br_f2kr_a": {
+    "en": "Its VIN starts with {codes}.",
+    "note": "{codes} is a list like KMH or KM8; kv_br_f2kr_or is the word placed between the codes."
+  },
+  "ui:kv_br_f2kr_or": {
+    "en": "or"
+  },
+  "ui:kv_br_f2imp_q": {
+    "en": "Can I check an imported {name}?"
+  },
+  "ui:kv_br_f2imp_a": {
+    "en": "Yes. Any {name} that was registered in South Korea has Korean insurance, plate and mileage records."
+  },
+  "ui:kv_br_f3_q": {
+    "en": "Can I check a {name} that is already abroad?"
+  },
+  "ui:kv_br_f3_a": {
+    "en": "Yes. Korean records stay linked to the VIN after export."
+  },
+  "ui:kv_br_nav_popular": {
+    "en": "Popular brands"
+  },
+  "ui:kv_br_nav_all": {
+    "en": "All brands"
+  },
+  "ui:kv_br_ft_kr": {
+    "en": "Korean brands"
+  },
+  "ui:kv_br_ft_imp": {
+    "en": "Imported brands"
+  },
+  "ui:kv_br_home_more": {
+    "en": "Also {list} and every other brand sold in Korea.",
+    "note": "{list} is a comma-separated list of brand names (Chevrolet Korea, Volkswagen, Toyota, Volvo, Porsche)."
+  },
+  "d:0": {
+    "en": "Hyundai passenger cars, built in South Korea"
+  },
+  "d:1": {
+    "en": "Hyundai SUVs, built in South Korea"
+  },
+  "d:2": {
+    "en": "Sold abroad as Elantra"
+  },
+  "d:3": {
+    "en": "Mid-size sedan"
+  },
+  "d:4": {
+    "en": "Large sedan"
+  },
+  "d:5": {
+    "en": "Compact SUV"
+  },
+  "d:6": {
+    "en": "Mid-size SUV"
+  },
+  "d:7": {
+    "en": "Large SUV"
+  },
+  "d:8": {
+    "en": "Small SUV"
+  },
+  "d:9": {
+    "en": "Van and MPV"
+  },
+  "d:10": {
+    "en": "Electric crossover"
+  },
+  "d:11": {
+    "en": "Kia passenger cars, built in South Korea"
+  },
+  "d:12": {
+    "en": "Kia SUVs and MPVs, built in South Korea"
+  },
+  "d:13": {
+    "en": "MPV"
+  },
+  "d:14": {
+    "en": "Sold abroad as Picanto"
+  },
+  "d:15": {
+    "en": "City car"
+  },
+  "d:16": {
+    "en": "Genesis, built in South Korea"
+  },
+  "d:17": {
+    "en": "Sport sedan"
+  },
+  "d:18": {
+    "en": "Executive sedan"
+  },
+  "d:19": {
+    "en": "Flagship sedan"
+  },
+  "d:20": {
+    "en": "KGM / SsangYong, built in South Korea"
+  },
+  "d:21": {
+    "en": "Pickup"
+  },
+  "d:22": {
+    "en": "Renault Korea (formerly Renault Samsung)"
+  },
+  "d:23": {
+    "en": "Sold abroad as Arkana"
+  },
+  "d:24": {
+    "en": "GM Korea, sold as Chevrolet"
+  },
+  "d:25": {
+    "en": "Sports sedan"
+  },
+  "d:26": {
+    "en": "Luxury sedan"
+  },
+  "d:27": {
+    "en": "Flagship SUV"
+  },
+  "d:28": {
+    "en": "Compact executive"
+  },
+  "d:29": {
+    "en": "Four-door coupe"
+  },
+  "d:30": {
+    "en": "Compact sedan"
+  },
+  "d:31": {
+    "en": "Electric SUV"
+  },
+  "d:32": {
+    "en": "Hatchback"
+  },
+  "d:33": {
+    "en": "Fastback"
+  },
+  "d:34": {
+    "en": "Hybrid"
+  },
+  "d:35": {
+    "en": "Electric sedan"
+  },
+  "d:36": {
+    "en": "Electric luxury sedan"
+  },
+  "d:37": {
+    "en": "Sports car"
+  },
+  "d:38": {
+    "en": "Electric sports sedan"
+  }
+}

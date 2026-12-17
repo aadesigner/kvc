@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "encar-vin-check",
+    "name": "Encar",
+    "kr": "엔카",
+    "acc": "#E63946",
+    "visual": "stack",
+    "car": "bmw-5",
+    "cardIcons": [
+      "i-car",
+      "i-wreck",
+      "i-gauge"
+    ],
+    "findTones": [
+      "r",
+      "a",
+      "g"
+    ]
+  },
+  {
+    "slug": "kb-chachacha-vin-check",
+    "name": "KB Chachacha",
+    "kr": "KB차차차",
+    "acc": "#F5B83D",
+    "visual": "price",
+    "car": "mb-glc",
+    "cardIcons": [
+      "i-won",
+      "i-car",
+      "i-plate"
+    ],
+    "findTones": [
+      "r",
+      "a",
+      "g"
+    ]
+  },
+  {
+    "slug": "kcar-vin-check",
+    "name": "K Car",
+    "kr": "케이카",
+    "acc": "#2F5BEA",
+    "visual": "cert",
+    "car": "audi-a6",
+    "cardIcons": [
+      "i-shield",
+      "i-car",
+      "i-gauge"
+    ],
+    "findTones": [
+      "r",
+      "a",
+      "r"
+    ]
+  },
+  {
+    "slug": "bobaedream-vin-check",
+    "name": "Bobaedream",
+    "kr": "보배드림",
+    "acc": "#7C4DFF",
+    "visual": "ad",
+    "car": "renault-qm6",
+    "cardIcons": [
+      "i-wreck",
+      "i-plate",
+      "i-gauge"
+    ],
+    "findTones": [
+      "r",
+      "a",
+      "g"
+    ]
+  },
+  {
+    "slug": "mango-car-vin-check",
+    "name": "Mango Car",
+    "kr": "망고카",
+    "acc": "#F59E0B",
+    "visual": "journey",
+    "car": "kia-sportage",
+    "cardIcons": [
+      "i-camera",
+      "i-plate",
+      "i-gauge"
+    ],
+    "findTones": [
+      "r",
+      "a",
+      "g"
+    ]
+  },
+  {
+    "slug": "autowini-vin-check",
+    "name": "Autowini",
+    "kr": "오토위니",
+    "acc": "#0EA5E9",
+    "visual": "export",
+    "car": "bmw-5",
+    "cardIcons": [
+      "i-drop",
+      "i-wreck",
+      "i-gauge"
+    ],
+    "findTones": [
+      "r",
+      "g",
+      "g"
+    ]
+  }
+]

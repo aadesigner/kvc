@@ -1,0 +1,754 @@
+{
+ "main:checkout_card_invalid_field": {
+  "en": "Invalid value",
+  "cur": "قيمة غير صالحة"
+ },
+ "main:checkout_unknown_vehicle": {
+  "en": "Unknown vehicle",
+  "cur": "مركبة غير معروفة"
+ },
+ "main:checkout_mock_not_flagged": {
+  "en": "Not flagged",
+  "cur": "غير مُعلَّم"
+ },
+ "main:checkout_mock_not_reported": {
+  "en": "Not reported",
+  "cur": "غير مُبلَّغ عنه"
+ },
+ "main:retry": {
+  "en": "Retry",
+  "cur": "إعادة المحاولة"
+ },
+ "main:vin_result_screenshot_notice": {
+  "en": "Screenshots are permitted; right-click saving is disabled for this report.",
+  "cur": "يُسمح بالتقاط الشاشة؛ حفظ النقر بالزر الأيمن معطل لهذا التقرير."
+ },
+ "main:auth_error_google_failed": {
+  "en": "Google sign-in failed. Please try again.",
+  "cur": "فشل تسجيل الدخول عبر Google. يرجى المحاولة مرة أخرى."
+ },
+ "main:auth_error_google_unverified": {
+  "en": "Your Google account email is not verified.",
+  "cur": "البريد الإلكتروني لحساب Google غير مُتحقَّق منه."
+ },
+ "main:auth_error_facebook_failed": {
+  "en": "Facebook sign-in failed. Please try again.",
+  "cur": "فشل تسجيل الدخول عبر Facebook. يرجى المحاولة مرة أخرى."
+ },
+ "main:auth_error_facebook_no_email": {
+  "en": "Your Facebook account has no verified email. Please use email sign-in.",
+  "cur": "حساب Facebook لا يحتوي على بريد إلكتروني مُتحقَّق منه. استخدم تسجيل الدخول بالبريد."
+ },
+ "main:auth_error_linkedin_failed": {
+  "en": "LinkedIn sign-in failed. Please try again.",
+  "cur": "فشل تسجيل الدخول عبر LinkedIn. يرجى المحاولة مرة أخرى."
+ },
+ "main:auth_error_linkedin_no_email": {
+  "en": "Your LinkedIn account has no verified email. Please use email sign-in.",
+  "cur": "حساب LinkedIn لا يحتوي على بريد إلكتروني مُتحقَّق منه. استخدم التسجيل بالبريد."
+ },
+ "main:auth_error_linkedin_unverified": {
+  "en": "Your LinkedIn account email is not verified.",
+  "cur": "البريد الإلكتروني لحساب LinkedIn غير مُتحقَّق منه."
+ },
+ "main:auth_error_banned": {
+  "en": "Your account has been suspended.",
+  "cur": "تم تعليق حسابك."
+ },
+ "main:auth_error_invalid_credentials": {
+  "en": "Invalid email or password.",
+  "cur": "البريد الإلكتروني أو كلمة المرور غير صحيحة."
+ },
+ "main:auth_error_login_lockout": {
+  "en": "Too many failed attempts. Please wait and try again.",
+  "cur": "محاولات فاشلة كثيرة. انتظر قليلاً وحاول مرة أخرى."
+ },
+ "main:auth_error_signin_failed": {
+  "en": "Sign-in failed. Please try again.",
+  "cur": "فشل تسجيل الدخول. يرجى المحاولة مرة أخرى."
+ },
+ "main:auth_error_signup_failed": {
+  "en": "Couldn't create your account. Please try again.",
+  "cur": "تعذّر إنشاء الحساب. يرجى المحاولة مرة أخرى."
+ },
+ "main:auth_error_email_exists": {
+  "en": "An account with this email already exists. Try signing in instead.",
+  "cur": "يوجد حساب بهذا البريد بالفعل. جرّب تسجيل الدخول."
+ },
+ "main:dashboard_mileage_verified": {
+  "en": "Mileage verified",
+  "cur": "تم التحقق من المسافة المقطوعة"
+ },
+ "main:dashboard_mileage_unavailable": {
+  "en": "Mileage unavailable",
+  "cur": "المسافة المقطوعة غير متاحة"
+ },
+ "main:dashboard_accidents_found": {
+  "en": "Accidents found",
+  "cur": "تم العثور على حوادث"
+ },
+ "main:dashboard_no_accidents": {
+  "en": "No accidents",
+  "cur": "لا حوادث"
+ },
+ "main:report_no_accidents_header": {
+  "en": "No accidents found",
+  "cur": "لم يتم العثور على حوادث"
+ },
+ "main:dashboard_filter_label": {
+  "en": "Sort by",
+  "cur": "ترتيب حسب"
+ },
+ "main:dashboard_filter_newest": {
+  "en": "Recently checked",
+  "cur": "المفحوصة مؤخراً"
+ },
+ "main:dashboard_filter_oldest": {
+  "en": "Oldest first",
+  "cur": "الأقدم أولاً"
+ },
+ "main:dashboard_filter_year_new": {
+  "en": "Newest year",
+  "cur": "أحدث سنة"
+ },
+ "main:dashboard_filter_year_old": {
+  "en": "Oldest year",
+  "cur": "أقدم سنة"
+ },
+ "main:checkout_instant_delivery": {
+  "en": "Delivered within seconds in most cases. If database checks are still running, we'll email you when your report is ready.",
+  "cur": "يُسلَّم في غضون ثوانٍ في معظم الحالات. إذا كان فحص قواعد البيانات لا يزال جارياً، سنرسل إليك بريداً عند جاهزية التقرير."
+ },
+ "main:checkout_checks_badge": {
+  "en": "{n} checks",
+  "cur": "{n} فحوصات"
+ },
+ "main:checkout_report_title": {
+  "en": "Car History Report",
+  "cur": "تقرير تاريخ السيارة"
+ },
+ "main:desc_salvage": {
+  "en": "Identifies total-loss, flood damage, and rebuilt title vehicles.",
+  "cur": "يحدد سيارات الخسارة الكلية وأضرار الفيضانات والسيارات المُعاد تسجيلها."
+ },
+ "main:desc_theft_records": {
+  "en": "Cross-checks insurance filings and private marketplace data for stolen vehicle flags.",
+  "cur": "يتحقق من وثائق التأمين وبيانات الأسواق الخاصة لبلاغات سرقة السيارات."
+ },
+ "main:desc_ownership": {
+  "en": "Number of previous owners and estimated time between transfers.",
+  "cur": "عدد المالكين السابقين والوقت المقدّر بين عمليات النقل."
+ },
+ "main:desc_title_registration": {
+  "en": "Title status, lien records, and registration history by state/country.",
+  "cur": "حالة لقب الملكية، سجلات الرهن، وتاريخ التسجيل حسب الولاية/الدولة."
+ },
+ "main:desc_technical_specs": {
+  "en": "Engine, transmission, trim level, and factory options direct from VIN.",
+  "cur": "المحرك، ناقل الحركة، مستوى التجهيز، والخيارات المصنعية مباشرةً من VIN."
+ },
+ "main:pricing_title_registration": {
+  "en": "Title & Registration",
+  "cur": "لقب الملكية والتسجيل"
+ },
+ "main:dashboard_mileage_label": {
+  "en": "Mileage",
+  "cur": "عداد المسافة"
+ },
+ "main:dashboard_salvage_label": {
+  "en": "Salvage",
+  "cur": "إجمالي الخسارة"
+ },
+ "main:dashboard_stolen_label": {
+  "en": "Stolen",
+  "cur": "مسروقة"
+ },
+ "main:dashboard_salvage_val": {
+  "en": "Not flagged ✓",
+  "cur": "غير مصنّفة ✓"
+ },
+ "main:dashboard_stolen_val": {
+  "en": "Not reported ✓",
+  "cur": "غير مُبلّغ عنها ✓"
+ },
+ "main:what_you_get_sub": {
+  "en": "Everything included in one report — no upsells, no subscriptions.",
+  "cur": "كل شيء مشمول في تقرير واحد — بدون بيع إضافي أو اشتراكات."
+ },
+ "main:pricing_no_subscription": {
+  "en": "Free account · No subscription · Delivery in seconds",
+  "cur": "حساب مجاني · بدون اشتراك · تسليم في ثوانٍ"
+ },
+ "main:pricing_hero_account": {
+  "en": "Free account · No subscription",
+  "cur": "حساب مجاني · بدون اشتراك"
+ },
+ "main:pricing_feature_accidents": {
+  "en": "Accident records",
+  "cur": "سجلات الحوادث"
+ },
+ "main:pricing_customers_say": {
+  "en": "From people who checked first",
+  "cur": "من ناس فحصوا قبل ما يدفعوا"
+ },
+ "main:pricing_compare_feature": {
+  "en": "Feature",
+  "cur": "الميزة"
+ },
+ "main:pricing_compare_price": {
+  "en": "Price",
+  "cur": "السعر"
+ },
+ "main:pricing_compare_instant": {
+  "en": "Delivery in seconds in most cases",
+  "cur": "التسليم خلال ثوانٍ في معظم الحالات"
+ },
+ "main:pricing_compare_official": {
+  "en": "Multi-source records",
+  "cur": "سجلات متعددة المصادر"
+ },
+ "main:pricing_compare_odometer": {
+  "en": "Odometer check",
+  "cur": "فحص العداد"
+ },
+ "main:pricing_compare_countries": {
+  "en": "50+ countries",
+  "cur": "50+ دولة"
+ },
+ "main:pricing_compare_dealer": {
+  "en": "Dealer",
+  "cur": "الوكيل"
+ },
+ "main:pricing_compare_seller": {
+  "en": "Seller",
+  "cur": "البائع"
+ },
+ "main:pricing_compare_free_risky": {
+  "en": "Free (risky)",
+  "cur": "مجاني (غير آمن)"
+ },
+ "main:pricing_compare_sometimes": {
+  "en": "sometimes",
+  "cur": "أحياناً"
+ },
+ "main:testimonials_subtitle": {
+  "en": "Some walked away, some bought with ease. Nobody paid without knowing.",
+  "cur": "بعضهم انصرف، وبعضهم اشترى براحة. ما أحد دفع وهو لا يعلم."
+ },
+ "main:testimonials_trust_badge": {
+  "en": "4.9/5 average rating",
+  "cur": "متوسط التقييم 4.9/5"
+ },
+ "main:market_value": {
+  "en": "Market value",
+  "cur": "القيمة السوقية"
+ },
+ "main:layout_language": {
+  "en": "Language",
+  "cur": "اللغة"
+ },
+ "main:layout_theme": {
+  "en": "Theme",
+  "cur": "السمة"
+ },
+ "main:severity_high": {
+  "en": "High Risk",
+  "cur": "مخاطرة عالية"
+ },
+ "main:severity_medium": {
+  "en": "Medium",
+  "cur": "متوسط"
+ },
+ "main:severity_low": {
+  "en": "Low",
+  "cur": "منخفض"
+ },
+ "main:vin_result_share": {
+  "en": "Save or share this report",
+  "cur": "احفظ هذا التقرير أو شاركه"
+ },
+ "main:vin_result_share_desc": {
+  "en": "Print it as PDF or share the link directly.",
+  "cur": "اطبعه كـ PDF أو شارك الرابط مباشرة."
+ },
+ "main:vin_result_print": {
+  "en": "Print / Save PDF",
+  "cur": "طباعة / حفظ PDF"
+ },
+ "main:vin_result_copy_link": {
+  "en": "Copy Link",
+  "cur": "نسخ الرابط"
+ },
+ "main:salvage_clear_desc": {
+  "en": "No salvage, total-loss, or rebuilt title records found.",
+  "cur": "لم يتم العثور على سجلات إنقاذ أو خسارة كلية أو إعادة بناء."
+ },
+ "main:salvage_flagged": {
+  "en": "Salvage / Write-off flagged",
+  "cur": "مركبة منقذة / مشطوبة"
+ },
+ "main:salvage_flagged_desc": {
+  "en": "Total-loss or salvage title on record.",
+  "cur": "خسارة كلية أو لقب إنقاذ في السجلات."
+ },
+ "main:theft_clear_desc": {
+  "en": "No theft reports found across checked sources.",
+  "cur": "لم يتم العثور على تقارير سرقة في المصادر التي تم فحصها."
+ },
+ "main:theft_flagged": {
+  "en": "Vehicle reported as stolen",
+  "cur": "تم الإبلاغ عن السيارة كمسروقة"
+ },
+ "main:theft_flagged_desc": {
+  "en": "Flagged in checked marketplace & insurance sources.",
+  "cur": "مُبلَّغ عنه في مصادر الأسواق والتأمين."
+ },
+ "main:owner_single": {
+  "en": "Single owner — excellent",
+  "cur": "مالك واحد — ممتاز"
+ },
+ "main:owner_low": {
+  "en": "Low owner count",
+  "cur": "عدد منخفض من الملاك"
+ },
+ "main:owner_many_suffix": {
+  "en": "owners — recorded",
+  "cur": "مُلّاك — مُسجّلون"
+ },
+ "main:contact_support": {
+  "en": "Contact Support",
+  "cur": "تواصل مع الدعم"
+ },
+ "main:checkout_step_vin": {
+  "en": "Enter VIN",
+  "cur": "أدخل رقم VIN"
+ },
+ "main:checkout_step_pay": {
+  "en": "Payment",
+  "cur": "الدفع"
+ },
+ "main:checkout_step_done": {
+  "en": "Done",
+  "cur": "تم"
+ },
+ "main:pw_req_min_length": {
+  "en": "At least 6 characters",
+  "cur": "6 أحرف على الأقل"
+ },
+ "main:pw_req_letter": {
+  "en": "At least one letter",
+  "cur": "حرف واحد على الأقل"
+ },
+ "main:pw_req_number": {
+  "en": "At least one number",
+  "cur": "رقم واحد على الأقل"
+ },
+ "main:pw_strength_weak": {
+  "en": "Weak",
+  "cur": "ضعيف"
+ },
+ "main:pw_strength_fair": {
+  "en": "Fair",
+  "cur": "مقبول"
+ },
+ "main:pw_strength_good": {
+  "en": "Good",
+  "cur": "جيد"
+ },
+ "main:pw_strength_strong": {
+  "en": "Strong",
+  "cur": "قوي"
+ },
+ "main:error_password_weak": {
+  "en": "Use at least 6 characters with a letter and a number.",
+  "cur": "استخدم 6 أحرف على الأقل مع حرف ورقم."
+ },
+ "main:error_password_needs_letter": {
+  "en": "Password must include a letter.",
+  "cur": "يجب أن تتضمن كلمة المرور حرفاً."
+ },
+ "main:error_password_needs_lowercase": {
+  "en": "Password must include a lowercase letter.",
+  "cur": "يجب أن تتضمن كلمة المرور حرفاً صغيراً."
+ },
+ "main:error_password_needs_uppercase": {
+  "en": "Password must include an uppercase letter.",
+  "cur": "يجب أن تتضمن كلمة المرور حرفاً كبيراً."
+ },
+ "main:error_password_needs_number": {
+  "en": "Password must include a number.",
+  "cur": "يجب أن تتضمن كلمة المرور رقماً."
+ },
+ "main:error_password_already_set": {
+  "en": "A password is already set for this account.",
+  "cur": "تم تعيين كلمة مرور لهذا الحساب بالفعل."
+ },
+ "main:auth_password_show": {
+  "en": "Show password",
+  "cur": "إظهار كلمة المرور"
+ },
+ "main:auth_password_hide": {
+  "en": "Hide password",
+  "cur": "إخفاء كلمة المرور"
+ },
+ "main:set_password_title": {
+  "en": "Create a password",
+  "cur": "إنشاء كلمة مرور"
+ },
+ "main:set_password_subtitle": {
+  "en": "Add a password so you can also sign in with your email.",
+  "cur": "أضف كلمة مرور لتتمكن أيضاً من تسجيل الدخول بالبريد الإلكتروني."
+ },
+ "main:set_password_submit": {
+  "en": "Save password",
+  "cur": "حفظ كلمة المرور"
+ },
+ "main:set_password_submitting": {
+  "en": "Saving password…",
+  "cur": "جارٍ حفظ كلمة المرور…"
+ },
+ "main:set_password_done_title": {
+  "en": "Password saved",
+  "cur": "تم حفظ كلمة المرور"
+ },
+ "main:set_password_done_desc": {
+  "en": "You can now sign in with email or continue using Google.",
+  "cur": "يمكنك الآن تسجيل الدخول بالبريد الإلكتروني أو متابعة استخدام Google."
+ },
+ "main:pricing_save": {
+  "en": "Save {n}%",
+  "cur": "وفّر {n}٪"
+ },
+ "main:free_decoder_badge": {
+  "en": "100% Free — No Registration",
+  "cur": "مجاني 100% — بدون تسجيل"
+ },
+ "main:nav_purchases": {
+  "en": "Purchases",
+  "cur": "المشتريات"
+ },
+ "main:free_decoder_title": {
+  "en": "Free VIN Decoder",
+  "cur": "فك تشفير VIN مجاناً"
+ },
+ "main:free_decoder_title_lead": {
+  "en": "Free",
+  "cur": "فك تشفير"
+ },
+ "main:free_decoder_title_highlight": {
+  "en": "VIN decoder",
+  "cur": "VIN مجاناً"
+ },
+ "main:free_decoder_subtitle": {
+  "en": "Decode any VIN free — year, make, model, engine. Then unlock a full vehicle history report for accidents, salvage and theft.",
+  "cur": "فك تشفير أي رقم VIN فوراً — احصل على السنة والماركة والموديل والمحرك والمزيد. لا يلزم حساب."
+ },
+ "main:free_decoder_decode_btn": {
+  "en": "Decode",
+  "cur": "فك التشفير"
+ },
+ "main:free_decoder_register_required": {
+  "en": "Register for a free account to use the free VIN decoder.",
+  "cur": "سجّل حسابًا مجانيًا لاستخدام فك تشفير VIN المجاني."
+ },
+ "main:free_decoder_trust_no_reg": {
+  "en": "No registration",
+  "cur": "بدون تسجيل"
+ },
+ "main:free_decoder_decoded_vin": {
+  "en": "Decoded VIN",
+  "cur": "رقم VIN المفكوك"
+ },
+ "main:free_decoder_check_valid": {
+  "en": "Check digit valid",
+  "cur": "رقم الفحص صحيح"
+ },
+ "main:free_decoder_check_invalid": {
+  "en": "Check digit invalid",
+  "cur": "رقم الفحص غير صحيح"
+ },
+ "main:free_decoder_source_nhtsa": {
+  "en": "Source: NHTSA (North America)",
+  "cur": "المصدر: NHTSA (أمريكا الشمالية)"
+ },
+ "main:free_decoder_source_local": {
+  "en": "Source: Local decoder",
+  "cur": "المصدر: مفكك محلي"
+ },
+ "main:free_decoder_instant_preview": {
+  "en": "Instant preview",
+  "cur": "معاينة فورية"
+ },
+ "main:free_decoder_enriching": {
+  "en": "Enriching with provider data",
+  "cur": "جاري الإثراء ببيانات المزودين"
+ },
+ "main:free_decoder_enriching_btn": {
+  "en": "Enriching…",
+  "cur": "جاري الإثراء…"
+ },
+ "main:free_decoder_results_title": {
+  "en": "Decoded Specifications",
+  "cur": "المواصفات المفككة"
+ },
+ "main:free_decoder_field_year": {
+  "en": "Model Year",
+  "cur": "سنة الموديل"
+ },
+ "main:free_decoder_field_manufacture_year": {
+  "en": "Manufacture Year",
+  "cur": "سنة التصنيع"
+ },
+ "main:free_decoder_manufacture_year_not_in_vin": {
+  "en": "Not encoded in VIN",
+  "cur": "غير مُرمَّز في رقم الهيكل"
+ },
+ "main:free_decoder_field_make": {
+  "en": "Make",
+  "cur": "الماركة"
+ },
+ "main:free_decoder_field_model": {
+  "en": "Model",
+  "cur": "الموديل"
+ },
+ "main:free_decoder_field_manufacturer": {
+  "en": "Manufacturer",
+  "cur": "الشركة المصنعة"
+ },
+ "main:free_decoder_field_body": {
+  "en": "Body Style",
+  "cur": "شكل الهيكل"
+ },
+ "main:free_decoder_field_cylinders": {
+  "en": "Engine Cylinders",
+  "cur": "عدد الأسطوانات"
+ },
+ "main:free_decoder_field_displacement": {
+  "en": "Displacement",
+  "cur": "سعة المحرك"
+ },
+ "main:free_decoder_field_fuel": {
+  "en": "Fuel Type",
+  "cur": "نوع الوقود"
+ },
+ "main:free_decoder_field_drive": {
+  "en": "Drive Type",
+  "cur": "نوع الدفع"
+ },
+ "main:free_decoder_field_transmission": {
+  "en": "Transmission",
+  "cur": "ناقل الحركة"
+ },
+ "main:free_decoder_field_vehicle_type": {
+  "en": "Vehicle Type",
+  "cur": "نوع المركبة"
+ },
+ "main:free_decoder_field_origin": {
+  "en": "Country of Origin",
+  "cur": "بلد المنشأ"
+ },
+ "main:label_on_hold": {
+  "en": "On Hold",
+  "cur": "معلق"
+ },
+ "main:label_stationary": {
+  "en": "Stationary",
+  "cur": "غير متحرك"
+ },
+ "main:label_engine_starts": {
+  "en": "Engine Starts",
+  "cur": "المحرك يعمل"
+ },
+ "main:label_starts": {
+  "en": "Starts",
+  "cur": "يعمل"
+ },
+ "main:label_enhanced": {
+  "en": "Enhanced",
+  "cur": "محسّن"
+ },
+ "main:label_bid": {
+  "en": "Bid",
+  "cur": "عطاء"
+ },
+ "main:label_reopened": {
+  "en": "Reopened",
+  "cur": "أُعيد فتحه"
+ },
+ "main:label_future": {
+  "en": "Future",
+  "cur": "قادم"
+ },
+ "main:label_unknown": {
+  "en": "Unknown",
+  "cur": "غير معروف"
+ },
+ "main:history_show_all": {
+  "en": "Show all ({count})",
+  "cur": "عرض الكل ({count})"
+ },
+ "main:history_show_less": {
+  "en": "Show less",
+  "cur": "عرض أقل"
+ },
+ "main:processing_retrieving_data": {
+  "en": "Retrieving vehicle data…",
+  "cur": "جارٍ استرجاع بيانات المركبة…"
+ },
+ "main:vin_hero_prev_photo": {
+  "en": "Previous photo",
+  "cur": "الصورة السابقة"
+ },
+ "main:vin_hero_next_photo": {
+  "en": "Next photo",
+  "cur": "الصورة التالية"
+ },
+ "main:vin_hero_go_to_photo": {
+  "en": "Go to photo",
+  "cur": "انتقل إلى الصورة"
+ },
+ "main:maintenance_badge": {
+  "en": "Maintenance in progress",
+  "cur": "صيانة جارية"
+ },
+ "main:maintenance_title": {
+  "en": "We'll be back soon",
+  "cur": "سنعود قريبًا"
+ },
+ "main:maintenance_subtitle": {
+  "en": "We are updating KoreaVinCheck to serve Korean VIN checks even better.",
+  "cur": "نقوم ببعض الأعمال على koreavincheck لتحسين تجربتك."
+ },
+ "main:maintenance_body": {
+  "en": "Thank you for your patience. Please check back in a little while.",
+  "cur": "شكرًا لصبرك. يُرجى المحاولة مرة أخرى بعد قليل."
+ },
+ "main:maintenance_back_home": {
+  "en": "Back to home",
+  "cur": "العودة إلى الصفحة الرئيسية"
+ },
+ "main:maintenance_feature_free_decoder": {
+  "en": "The free VIN decoder is temporarily unavailable while we make improvements.",
+  "cur": "مُفكّك VIN المجاني غير متاح مؤقتًا أثناء التحسينات."
+ },
+ "main:maintenance_feature_checkout": {
+  "en": "Checkout is temporarily unavailable. Your account and existing reports are safe.",
+  "cur": "الدفع غير متاح مؤقتًا. حسابك وتقاريرك الحالية آمنة."
+ },
+ "main:maintenance_feature_vin_reports": {
+  "en": "VIN reports are temporarily unavailable while we complete scheduled maintenance.",
+  "cur": "تقارير VIN غير متاحة مؤقتًا أثناء الصيانة المجدولة."
+ },
+ "main:vin_lookup_disabled_title": {
+  "en": "VIN checking temporarily unavailable",
+  "cur": "فحص VIN غير متاح مؤقتًا"
+ },
+ "main:vin_lookup_disabled_body": {
+  "en": "We're working on improvements right now. Paid VIN checks are paused — please try again shortly.",
+  "cur": "نعمل على تحسينات حاليًا. تم إيقاف فحص VIN المدفوع مؤقتًا — يُرجى المحاولة لاحقًا."
+ },
+ "main:home_country_china_h0": {
+  "en": "National registration & export records",
+  "cur": "بيانات التسجيل الوطنية والتصدير"
+ },
+ "main:home_country_china_h1": {
+  "en": "Accident repair & insurance history",
+  "cur": "سجل إصلاح الحوادث والتأمين"
+ },
+ "main:home_country_china_h2": {
+  "en": "Salvage & write-off flags",
+  "cur": "علامات الإتلاف والشطب"
+ },
+ "main:footer_china_heading": {
+  "en": "China",
+  "cur": "الصين"
+ },
+ "main:footer_china_link_1": {
+  "en": "Chinese used EV history",
+  "cur": "تاريخ السيارات الكهربائية المستعملة الصينية"
+ },
+ "main:footer_china_link_2": {
+  "en": "Export & registration records",
+  "cur": "سجلات التصدير والتسجيل"
+ },
+ "main:footer_china_link_3": {
+  "en": "Odometer & accident history",
+  "cur": "عداد المسافات وسجل الحوادث"
+ },
+ "main:footer_china_link_4": {
+  "en": "BYD Geely NIO history",
+  "cur": "تاريخ BYD وGeely وNIO"
+ },
+ "main:home_country_uae_h0": {
+  "en": "GCC registration & import records",
+  "cur": "بيانات تسجيل مجلس التعاون والاستيراد"
+ },
+ "main:home_country_uae_h1": {
+  "en": "Flood damage & accident history",
+  "cur": "سجل أضرار الفيضانات والحوادث"
+ },
+ "main:home_country_uae_h2": {
+  "en": "Luxury import mileage checks",
+  "cur": "فحص كيلومترات واردات السيارات الفاخرة"
+ },
+ "main:footer_uae_heading": {
+  "en": "UAE",
+  "cur": "الإمارات"
+ },
+ "main:footer_uae_link_1": {
+  "en": "Dubai used car history",
+  "cur": "تاريخ السيارات المستعملة في دبي"
+ },
+ "main:footer_uae_link_2": {
+  "en": "GCC import vehicle records",
+  "cur": "سجلات استيراد دول الخليج"
+ },
+ "main:footer_uae_link_3": {
+  "en": "Accident & insurance history",
+  "cur": "سجل الحوادث والتأمين"
+ },
+ "main:footer_uae_link_4": {
+  "en": "Flood & hail damage records",
+  "cur": "أضرار الفيضانات والبَرَد"
+ },
+ "main:nav_continent_asia": {
+  "en": "Asia",
+  "cur": "آسيا"
+ },
+ "main:nav_continent_americas": {
+  "en": "Americas",
+  "cur": "الأمريكتان"
+ },
+ "main:demo_card_origin_china": {
+  "en": "China",
+  "cur": "الصين"
+ },
+ "main:demo_card_origin_uae": {
+  "en": "UAE",
+  "cur": "الإمارات"
+ },
+ "main:free_decoder_seo_badge": {
+  "en": "VIN lookup guide",
+  "cur": "دليل VIN"
+ },
+ "main:free_decoder_seo_title": {
+  "en": "Free VIN decoder for BMW, Audi, Mercedes & more",
+  "cur": "فك تشفير VIN مجاني لـ BMW وAudi وMercedes والمزيد"
+ },
+ "main:free_decoder_seo_sub": {
+  "en": "Decode any 17-character VIN to reveal year, make, model, engine and factory data — then unlock the Korean insurance, owner and mileage history with one full report.",
+  "cur": "فك تشفير أي رقم VIN من 17 خانة لمعرفة السنة والصانع والطراز والمحرك وبيانات المصنع — ثم افتح سجل التأمين والملاك والمسافة المقطوعة في كوريا بتقرير كامل واحد."
+ },
+ "main:free_decoder_seo_how_title": {
+  "en": "How the VIN decoder works",
+  "cur": "كيف يعمل فك تشفير VIN"
+ },
+ "main:free_decoder_seo_how_sub": {
+  "en": "Every vehicle identification number follows the ISO 3779 standard. Our decoder reads the WMI, VDS, and VIS sections instantly.",
+  "cur": "كل رقم هيكل يتبع معيار ISO 3779. نقرأ WMI وVDS وVIS فوراً."
+ },
+ "main:free_decoder_seo_step_0_title": {
+  "en": "Enter your 17-digit VIN",
+  "cur": "أدخل VIN من 17 خانة"
+ }
+}

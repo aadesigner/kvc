@@ -1,0 +1,1222 @@
+{
+ "kvd:kv_skip": {
+  "en": "Skip to content",
+  "cur": "انتقل إلى المحتوى"
+ },
+ "kvd:kv_home_aria": {
+  "en": "Korea VIN Check home",
+  "cur": "الصفحة الرئيسية لـ Korea VIN Check"
+ },
+ "kvd:kv_nav_main": {
+  "en": "Main",
+  "cur": "الرئيسية"
+ },
+ "kvd:kv_nav_sample": {
+  "en": "Sample report",
+  "cur": "تقرير نموذجي"
+ },
+ "kvd:kv_nav_checks": {
+  "en": "Checks",
+  "cur": "الفحوصات"
+ },
+ "kvd:kv_nav_what": {
+  "en": "What to check",
+  "cur": "ما الذي يجب فحصه"
+ },
+ "kvd:kv_nav_sites": {
+  "en": "Found it on a Korean site?",
+  "cur": "وجدتها في موقع كوري؟"
+ },
+ "kvd:kv_nav_import": {
+  "en": "Importing a car from Korea",
+  "cur": "استيراد سيارة من كوريا"
+ },
+ "kvd:kv_nav_open_sample": {
+  "en": "Open the sample report",
+  "cur": "افتح التقرير النموذجي"
+ },
+ "kvd:kv_chk_history": {
+  "en": "Full history report",
+  "cur": "تقرير التاريخ الكامل"
+ },
+ "kvd:kv_chk_history_d": {
+  "en": "Every record in one report",
+  "cur": "كل السجلات في تقرير واحد"
+ },
+ "kvd:kv_chk_accident": {
+  "en": "Accident history",
+  "cur": "سجل الحوادث"
+ },
+ "kvd:kv_chk_accident_d": {
+  "en": "Claims, repair costs, panels",
+  "cur": "المطالبات وتكاليف الإصلاح والأجزاء"
+ },
+ "kvd:kv_chk_mileage": {
+  "en": "Mileage check",
+  "cur": "فحص المسافة المقطوعة"
+ },
+ "kvd:kv_chk_mileage_d": {
+  "en": "Spot a rolled-back odometer",
+  "cur": "اكتشف التلاعب بالعداد"
+ },
+ "kvd:kv_chk_guide": {
+  "en": "Korean car VIN guide",
+  "cur": "دليل VIN للسيارات الكورية"
+ },
+ "kvd:kv_chk_guide_d": {
+  "en": "Plates, VINs and records",
+  "cur": "اللوحات وأرقام VIN والسجلات"
+ },
+ "kvd:kv_mini_findings": {
+  "en": "3 findings",
+  "cur": "3 نتائج"
+ },
+ "kvd:kv_mini_mileage": {
+  "en": "Mileage drop",
+  "cur": "انخفاض في المسافة"
+ },
+ "kvd:kv_mini_accidents": {
+  "en": "4 insured accidents",
+  "cur": "4 حوادث مؤمَّنة"
+ },
+ "kvd:kv_mini_rental": {
+  "en": "Ex-rental car",
+  "cur": "سيارة تأجير سابقة"
+ },
+ "kvd:kv_mini_clear": {
+  "en": "No flood or theft",
+  "cur": "لا فيضانات أو سرقة"
+ },
+ "kvd:kv_clear": {
+  "en": "Clear",
+  "cur": "سليم"
+ },
+ "kvd:kv_login": {
+  "en": "Log in",
+  "cur": "تسجيل الدخول"
+ },
+ "kvd:kv_register": {
+  "en": "Create account",
+  "cur": "إنشاء حساب"
+ },
+ "kvd:kv_logout": {
+  "en": "Log out",
+  "cur": "تسجيل الخروج"
+ },
+ "kvd:kv_admin": {
+  "en": "Admin",
+  "cur": "المشرف"
+ },
+ "kvd:kv_my_reports": {
+  "en": "My reports",
+  "cur": "تقاريري"
+ },
+ "kvd:kv_check_vin": {
+  "en": "Check VIN",
+  "cur": "فحص VIN"
+ },
+ "kvd:kv_menu_open": {
+  "en": "Open menu",
+  "cur": "فتح القائمة"
+ },
+ "kvd:kv_menu_close": {
+  "en": "Close menu",
+  "cur": "إغلاق القائمة"
+ },
+ "kvd:kv_lang_label": {
+  "en": "Language",
+  "cur": "اللغة"
+ },
+ "kvd:kv_footer_desc": {
+  "en": "Vehicle history reports by VIN for any car registered in South Korea, Korean or imported.",
+  "cur": "تقارير تاريخ المركبة عبر رقم VIN لأي سيارة مسجلة في كوريا الجنوبية، كورية كانت أو مستوردة."
+ },
+ "kvd:kv_footer_questions": {
+  "en": "Questions about a report?",
+  "cur": "أسئلة حول تقرير؟"
+ },
+ "kvd:kv_trust_secure": {
+  "en": "Secure checkout",
+  "cur": "دفع آمن"
+ },
+ "kvd:kv_trust_private": {
+  "en": "Private, by VIN only",
+  "cur": "خصوصية تامة، برقم VIN فقط"
+ },
+ "kvd:kv_footer_checks": {
+  "en": "Checks",
+  "cur": "الفحوصات"
+ },
+ "kvd:kv_footer_history": {
+  "en": "History report",
+  "cur": "تقرير التاريخ"
+ },
+ "kvd:kv_footer_accident": {
+  "en": "Accident check",
+  "cur": "فحص الحوادث"
+ },
+ "kvd:kv_footer_mileage": {
+  "en": "Mileage check",
+  "cur": "فحص المسافة المقطوعة"
+ },
+ "kvd:kv_footer_decoder": {
+  "en": "Free VIN decoder",
+  "cur": "فك تشفير VIN مجانًا"
+ },
+ "kvd:kv_footer_sites": {
+  "en": "Listing sites",
+  "cur": "مواقع الإعلانات"
+ },
+ "kvd:kv_footer_company": {
+  "en": "Company",
+  "cur": "الشركة"
+ },
+ "kvd:kv_footer_contact": {
+  "en": "Contact",
+  "cur": "اتصل بنا"
+ },
+ "kvd:kv_footer_account": {
+  "en": "Your account",
+  "cur": "حسابك"
+ },
+ "kvd:kv_footer_loyalty": {
+  "en": "Loyalty",
+  "cur": "الولاء"
+ },
+ "kvd:kv_footer_settings": {
+  "en": "Account settings",
+  "cur": "إعدادات الحساب"
+ },
+ "kvd:kv_footer_purchases": {
+  "en": "Purchases",
+  "cur": "المشتريات"
+ },
+ "kvd:kv_footer_language": {
+  "en": "Language",
+  "cur": "اللغة"
+ },
+ "kvd:kv_footer_legal": {
+  "en": "Legal",
+  "cur": "قانوني"
+ },
+ "kvd:kv_footer_disclaimer": {
+  "en": "Independent service, not affiliated with any Korean authority, insurer or car maker.",
+  "cur": "خدمة مستقلة غير تابعة لأي جهة حكومية كورية أو شركة تأمين أو مصنّع سيارات."
+ },
+ "kvd:kv_mcta": {
+  "en": "Check a car’s history",
+  "cur": "افحص تاريخ السيارة"
+ },
+ "kvd:kv_vin_label": {
+  "en": "VIN · 17 CHARACTERS",
+  "cur": "VIN · 17 خانة"
+ },
+ "kvd:kv_hero_h1": {
+  "en": "Korean car VIN check: see the <g>real history</g> before you buy.",
+  "cur": "فحص VIN للسيارات الكورية: اعرف <g>التاريخ الحقيقي</g> قبل أن تشتري."
+ },
+ "kvd:kv_hero_lead": {
+  "en": "Enter the VIN and get the car’s full Korean history: accidents and repair costs, owners and plates, rental use, mileage, flood and theft.",
+  "cur": "أدخل رقم VIN واحصل على تاريخ السيارة الكامل في كوريا: الحوادث وتكاليف الإصلاح، والملاك واللوحات، واستخدام التأجير، والمسافة المقطوعة، والفيضانات والسرقة."
+ },
+ "kvd:kv_trust_brands": {
+  "en": "Korean and imported cars",
+  "cur": "سيارات كورية ومستوردة"
+ },
+ "kvd:kv_trust_photos": {
+  "en": "Photos when available",
+  "cur": "صور عند توفرها"
+ },
+ "kvd:kv_rc_aria": {
+  "en": "Example report for an Audi A6 2020",
+  "cur": "تقرير نموذجي لسيارة Audi A6 موديل 2020"
+ },
+ "kvd:kv_rc_title": {
+  "en": "Vehicle History Report",
+  "cur": "تقرير تاريخ المركبة"
+ },
+ "kvd:kv_rc_scanning": {
+  "en": "Scanning",
+  "cur": "جارٍ الفحص"
+ },
+ "kvd:kv_rc_reading": {
+  "en": "Reading VIN",
+  "cur": "قراءة VIN"
+ },
+ "kvd:kv_rc_checking": {
+  "en": "Checking records",
+  "cur": "فحص السجلات"
+ },
+ "kvd:kv_rc_ready": {
+  "en": "Report ready",
+  "cur": "التقرير جاهز"
+ },
+ "kvd:kv_rc_meta": {
+  "en": "2.0 TDI · Sedan · 117,319 km",
+  "cur": "2.0 TDI · سيدان · 117,319 كم"
+ },
+ "kvd:kv_rc_issues": {
+  "en": "issues",
+  "cur": "مشكلات"
+ },
+ "kvd:kv_rc_src_insurance": {
+  "en": "Insurance",
+  "cur": "التأمين"
+ },
+ "kvd:kv_rc_src_registry": {
+  "en": "Registry",
+  "cur": "التسجيل"
+ },
+ "kvd:kv_rc_src_mileage": {
+  "en": "Mileage",
+  "cur": "المسافة"
+ },
+ "kvd:kv_rc_src_auctions": {
+  "en": "Auctions",
+  "cur": "المزادات"
+ },
+ "kvd:kv_rc_v_claims": {
+  "en": "4 claims",
+  "cur": "4 مطالبات"
+ },
+ "kvd:kv_rc_v_owners": {
+  "en": "2 owners",
+  "cur": "مالكان اثنان"
+ },
+ "kvd:kv_rc_v_readings": {
+  "en": "9 readings",
+  "cur": "9 قراءات"
+ },
+ "kvd:kv_rc_v_photos": {
+  "en": "12 photos",
+  "cur": "12 صورة"
+ },
+ "kvd:kv_rc_f1_t": {
+  "en": "Mileage rolled back",
+  "cur": "تم إرجاع العداد"
+ },
+ "kvd:kv_rc_f1_s": {
+  "en": "Oct 2022 → Mar 2023",
+  "cur": "أكتوبر 2022 → مارس 2023"
+ },
+ "kvd:kv_rc_f2_t": {
+  "en": "4 insured accidents",
+  "cur": "4 حوادث مؤمَّنة"
+ },
+ "kvd:kv_rc_f2_s": {
+  "en": "Front bumper replaced",
+  "cur": "استبدال المصد الأمامي"
+ },
+ "kvd:kv_rc_f3_t": {
+  "en": "Used as a rental car",
+  "cur": "استُخدمت كسيارة تأجير"
+ },
+ "kvd:kv_rc_f3_s": {
+  "en": "18 months",
+  "cur": "18 شهرًا"
+ },
+ "kvd:kv_rc_f4_t": {
+  "en": "No flood, theft or total loss",
+  "cur": "لا فيضانات أو سرقة أو خسارة كلية"
+ },
+ "kvd:kv_rc_f4_s": {
+  "en": "All registries clear",
+  "cur": "جميع السجلات سليمة"
+ },
+ "kvd:kv_rc_sources": {
+  "en": "sources checked",
+  "cur": "مصادر تم فحصها"
+ },
+ "kvd:kv_rc_pdf": {
+  "en": "PDF ready",
+  "cur": "PDF جاهز"
+ },
+ "kvd:kv_road_incident": {
+  "en": "Accident recorded",
+  "cur": "تم تسجيل حادث"
+ },
+ "kvd:kv_marquee_aria": {
+  "en": "We check every brand registered in Korea",
+  "cur": "نفحص كل علامة تجارية مسجلة في كوريا"
+ },
+ "kvd:kv_why_kicker": {
+  "en": "Why check",
+  "cur": "لماذا الفحص"
+ },
+ "kvd:kv_vs_h2": {
+  "en": "What the seller says vs. <g>what Korea recorded.</g>",
+  "cur": "ما يقوله البائع مقابل <g>ما سجلته كوريا.</g>"
+ },
+ "kvd:kv_vs_sub": {
+  "en": "Sellers abroad often have never seen the car’s Korean history. These are the gaps a report closes, shown with sample data.",
+  "cur": "كثيرًا ما لا يطّلع البائعون في الخارج على تاريخ السيارة في كوريا. هذه هي الفجوات التي يسدها التقرير، معروضة ببيانات نموذجية."
+ },
+ "kvd:kv_tb_listing": {
+  "en": "Seller’s listing",
+  "cur": "إعلان البائع"
+ },
+ "kvd:kv_tb_records": {
+  "en": "Korean records",
+  "cur": "السجلات الكورية"
+ },
+ "kvd:kv_tb_nomatch": {
+  "en": "claims don’t match",
+  "cur": "مطالبات غير مطابقة"
+ },
+ "kvd:kv_tb_replay": {
+  "en": "Replay",
+  "cur": "إعادة"
+ },
+ "kvd:kv_tb_replay_aria": {
+  "en": "Replay the comparison",
+  "cur": "إعادة المقارنة"
+ },
+ "kvd:kv_tr_says": {
+  "en": "Listing says",
+  "cur": "الإعلان يقول"
+ },
+ "kvd:kv_tr_stamp": {
+  "en": "Doesn’t match",
+  "cur": "غير مطابق"
+ },
+ "kvd:kv_tr1_q": {
+  "en": "“No accidents, perfect condition.”",
+  "cur": "«لا حوادث، حالة ممتازة.»"
+ },
+ "kvd:kv_tr1_src": {
+  "en": "Korean insurance · 4 claims",
+  "cur": "التأمين الكوري · 4 مطالبات"
+ },
+ "kvd:kv_tr1_b": {
+  "en": "4 insured accidents, one at fault",
+  "cur": "4 حوادث مؤمَّنة، واحد منها بخطأ السائق"
+ },
+ "kvd:kv_tr1_d": {
+  "en": "₩4,441,700 in repairs · front bumper replaced",
+  "cur": "إصلاحات بقيمة ₩4,441,700 · استبدال المصد الأمامي"
+ },
+ "kvd:kv_tr2_q": {
+  "en": "“One careful private owner.”",
+  "cur": "«مالك خاص واحد وحريص.»"
+ },
+ "kvd:kv_tr2_src": {
+  "en": "Registration · rental use",
+  "cur": "التسجيل · استخدام التأجير"
+ },
+ "kvd:kv_tr2_b": {
+  "en": "Rental fleet car for 18 months",
+  "cur": "سيارة ضمن أسطول تأجير لمدة 18 شهرًا"
+ },
+ "kvd:kv_tr2_d": {
+  "en": "May 2021 – Nov 2022 · then sold on a new plate",
+  "cur": "May 2021 – Nov 2022 · ثم بيعت بلوحة جديدة"
+ },
+ "kvd:kv_tr3_q": {
+  "en": "“Only 81,000 km on the clock.”",
+  "cur": "«81,000 كم فقط على العداد.»"
+ },
+ "kvd:kv_tr3_src": {
+  "en": "Mileage readings · drop found",
+  "cur": "قراءات المسافة · تم رصد انخفاض"
+ },
+ "kvd:kv_tr3_b": {
+  "en": "88,410 km recorded four months earlier",
+  "cur": "سُجّل 88,410 كم قبل أربعة أشهر"
+ },
+ "kvd:kv_tr3_jun": {
+  "en": "Jun 2023",
+  "cur": "يونيو 2023"
+ },
+ "kvd:kv_tr3_oct": {
+  "en": "Oct 2023",
+  "cur": "أكتوبر 2023"
+ },
+ "kvd:kv_how_kicker": {
+  "en": "How it works",
+  "cur": "كيف يعمل"
+ },
+ "kvd:kv_how_h2": {
+  "en": "From VIN to report in three steps",
+  "cur": "من رقم VIN إلى التقرير في ثلاث خطوات"
+ },
+ "kvd:kv_how1_t": {
+  "en": "Enter the VIN",
+  "cur": "أدخل رقم VIN"
+ },
+ "kvd:kv_how1_d": {
+  "en": "17 characters, from the listing, the registration document or the windscreen.",
+  "cur": "17 خانة، تجدها في الإعلان أو وثيقة التسجيل أو الزجاج الأمامي."
+ },
+ "kvd:kv_how2_t": {
+  "en": "Pay securely",
+  "cur": "ادفع بأمان"
+ },
+ "kvd:kv_how2_d": {
+  "en": "One payment, secure checkout.",
+  "cur": "دفعة واحدة وإتمام شراء آمن."
+ },
+ "kvd:kv_how3_t": {
+  "en": "Read your report",
+  "cur": "اقرأ تقريرك"
+ },
+ "kvd:kv_how3_d": {
+  "en": "On the page or as a PDF, saved to your account.",
+  "cur": "على الصفحة أو بصيغة PDF، ومحفوظ في حسابك."
+ },
+ "kvd:kv_price_kicker": {
+  "en": "Pricing",
+  "cur": "الأسعار"
+ },
+ "kvd:kv_price_h2": {
+  "en": "Clear prices.<br/>No subscription.",
+  "cur": "أسعار واضحة.<br/>بدون اشتراك."
+ },
+ "kvd:kv_price_sub": {
+  "en": "Buy one report, or a pack to compare your shortlist. Unused reports never expire.",
+  "cur": "اشترِ تقريراً واحداً أو باقة لمقارنة السيارات التي اخترتها. التقارير غير المستخدمة لا تنتهي صلاحيتها."
+ },
+ "kvd:kv_plan_legend": {
+  "en": "Choose how many reports",
+  "cur": "اختر عدد التقارير"
+ },
+ "kvd:kv_plan1_n": {
+  "en": "1 report",
+  "cur": "تقرير واحد"
+ },
+ "kvd:kv_plan1_d": {
+  "en": "Checking one car",
+  "cur": "لفحص سيارة واحدة"
+ },
+ "kvd:kv_plan3_n": {
+  "en": "3 reports",
+  "cur": "3 تقارير"
+ },
+ "kvd:kv_plan3_d": {
+  "en": "Compare a shortlist, use for any VIN",
+  "cur": "قارن بين عدة سيارات، واستخدمها لأي VIN"
+ },
+ "kvd:kv_plan5_n": {
+  "en": "5 reports",
+  "cur": "5 تقارير"
+ },
+ "kvd:kv_plan5_d": {
+  "en": "For dealers and importers",
+  "cur": "للتجار والمستوردين"
+ },
+ "kvd:kv_plan_badge": {
+  "en": "BEST FOR BUYERS",
+  "cur": "الأنسب للمشترين"
+ },
+ "kvd:kv_per_report": {
+  "en": "per report",
+  "cur": "لكل تقرير"
+ },
+ "kvd:kv_you_pay": {
+  "en": "YOU PAY",
+  "cur": "المبلغ المستحق"
+ },
+ "kvd:kv_sum_1": {
+  "en": "One payment. Unused reports wait in your account.",
+  "cur": "دفعة واحدة. التقارير غير المستخدمة تبقى في حسابك."
+ },
+ "kvd:kv_sum_2": {
+  "en": "Refund if no report can be made for the VIN.",
+  "cur": "استرداد المبلغ إذا تعذّر إنشاء تقرير لرقم VIN."
+ },
+ "kvd:kv_sum_3": {
+  "en": "Every report on the page and as a PDF.",
+  "cur": "كل تقرير على الصفحة وبصيغة PDF."
+ },
+ "kvd:kv_continue_single": {
+  "en": "Enter the VIN to continue",
+  "cur": "أدخل رقم VIN للمتابعة"
+ },
+ "kvd:kv_continue_pay": {
+  "en": "Continue to payment",
+  "cur": "المتابعة إلى الدفع"
+ },
+ "kvd:kv_paylogos": {
+  "en": "Payment methods",
+  "cur": "طرق الدفع"
+ },
+ "kvd:kv_brands_kicker": {
+  "en": "Every brand",
+  "cur": "كل العلامات التجارية"
+ },
+ "kvd:kv_brands_h2": {
+  "en": "Korean or imported.<br/>If it was registered in Korea, we check it.",
+  "cur": "كورية أو مستوردة.<br/>إذا سُجّلت في كوريا، فنحن نفحصها."
+ },
+ "kvd:kv_brands_sub": {
+  "en": "Hyundai and Kia, but also the BMWs, Mercedes and Teslas sold new in Korea and exported later.",
+  "cur": "هيونداي وكيا، وأيضاً سيارات BMW ومرسيدس وتسلا التي بيعت جديدة في كوريا ثم صُدّرت لاحقاً."
+ },
+ "kvd:kv_made_in_korea": {
+  "en": "MADE IN KOREA",
+  "cur": "صناعة كورية"
+ },
+ "kvd:kv_imported": {
+  "en": "IMPORTED",
+  "cur": "مستوردة"
+ },
+ "kvd:kv_brands_more": {
+  "en": "Also Chevrolet Korea, Volkswagen, Toyota, Volvo, Porsche and every other brand sold in Korea.",
+  "cur": "وأيضاً شيفروليه كوريا وفولكسفاغن وتويوتا وفولفو وبورشه وكل علامة أخرى بيعت في كوريا."
+ },
+ "kvd:kv_faq_kicker": {
+  "en": "FAQ",
+  "cur": "الأسئلة الشائعة"
+ },
+ "kvd:kv_faq_h2": {
+  "en": "Questions buyers ask",
+  "cur": "أسئلة يطرحها المشترون"
+ },
+ "kvd:kv_faq_help_t": {
+  "en": "New to Korean cars?",
+  "cur": "جديد على السيارات الكورية؟"
+ },
+ "kvd:kv_faq_help_d": {
+  "en": "Plates, VINs and what the records mean, explained in one guide.",
+  "cur": "اللوحات وأرقام VIN ومعنى السجلات، مشروحة في دليل واحد."
+ },
+ "kvd:kv_faq_help_cta": {
+  "en": "Read the guide",
+  "cur": "اقرأ الدليل"
+ },
+ "kvd:kv_faq1_q": {
+  "en": "Which cars can I check?",
+  "cur": "ما السيارات التي يمكنني فحصها؟"
+ },
+ "kvd:kv_faq1_a": {
+  "en": "Any car that was registered in South Korea, whatever the brand: Hyundai, Kia and Genesis, but also imports such as BMW, Mercedes-Benz, Audi, Toyota or Tesla.",
+  "cur": "أي سيارة سُجّلت في كوريا الجنوبية مهما كانت علامتها: هيونداي وكيا وجينيسيس، وأيضاً المستوردة مثل BMW ومرسيدس بنز وأودي وتويوتا وتسلا."
+ },
+ "kvd:kv_faq2_q": {
+  "en": "Where do I find the VIN?",
+  "cur": "أين أجد رقم VIN؟"
+ },
+ "kvd:kv_faq2_a": {
+  "en": "In the sale listing, on the registration document, at the base of the windscreen on the driver’s side, or on the driver’s door pillar. It is always 17 characters.",
+  "cur": "في إعلان البيع، أو في وثيقة التسجيل، أو أسفل الزجاج الأمامي من جهة السائق، أو على عمود باب السائق. يتكون دائماً من 17 خانة."
+ },
+ "kvd:kv_faq3_q": {
+  "en": "How fast is the report ready?",
+  "cur": "ما سرعة إعداد التقرير؟"
+ },
+ "kvd:kv_faq3_a": {
+  "en": "Most reports are ready within seconds after payment. It opens on the page and as a PDF, and it is saved to your account. If a report takes longer, we email you when it is ready.",
+  "cur": "يكون معظم التقارير جاهزاً خلال ثوانٍ بعد الدفع. يُفتح على الصفحة وبصيغة PDF ويُحفظ في حسابك. وإذا استغرق التقرير وقتاً أطول، سنرسل لك بريداً إلكترونياً عند جاهزيته."
+ },
+ "kvd:kv_faq4_q": {
+  "en": "What if the report cannot be made?",
+  "cur": "ماذا لو تعذّر إنشاء التقرير؟"
+ },
+ "kvd:kv_faq4_a": {
+  "en": "If no history data is found for your VIN, you get a full refund.",
+  "cur": "إذا لم نجد أي بيانات تاريخية لرقم VIN الخاص بك، يُرد إليك المبلغ كاملاً."
+ },
+ "kvd:kv_faq5_q": {
+  "en": "Does the report replace an inspection?",
+  "cur": "هل يغني التقرير عن الفحص؟"
+ },
+ "kvd:kv_faq5_a": {
+  "en": "No. It shows what was recorded. A mechanic tells you what the car is like today. Use both.",
+  "cur": "لا. فهو يعرض ما تم تسجيله. أما الميكانيكي فيخبرك بحالة السيارة اليوم. استخدم الاثنين معاً."
+ },
+ "kvd:kv_cta_h2": {
+  "en": "Buying a car<br/>from Korea?",
+  "cur": "تشتري سيارة<br/>من كوريا؟"
+ },
+ "kvd:kv_cta_p": {
+  "en": "A few minutes now can save you from a flood car, a rental fleet car or a rolled-back odometer.",
+  "cur": "بضع دقائق الآن قد تجنّبك سيارة غارقة، أو سيارة من أسطول تأجير، أو عدّاد مُرجَّع للخلف."
+ },
+ "kvd:kv_cta_vin": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "kvd:kv_sr_h2": {
+  "en": "Click through a real report layout.",
+  "cur": "تصفّح نموذجاً حقيقياً لتصميم التقرير."
+ },
+ "kvd:kv_sr_sub": {
+  "en": "This is how your report reads, section by section. The car and figures in this sample are fictional.",
+  "cur": "هكذا يظهر تقريرك قسماً بعد قسم. السيارة والأرقام في هذا النموذج وهمية."
+ },
+ "kvd:kv_sr_issued": {
+  "en": "Issued 18 Apr 2025, 14:02 KST",
+  "cur": "صدر في 18 Apr 2025، 14:02 بتوقيت كوريا"
+ },
+ "kvd:kv_sr_share": {
+  "en": "Share",
+  "cur": "مشاركة"
+ },
+ "kvd:kv_sr_f_mileage": {
+  "en": "Mileage",
+  "cur": "المسافة المقطوعة"
+ },
+ "kvd:kv_sr_f_first": {
+  "en": "First reg.",
+  "cur": "أول تسجيل"
+ },
+ "kvd:kv_sr_f_owners": {
+  "en": "Owners",
+  "cur": "الملاك"
+ },
+ "kvd:kv_sr_f_fuel": {
+  "en": "Fuel",
+  "cur": "الوقود"
+ },
+ "kvd:kv_sr_jan2020": {
+  "en": "Jan 2020",
+  "cur": "يناير 2020"
+ },
+ "kvd:kv_sr_diesel": {
+  "en": "Diesel",
+  "cur": "ديزل"
+ },
+ "kvd:kv_sr_sections": {
+  "en": "Report sections",
+  "cur": "أقسام التقرير"
+ },
+ "kvd:kv_sr_tab_sum": {
+  "en": "Summary",
+  "cur": "الملخص"
+ },
+ "kvd:kv_sr_tab_tl": {
+  "en": "Timeline",
+  "cur": "التسلسل الزمني"
+ },
+ "kvd:kv_sr_tab_acc": {
+  "en": "Accidents and repairs",
+  "cur": "الحوادث والإصلاحات"
+ },
+ "kvd:kv_sr_tab_pho": {
+  "en": "Photos",
+  "cur": "الصور"
+ },
+ "kvd:kv_sr_tab_mil": {
+  "en": "Mileage",
+  "cur": "المسافة المقطوعة"
+ },
+ "kvd:kv_sr_tab_own": {
+  "en": "Owners and use",
+  "cur": "الملاك والاستخدام"
+ },
+ "kvd:kv_sr_tab_chk": {
+  "en": "Flood, theft, total loss",
+  "cur": "الغرق والسرقة والخسارة الكلية"
+ },
+ "kvd:kv_sr_tab_spec": {
+  "en": "Vehicle details",
+  "cur": "تفاصيل المركبة"
+ },
+ "kvd:kv_sr_get": {
+  "en": "Get a report like this",
+  "cur": "احصل على تقرير مثل هذا"
+ },
+ "kvd:kv_sr_prev": {
+  "en": "Previous section",
+  "cur": "القسم السابق"
+ },
+ "kvd:kv_sr_next": {
+  "en": "Next section",
+  "cur": "القسم التالي"
+ },
+ "kvd:kv_sr_section": {
+  "en": "Section {n}",
+  "cur": "القسم {n}"
+ },
+ "kvd:kv_sr_sum_t": {
+  "en": "Report summary",
+  "cur": "ملخص التقرير"
+ },
+ "kvd:kv_sr_sum_s": {
+  "en": "8 checks completed · data as of 18 Apr 2025",
+  "cur": "اكتمل 8 فحوصات · البيانات حتى 18 Apr 2025"
+ },
+ "kvd:kv_sr_complete": {
+  "en": "Complete",
+  "cur": "مكتمل"
+ },
+ "kvd:kv_sr_status_t": {
+  "en": "3 findings need your attention",
+  "cur": "3 ملاحظات تستدعي انتباهك"
+ },
+ "kvd:kv_sr_status_s": {
+  "en": "5 of 8 checks are clear. Review the findings below before you buy.",
+  "cur": "5 من 8 فحوصات سليمة. راجع الملاحظات أدناه قبل الشراء."
+ },
+ "kvd:kv_sr_meter_f": {
+  "en": "3 FINDINGS",
+  "cur": "3 ملاحظات"
+ },
+ "kvd:kv_sr_meter_c": {
+  "en": "5 CLEAR",
+  "cur": "5 سليمة"
+ },
+ "kvd:kv_sr_th_sev": {
+  "en": "Severity",
+  "cur": "الخطورة"
+ },
+ "kvd:kv_sr_th_find": {
+  "en": "Finding",
+  "cur": "الملاحظة"
+ },
+ "kvd:kv_sr_th_det": {
+  "en": "Details",
+  "cur": "التفاصيل"
+ },
+ "kvd:kv_sr_high": {
+  "en": "High",
+  "cur": "عالية"
+ },
+ "kvd:kv_sr_med": {
+  "en": "Medium",
+  "cur": "متوسطة"
+ },
+ "kvd:kv_sr_fd1_t": {
+  "en": "Odometer reading decreased",
+  "cur": "انخفضت قراءة العداد"
+ },
+ "kvd:kv_sr_fd1_s": {
+  "en": "88,410 km (Jun 2023) → 81,200 km (Oct 2023)",
+  "cur": "88,410 km (Jun 2023) ← 81,200 km (Oct 2023)"
+ },
+ "kvd:kv_sr_fd2_t": {
+  "en": "Registered for rental use",
+  "cur": "مسجّلة للتأجير"
+ },
+ "kvd:kv_sr_fd2_s": {
+  "en": "May 2021 – Nov 2022 · 18 months",
+  "cur": "May 2021 – Nov 2022 · 18 شهراً"
+ },
+ "kvd:kv_sr_fd3_t": {
+  "en": "4 insured accidents, 1 at fault",
+  "cur": "4 حوادث مؤمَّنة، واحد منها بسبب خطأ المالك"
+ },
+ "kvd:kv_sr_fd3_s": {
+  "en": "Total paid ₩4,441,700 (≈ $3,230)",
+  "cur": "إجمالي المدفوع ₩4,441,700 (≈ $3,230)"
+ },
+ "kvd:kv_sr_lnk_use": {
+  "en": "Use",
+  "cur": "الاستخدام"
+ },
+ "kvd:kv_sr_lnk_acc": {
+  "en": "Accidents",
+  "cur": "الحوادث"
+ },
+ "kvd:kv_sr_k_total": {
+  "en": "Total loss",
+  "cur": "خسارة كلية"
+ },
+ "kvd:kv_sr_k_flood": {
+  "en": "Flood damage",
+  "cur": "أضرار الغرق"
+ },
+ "kvd:kv_sr_k_theft": {
+  "en": "Theft",
+  "cur": "سرقة"
+ },
+ "kvd:kv_sr_k_gov": {
+  "en": "Government use",
+  "cur": "استخدام حكومي"
+ },
+ "kvd:kv_sr_k_acc": {
+  "en": "Accidents",
+  "cur": "الحوادث"
+ },
+ "kvd:kv_sr_k_owner": {
+  "en": "Owner changes",
+  "cur": "تغيّر الملاك"
+ },
+ "kvd:kv_sr_k_plate": {
+  "en": "Plate changes",
+  "cur": "تغيّر اللوحات"
+ },
+ "kvd:kv_sr_k_photos": {
+  "en": "Photos",
+  "cur": "الصور"
+ },
+ "kvd:kv_sr_k_flood_s": {
+  "en": "Flood",
+  "cur": "غرق"
+ },
+ "kvd:kv_sr_norecord": {
+  "en": "No record",
+  "cur": "لا يوجد سجل"
+ },
+ "kvd:kv_sr_norecords": {
+  "en": "No records",
+  "cur": "لا توجد سجلات"
+ },
+ "kvd:kv_sr_sum_src": {
+  "en": "Sources: Korean insurance claim records, vehicle registration records, auction listings. Figures shown as recorded; dollar amounts are estimates.",
+  "cur": "المصادر: سجلات مطالبات التأمين الكورية، وسجلات تسجيل المركبات، وإعلانات المزادات. الأرقام كما سُجّلت؛ والمبالغ بالدولار تقديرية."
+ },
+ "kvd:kv_sr_tl_s": {
+  "en": "Every recorded event, in order.",
+  "cur": "كل حدث مسجّل بالترتيب."
+ },
+ "kvd:kv_sr_tl1_w": {
+  "en": "JAN 2020",
+  "cur": "يناير 2020"
+ },
+ "kvd:kv_sr_tl1_t": {
+  "en": "First registered",
+  "cur": "أول تسجيل"
+ },
+ "kvd:kv_sr_tl2_w": {
+  "en": "SEP 2020",
+  "cur": "سبتمبر 2020"
+ },
+ "kvd:kv_sr_tl2_t": {
+  "en": "Accident",
+  "cur": "حادث"
+ },
+ "kvd:kv_sr_tl3_w": {
+  "en": "MAY 2021",
+  "cur": "مايو 2021"
+ },
+ "kvd:kv_sr_tl3_t": {
+  "en": "Rental fleet use starts",
+  "cur": "بدء الاستخدام ضمن أسطول تأجير"
+ },
+ "kvd:kv_sr_tl4_w": {
+  "en": "JAN 2022",
+  "cur": "يناير 2022"
+ },
+ "kvd:kv_sr_tl4_t": {
+  "en": "Accident · own fault",
+  "cur": "حادث · خطأ المالك"
+ },
+ "kvd:kv_sr_tl5_w": {
+  "en": "NOV 2022",
+  "cur": "نوفمبر 2022"
+ },
+ "kvd:kv_sr_tl5_t": {
+  "en": "New owner, new plate",
+  "cur": "مالك جديد ولوحة جديدة"
+ },
+ "kvd:kv_sr_tl6_w": {
+  "en": "OCT 2023",
+  "cur": "أكتوبر 2023"
+ },
+ "kvd:kv_sr_tl6_t": {
+  "en": "Mileage went down",
+  "cur": "انخفضت المسافة المقطوعة"
+ },
+ "kvd:kv_sr_tl7_w": {
+  "en": "MAR 2024",
+  "cur": "مارس 2024"
+ },
+ "kvd:kv_sr_tl7_t": {
+  "en": "Accident",
+  "cur": "حادث"
+ },
+ "kvd:kv_sr_acc_s": {
+  "en": "4 insured events · 5 panels touched · ₩4,441,700 total (≈ $3,230)",
+  "cur": "4 حوادث مؤمَّنة · 5 أجزاء متضررة · الإجمالي ₩4,441,700 (≈ $3,230)"
+ },
+ "kvd:kv_sr_as1": {
+  "en": "Insured accidents",
+  "cur": "الحوادث المؤمَّنة"
+ },
+ "kvd:kv_sr_as2": {
+  "en": "Repair cost",
+  "cur": "تكلفة الإصلاح"
+ },
+ "kvd:kv_sr_as3": {
+  "en": "Structural damage",
+  "cur": "ضرر هيكلي"
+ },
+ "kvd:kv_sr_as3_v": {
+  "en": "None found",
+  "cur": "لم يُعثر على شيء"
+ },
+ "kvd:kv_sr_as3_s": {
+  "en": "Frame and pillars",
+  "cur": "الهيكل والأعمدة"
+ },
+ "kvd:kv_sr_as4": {
+  "en": "Airbags",
+  "cur": "الوسائد الهوائية"
+ },
+ "kvd:kv_sr_as4_s": {
+  "en": "Not deployed",
+  "cur": "لم تنفتح"
+ },
+ "kvd:kv_sr_car_aria": {
+  "en": "Car seen from above. Front bumper replaced, hood and rear bumper repaired, right front door and left rear quarter painted.",
+  "cur": "سيارة من الأعلى. تم استبدال الصدام الأمامي، وإصلاح غطاء المحرك والصدام الخلفي، وطلاء الباب الأمامي الأيمن والجزء الخلفي الأيسر."
+ },
+ "kvd:kv_sr_replaced": {
+  "en": "Replaced",
+  "cur": "استبدال"
+ },
+ "kvd:kv_sr_repaired": {
+  "en": "Repaired",
+  "cur": "إصلاح"
+ },
+ "kvd:kv_sr_painted": {
+  "en": "Painted",
+  "cur": "طلاء"
+ },
+ "kvd:kv_sr_dmg_cap": {
+  "en": "5 panels on repair claims · tap to locate",
+  "cur": "5 أجزاء في مطالبات الإصلاح · اضغط لتحديد الموقع"
+ },
+ "kvd:kv_sr_d1_n": {
+  "en": "Front bumper",
+  "cur": "الصدام الأمامي"
+ },
+ "kvd:kv_sr_d1_s": {
+  "en": "18 Jan 2022 · own fault",
+  "cur": "18 Jan 2022 · خطأ المالك"
+ },
+ "kvd:kv_sr_d2_n": {
+  "en": "Hood",
+  "cur": "غطاء المحرك"
+ },
+ "kvd:kv_sr_d2_s": {
+  "en": "18 Jan 2022 · same claim",
+  "cur": "18 Jan 2022 · نفس المطالبة"
+ },
+ "kvd:kv_sr_d3_n": {
+  "en": "Right front door",
+  "cur": "الباب الأمامي الأيمن"
+ },
+ "kvd:kv_sr_d3_s": {
+  "en": "2 Jul 2023 · other party",
+  "cur": "2 Jul 2023 · الطرف الآخر"
+ },
+ "kvd:kv_sr_d4_n": {
+  "en": "Left rear quarter",
+  "cur": "الجزء الخلفي الأيسر"
+ },
+ "kvd:kv_sr_d4_s": {
+  "en": "5 Sep 2020 · other party",
+  "cur": "5 Sep 2020 · الطرف الآخر"
+ },
+ "kvd:kv_sr_d5_n": {
+  "en": "Rear bumper",
+  "cur": "الصدام الخلفي"
+ },
+ "kvd:kv_sr_d5_s": {
+  "en": "12 Mar 2024 · other party",
+  "cur": "12 Mar 2024 · الطرف الآخر"
+ },
+ "kvd:kv_sr_pay_other": {
+  "en": "Other party paid · 3 claims",
+  "cur": "دفع الطرف الآخر · 3 مطالبات"
+ },
+ "kvd:kv_sr_pay_own": {
+  "en": "Own insurer paid · 1 claim",
+  "cur": "دفعت شركة تأمين المالك · مطالبة واحدة"
+ },
+ "kvd:kv_sr_total": {
+  "en": "Total",
+  "cur": "الإجمالي"
+ },
+ "kvd:kv_sr_acc_src": {
+  "en": "Source: Korean insurance claim records. Panels as listed on repair claims.",
+  "cur": "المصدر: سجلات مطالبات التأمين الكورية. الأجزاء كما وردت في مطالبات الإصلاح."
+ },
+ "kvd:kv_sr_pho_s": {
+  "en": "12 photos from listings and auctions, included when the VIN has them.",
+  "cur": "12 صورة من الإعلانات والمزادات، تُضمَّن عند توفرها لرقم VIN."
+ },
+ "kvd:kv_sr_feb2025": {
+  "en": "Feb 2025",
+  "cur": "فبراير 2025"
+ },
+ "kvd:kv_sr_pin1": {
+  "en": "Front bumper · replaced · Jan 2022",
+  "cur": "الصدام الأمامي · استبدال · يناير 2022"
+ },
+ "kvd:kv_sr_pin2": {
+  "en": "Hood · repaired · Jan 2022",
+  "cur": "غطاء المحرك · إصلاح · يناير 2022"
+ },
+ "kvd:kv_sr_pin4": {
+  "en": "Left rear quarter · painted · Sep 2020",
+  "cur": "الجزء الخلفي الأيسر · طلاء · سبتمبر 2020"
+ },
+ "kvd:kv_sr_pin5": {
+  "en": "Rear bumper · repaired · Mar 2024",
+  "cur": "الصدام الخلفي · إصلاح · مارس 2024"
+ },
+ "kvd:kv_sr_cap1": {
+  "en": "Front left · Dealer listing · Feb 2025 · repaired panels marked",
+  "cur": "الأمام الأيسر · إعلان تاجر · فبراير 2025 · الأجزاء المُصلَحة معلَّمة"
+ },
+ "kvd:kv_sr_cap2": {
+  "en": "Front · Dealer listing · Feb 2025 · bumper replaced, hood repaired",
+  "cur": "الأمام · إعلان تاجر · فبراير 2025 · استبدال الصدام وإصلاح غطاء المحرك"
+ },
+ "kvd:kv_sr_cap3": {
+  "en": "Rear · Dealer listing · Feb 2025 · rear bumper repaired",
+  "cur": "الخلف · إعلان تاجر · فبراير 2025 · إصلاح الصدام الخلفي"
+ },
+ "kvd:kv_sr_cap4": {
+  "en": "Boot · Dealer listing · Feb 2025",
+  "cur": "الصندوق · إعلان تاجر · فبراير 2025"
+ },
+ "kvd:kv_sr_cap5": {
+  "en": "Odometer · Dealer listing · Feb 2025 · 117,319 km",
+  "cur": "عداد المسافة · إعلان تاجر · فبراير 2025 · 117,319 كم"
+ },
+ "kvd:kv_sr_cap6": {
+  "en": "Interior · Dealer listing · Feb 2025",
+  "cur": "المقصورة الداخلية · إعلان تاجر · فبراير 2025"
+ },
+ "kvd:kv_sr_mil_s": {
+  "en": "Odometer readings taken at insurance events. Latest: 117,319 km.",
+  "cur": "قراءات العداد المسجلة عند أحداث التأمين. الأحدث: 117,319 كم."
+ },
+ "kvd:kv_sr_mil_pill": {
+  "en": "1 drop found",
+  "cur": "تم رصد انخفاض واحد"
+ },
+ "kvd:kv_sr_chart_aria": {
+  "en": "Mileage rose to 88,410 km in June 2023, dropped to 81,200 km in October 2023, then rose to 117,319 km",
+  "cur": "ارتفعت المسافة المقطوعة إلى 88,410 كم في يونيو 2023، ثم انخفضت إلى 81,200 كم في أكتوبر 2023، ثم ارتفعت إلى 117,319 كم"
+ },
+ "kvd:kv_sr_jun2023": {
+  "en": "Jun 2023",
+  "cur": "يونيو 2023"
+ },
+ "kvd:kv_sr_oct2023": {
+  "en": "Oct 2023",
+  "cur": "أكتوبر 2023"
+ },
+ "kvd:kv_sr_lower": {
+  "en": "lower than before",
+  "cur": "أقل من السابق"
+ },
+ "kvd:kv_sr_odo_t": {
+  "en": "Dashboard photo · Feb 2025",
+  "cur": "صورة لوحة العدادات · فبراير 2025"
+ },
+ "kvd:kv_sr_odo_s": {
+  "en": "Shows 117,319 km, the same as the latest record. The drop in 2023 is still on file.",
+  "cur": "تُظهر 117,319 كم، وهي نفس أحدث قراءة مسجلة. الانخفاض في 2023 ما زال مسجلًا."
+ },
+ "kvd:kv_sr_own_s": {
+  "en": "Plate changes, owner changes and how the car was used.",
+  "cur": "تغيّر اللوحات وتغيّر الملاك وكيفية استخدام السيارة."
+ },
+ "kvd:kv_sr_plates": {
+  "en": "Plates",
+  "cur": "اللوحات"
+ },
+ "kvd:kv_sr_pl1": {
+  "en": "Plate change · new owner",
+  "cur": "تغيير اللوحة · مالك جديد"
+ },
+ "kvd:kv_sr_pl1_d": {
+  "en": "14 NOV 2022",
+  "cur": "14 نوفمبر 2022"
+ },
+ "kvd:kv_sr_pl2": {
+  "en": "First registration",
+  "cur": "أول تسجيل"
+ },
+ "kvd:kv_sr_pl2_d": {
+  "en": "21 JAN 2020",
+  "cur": "21 يناير 2020"
+ },
+ "kvd:kv_sr_use": {
+  "en": "Use",
+  "cur": "الاستخدام"
+ },
+ "kvd:kv_sr_u1": {
+  "en": "Rental",
+  "cur": "تأجير"
+ },
+ "kvd:kv_sr_u1_v": {
+  "en": "May 2021 – Nov 2022",
+  "cur": "مايو 2021 – نوفمبر 2022"
+ },
+ "kvd:kv_sr_u2": {
+  "en": "Commercial / taxi",
+  "cur": "تجاري / تاكسي"
+ },
+ "kvd:kv_sr_u3": {
+  "en": "Government",
+  "cur": "حكومي"
+ },
+ "kvd:kv_sr_who": {
+  "en": "Who had the car",
+  "cur": "من امتلك السيارة"
+ },
+ "kvd:kv_sr_o1": {
+  "en": "Private owner",
+  "cur": "مالك خاص"
+ },
+ "kvd:kv_sr_o1_d": {
+  "en": "Jan 2020 – May 2021 · 16 months",
+  "cur": "يناير 2020 – مايو 2021 · 16 شهرًا"
+ },
+ "kvd:kv_sr_o2": {
+  "en": "Rental company",
+  "cur": "شركة تأجير"
+ },
+ "kvd:kv_sr_o2_d": {
+  "en": "May 2021 – Nov 2022 · 18 months",
+  "cur": "مايو 2021 – نوفمبر 2022 · 18 شهرًا"
+ },
+ "kvd:kv_sr_o3_d": {
+  "en": "Nov 2022 – today · new plate",
+  "cur": "نوفمبر 2022 – اليوم · لوحة جديدة"
+ },
+ "kvd:kv_sr_own_note": {
+  "en": "Ex-rental cars usually have many drivers and higher wear. Ask for service records from that period.",
+  "cur": "السيارات التي كانت مؤجرة غالبًا ما يقودها عدد كبير من السائقين وتكون أكثر تآكلًا. اطلب سجلات الصيانة لتلك الفترة."
+ },
+ "kvd:kv_sr_chk_s": {
+  "en": "The three records that should stop a purchase.",
+  "cur": "السجلات الثلاثة التي يجب أن توقف عملية الشراء."
+ },
+ "kvd:kv_sr_allclear": {
+  "en": "All clear",
+  "cur": "لا توجد مشاكل"
+ },
+ "kvd:kv_sr_searched": {
+  "en": "Records searched",
+  "cur": "السجلات التي تم البحث فيها"
+ },
+ "kvd:kv_sr_rs1": {
+  "en": "Insurance total-loss claims",
+  "cur": "مطالبات التأمين للخسارة الكلية"
+ },
+ "kvd:kv_sr_rs2": {
+  "en": "Flood and water damage claims",
+  "cur": "مطالبات أضرار الفيضانات والمياه"
+ },
+ "kvd:kv_sr_rs3": {
+  "en": "Stolen vehicle register",
+  "cur": "سجل المركبات المسروقة"
+ },
+ "kvd:kv_sr_rs4": {
+  "en": "Scrapping and deregistration",
+  "cur": "الإتلاف وإلغاء التسجيل"
+ },
+ "kvd:kv_sr_chk_note": {
+  "en": "Checked on 18 Apr 2025. A clear result means no record was found in these sources.",
+  "cur": "تم الفحص في 18 أبريل 2025. النتيجة الخالية تعني عدم العثور على أي سجل في هذه المصادر."
+ },
+ "kvd:kv_sr_spec_s": {
+  "en": "As registered in Korea.",
+  "cur": "كما هي مسجلة في كوريا."
+ },
+ "kvd:kv_sr_sp1": {
+  "en": "Make and model",
+  "cur": "الشركة المصنعة والطراز"
+ },
+ "kvd:kv_sr_sp2": {
+  "en": "Model year",
+  "cur": "سنة الصنع"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "main": {
+    "faq_a2": "Any car registered in South Korea: Hyundai, Kia, Genesis, KG Mobility, Renault Korea and Chevrolet Korea, plus imported brands such as BMW, Mercedes-Benz and Audi sold there. A car that was never registered in Korea has no Korean record.",
+    "help_faq_4_a": "Any car registered in South Korea — domestic brands like Hyundai, Kia and Genesis, and imported brands sold there. Enter a valid 17-character VIN; if the VIN has no Korean record, the check is refunded.",
+    "vin_report_data_disclaimer": "Data comes from Korean insurance, registration and mileage records. koreavincheck compiles and presents this information but is not its original provider, so we cannot guarantee its accuracy or completeness.",
+    "hiw_subtitle": "Enter a VIN to read a car's Korean history: insurance accidents and repair costs, owners and plate changes, mileage readings, rental use and total-loss flags — delivered in seconds.",
+    "how_it_works_desc": "Three simple steps to check accidents, mileage, owners and rental use on any Korean car before you buy.",
+    "hiw_step1_desc": "Type or paste the 17-character VIN. You’ll find it on the dashboard, the door frame, or the registration papers.",
+    "hiw_step2_desc": "Korean insurance claims, plate and owner changes, odometer readings and rental or total-loss flags for that VIN.",
+    "hiw_step3_desc": "Insurance accidents, repair costs, owners, plates and mileage readings. Most reports are ready in a few seconds.",
+    "hiw_report_item1": "Mileage readings over time",
+    "hiw_report_item2": "Insurance accidents & repair costs",
+    "hiw_report_item3": "Total-loss, flood & rental flags",
+    "hiw_report_item4": "Plate & owner changes",
+    "hiw_report_item5": "Owner count history",
+    "hiw_report_item6": "Vehicle photos (where available)",
+    "free_decoder_seo_sub": "Decode any 17-character VIN to reveal year, make, model, engine and factory data — then unlock the Korean insurance, owner and mileage history with one full report."
+  },
+  "legal": {
+    "legal_terms_s3_body": "To purchase and access reports you must register an account. You may register with email and password or through Google sign-in. You must provide accurate registration information, including country or nationality where requested. You are responsible for safeguarding your credentials and for all activity under your account. Notify us promptly at {{email}} if you suspect unauthorized access.",
+    "legal_privacy_s1_account_body": "Email address; name (optional); country or nationality; optional phone number (prefix and national number); password stored as a one-way hash when you set a password; identifiers linked to Google if you sign in with Google; account status and credit balance.",
+    "legal_privacy_s3_oauth": "Google — If you choose Google sign-in, Google authenticates you and shares limited profile data (such as name, email, and Google user id) with us according to your settings with them."
+  },
+  "kvd": {}
+}

@@ -1,0 +1,114 @@
+import { useTranslation } from "@/i18n/context";
+import { PrefetchLink } from "@/components/prefetch-link";
+import { Crumbs, type Crumb } from "@/components/kvd/blocks";
+import { KvdIcon } from "@/components/kvd/sprite";
+import { dashboardPath } from "@/lib/dashboard-nav";
+
+export type ReportFact = { label: string; value: string; tone?: "bad" | "ok" };
+
+const INTL_LOCALE: Record<string, string> = { en: "en-GB", ru: "ru-RU", ar: "ar-u-nu-latn" };
+
+/** "18 Apr 2025" in the report language (Western digits for Arabic). */
+export function formatReportDate(iso: string | null | undefined, language: string): string | null {
+  if (!iso) return null;
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return null;
+  try {
+    return d.toLocaleDateString(INTL_LOCALE[language] ?? "en-GB", { day: "numeric", month: "short", year: "numeric" });
+  } catch {
+    return null;
+  }
+}
+
+/** Top of the signed-in report: photo, title, VIN, actions and the key facts (design reference `report.html` `.rp-head`). */
+export function ReportHead({
+  crumbs,
+  title,
+  vin,
+  photo,
+  issuedAt,
+  facts,
+  shareTargetId,
+}: {
+  crumbs: Crumb[];
+  title: string;
+  vin: string;
+  photo?: string | null;
+  issuedAt?: string | null;
+  facts: ReportFact[];
+  shareTargetId: string;
+}) {
+  const { t, language } = useTranslation();
+  const issued = formatReportDate(issuedAt, language);
+  return (
+    <section className="rp-head print:hidden">
+      <div className="wrap">
+        <Crumbs items={crumbs} />
+        <div className="rp-row">
+          <div className="rp-id">
+            {photo ? (
+              <div className="rp-ph">
+                <img src={photo} alt={title} loading="eager" decoding="async" />
+                <span className="rp-ok">{t("kv_rp_verified")}</span>
+              </div>
+            ) : null}
+            <div>
+              <h1><bdi dir="ltr">{title}</bdi></h1>
+              <p className="rp-meta">
+                <span className="mono">VIN {vin}</span>
+              </p>
+              {issued ? <p className="rp-sub">{t("kv_rp_issued").replace("{date}", issued)}</p> : null}
+            </div>
+          </div>
+          <div className="rp-actions">
+            <button type="button" className="btn btn-line" onClick={() => window.print()}>
+              <KvdIcon name="file" size={16} />
+              {t("kv_rp_print")}
+            </button>
+            <button
+              type="button"
+              className="btn btn-dark"
+              onClick={() => document.getElementById(shareTargetId)?.scrollIntoView({ behavior: "smooth", block: "center" })}
+            >
+              <KvdIcon name="share" size={16} />
+              {t("kv_rp_share")}
+            </button>
+          </div>
+        </div>
+        {facts.length > 0 ? (
+          <div className="rp-facts">
+            {facts.map((f) => (
+              <div className={f.tone} key={f.label}>
+                <span>{f.label}</span>
+                <b>{f.value}</b>
+              </div>
+            ))}
+          </div>
+        ) : null}
+      </div>
+    </section>
+  );
+}
+
+/** Closing banner of the report (design reference `.rp-end`). */
+export function ReportEnd() {
+  const { t, language } = useTranslation();
+  return (
+    <section className="rp-end print:hidden">
+      <div className="wrap rp-end-in">
+        <div>
+          <h2>{t("kv_rp_end_h")}</h2>
+          <p>{t("kv_rp_end_p")}</p>
+        </div>
+        <div className="rp-end-a">
+          <PrefetchLink className="btn btn-shine" href={dashboardPath(language, "reports")}>
+            {t("kv_rp_end_check")} <KvdIcon name="arrow" size={16} />
+          </PrefetchLink>
+          <PrefetchLink className="btn btn-line" href={dashboardPath(language, "reports")}>
+            {t("kv_rp_end_all")}
+          </PrefetchLink>
+        </div>
+      </div>
+    </section>
+  );
+}

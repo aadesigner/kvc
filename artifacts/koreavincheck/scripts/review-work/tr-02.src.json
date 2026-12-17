@@ -1,0 +1,1222 @@
+{
+ "kvd:kv_sr_sp3": {
+  "en": "Engine",
+  "cur": "Motor"
+ },
+ "kvd:kv_sr_sp3_v": {
+  "en": "1,968 cc diesel, 204 hp",
+  "cur": "1.968 cc dizel, 204 hp"
+ },
+ "kvd:kv_sr_sp4": {
+  "en": "Transmission",
+  "cur": "Şanzıman"
+ },
+ "kvd:kv_sr_sp4_v": {
+  "en": "7-speed automatic",
+  "cur": "7 ileri otomatik"
+ },
+ "kvd:kv_sr_sp5": {
+  "en": "Colour",
+  "cur": "Renk"
+ },
+ "kvd:kv_sr_sp5_v": {
+  "en": "White",
+  "cur": "Beyaz"
+ },
+ "kvd:kv_sr_sp6": {
+  "en": "Body",
+  "cur": "Kasa tipi"
+ },
+ "kvd:kv_sr_sp6_v": {
+  "en": "Sedan",
+  "cur": "Sedan"
+ },
+ "kvd:kv_sr_sp7": {
+  "en": "First registration",
+  "cur": "İlk tescil"
+ },
+ "kvd:kv_sr_sp7_v": {
+  "en": "21 Jan 2020",
+  "cur": "21 Oca 2020"
+ },
+ "kvd:kv_breadcrumb": {
+  "en": "Breadcrumb",
+  "cur": "Gezinti yolu"
+ },
+ "kvd:kv_crumb_home": {
+  "en": "Home",
+  "cur": "Ana sayfa"
+ },
+ "kvd:kv_pr_h1": {
+  "en": "VIN check pricing: <g>pay per report.</g>",
+  "cur": "VIN sorgulama fiyatlandırması: <g>rapor başına ödeyin.</g>"
+ },
+ "kvd:kv_pr_lead": {
+  "en": "One report for one car, or a pack for your shortlist. No subscription, no hidden fees, and a refund if no report can be made.",
+  "cur": "Tek araç için tek rapor ya da kısa listeniz için paket. Abonelik yok, gizli ücret yok; rapor oluşturulamazsa iade."
+ },
+ "kvd:kv_pr_incl_kicker": {
+  "en": "Every report includes",
+  "cur": "Her rapor şunları içerir"
+ },
+ "kvd:kv_pr_incl_h2": {
+  "en": "Same full report, whichever pack you pick",
+  "cur": "Hangi paketi seçerseniz seçin aynı tam rapor"
+ },
+ "kvd:kv_inc1_t": {
+  "en": "Accidents and repairs",
+  "cur": "Kazalar ve onarımlar"
+ },
+ "kvd:kv_inc1_d": {
+  "en": "Every insured claim, who paid and the amount",
+  "cur": "Sigortalı her hasar, ödeyen taraf ve tutar"
+ },
+ "kvd:kv_inc2_t": {
+  "en": "Damaged parts",
+  "cur": "Hasarlı parçalar"
+ },
+ "kvd:kv_inc2_d": {
+  "en": "Panels painted, repaired or replaced",
+  "cur": "Boyanan, onarılan veya değiştirilen parçalar"
+ },
+ "kvd:kv_inc3_t": {
+  "en": "Mileage readings",
+  "cur": "Kilometre okumaları"
+ },
+ "kvd:kv_inc3_d": {
+  "en": "With any drop flagged",
+  "cur": "Herhangi bir düşüş işaretlenir"
+ },
+ "kvd:kv_inc4_t": {
+  "en": "Owners and plates",
+  "cur": "Sahipler ve plakalar"
+ },
+ "kvd:kv_inc4_d": {
+  "en": "Every change, with dates",
+  "cur": "Tüm değişiklikler, tarihleriyle"
+ },
+ "kvd:kv_inc5_t": {
+  "en": "Rental and taxi use",
+  "cur": "Kiralık ve taksi kullanımı"
+ },
+ "kvd:kv_inc5_d": {
+  "en": "Commercial and government use too",
+  "cur": "Ticari ve resmi kurum kullanımı da"
+ },
+ "kvd:kv_inc6_t": {
+  "en": "Flood, theft, total loss",
+  "cur": "Sel, hırsızlık, pert"
+ },
+ "kvd:kv_inc6_d": {
+  "en": "The three deal-breakers",
+  "cur": "Alım kararını bozan üç durum"
+ },
+ "kvd:kv_inc7_t": {
+  "en": "Amounts in won and dollars",
+  "cur": "Won ve dolar cinsinden tutarlar"
+ },
+ "kvd:kv_inc7_d": {
+  "en": "As recorded, with an estimate",
+  "cur": "Kayıtlı haliyle, tahminle birlikte"
+ },
+ "kvd:kv_inc8_t": {
+  "en": "Photos when available",
+  "cur": "Mevcutsa fotoğraflar"
+ },
+ "kvd:kv_inc8_d": {
+  "en": "From auctions and inspections",
+  "cur": "Açık artırmalardan ve ekspertizlerden"
+ },
+ "kvd:kv_pr_faq_h2": {
+  "en": "Payment questions",
+  "cur": "Ödeme soruları"
+ },
+ "kvd:kv_pr_faq1_q": {
+  "en": "Is it a subscription?",
+  "cur": "Abonelik mi?"
+ },
+ "kvd:kv_pr_faq1_a": {
+  "en": "No. You pay once for one report or a pack. Unused reports stay in your account and never expire.",
+  "cur": "Hayır. Tek rapor veya paket için bir kez ödersiniz. Kullanılmayan raporlar hesabınızda kalır ve süresi dolmaz."
+ },
+ "kvd:kv_pr_faq2_q": {
+  "en": "What if a report can’t be made?",
+  "cur": "Rapor oluşturulamazsa ne olur?"
+ },
+ "kvd:kv_pr_faq2_a": {
+  "en": "If no history data is found for your VIN, you get a full refund.",
+  "cur": "VIN'iniz için geçmiş verisi bulunamazsa tam iade alırsınız."
+ },
+ "kvd:kv_pr_faq3_q": {
+  "en": "Which payment methods do you accept?",
+  "cur": "Hangi ödeme yöntemlerini kabul ediyorsunuz?"
+ },
+ "kvd:kv_pr_faq3_a": {
+  "en": "Visa and Mastercard cards (processed securely by POK) and PayPal.",
+  "cur": "Visa ve Mastercard kartları (POK tarafından güvenli şekilde işlenir) ve PayPal."
+ },
+ "kvd:kv_pr_faq4_q": {
+  "en": "Can I use a pack for different cars?",
+  "cur": "Paketi farklı araçlar için kullanabilir miyim?"
+ },
+ "kvd:kv_pr_faq4_a": {
+  "en": "Yes. Each report in a pack works for any VIN, Korean or imported.",
+  "cur": "Evet. Paketteki her rapor, Kore'de üretilmiş veya ithal herhangi bir VIN için geçerlidir."
+ },
+ "kvd:kv_brand_home": {
+  "en": "Korea VIN Check home",
+  "cur": "Korea VIN Check ana sayfa"
+ },
+ "kvd:kv_auth_or_email": {
+  "en": "OR WITH EMAIL",
+  "cur": "VEYA E-POSTA İLE"
+ },
+ "kvd:kv_auth_show": {
+  "en": "Show",
+  "cur": "Göster"
+ },
+ "kvd:kv_auth_hide": {
+  "en": "Hide",
+  "cur": "Gizle"
+ },
+ "kvd:kv_auth_show_pw": {
+  "en": "Show password",
+  "cur": "Şifreyi göster"
+ },
+ "kvd:kv_auth_hide_pw": {
+  "en": "Hide password",
+  "cur": "Şifreyi gizle"
+ },
+ "kvd:kv_auth_side_label": {
+  "en": "About your account",
+  "cur": "Hesabınız hakkında"
+ },
+ "kvd:kv_auth_login_h2": {
+  "en": "Every report you open stays in your account.",
+  "cur": "Açtığınız her rapor hesabınızda kalır."
+ },
+ "kvd:kv_auth_login_p": {
+  "en": "Come back to a car any time, share the link with a mechanic, or use a saved check on the next VIN.",
+  "cur": "İstediğiniz zaman bir araca geri dönün, bağlantıyı bir ustayla paylaşın veya kayıtlı bir sorguyu sonraki VIN için kullanın."
+ },
+ "kvd:kv_auth_reg_h2": {
+  "en": "Check before you buy. Keep every report.",
+  "cur": "Almadan önce sorgulayın. Her raporu saklayın."
+ },
+ "kvd:kv_auth_reg_p": {
+  "en": "One account for all the cars on your shortlist.",
+  "cur": "Kısa listenizdeki tüm araçlar için tek hesap."
+ },
+ "kvd:kv_auth_reg_b1_t": {
+  "en": "Any car registered in Korea",
+  "cur": "Kore'de tescilli her araç"
+ },
+ "kvd:kv_auth_reg_b1_d": {
+  "en": "Korean and imported brands",
+  "cur": "Koreli ve ithal markalar"
+ },
+ "kvd:kv_auth_reg_b2_t": {
+  "en": "Reports saved forever",
+  "cur": "Raporlar sonsuza dek saklanır"
+ },
+ "kvd:kv_auth_reg_b2_d": {
+  "en": "On the page and as a PDF",
+  "cur": "Sayfada ve PDF olarak"
+ },
+ "kvd:kv_auth_reg_b3_t": {
+  "en": "Unused reports wait for you",
+  "cur": "Kullanılmayan raporlar sizi bekler"
+ },
+ "kvd:kv_auth_reg_b3_d": {
+  "en": "Use them on any VIN, any time",
+  "cur": "Dilediğiniz VIN'de, dilediğiniz zaman kullanın"
+ },
+ "kvd:kv_auth_saved_review": {
+  "en": "3 to review",
+  "cur": "3 incelenecek"
+ },
+ "kvd:kv_auth_saved_clean": {
+  "en": "Clean",
+  "cur": "Temiz"
+ },
+ "kvd:kv_auth_saved_unused": {
+  "en": "Unused reports",
+  "cur": "Kullanılmayan raporlar"
+ },
+ "kvd:kv_auth_saved_unused_d": {
+  "en": "Use on any VIN",
+  "cur": "Herhangi bir VIN'de kullanın"
+ },
+ "kvd:kv_auth_saved_ready": {
+  "en": "Ready",
+  "cur": "Hazır"
+ },
+ "kvd:kv_co_secure": {
+  "en": "Secure checkout",
+  "cur": "Güvenli ödeme"
+ },
+ "kvd:kv_co_vehicle": {
+  "en": "Vehicle",
+  "cur": "Araç"
+ },
+ "kvd:kv_co_payment": {
+  "en": "Payment",
+  "cur": "Ödeme"
+ },
+ "kvd:kv_co_inc1": {
+  "en": "Insurance claims with repair costs",
+  "cur": "Onarım bedelleriyle sigorta hasarları"
+ },
+ "kvd:kv_co_inc2": {
+  "en": "Owners, plates and rental use",
+  "cur": "Sahipler, plakalar ve kiralık kullanım"
+ },
+ "kvd:kv_co_inc3": {
+  "en": "Every mileage reading",
+  "cur": "Tüm kilometre okumaları"
+ },
+ "kvd:kv_co_inc4": {
+  "en": "Flood, theft and total loss",
+  "cur": "Sel, hırsızlık ve pert"
+ },
+ "kvd:kv_co_inc5": {
+  "en": "Photos when available, PDF included",
+  "cur": "Mevcutsa fotoğraflar, PDF dahil"
+ },
+ "kvd:kv_co_trust1": {
+  "en": "Encrypted payment",
+  "cur": "Şifreli ödeme"
+ },
+ "kvd:kv_co_trust2": {
+  "en": "Report in about a minute",
+  "cur": "Yaklaşık bir dakikada rapor"
+ },
+ "kvd:kv_co_help": {
+  "en": "Questions?",
+  "cur": "Sorularınız mı var?"
+ },
+ "kvd:kv_ac_buy": {
+  "en": "Buy reports",
+  "cur": "Rapor satın al"
+ },
+ "kvd:kv_ac_buy_more": {
+  "en": "Buy more",
+  "cur": "Daha fazla al"
+ },
+ "kvd:kv_ac_credits": {
+  "en": "Report credits",
+  "cur": "Rapor kredisi"
+ },
+ "kvd:kv_ac_left": {
+  "en": "left",
+  "cur": "kaldı"
+ },
+ "kvd:kv_ac_check_h": {
+  "en": "Check a new car",
+  "cur": "Yeni araç sorgula"
+ },
+ "kvd:kv_ac_check_p": {
+  "en": "Enter a VIN to get a report.",
+  "cur": "Rapor almak için bir VIN girin."
+ },
+ "kvd:kv_ac_check_p_credits": {
+  "en": "Uses 1 credit. You have {n} left.",
+  "cur": "1 kredi kullanır. {n} krediniz kaldı."
+ },
+ "kvd:kv_ac_vin_label": {
+  "en": "VIN · 17 CHARACTERS",
+  "cur": "VIN · 17 KARAKTER"
+ },
+ "kvd:kv_ac_remove": {
+  "en": "Remove",
+  "cur": "Kaldır"
+ },
+ "kvd:kv_on_this_page": {
+  "en": "On this page",
+  "cur": "Bu sayfada"
+ },
+ "kvd:kv_guide_faq": {
+  "en": "Short answers",
+  "cur": "Kısa yanıtlar"
+ },
+ "kvd:kv_guide_more": {
+  "en": "More Korean car checks",
+  "cur": "Daha fazla Kore araç sorgusu"
+ },
+ "kvd:kv_guide_read": {
+  "en": "Read the guide",
+  "cur": "Rehberi oku"
+ },
+ "kvd:kv_plan_save": {
+  "en": "Save {pct}%",
+  "cur": "%{pct} indirim"
+ },
+ "kvd:kv_you_save": {
+  "en": "You save {amount}",
+  "cur": "{amount} tasarruf ediyorsunuz"
+ },
+ "legal:legal_updated": {
+  "en": "Last updated: August 2026",
+  "cur": "Son güncelleme: Ağustos 2026"
+ },
+ "legal:legal_operator_notice": {
+  "en": "koreavincheck (koreavincheck.com) is a website and online service operated by Armand Alimemaj P.F, business registration number M21326026K, with operations in Tirana, Albania. In these documents, \"we\", \"us\", \"our\", and \"koreavincheck\" mean this operator.",
+  "cur": "koreavincheck (koreavincheck.com), Tiran, Arnavutluk'ta faaliyet gösteren ve işletme kayıt numarası M21326026K olan Armand Alimemaj P.F tarafından işletilen bir web sitesi ve çevrimiçi hizmettir. Bu belgelerde \"biz\", \"bizim\" ve \"koreavincheck\" ifadeleri bu işletmeciyi ifade eder."
+ },
+ "legal:legal_terms_title": {
+  "en": "Terms of Service",
+  "cur": "Hizmet Şartları"
+ },
+ "legal:legal_terms_intro": {
+  "en": "These Terms of Service (\"Terms\") govern access to and use of koreavincheck.com and related services (the \"Service\"). By creating an account, making a purchase, or otherwise using the Service, you agree to these Terms. If you do not agree, do not use the Service.",
+  "cur": "Bu Hizmet Şartları (\"Şartlar\"), koreavincheck.com ve ilgili hizmetlere (\"Hizmet\") erişimi ve bunların kullanımını düzenler. Hesap oluşturarak, satın alma yaparak veya Hizmet'i başka şekilde kullanarak bu Şartları kabul etmiş olursunuz. Kabul etmiyorsanız Hizmet'i kullanmayın."
+ },
+ "legal:legal_terms_s1_title": {
+  "en": "1. Acceptance of Terms",
+  "cur": "1. Şartların Kabulü"
+ },
+ "legal:legal_terms_s1_body": {
+  "en": "You must be at least 16 years old and able to form a binding contract to use the Service. We may update these Terms by posting a revised version on this page and updating the \"Last updated\" date. Continued use after the effective date of changes constitutes acceptance of the revised Terms. Material changes apply prospectively and do not alter completed purchases except as required by law.",
+  "cur": "Hizmeti kullanabilmek için en az 16 yaşında olmanız ve bağlayıcı bir sözleşme yapabilecek durumda bulunmanız gerekir. Bu Şartları, bu sayfada güncellenmiş bir sürüm yayımlayarak ve \"Son güncelleme\" tarihini değiştirerek güncelleyebiliriz. Değişikliklerin yürürlüğe girmesinden sonra hizmeti kullanmaya devam etmeniz, güncellenmiş Şartları kabul ettiğiniz anlamına gelir. Esaslı değişiklikler ileriye dönük olarak uygulanır ve yasaların gerektirdiği haller dışında tamamlanmış satın alımları etkilemez."
+ },
+ "legal:legal_terms_s2_title": {
+  "en": "2. Description of Service",
+  "cur": "2. Hizmetin Tanımı"
+ },
+ "legal:legal_terms_s2_body1": {
+  "en": "koreavincheck provides Vehicle Identification Number (VIN) lookup and vehicle history report services. Reports are compiled from independent third-party sources, which may include auction marketplaces, insurance and claims databases, odometer registries, theft records, listing platforms, and other commercial data providers. koreavincheck aggregates and presents information. We do not create primary vehicle records, and we do not inspect vehicles.",
+  "cur": "koreavincheck, Araç Kimlik Numarası (VIN) sorgulama ve araç geçmişi raporu hizmetleri sunar. Raporlar; açık artırma pazar yerleri, sigorta ve hasar veritabanları, kilometre kayıtları, hırsızlık kayıtları, ilan platformları ve diğer ticari veri sağlayıcıları gibi bağımsız üçüncü taraf kaynaklardan derlenir. koreavincheck bilgileri bir araya getirir ve sunar. Birincil araç kayıtları oluşturmayız ve araçları incelemeyiz."
+ },
+ "legal:legal_terms_s2_body2": {
+  "en": "Descriptions on our website and in marketing materials of categories that a report may contain (for example mileage history, accident indicators, salvage or title-related flags, theft records, ownership history, specifications, or photographs) describe the scope of the Service when such information exists in the sources we query. They are not a guarantee that every category, field, or record will be available for every VIN.",
+  "cur": "Web sitemizde ve pazarlama materyallerimizde bir raporun içerebileceği kategorilere (örneğin kilometre geçmişi, kaza göstergeleri, pert veya tescil ile ilgili işaretler, hırsızlık kayıtları, sahiplik geçmişi, teknik özellikler veya fotoğraflar) ilişkin açıklamalar, bu bilgilerin sorguladığımız kaynaklarda bulunması halinde Hizmetin kapsamını tarif eder. Her VIN için her kategorinin, alanın veya kaydın mevcut olacağına dair bir garanti değildir."
+ },
+ "legal:legal_terms_s2_body3": {
+  "en": "Delivery may be immediate or delayed. If data is not available for automatic fulfillment at the time of purchase, we may place the order in a manual-fulfillment queue. When the report is ready, we deliver it to your account and may notify you by email at the address associated with your account.",
+  "cur": "Teslimat anında veya gecikmeli olabilir. Satın alma sırasında veriler otomatik teslimat için mevcut değilse siparişi manuel teslimat kuyruğuna alabiliriz. Rapor hazır olduğunda hesabınıza teslim edilir ve hesabınızla ilişkili e-posta adresine bildirim gönderebiliriz."
+ },
+ "legal:legal_terms_s3_title": {
+  "en": "3. User Accounts",
+  "cur": "3. Kullanıcı Hesapları"
+ },
+ "legal:legal_terms_s3_body": {
+  "en": "To purchase and access reports you must register an account. You may register with email and password or through Google sign-in. You must provide accurate registration information, including country or nationality where requested. You are responsible for safeguarding your credentials and for all activity under your account. Notify us promptly at {{email}} if you suspect unauthorized access.",
+  "cur": "Rapor satın almak ve bunlara erişmek için hesap oluşturmanız gerekir. E-posta ve şifre ile ya da Google ile giriş yoluyla kayıt olabilirsiniz. İstenmesi halinde ülke veya uyruk dahil doğru kayıt bilgileri vermelisiniz. Kimlik bilgilerinizi korumaktan ve hesabınız altındaki tüm faaliyetlerden siz sorumlusunuz. Yetkisiz erişimden şüphelenirseniz lütfen derhal {{email}} adresinden bize bildirin."
+ },
+ "legal:legal_terms_s4_title": {
+  "en": "4. Payments, Credits, and Refunds",
+  "cur": "4. Ödemeler, Krediler ve İadeler"
+ },
+ "legal:legal_terms_s4_body1": {
+  "en": "You may purchase individual vehicle reports and, where offered, prepaid credit packs. Payment may be processed through PayPal and/or POK (or other processors we enable and display at checkout). We do not store full payment card numbers. Prices are those shown at checkout at the time of purchase. Credits, where purchased or granted, may be redeemed for reports according to the rules displayed in the Service; unused credits do not expire unless we state otherwise at the time of purchase or grant.",
+  "cur": "Tekil araç raporları satın alabilir ve sunulduğu durumlarda ön ödemeli kredi paketleri edinebilirsiniz. Ödemeler PayPal ve/veya POK (ya da ödeme sayfasında etkinleştirip gösterdiğimiz diğer ödeme kuruluşları) üzerinden işlenebilir. Tam kart numaralarını saklamayız. Fiyatlar, satın alma anında ödeme sayfasında gösterilen fiyatlardır. Satın alınan veya hediye edilen krediler, Hizmette gösterilen kurallara göre raporlar için kullanılabilir; kullanılmayan kredilerin süresi, satın alma veya hediye sırasında aksi belirtilmedikçe dolmaz."
+ },
+ "legal:legal_terms_s4_refund_label": {
+  "en": "Refunds and remedies:",
+  "cur": "İadeler ve çözümler:"
+ },
+ "legal:legal_terms_s4_refund_body": {
+  "en": "A report that is generated and made available in your account — including a report with limited, partial, or missing sections because third-party sources held little or no data for that VIN — constitutes fulfillment of that purchase. We do not refund solely because a report does not meet your expectations or because fields are empty where providers had no data. If fulfillment fails for reasons attributable to us (for example a technical failure that prevents delivery of any report), we may restore a credit to your account, grant a complimentary credit, and/or process a monetary refund upon request. Monetary refunds are handled manually; contact {{email}}. Where we offer a credit or refund for a specific no-data or failure case, the remedy we provide for that case is your exclusive remedy for that purchase, to the extent permitted by law.",
+  "cur": "Oluşturulan ve hesabınızda kullanıma sunulan bir rapor — üçüncü taraf kaynaklar o VIN için çok az veri tuttuğundan ya da hiç veri tutmadığından sınırlı, kısmi veya eksik bölümler içeren rapor dahil — bu satın alma işleminin yerine getirildiği anlamına gelir. Bir rapor beklentilerinizi karşılamadığı için veya sağlayıcılarda veri bulunmadığından alanlar boş kaldığı için tek başına iade yapmayız. Bize atfedilebilecek nedenlerle teslimat başarısız olursa (örneğin hiçbir raporun teslim edilmesini engelleyen teknik bir arıza), talep üzerine hesabınıza kredi iade edebilir, ücretsiz kredi tanımlayabilir ve/veya para iadesi yapabiliriz. Para iadeleri manuel olarak yürütülür; {{email}} adresiyle iletişime geçin. Belirli bir veri bulunamama veya arıza durumu için kredi ya da iade sunduğumuzda, o durum için sağladığımız çözüm, yasaların izin verdiği ölçüde o satın alma bakımından tek ve münhasır çözümünüzdür."
+ },
+ "legal:legal_terms_s5_title": {
+  "en": "5. Accuracy, Completeness, and Availability of Information",
+  "cur": "5. Bilgilerin Doğruluğu, Eksiksizliği ve Erişilebilirliği"
+ },
+ "legal:legal_terms_s5_body0": {
+  "en": "koreavincheck does not create vehicle history records. We collect and present data supplied by independent third parties. We are not responsible for the accuracy, authenticity, or completeness of information supplied by those sources.",
+  "cur": "koreavincheck araç geçmişi kayıtları oluşturmaz. Bağımsız üçüncü tarafların sağladığı verileri toplar ve sunarız. Bu kaynakların sağladığı bilgilerin doğruluğundan, gerçekliğinden veya eksiksizliğinden sorumlu değiliz."
+ },
+ "legal:legal_terms_s5_body1": {
+  "en": "Vehicle history data is outside koreavincheck's control. We do not warrant that any report is complete, accurate, current, or error-free. Reports are provided \"as is\" and \"as available\".",
+  "cur": "Araç geçmişi verileri koreavincheck'in kontrolü dışındadır. Hiçbir raporun eksiksiz, doğru, güncel veya hatasız olduğunu garanti etmeyiz. Raporlar \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulur."
+ },
+ "legal:legal_terms_s5_body2": {
+  "en": "Data availability varies by vehicle. A report may include only a subset of categories shown in marketing or sample reports. Limited or missing information may result from factors including, without limitation:",
+  "cur": "Veri durumu araca göre değişir. Bir rapor, pazarlama veya örnek raporlarda gösterilen kategorilerin yalnızca bir kısmını içerebilir. Sınırlı veya eksik bilgi, sınırlama olmaksızın şu etkenlerden kaynaklanabilir:"
+ },
+ "legal:legal_terms_s5_li1": {
+  "en": "Whether the vehicle's history was reported to insurers, auctions, marketplaces, or government agencies",
+  "cur": "Aracın geçmişinin sigortacılara, açık artırmalara, pazar yerlerine veya kamu kurumlarına bildirilip bildirilmediği"
+ },
+ "legal:legal_terms_s5_li2": {
+  "en": "Country or region of registration, export, import, or prior use",
+  "cur": "Tescil, ihracat, ithalat veya önceki kullanımın yapıldığı ülke ya da bölge"
+ },
+ "legal:legal_terms_s5_li3": {
+  "en": "Vehicle age, mileage, or periods before digital record-keeping",
+  "cur": "Aracın yaşı, kilometresi veya dijital kayıt tutma öncesi dönemler"
+ },
+ "legal:legal_terms_s5_li4": {
+  "en": "Delays, gaps, or inconsistencies in third-party databases",
+  "cur": "Üçüncü taraf veritabanlarındaki gecikmeler, boşluklar veya tutarsızlıklar"
+ },
+ "legal:legal_terms_s5_li5": {
+  "en": "Provider coverage limits, licensing restrictions, or source-specific rules",
+  "cur": "Sağlayıcı kapsam sınırları, lisans kısıtlamaları veya kaynağa özgü kurallar"
+ },
+ "legal:legal_terms_s5_li6": {
+  "en": "Privacy laws or data-retention policies that limit disclosure",
+  "cur": "Açıklamayı sınırlayan gizlilik yasaları veya veri saklama politikaları"
+ },
+ "legal:legal_terms_s5_body3": {
+  "en": "The absence of a negative record (for example no listed accident, salvage flag, or theft record) does not mean that no such event occurred. A flagged record reflects what a source reported at a point in time and may require independent verification.",
+  "cur": "Olumsuz bir kaydın bulunmaması (örneğin listelenmiş bir kaza, pert işareti veya hırsızlık kaydının olmaması) böyle bir olayın yaşanmadığı anlamına gelmez. İşaretlenmiş bir kayıt, bir kaynağın belirli bir zamanda bildirdiğini yansıtır ve bağımsız doğrulama gerektirebilir."
+ },
+ "legal:legal_terms_s5_body4": {
+  "en": "Reports are for informational purposes only. They are not legal, mechanical, financial, or professional advice. Do not rely on a koreavincheck report as the sole basis for a purchase, sale, financing, insurance, or safety decision. Obtain an independent physical inspection, professional evaluation, and review of official documents before any transaction.",
+  "cur": "Raporlar yalnızca bilgilendirme amaçlıdır. Hukuki, mekanik, finansal veya profesyonel tavsiye niteliği taşımaz. Bir koreavincheck raporunu; satın alma, satış, finansman, sigorta veya güvenlik kararının tek dayanağı olarak kullanmayın. Herhangi bir işlemden önce bağımsız bir fiziksel muayene yaptırın, profesyonel değerlendirme alın ve resmi belgeleri inceleyin."
+ },
+ "legal:legal_terms_s6_title": {
+  "en": "6. Prohibited Uses",
+  "cur": "6. Yasaklanan Kullanımlar"
+ },
+ "legal:legal_terms_s6_intro": {
+  "en": "You agree not to:",
+  "cur": "Aşağıdakileri yapmamayı kabul edersiniz:"
+ },
+ "legal:legal_terms_s6_li1": {
+  "en": "Use the Service for any unlawful purpose",
+  "cur": "Hizmeti herhangi bir yasa dışı amaçla kullanmak"
+ },
+ "legal:legal_terms_s6_li2": {
+  "en": "Resell or redistribute reports without our prior written consent",
+  "cur": "Önceden yazılı iznimiz olmadan raporları yeniden satmak veya dağıtmak"
+ },
+ "legal:legal_terms_s6_li3": {
+  "en": "Attempt to reverse-engineer, scrape, or bulk-download our data or systems",
+  "cur": "Verilerimizi veya sistemlerimizi tersine mühendislikle çözmeye, kazımaya (scraping) veya toplu olarak indirmeye çalışmak"
+ },
+ "legal:legal_terms_s6_li4": {
+  "en": "Use automated systems to access the Service without our authorisation",
+  "cur": "Hizmete iznimiz olmadan otomatik sistemlerle erişmek"
+ },
+ "legal:legal_terms_s6_li5": {
+  "en": "Impersonate another person or entity, or provide false registration information",
+  "cur": "Başka bir kişiyi veya kuruluşu taklit etmek ya da yanlış kayıt bilgisi vermek"
+ },
+ "legal:legal_terms_s7_title": {
+  "en": "7. Intellectual Property",
+  "cur": "7. Fikri Mülkiyet"
+ },
+ "legal:legal_terms_s7_body": {
+  "en": "The koreavincheck platform — including its design, software, branding, and the compiled presentation of reports — is owned by us or our licensors. Underlying vehicle history data may be subject to the rights and terms of third-party data providers. You may use delivered reports for your own personal or commercial due diligence. You may not reproduce the Service or systematically extract its contents except as expressly allowed in these Terms.",
+  "cur": "koreavincheck platformu — tasarımı, yazılımı, markası ve raporların derlenmiş sunumu dahil — bize veya lisans verenlerimize aittir. Temel araç geçmişi verileri, üçüncü taraf veri sağlayıcılarının hak ve şartlarına tabi olabilir. Teslim edilen raporları kendi kişisel veya ticari durum tespitiniz için kullanabilirsiniz. Bu Şartlarda açıkça izin verilenler dışında Hizmeti çoğaltamaz veya içeriğini sistematik olarak çekemezsiniz."
+ },
+ "legal:legal_terms_s8_title": {
+  "en": "8. Limitation of Liability",
+  "cur": "8. Sorumluluğun Sınırlandırılması"
+ },
+ "legal:legal_terms_s8_body": {
+  "en": "To the maximum extent permitted by applicable law, we are not liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Service, including reliance on report data that is complete, partial, missing, or outdated. Our total liability for any claim relating to a specific purchase shall not exceed the amount you paid for that purchase (or, if paid with account credits, the credit value applied to that purchase).",
+  "cur": "Geçerli yasaların izin verdiği azami ölçüde; eksiksiz, kısmi, eksik veya güncelliğini yitirmiş rapor verilerine güvenmeniz dahil, Hizmeti kullanmanızdan doğan dolaylı, arızi, özel, sonuç olarak ortaya çıkan veya cezai zararlardan sorumlu değiliz. Belirli bir satın alma ile ilgili herhangi bir talep için toplam sorumluluğumuz, o satın alma için ödediğiniz tutarı (hesap kredisiyle ödendiyse o satın almaya uygulanan kredi değerini) aşmaz."
+ },
+ "legal:legal_terms_s9_title": {
+  "en": "9. Governing Law and Disputes",
+  "cur": "9. Uygulanacak Hukuk ve Uyuşmazlıklar"
+ },
+ "legal:legal_terms_s9_body": {
+  "en": "These Terms are governed by the laws of the Republic of Albania, without regard to conflict-of-law rules. The Service is operated in Tirana, Albania. Courts of competent jurisdiction in Tirana, Republic of Albania, shall have exclusive jurisdiction over disputes arising out of or relating to these Terms or the Service, subject to any mandatory consumer protections that apply in your country of residence.",
+  "cur": "Bu Şartlar, kanunlar ihtilafı kuralları dikkate alınmaksızın Arnavutluk Cumhuriyeti hukukuna tabidir. Hizmet, Arnavutluk'un Tiran şehrinde işletilmektedir. Bu Şartlardan veya Hizmetten kaynaklanan ya da bunlarla ilgili uyuşmazlıklarda, ikamet ettiğiniz ülkede geçerli olan emredici tüketici korumaları saklı kalmak kaydıyla, Arnavutluk Cumhuriyeti Tiran'daki yetkili mahkemeler münhasır yetkiye sahiptir."
+ },
+ "legal:legal_terms_s10_title": {
+  "en": "10. Contact",
+  "cur": "10. İletişim"
+ },
+ "legal:legal_terms_s10_body": {
+  "en": "Questions about these Terms: {{email}}.",
+  "cur": "Bu Şartlarla ilgili sorularınız için: {{email}}."
+ },
+ "legal:legal_privacy_title": {
+  "en": "Privacy Policy",
+  "cur": "Gizlilik Politikası"
+ },
+ "legal:legal_privacy_intro": {
+  "en": "This Privacy Policy describes how we collect, use, share, and retain personal data when you use koreavincheck.com. It applies together with our Terms of Service.",
+  "cur": "Bu Gizlilik Politikası, koreavincheck.com'u kullandığınızda kişisel verileri nasıl topladığımızı, kullandığımızı, paylaştığımızı ve sakladığımızı açıklar. Hizmet Şartlarımızla birlikte uygulanır."
+ },
+ "legal:legal_privacy_s1_title": {
+  "en": "1. Data We Collect",
+  "cur": "1. Topladığımız Veriler"
+ },
+ "legal:legal_privacy_s1_account_title": {
+  "en": "Account data",
+  "cur": "Hesap verileri"
+ },
+ "legal:legal_privacy_s1_account_body": {
+  "en": "Email address; name (optional); country or nationality; optional phone number (prefix and national number); password stored as a one-way hash when you set a password; identifiers linked to Google if you sign in with Google; account status and credit balance.",
+  "cur": "E-posta adresi; ad (isteğe bağlı); ülke veya uyruk; isteğe bağlı telefon numarası (alan kodu ve ulusal numara); şifre belirlediğinizde tek yönlü özet (hash) olarak saklanan şifre; Google ile giriş yaparsanız Google'a bağlı tanımlayıcılar; hesap durumu ve kredi bakiyesi."
+ },
+ "legal:legal_privacy_s1_usage_title": {
+  "en": "Transaction and usage data",
+  "cur": "İşlem ve kullanım verileri"
+ },
+ "legal:legal_privacy_s1_usage_body": {
+  "en": "VINs you look up; report and lookup timestamps and status; payment records (amount, currency, method, and processor references such as PayPal or POK transaction identifiers — we do not store full card numbers); coupon or credit redemptions; IP address and related signals used for security and abuse prevention.",
+  "cur": "Sorguladığınız VIN'ler; rapor ve sorgu zaman damgaları ile durumu; ödeme kayıtları (tutar, para birimi, yöntem ve PayPal veya POK işlem numaraları gibi ödeme kuruluşu referansları — tam kart numaralarını saklamayız); kupon veya kredi kullanımları; güvenlik ve kötüye kullanımı önleme amacıyla kullanılan IP adresi ve ilgili sinyaller."
+ },
+ "legal:legal_privacy_s1_technical_title": {
+  "en": "Technical and analytics data",
+  "cur": "Teknik ve analiz verileri"
+ },
+ "legal:legal_privacy_s1_technical_body": {
+  "en": "Browser and device information, language preference (including from the URL), pages visited, and similar technical logs. If we enable analytics or advertising tags in our admin settings (for example Google Tag Manager, Google Analytics, Microsoft Clarity, or Meta Pixel), those tools may collect identifiers and usage data as described by their providers.",
+  "cur": "Tarayıcı ve cihaz bilgileri, dil tercihi (URL'den alınan dahil), ziyaret edilen sayfalar ve benzeri teknik kayıtlar. Yönetim ayarlarımızda analiz veya reklam etiketlerini (örneğin Google Tag Manager, Google Analytics, Microsoft Clarity veya Meta Pixel) etkinleştirirsek, bu araçlar sağlayıcılarının açıkladığı şekilde tanımlayıcılar ve kullanım verileri toplayabilir."
+ },
+ "legal:legal_privacy_s2_title": {
+  "en": "2. How We Use Your Data",
+  "cur": "2. Verilerinizi Nasıl Kullanıyoruz"
+ },
+ "legal:legal_privacy_s2_li1": {
+  "en": "Create and manage your account and authenticate you",
+  "cur": "Hesabınızı oluşturmak, yönetmek ve kimliğinizi doğrulamak"
+ },
+ "legal:legal_privacy_s2_li2": {
+  "en": "Process payments and credit purchases or redemptions",
+  "cur": "Ödemeleri ve kredi satın alma veya kullanım işlemlerini gerçekleştirmek"
+ },
+ "legal:legal_privacy_s2_li3": {
+  "en": "Generate, store, and deliver vehicle history reports (including delayed / manual fulfillment)",
+  "cur": "Araç geçmişi raporlarını oluşturmak, saklamak ve teslim etmek (gecikmeli / manuel teslimat dahil)"
+ },
+ "legal:legal_privacy_s2_li4": {
+  "en": "Detect and prevent fraud, abuse, and security incidents",
+  "cur": "Dolandırıcılığı, kötüye kullanımı ve güvenlik olaylarını tespit etmek ve önlemek"
+ },
+ "legal:legal_privacy_s2_li5": {
+  "en": "Operate, maintain, and improve the Service",
+  "cur": "Hizmeti işletmek, sürdürmek ve geliştirmek"
+ },
+ "legal:legal_privacy_s2_li6": {
+  "en": "Send transactional emails (for example receipts, report-ready notices, password and security messages)",
+  "cur": "İşlemsel e-postalar göndermek (örneğin makbuzlar, rapor hazır bildirimleri, şifre ve güvenlik mesajları)"
+ },
+ "legal:legal_privacy_s2_li7": {
+  "en": "Measure site usage and, when enabled, support marketing measurement via configured analytics or advertising tags",
+  "cur": "Site kullanımını ölçmek ve etkinleştirildiğinde, yapılandırılmış analiz veya reklam etiketleri aracılığıyla pazarlama ölçümünü desteklemek"
+ },
+ "legal:legal_privacy_s2_footer": {
+  "en": "We do not sell your personal data. We do not use your password or payment card PAN for advertising. Marketing or advertising technologies run only when we configure them in the Service and as described in this Policy.",
+  "cur": "Kişisel verilerinizi satmayız. Şifrenizi veya ödeme kartı numaranızı (PAN) reklam amacıyla kullanmayız. Pazarlama veya reklam teknolojileri yalnızca Hizmette yapılandırdığımızda ve bu Politikada açıklandığı şekilde çalışır."
+ },
+ "legal:legal_privacy_s3_title": {
+  "en": "3. Data Sharing",
+  "cur": "3. Veri Paylaşımı"
+ },
+ "legal:legal_privacy_s3_intro": {
+  "en": "We share personal data only as needed to operate the Service:",
+  "cur": "Kişisel verileri yalnızca Hizmeti işletmek için gerektiği ölçüde paylaşırız:"
+ },
+ "legal:legal_privacy_s3_auth": {
+  "en": "Hosting and authentication — Account credentials for email/password users are processed on our systems. Passwords are stored as one-way hashes and are not transmitted in plain text after login.",
+  "cur": "Barındırma ve kimlik doğrulama — E-posta/şifre kullanıcılarının hesap bilgileri sistemlerimizde işlenir. Şifreler tek yönlü özet olarak saklanır ve girişten sonra düz metin olarak iletilmez."
+ },
+ "legal:legal_privacy_s3_oauth": {
+  "en": "Google — If you choose Google sign-in, Google authenticates you and shares limited profile data (such as name, email, and Google user id) with us according to your settings with them.",
+  "cur": "Google — Google ile giriş yapmayı seçerseniz Google kimliğinizi doğrular ve Google'daki ayarlarınıza göre sınırlı profil verilerini (ad, e-posta ve Google kullanıcı kimliği gibi) bizimle paylaşır."
+ },
+ "legal:legal_privacy_s3_recaptcha": {
+  "en": "reCAPTCHA — We may use Google reCAPTCHA on registration and login to reduce automated abuse. Google may process technical data under its own terms and privacy policy.",
+  "cur": "reCAPTCHA — Otomatik kötüye kullanımı azaltmak için kayıt ve girişte Google reCAPTCHA kullanabiliriz. Google, teknik verileri kendi şartları ve gizlilik politikası kapsamında işleyebilir."
+ },
+ "legal:legal_privacy_s3_paypal": {
+  "en": "PayPal — Payment processing for supported PayPal checkout methods. Card data entered on PayPal is handled by PayPal; we receive payment status and reference identifiers.",
+  "cur": "PayPal — Desteklenen PayPal ödeme yöntemleri için ödeme işleme. PayPal'a girilen kart verileri PayPal tarafından işlenir; biz ödeme durumunu ve referans tanımlayıcılarını alırız."
+ },
+ "legal:legal_privacy_s3_pok": {
+  "en": "POK — Card payment processing where offered at checkout. Card data is handled by POK; we receive payment status and reference identifiers.",
+  "cur": "POK — Ödeme sayfasında sunulduğunda kartla ödeme işleme. Kart verileri POK tarafından işlenir; biz ödeme durumunu ve referans tanımlayıcılarını alırız."
+ },
+ "legal:legal_privacy_s3_providers": {
+  "en": "Vehicle data providers — We send the VIN (not your name or email) to providers used to build reports. Returned content depends on what those providers hold for that VIN.",
+  "cur": "Araç veri sağlayıcıları — Raporları oluşturmak için kullanılan sağlayıcılara VIN'i (adınızı veya e-postanızı değil) göndeririz. Dönen içerik, bu sağlayıcıların o VIN için sahip olduğu verilere bağlıdır."
+ },
+ "legal:legal_privacy_s3_email": {
+  "en": "Email delivery — Transactional messages are sent through our configured email infrastructure to the address on your account.",
+  "cur": "E-posta gönderimi — İşlemsel mesajlar, yapılandırılmış e-posta altyapımız üzerinden hesabınızdaki adrese gönderilir."
+ },
+ "legal:legal_privacy_s3_analytics": {
+  "en": "Analytics and advertising vendors — If enabled in our settings, tools such as Google Tag Manager, Google Analytics, Microsoft Clarity, and/or Meta Pixel may receive technical and usage data as configured.",
+  "cur": "Analiz ve reklam sağlayıcıları — Ayarlarımızda etkinleştirilirse Google Tag Manager, Google Analytics, Microsoft Clarity ve/veya Meta Pixel gibi araçlar, yapılandırıldığı şekilde teknik ve kullanım verilerini alabilir."
+ },
+ "legal:legal_privacy_s3_footer": {
+  "en": "Vehicle history content in reports comes from third-party sources. Availability and completeness vary by vehicle and jurisdiction. This Policy governs personal data we process; it does not expand or guarantee the scope of vehicle history data from external providers.",
+  "cur": "Raporlardaki araç geçmişi içeriği üçüncü taraf kaynaklardan gelir. Erişilebilirlik ve eksiksizlik araca ve yargı bölgesine göre değişir. Bu Politika, işlediğimiz kişisel verileri düzenler; harici sağlayıcılardan gelen araç geçmişi verilerinin kapsamını genişletmez veya garanti etmez."
+ },
+ "legal:legal_privacy_s4_title": {
+  "en": "4. Vehicle Report Data",
+  "cur": "4. Araç Raporu Verileri"
+ },
+ "legal:legal_privacy_s4_body1": {
+  "en": "When you request a report, we query third-party sources and/or use catalogued data on your behalf. Categories we may present — mileage readings, accident-related records, salvage or title-related indicators, theft flags, ownership history, specifications, photographs, or other fields — depend on what those sources make available for the VIN.",
+  "cur": "Bir rapor talep ettiğinizde sizin adınıza üçüncü taraf kaynakları sorgular ve/veya kataloglanmış verileri kullanırız. Sunabileceğimiz kategoriler — kilometre okumaları, kazayla ilgili kayıtlar, pert veya tescil ile ilgili göstergeler, hırsızlık işaretleri, sahiplik geçmişi, teknik özellikler, fotoğraflar veya diğer alanlar — bu kaynakların VIN için sunduğu verilere bağlıdır."
+ },
+ "legal:legal_privacy_s4_body2": {
+  "en": "Some vehicles have extensive records; others have limited or no records in the databases we access. Marketing and sample reports describe typical capabilities when data exists. They are not a representation that every data point will be present for every vehicle. Report content is subject to the coverage, accuracy, and update practices of independent providers.",
+  "cur": "Bazı araçların kapsamlı kayıtları vardır; bazılarının eriştiğimiz veritabanlarında sınırlı kayıtları vardır ya da hiç kaydı yoktur. Pazarlama ve örnek raporlar, veri mevcut olduğunda tipik yetenekleri anlatır. Her araç için her veri noktasının bulunacağı anlamına gelmez. Rapor içeriği, bağımsız sağlayıcıların kapsam, doğruluk ve güncelleme uygulamalarına tabidir."
+ },
+ "legal:legal_privacy_s5_title": {
+  "en": "5. Data Retention",
+  "cur": "5. Veri Saklama"
+ },
+ "legal:legal_privacy_s5_body": {
+  "en": "We retain account data while your account remains open and as needed for legal, accounting, and dispute purposes. VIN lookup and report records linked to your account are retained so you can re-access purchases and so we can provide support, until you ask us to delete them (where feasible) or we delete the account. Shared catalog entries for a VIN may remain after an individual account is removed, because they are not personal to one user. There is no automated self-service account deletion in the product today; to request erasure of personal data, email {{email}}. We will respond within a reasonable period and aim to do so within 30 days where applicable law requires.",
+  "cur": "Hesap verilerini, hesabınız açık kaldığı sürece ve yasal, muhasebe ve uyuşmazlık amaçları için gerektiği kadar saklarız. Hesabınıza bağlı VIN sorgu ve rapor kayıtları, satın alımlarınıza yeniden erişebilmeniz ve destek sağlayabilmemiz için, silinmesini talep edene (mümkün olduğu durumlarda) veya hesabı silene kadar saklanır. Bir VIN için paylaşılan katalog kayıtları, tek bir kullanıcıya özel olmadıklarından, bireysel bir hesap kaldırıldıktan sonra da kalabilir. Bugün üründe otomatik, self-servis hesap silme bulunmamaktadır; kişisel verilerinizin silinmesini talep etmek için {{email}} adresine e-posta gönderin. Makul bir süre içinde yanıt veririz ve geçerli yasaların gerektirdiği durumlarda 30 gün içinde yanıtlamayı hedefleriz."
+ },
+ "legal:legal_privacy_s6_title": {
+  "en": "6. Cookies and Similar Technologies",
+  "cur": "6. Çerezler ve Benzeri Teknolojiler"
+ },
+ "legal:legal_privacy_cookies_intro_before": {
+  "en": "This section explains cookies and similar technologies on koreavincheck.com. They help operate authentication and preferences. They do not determine what vehicle history appears in a report — report content comes from third-party data providers as described in our",
+  "cur": "Bu bölüm, koreavincheck.com'daki çerezleri ve benzeri teknolojileri açıklar. Kimlik doğrulama ve tercihlerin çalışmasına yardımcı olurlar. Bir raporda hangi araç geçmişinin görüneceğini belirlemezler — rapor içeriği, şurada açıklandığı gibi üçüncü taraf veri sağlayıcılardan gelir:"
+ },
+ "legal:legal_privacy_cookies_types": {
+  "en": "We use the following categories:",
+  "cur": "Şu kategorileri kullanırız:"
+ },
+ "legal:legal_cookie_essential_type": {
+  "en": "Essential (session)",
+  "cur": "Zorunlu (oturum)"
+ },
+ "legal:legal_cookie_essential_desc": {
+  "en": "Authentication and session cookies required to keep you signed in and to operate secure requests. These are necessary for the Service to function.",
+  "cur": "Oturumunuzu açık tutmak ve güvenli istekleri işletmek için gereken kimlik doğrulama ve oturum çerezleri. Hizmetin çalışması için gereklidir."
+ },
+ "legal:legal_cookie_storage_type": {
+  "en": "Local storage and URL preferences",
+  "cur": "Yerel depolama ve URL tercihleri"
+ },
+ "legal:legal_cookie_storage_desc": {
+  "en": "Theme preference (light/dark) is stored in your browser's local storage. Language is selected via the URL path (for example /en/…). These are not used to build vehicle history reports.",
+  "cur": "Tema tercihi (açık/koyu) tarayıcınızın yerel depolamasında saklanır. Dil, URL yolu üzerinden seçilir (örneğin /en/…). Bunlar araç geçmişi raporlarını oluşturmak için kullanılmaz."
+ },
+ "legal:legal_cookie_analytics_type": {
+  "en": "Analytics and marketing (when enabled)",
+  "cur": "Analiz ve pazarlama (etkinleştirildiğinde)"
+ },
+ "legal:legal_cookie_analytics_desc": {
+  "en": "If we enable Google Tag Manager, Google Analytics, Microsoft Clarity, Meta Pixel, or similar tools in our admin settings, those vendors may set cookies or use similar identifiers to measure traffic or advertising performance. They run only when configured; we do not provide a separate in-product cookie preference panel today.",
+  "cur": "Yönetim ayarlarımızda Google Tag Manager, Google Analytics, Microsoft Clarity, Meta Pixel veya benzeri araçları etkinleştirirsek, bu sağlayıcılar trafiği veya reklam performansını ölçmek için çerez yerleştirebilir ya da benzer tanımlayıcılar kullanabilir. Yalnızca yapılandırıldığında çalışırlar; şu anda ayrı bir ürün içi çerez tercih paneli sunmuyoruz."
+ },
+ "legal:legal_cookie_required": {
+  "en": "Required",
+  "cur": "Zorunlu"
+ },
+ "legal:legal_cookie_when_enabled": {
+  "en": "When enabled",
+  "cur": "Etkinleştirildiğinde"
+ },
+ "legal:legal_privacy_s7_title": {
+  "en": "7. Your Rights",
+  "cur": "7. Haklarınız"
+ },
+ "legal:legal_privacy_s7_intro": {
+  "en": "Depending on applicable law (including where you reside), you may have rights to:",
+  "cur": "Geçerli yasalara (ikamet ettiğiniz yer dahil) bağlı olarak şu haklara sahip olabilirsiniz:"
+ },
+ "legal:legal_privacy_s7_access": {
+  "en": "Access — request a copy of personal data we hold about you",
+  "cur": "Erişim — hakkınızda tuttuğumuz kişisel verilerin bir kopyasını talep etme"
+ },
+ "legal:legal_privacy_s7_rectification": {
+  "en": "Rectification — request correction of inaccurate personal data",
+  "cur": "Düzeltme — hatalı kişisel verilerin düzeltilmesini talep etme"
+ },
+ "legal:legal_privacy_s7_erasure": {
+  "en": "Erasure — request deletion of personal data, subject to legal retention needs",
+  "cur": "Silme — yasal saklama gereklilikleri saklı kalmak üzere kişisel verilerin silinmesini talep etme"
+ },
+ "legal:legal_privacy_s7_portability": {
+  "en": "Portability — request personal data you provided in a commonly used machine-readable format, where applicable",
+  "cur": "Taşınabilirlik — uygulanabildiği durumlarda, sağladığınız kişisel verileri yaygın olarak kullanılan, makine tarafından okunabilir bir biçimde talep etme"
+ },
+ "legal:legal_privacy_s7_objection": {
+  "en": "Objection or restriction — object to or request restriction of certain processing, where applicable",
+  "cur": "İtiraz veya kısıtlama — uygulanabildiği durumlarda belirli işlemelere itiraz etme veya bunların kısıtlanmasını talep etme"
+ },
+ "legal:legal_privacy_s7_footer_before": {
+  "en": "To exercise these rights, email {{email}}. We may need to verify your identity. We aim to respond within 30 days where required. For questions about vehicle report content or data availability (as opposed to your personal data), see our",
+  "cur": "Bu haklarınızı kullanmak için {{email}} adresine e-posta gönderin. Kimliğinizi doğrulamamız gerekebilir. Gerekli olduğu durumlarda 30 gün içinde yanıt vermeyi hedefleriz. Araç raporu içeriği veya veri erişilebilirliği (kişisel verilerinizden farklı olarak) hakkındaki sorularınız için şuraya bakın:"
+ },
+ "legal:legal_privacy_s8_title": {
+  "en": "8. Security",
+  "cur": "8. Güvenlik"
+ },
+ "legal:legal_privacy_s8_body": {
+  "en": "We use TLS for data in transit, hashed passwords for email/password accounts, and payment processors that handle card data under their own PCI obligations. Access to personal data is limited to personnel who need it to operate the Service. No method of transmission or storage is completely secure; you use the Service at your own risk to that extent.",
+  "cur": "İletilen veriler için TLS, e-posta/şifre hesapları için özetlenmiş (hash) şifreler ve kart verilerini kendi PCI yükümlülükleri kapsamında işleyen ödeme kuruluşları kullanırız. Kişisel verilere erişim, Hizmeti işletmek için buna ihtiyaç duyan personelle sınırlıdır. Hiçbir iletim veya saklama yöntemi tamamen güvenli değildir; bu ölçüde Hizmeti kendi sorumluluğunuzda kullanırsınız."
+ },
+ "legal:legal_privacy_s9_title": {
+  "en": "9. Children's Privacy",
+  "cur": "9. Çocukların Gizliliği"
+ },
+ "legal:legal_privacy_s9_body": {
+  "en": "The Service is not directed to children under 16. We do not knowingly collect personal data from children under 16. If you believe we have collected such data, contact {{email}} and we will take appropriate steps to delete it.",
+  "cur": "Hizmet, 16 yaşın altındaki çocuklara yönelik değildir. 16 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız. Bu tür verileri topladığımızı düşünüyorsanız {{email}} adresiyle iletişime geçin; silmek için gerekli adımları atarız."
+ },
+ "legal:legal_privacy_s10_title": {
+  "en": "10. Changes to This Policy",
+  "cur": "10. Bu Politikadaki Değişiklikler"
+ },
+ "legal:legal_privacy_s10_body": {
+  "en": "We may update this Privacy Policy by posting a revised version on this page and updating the \"Last updated\" date. Continued use of the Service after changes take effect constitutes acceptance of the revised Policy, except where applicable law requires a different form of consent.",
+  "cur": "Bu Gizlilik Politikasını, bu sayfada güncellenmiş bir sürüm yayımlayarak ve \"Son güncelleme\" tarihini değiştirerek güncelleyebiliriz. Geçerli yasaların farklı bir onay biçimi gerektirdiği durumlar dışında, değişiklikler yürürlüğe girdikten sonra Hizmeti kullanmaya devam etmeniz, güncellenmiş Politikayı kabul ettiğiniz anlamına gelir."
+ },
+ "legal:legal_privacy_s11_title": {
+  "en": "11. Contact",
+  "cur": "11. İletişim"
+ },
+ "legal:legal_privacy_s11_body": {
+  "en": "Privacy requests and questions: {{email}}. Controller: Armand Alimemaj P.F (business registration M21326026K), operating koreavincheck.com.",
+  "cur": "Gizlilik talepleri ve soruları: {{email}}. Veri sorumlusu: Armand Alimemaj P.F (işletme sicil no. M21326026K), koreavincheck.com'u işletmektedir."
+ },
+ "legal:legal_link_terms": {
+  "en": "Terms of Service",
+  "cur": "Hizmet Şartları"
+ },
+ "legal:legal_link_privacy": {
+  "en": "Privacy Policy",
+  "cur": "Gizlilik Politikası"
+ },
+ "legal:legal_link_home": {
+  "en": "Back to home",
+  "cur": "Ana sayfaya dön"
+ },
+ "main:welcome": {
+  "en": "Welcome to KoreaVinCheck",
+  "cur": "KoreaVinCheck e hos geldiniz"
+ },
+ "main:check_vin": {
+  "en": "Check VIN",
+  "cur": "VIN sorgula"
+ },
+ "main:check_vin_short": {
+  "en": "Check",
+  "cur": "Sorgula"
+ },
+ "main:vin_find_help_link": {
+  "en": "Where can I find my VIN?",
+  "cur": "VIN numarasını nerede bulabilirim?"
+ },
+ "main:vin_find_help_title": {
+  "en": "Where to find your VIN",
+  "cur": "VIN numaranızı nerede bulabilirsiniz"
+ },
+ "main:vin_find_help_intro": {
+  "en": "Your VIN is a unique 17-character code for your vehicle. Check these four common places:",
+  "cur": "VIN, aracınıza ait 17 karakterlik benzersiz bir koddur. Şu dört yaygın yere bakın:"
+ },
+ "main:vin_find_tab_dashboard": {
+  "en": "Windshield",
+  "cur": "Ön cam"
+ },
+ "main:vin_find_tab_door": {
+  "en": "Door sticker",
+  "cur": "Kapı etiketi"
+ },
+ "main:vin_find_tab_documents": {
+  "en": "Paperwork",
+  "cur": "Belgeler"
+ },
+ "main:vin_find_tab_insurance": {
+  "en": "Insurance",
+  "cur": "Sigorta"
+ },
+ "main:vin_find_loc_dashboard_title": {
+  "en": "Dashboard — through the windshield",
+  "cur": "Gösterge paneli — ön camdan bakın"
+ },
+ "main:vin_find_loc_dashboard_desc": {
+  "en": "Stand outside on the driver's side. Look at the lower-left corner of the windshield — on the dashboard edge you'll see a small metal or plastic plate with the VIN printed on it.",
+  "cur": "Aracın dışında sürücü tarafında durun. Ön camın sol alt köşesine bakın — gösterge panelinin kenarında üzerinde VIN yazan küçük bir metal veya plastik plaka görürsünüz."
+ },
+ "main:vin_find_loc_door_title": {
+  "en": "Driver's door frame sticker",
+  "cur": "Sürücü kapısı pervazındaki etiket"
+ },
+ "main:vin_find_loc_door_desc": {
+  "en": "Open the driver's door. On the door frame (the metal edge the door closes against) there is a white or silver sticker with the VIN, build date, and tire pressure info.",
+  "cur": "Sürücü kapısını açın. Kapı pervazında (kapının kapandığı metal kenar) VIN, üretim tarihi ve lastik basıncı bilgilerinin yer aldığı beyaz veya gümüş renkli bir etiket vardır."
+ },
+ "main:vin_find_loc_documents_title": {
+  "en": "Registration & title papers",
+  "cur": "Ruhsat ve tescil belgeleri"
+ },
+ "main:vin_find_loc_documents_desc": {
+  "en": "Your vehicle registration, title certificate, or bill of sale lists the VIN in the vehicle identification section — look for a field labeled \"VIN\" or \"Vehicle ID Number\".",
+  "cur": "Araç ruhsatınız, tescil belgeniz veya satış faturanızda araç kimlik bölümünde VIN yer alır — \"VIN\" veya \"Araç Kimlik Numarası\" yazan alana bakın."
+ },
+ "main:vin_find_loc_insurance_title": {
+  "en": "Insurance card or policy",
+  "cur": "Sigorta kartı veya poliçe"
+ },
+ "main:vin_find_loc_insurance_desc": {
+  "en": "Your auto insurance card, policy document, or insurer app lists the VIN alongside the year, make, and model of the vehicle.",
+  "cur": "Kasko/trafik sigortası kartınızda, poliçe belgenizde veya sigorta şirketinizin uygulamasında VIN; aracın yılı, markası ve modeliyle birlikte yer alır."
+ },
+ "main:vin_find_scene_look_here": {
+  "en": "Look here",
+  "cur": "Buraya bakın"
+ },
+ "main:vin_find_help_tip": {
+  "en": "A valid VIN is exactly 17 characters.",
+  "cur": "Geçerli bir VIN tam olarak 17 karakterden oluşur."
+ },
+ "main:vin_find_help_got_it": {
+  "en": "Got it",
+  "cur": "Anladım"
+ },
+ "main:image_flag_alt": {
+  "en": "{country} flag",
+  "cur": "{country} bayrağı"
+ },
+ "main:vin_find_alt_dashboard": {
+  "en": "VIN plate on the dashboard viewed through the windshield",
+  "cur": "Ön camdan görünen gösterge panelindeki VIN plakası"
+ },
+ "main:vin_find_alt_door": {
+  "en": "VIN sticker on the driver door frame",
+  "cur": "Sürücü kapısı pervazındaki VIN etiketi"
+ },
+ "main:vin_find_alt_documents": {
+  "en": "Vehicle registration document showing the VIN",
+  "cur": "VIN numarasını gösteren araç ruhsat belgesi"
+ },
+ "main:vin_placeholder": {
+  "en": "Enter VIN number...",
+  "cur": "VIN numarasını girin..."
+ },
+ "main:pricing": {
+  "en": "Pricing",
+  "cur": "Fiyatlandırma"
+ },
+ "main:sign_in": {
+  "en": "Sign In",
+  "cur": "Giriş yap"
+ },
+ "main:sign_up": {
+  "en": "Sign Up",
+  "cur": "Kayıt ol"
+ },
+ "main:dashboard": {
+  "en": "Dashboard",
+  "cur": "Panel"
+ },
+ "main:admin": {
+  "en": "Admin",
+  "cur": "Yönetici"
+ },
+ "main:logout": {
+  "en": "Log Out",
+  "cur": "Çıkış yap"
+ },
+ "main:my_reports": {
+  "en": "My Reports",
+  "cur": "Raporlarım"
+ },
+ "main:total_checks": {
+  "en": "Total Checks",
+  "cur": "Toplam sorgu"
+ },
+ "main:no_reports": {
+  "en": "No reports yet",
+  "cur": "Henüz rapor yok"
+ },
+ "main:no_reports_desc": {
+  "en": "Run your first VIN check to see results here.",
+  "cur": "Sonuçları burada görmek için ilk VIN sorgulamanızı yapın."
+ },
+ "main:run_first_check": {
+  "en": "Run Your First Check",
+  "cur": "İlk sorgulamanızı yapın"
+ },
+ "main:vin": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:vin_label": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:date": {
+  "en": "Date",
+  "cur": "Tarih"
+ },
+ "main:status": {
+  "en": "Status",
+  "cur": "Durum"
+ },
+ "main:actions": {
+  "en": "Actions",
+  "cur": "İşlemler"
+ },
+ "main:view_report": {
+  "en": "View Report",
+  "cur": "Raporu görüntüle"
+ },
+ "main:completed": {
+  "en": "Completed",
+  "cur": "Tamamlandı"
+ },
+ "main:pending": {
+  "en": "Pending",
+  "cur": "Beklemede"
+ },
+ "main:failed": {
+  "en": "Failed",
+  "cur": "Başarısız"
+ },
+ "main:processing": {
+  "en": "Processing",
+  "cur": "İşleniyor"
+ },
+ "main:pending_searching_databases": {
+  "en": "Searching databases...",
+  "cur": "Veritabanları taranıyor..."
+ },
+ "main:report_for": {
+  "en": "Report for",
+  "cur": "Rapor:"
+ },
+ "main:vehicle_info": {
+  "en": "Vehicle Information",
+  "cur": "Araç bilgileri"
+ },
+ "main:make": {
+  "en": "Make",
+  "cur": "Marka"
+ },
+ "main:model": {
+  "en": "Model",
+  "cur": "Model"
+ },
+ "main:year": {
+  "en": "Year",
+  "cur": "Yıl"
+ },
+ "main:country": {
+  "en": "Country",
+  "cur": "Ülke"
+ },
+ "main:engine": {
+  "en": "Engine",
+  "cur": "Motor"
+ },
+ "main:transmission": {
+  "en": "Transmission",
+  "cur": "Şanzıman"
+ },
+ "main:color": {
+  "en": "Color",
+  "cur": "Renk"
+ },
+ "main:mileage": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "main:accident_history": {
+  "en": "Accident History",
+  "cur": "Kaza geçmişi"
+ },
+ "main:no_accidents": {
+  "en": "No accidents recorded",
+  "cur": "Kayıtlı kaza yok"
+ },
+ "main:accidents_found": {
+  "en": "Accidents found",
+  "cur": "Bulunan kazalar"
+ },
+ "main:accidents_count": {
+  "en": "{count} accidents",
+  "cur": "{count} kaza"
+ },
+ "main:accident_count_one": {
+  "en": "{count} accident",
+  "cur": "{count} kaza"
+ },
+ "main:ownership_history": {
+  "en": "Ownership History",
+  "cur": "Sahiplik geçmişi"
+ },
+ "main:service_records": {
+  "en": "Service Records",
+  "cur": "Servis kayıtları"
+ },
+ "main:theft_check": {
+  "en": "Theft Check",
+  "cur": "Çalıntı Sorgusu"
+ },
+ "main:not_stolen": {
+  "en": "Not stolen",
+  "cur": "Çalıntı değil"
+ },
+ "main:stolen": {
+  "en": "Reported stolen",
+  "cur": "Çalıntı olarak bildirilmiş"
+ },
+ "main:loading_report": {
+  "en": "Loading report...",
+  "cur": "Rapor yükleniyor..."
+ },
+ "main:report_not_found": {
+  "en": "Report not found",
+  "cur": "Rapor bulunamadı"
+ },
+ "main:back_to_dashboard": {
+  "en": "Back to Dashboard",
+  "cur": "Panele dön"
+ },
+ "main:processing_payment": {
+  "en": "Processing payment…",
+  "cur": "Ödeme işleniyor…"
+ },
+ "main:processing_desc": {
+  "en": "We are processing your payment and retrieving vehicle data. This usually takes a few seconds; if database checks are still running, we'll email you when your report is ready.",
+  "cur": "Ödemenizi işliyor ve araç verilerini alıyoruz. Bu genellikle birkaç saniye sürer; veritabanı sorguları hâlâ devam ediyorsa raporunuz hazır olduğunda size e-posta göndereceğiz."
+ },
+ "main:processing_failed": {
+  "en": "Processing failed",
+  "cur": "İşlem başarısız oldu"
+ },
+ "main:processing_failed_desc": {
+  "en": "We couldn't deliver your report yet. Your payment was received — try again or contact support if the problem persists.",
+  "cur": "Raporunuzu henüz teslim edemedik. Ödemeniz alındı — tekrar deneyin veya sorun devam ederse destek ekibiyle iletişime geçin."
+ },
+ "main:processing_retry": {
+  "en": "Try again",
+  "cur": "Tekrar dene"
+ },
+ "main:processing_retrying": {
+  "en": "Retrying…",
+  "cur": "Tekrar deneniyor…"
+ },
+ "main:processing_vin_label": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "main:per_report": {
+  "en": "per report",
+  "cur": "rapor başına"
+ },
+ "main:get_started": {
+  "en": "Get Report",
+  "cur": "Raporu al"
+ },
+ "main:what_you_get": {
+  "en": "What you get",
+  "cur": "Neler alırsınız"
+ },
+ "main:full_vehicle_history": {
+  "en": "Vehicle history",
+  "cur": "Araç geçmişi"
+ },
+ "main:accident_records": {
+  "en": "Accident & damage records",
+  "cur": "Kaza ve hasar kayıtları"
+ },
+ "main:mileage_verification": {
+  "en": "Mileage verification",
+  "cur": "Kilometre doğrulama"
+ },
+ "main:theft_records": {
+  "en": "Theft & police records",
+  "cur": "Hırsızlık ve polis kayıtları"
+ },
+ "main:auction_history": {
+  "en": "Auction & sale history",
+  "cur": "Müzayede ve satış geçmişi"
+ },
+ "main:technical_specs": {
+  "en": "Technical specifications",
+  "cur": "Teknik özellikler"
+ },
+ "main:money_back": {
+  "en": "Satisfaction guaranteed — full refund if no data is found",
+  "cur": "Memnuniyet garantisi — veri bulunamazsa tam iade"
+ },
+ "main:money_back_desc": {
+  "en": "If we can't retrieve data for your VIN, you'll receive a full refund.",
+  "cur": "VIN numaranız için veri alamazsak tam iade yapılır."
+ },
+ "main:faq": {
+  "en": "Frequently Asked Questions",
+  "cur": "Sık sorulan sorular"
+ },
+ "main:faq_1_q": {
+  "en": "What is a VIN number?",
+  "cur": "VIN numarası nedir?"
+ },
+ "main:faq_1_a": {
+  "en": "A Vehicle Identification Number (VIN) is a 17-character code that uniquely identifies your vehicle. You can find it on the dashboard or door frame.",
+  "cur": "Araç Kimlik Numarası (VIN), aracınızı benzersiz şekilde tanımlayan 17 karakterli bir koddur. Gösterge panelinde veya kapı pervazında bulabilirsiniz."
+ },
+ "main:faq_2_q": {
+  "en": "How long does a report take?",
+  "cur": "Rapor ne kadar sürer?"
+ },
+ "main:faq_2_a": {
+  "en": "Most reports are delivered within seconds. In rare cases, while our system is still checking available databases, delivery may take longer — we'll email you when your report is ready.",
+  "cur": "Çoğu rapor saniyeler içinde teslim edilir. Nadir durumlarda, sistemimiz mevcut veri tabanlarını kontrol etmeye devam ederken teslimat daha uzun sürebilir — raporunuz hazır olduğunda size e-posta göndeririz."
+ },
+ "main:faq_3_q": {
+  "en": "What countries are supported?",
+  "cur": "Hangi ülkeler destekleniyor?"
+ },
+ "main:faq_3_a": {
+  "en": "We support vehicles from all major markets including USA, South Korea, and more.",
+  "cur": "ABD, Güney Kore ve daha fazlası dahil tüm büyük pazarlardaki araçları destekliyoruz."
+ },
+ "main:users": {
+  "en": "Users",
+  "cur": "Kullanıcılar"
+ },
+ "main:lookups": {
+  "en": "VIN Lookups",
+  "cur": "VIN sorgulamaları"
+ },
+ "main:providers": {
+  "en": "Providers",
+  "cur": "Sağlayıcılar"
+ },
+ "main:settings": {
+  "en": "Settings",
+  "cur": "Ayarlar"
+ },
+ "main:logs": {
+  "en": "Logs",
+  "cur": "Kayıtlar"
+ },
+ "main:stats": {
+  "en": "Overview",
+  "cur": "Genel bakış"
+ },
+ "main:total_users": {
+  "en": "Total Users",
+  "cur": "Toplam Kullanıcı"
+ },
+ "main:total_lookups": {
+  "en": "Total Lookups",
+  "cur": "Toplam Sorgu"
+ },
+ "main:total_revenue": {
+  "en": "Total Revenue",
+  "cur": "Toplam Gelir"
+ },
+ "main:active_providers": {
+  "en": "Active Providers",
+  "cur": "Aktif Sağlayıcılar"
+ },
+ "main:ban_user": {
+  "en": "Ban User",
+  "cur": "Kullanıcıyı Yasakla"
+ },
+ "main:unban_user": {
+  "en": "Unban User",
+  "cur": "Yasağı Kaldır"
+ },
+ "main:banned": {
+  "en": "Banned",
+  "cur": "Yasaklı"
+ }
+}

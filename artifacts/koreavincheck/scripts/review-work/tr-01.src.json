@@ -1,0 +1,1222 @@
+{
+ "kvd:kv_skip": {
+  "en": "Skip to content",
+  "cur": "İçeriğe geç"
+ },
+ "kvd:kv_home_aria": {
+  "en": "Korea VIN Check home",
+  "cur": "Korea VIN Check ana sayfa"
+ },
+ "kvd:kv_nav_main": {
+  "en": "Main",
+  "cur": "Ana menü"
+ },
+ "kvd:kv_nav_sample": {
+  "en": "Sample report",
+  "cur": "Örnek rapor"
+ },
+ "kvd:kv_nav_checks": {
+  "en": "Checks",
+  "cur": "Sorgulamalar"
+ },
+ "kvd:kv_nav_what": {
+  "en": "What to check",
+  "cur": "Nelere bakmalı"
+ },
+ "kvd:kv_nav_sites": {
+  "en": "Found it on a Korean site?",
+  "cur": "Bir Kore sitesinde mi buldunuz?"
+ },
+ "kvd:kv_nav_import": {
+  "en": "Importing a car from Korea",
+  "cur": "Kore'den araç ithal etme"
+ },
+ "kvd:kv_nav_open_sample": {
+  "en": "Open the sample report",
+  "cur": "Örnek raporu aç"
+ },
+ "kvd:kv_chk_history": {
+  "en": "Full history report",
+  "cur": "Tam araç geçmişi raporu"
+ },
+ "kvd:kv_chk_history_d": {
+  "en": "Every record in one report",
+  "cur": "Tüm kayıtlar tek raporda"
+ },
+ "kvd:kv_chk_accident": {
+  "en": "Accident history",
+  "cur": "Kaza geçmişi"
+ },
+ "kvd:kv_chk_accident_d": {
+  "en": "Claims, repair costs, panels",
+  "cur": "Hasarlar, onarım bedelleri, paneller"
+ },
+ "kvd:kv_chk_mileage": {
+  "en": "Mileage check",
+  "cur": "Kilometre sorgulama"
+ },
+ "kvd:kv_chk_mileage_d": {
+  "en": "Spot a rolled-back odometer",
+  "cur": "Geri alınmış kilometreyi tespit edin"
+ },
+ "kvd:kv_chk_guide": {
+  "en": "Korean car VIN guide",
+  "cur": "Kore araç VIN rehberi"
+ },
+ "kvd:kv_chk_guide_d": {
+  "en": "Plates, VINs and records",
+  "cur": "Plakalar, VIN'ler ve kayıtlar"
+ },
+ "kvd:kv_mini_findings": {
+  "en": "3 findings",
+  "cur": "3 bulgu"
+ },
+ "kvd:kv_mini_mileage": {
+  "en": "Mileage drop",
+  "cur": "Kilometre düşüşü"
+ },
+ "kvd:kv_mini_accidents": {
+  "en": "4 insured accidents",
+  "cur": "4 sigortalı kaza"
+ },
+ "kvd:kv_mini_rental": {
+  "en": "Ex-rental car",
+  "cur": "Eski kiralık araç"
+ },
+ "kvd:kv_mini_clear": {
+  "en": "No flood or theft",
+  "cur": "Sel veya hırsızlık yok"
+ },
+ "kvd:kv_clear": {
+  "en": "Clear",
+  "cur": "Temiz"
+ },
+ "kvd:kv_login": {
+  "en": "Log in",
+  "cur": "Giriş yap"
+ },
+ "kvd:kv_register": {
+  "en": "Create account",
+  "cur": "Hesap oluştur"
+ },
+ "kvd:kv_logout": {
+  "en": "Log out",
+  "cur": "Çıkış yap"
+ },
+ "kvd:kv_admin": {
+  "en": "Admin",
+  "cur": "Yönetici"
+ },
+ "kvd:kv_my_reports": {
+  "en": "My reports",
+  "cur": "Raporlarım"
+ },
+ "kvd:kv_check_vin": {
+  "en": "Check VIN",
+  "cur": "VIN sorgula"
+ },
+ "kvd:kv_menu_open": {
+  "en": "Open menu",
+  "cur": "Menüyü aç"
+ },
+ "kvd:kv_menu_close": {
+  "en": "Close menu",
+  "cur": "Menüyü kapat"
+ },
+ "kvd:kv_lang_label": {
+  "en": "Language",
+  "cur": "Dil"
+ },
+ "kvd:kv_footer_desc": {
+  "en": "Vehicle history reports by VIN for any car registered in South Korea, Korean or imported.",
+  "cur": "Güney Kore'de kayıtlı, yerli veya ithal her araç için VIN ile araç geçmişi raporları."
+ },
+ "kvd:kv_footer_questions": {
+  "en": "Questions about a report?",
+  "cur": "Bir rapor hakkında sorunuz mu var?"
+ },
+ "kvd:kv_trust_secure": {
+  "en": "Secure checkout",
+  "cur": "Güvenli ödeme"
+ },
+ "kvd:kv_trust_private": {
+  "en": "Private, by VIN only",
+  "cur": "Gizli, yalnızca VIN ile"
+ },
+ "kvd:kv_footer_checks": {
+  "en": "Checks",
+  "cur": "Sorgulamalar"
+ },
+ "kvd:kv_footer_history": {
+  "en": "History report",
+  "cur": "Geçmiş raporu"
+ },
+ "kvd:kv_footer_accident": {
+  "en": "Accident check",
+  "cur": "Kaza sorgulama"
+ },
+ "kvd:kv_footer_mileage": {
+  "en": "Mileage check",
+  "cur": "Kilometre sorgulama"
+ },
+ "kvd:kv_footer_decoder": {
+  "en": "Free VIN decoder",
+  "cur": "Ücretsiz VIN çözücü"
+ },
+ "kvd:kv_footer_sites": {
+  "en": "Listing sites",
+  "cur": "İlan siteleri"
+ },
+ "kvd:kv_footer_company": {
+  "en": "Company",
+  "cur": "Şirket"
+ },
+ "kvd:kv_footer_contact": {
+  "en": "Contact",
+  "cur": "İletişim"
+ },
+ "kvd:kv_footer_account": {
+  "en": "Your account",
+  "cur": "Hesabınız"
+ },
+ "kvd:kv_footer_loyalty": {
+  "en": "Loyalty",
+  "cur": "Sadakat"
+ },
+ "kvd:kv_footer_settings": {
+  "en": "Account settings",
+  "cur": "Hesap ayarları"
+ },
+ "kvd:kv_footer_purchases": {
+  "en": "Purchases",
+  "cur": "Satın alımlar"
+ },
+ "kvd:kv_footer_language": {
+  "en": "Language",
+  "cur": "Dil"
+ },
+ "kvd:kv_footer_legal": {
+  "en": "Legal",
+  "cur": "Yasal"
+ },
+ "kvd:kv_footer_disclaimer": {
+  "en": "Independent service, not affiliated with any Korean authority, insurer or car maker.",
+  "cur": "Bağımsız bir hizmettir; hiçbir Kore kurumu, sigortacı veya otomobil üreticisiyle bağlantılı değildir."
+ },
+ "kvd:kv_mcta": {
+  "en": "Check a car’s history",
+  "cur": "Aracın geçmişini sorgulayın"
+ },
+ "kvd:kv_vin_label": {
+  "en": "VIN · 17 CHARACTERS",
+  "cur": "VIN · 17 KARAKTER"
+ },
+ "kvd:kv_hero_h1": {
+  "en": "Korean car VIN check: see the <g>real history</g> before you buy.",
+  "cur": "Kore araç VIN sorgulama: satın almadan önce <g>gerçek geçmişi</g> görün."
+ },
+ "kvd:kv_hero_lead": {
+  "en": "Enter the VIN and get the car’s full Korean history: accidents and repair costs, owners and plates, rental use, mileage, flood and theft.",
+  "cur": "VIN'i girin ve aracın tüm Kore geçmişini alın: kazalar ve onarım bedelleri, sahipler ve plakalar, kiralık kullanım, kilometre, sel ve hırsızlık."
+ },
+ "kvd:kv_trust_brands": {
+  "en": "Korean and imported cars",
+  "cur": "Yerli ve ithal araçlar"
+ },
+ "kvd:kv_trust_photos": {
+  "en": "Photos when available",
+  "cur": "Varsa fotoğraflar"
+ },
+ "kvd:kv_rc_aria": {
+  "en": "Example report for an Audi A6 2020",
+  "cur": "2020 model Audi A6 için örnek rapor"
+ },
+ "kvd:kv_rc_title": {
+  "en": "Vehicle History Report",
+  "cur": "Araç Geçmişi Raporu"
+ },
+ "kvd:kv_rc_scanning": {
+  "en": "Scanning",
+  "cur": "Taranıyor"
+ },
+ "kvd:kv_rc_reading": {
+  "en": "Reading VIN",
+  "cur": "VIN okunuyor"
+ },
+ "kvd:kv_rc_checking": {
+  "en": "Checking records",
+  "cur": "Kayıtlar kontrol ediliyor"
+ },
+ "kvd:kv_rc_ready": {
+  "en": "Report ready",
+  "cur": "Rapor hazır"
+ },
+ "kvd:kv_rc_meta": {
+  "en": "2.0 TDI · Sedan · 117,319 km",
+  "cur": "2.0 TDI · Sedan · 117,319 km"
+ },
+ "kvd:kv_rc_issues": {
+  "en": "issues",
+  "cur": "sorun"
+ },
+ "kvd:kv_rc_src_insurance": {
+  "en": "Insurance",
+  "cur": "Sigorta"
+ },
+ "kvd:kv_rc_src_registry": {
+  "en": "Registry",
+  "cur": "Sicil"
+ },
+ "kvd:kv_rc_src_mileage": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "kvd:kv_rc_src_auctions": {
+  "en": "Auctions",
+  "cur": "Açık artırmalar"
+ },
+ "kvd:kv_rc_v_claims": {
+  "en": "4 claims",
+  "cur": "4 hasar"
+ },
+ "kvd:kv_rc_v_owners": {
+  "en": "2 owners",
+  "cur": "2 sahip"
+ },
+ "kvd:kv_rc_v_readings": {
+  "en": "9 readings",
+  "cur": "9 okuma"
+ },
+ "kvd:kv_rc_v_photos": {
+  "en": "12 photos",
+  "cur": "12 fotoğraf"
+ },
+ "kvd:kv_rc_f1_t": {
+  "en": "Mileage rolled back",
+  "cur": "Kilometre geri alınmış"
+ },
+ "kvd:kv_rc_f1_s": {
+  "en": "Oct 2022 → Mar 2023",
+  "cur": "Eki 2022 → Mar 2023"
+ },
+ "kvd:kv_rc_f2_t": {
+  "en": "4 insured accidents",
+  "cur": "4 sigortalı kaza"
+ },
+ "kvd:kv_rc_f2_s": {
+  "en": "Front bumper replaced",
+  "cur": "Ön tampon değiştirildi"
+ },
+ "kvd:kv_rc_f3_t": {
+  "en": "Used as a rental car",
+  "cur": "Kiralık araç olarak kullanıldı"
+ },
+ "kvd:kv_rc_f3_s": {
+  "en": "18 months",
+  "cur": "18 ay"
+ },
+ "kvd:kv_rc_f4_t": {
+  "en": "No flood, theft or total loss",
+  "cur": "Sel, hırsızlık veya pert kaydı yok"
+ },
+ "kvd:kv_rc_f4_s": {
+  "en": "All registries clear",
+  "cur": "Tüm kayıtlar temiz"
+ },
+ "kvd:kv_rc_sources": {
+  "en": "sources checked",
+  "cur": "kaynak kontrol edildi"
+ },
+ "kvd:kv_rc_pdf": {
+  "en": "PDF ready",
+  "cur": "PDF hazır"
+ },
+ "kvd:kv_road_incident": {
+  "en": "Accident recorded",
+  "cur": "Kaza kaydedildi"
+ },
+ "kvd:kv_marquee_aria": {
+  "en": "We check every brand registered in Korea",
+  "cur": "Kore'de tescil edilmiş tüm markaları sorgularız"
+ },
+ "kvd:kv_why_kicker": {
+  "en": "Why check",
+  "cur": "Neden sorgulamalı"
+ },
+ "kvd:kv_vs_h2": {
+  "en": "What the seller says vs. <g>what Korea recorded.</g>",
+  "cur": "Satıcının söyledikleri ve <g>Kore'de kaydedilenler.</g>"
+ },
+ "kvd:kv_vs_sub": {
+  "en": "Sellers abroad often have never seen the car’s Korean history. These are the gaps a report closes, shown with sample data.",
+  "cur": "Yurt dışındaki satıcılar çoğu zaman aracın Kore'deki geçmişini hiç görmemiştir. Bir rapor bu boşlukları kapatır; burada örnek verilerle gösterilmiştir."
+ },
+ "kvd:kv_tb_listing": {
+  "en": "Seller’s listing",
+  "cur": "Satıcının ilanı"
+ },
+ "kvd:kv_tb_records": {
+  "en": "Korean records",
+  "cur": "Kore kayıtları"
+ },
+ "kvd:kv_tb_nomatch": {
+  "en": "claims don’t match",
+  "cur": "iddia uyuşmuyor"
+ },
+ "kvd:kv_tb_replay": {
+  "en": "Replay",
+  "cur": "Yeniden oynat"
+ },
+ "kvd:kv_tb_replay_aria": {
+  "en": "Replay the comparison",
+  "cur": "Karşılaştırmayı yeniden oynat"
+ },
+ "kvd:kv_tr_says": {
+  "en": "Listing says",
+  "cur": "İlanda yazan"
+ },
+ "kvd:kv_tr_stamp": {
+  "en": "Doesn’t match",
+  "cur": "Uyuşmuyor"
+ },
+ "kvd:kv_tr1_q": {
+  "en": "“No accidents, perfect condition.”",
+  "cur": "“Kazasız, kusursuz durumda.”"
+ },
+ "kvd:kv_tr1_src": {
+  "en": "Korean insurance · 4 claims",
+  "cur": "Kore sigortası · 4 hasar"
+ },
+ "kvd:kv_tr1_b": {
+  "en": "4 insured accidents, one at fault",
+  "cur": "4 sigortalı kaza, biri kusurlu"
+ },
+ "kvd:kv_tr1_d": {
+  "en": "₩4,441,700 in repairs · front bumper replaced",
+  "cur": "₩4.441.700 onarım bedeli · ön tampon değiştirildi"
+ },
+ "kvd:kv_tr2_q": {
+  "en": "“One careful private owner.”",
+  "cur": "“Tek ve özenli bir bireysel sahip.”"
+ },
+ "kvd:kv_tr2_src": {
+  "en": "Registration · rental use",
+  "cur": "Tescil · kiralık kullanım"
+ },
+ "kvd:kv_tr2_b": {
+  "en": "Rental fleet car for 18 months",
+  "cur": "18 ay boyunca kiralama filosunda"
+ },
+ "kvd:kv_tr2_d": {
+  "en": "May 2021 – Nov 2022 · then sold on a new plate",
+  "cur": "Mayıs 2021 – Kasım 2022 · ardından yeni plakayla satıldı"
+ },
+ "kvd:kv_tr3_q": {
+  "en": "“Only 81,000 km on the clock.”",
+  "cur": "“Kilometrede yalnızca 81.000 km var.”"
+ },
+ "kvd:kv_tr3_src": {
+  "en": "Mileage readings · drop found",
+  "cur": "Kilometre okumaları · düşüş tespit edildi"
+ },
+ "kvd:kv_tr3_b": {
+  "en": "88,410 km recorded four months earlier",
+  "cur": "Dört ay önce 88.410 km kaydedilmiş"
+ },
+ "kvd:kv_tr3_jun": {
+  "en": "Jun 2023",
+  "cur": "Haz 2023"
+ },
+ "kvd:kv_tr3_oct": {
+  "en": "Oct 2023",
+  "cur": "Eki 2023"
+ },
+ "kvd:kv_how_kicker": {
+  "en": "How it works",
+  "cur": "Nasıl çalışır"
+ },
+ "kvd:kv_how_h2": {
+  "en": "From VIN to report in three steps",
+  "cur": "VIN'den rapora üç adımda"
+ },
+ "kvd:kv_how1_t": {
+  "en": "Enter the VIN",
+  "cur": "VIN'i girin"
+ },
+ "kvd:kv_how1_d": {
+  "en": "17 characters, from the listing, the registration document or the windscreen.",
+  "cur": "17 karakter; ilanda, ruhsatta veya ön camın altında bulunur."
+ },
+ "kvd:kv_how2_t": {
+  "en": "Pay securely",
+  "cur": "Güvenle ödeyin"
+ },
+ "kvd:kv_how2_d": {
+  "en": "One payment, secure checkout.",
+  "cur": "Tek ödeme, güvenli ödeme sayfası."
+ },
+ "kvd:kv_how3_t": {
+  "en": "Read your report",
+  "cur": "Raporunuzu okuyun"
+ },
+ "kvd:kv_how3_d": {
+  "en": "On the page or as a PDF, saved to your account.",
+  "cur": "Sayfada veya PDF olarak, hesabınıza kaydedilir."
+ },
+ "kvd:kv_price_kicker": {
+  "en": "Pricing",
+  "cur": "Fiyatlandırma"
+ },
+ "kvd:kv_price_h2": {
+  "en": "Clear prices.<br/>No subscription.",
+  "cur": "Net fiyatlar.<br/>Abonelik yok."
+ },
+ "kvd:kv_price_sub": {
+  "en": "Buy one report, or a pack to compare your shortlist. Unused reports never expire.",
+  "cur": "Tek rapor veya kısa listenizi karşılaştırmak için paket alın. Kullanılmayan raporların süresi dolmaz."
+ },
+ "kvd:kv_plan_legend": {
+  "en": "Choose how many reports",
+  "cur": "Kaç rapor istediğinizi seçin"
+ },
+ "kvd:kv_plan1_n": {
+  "en": "1 report",
+  "cur": "1 rapor"
+ },
+ "kvd:kv_plan1_d": {
+  "en": "Checking one car",
+  "cur": "Tek bir aracı sorgulayın"
+ },
+ "kvd:kv_plan3_n": {
+  "en": "3 reports",
+  "cur": "3 rapor"
+ },
+ "kvd:kv_plan3_d": {
+  "en": "Compare a shortlist, use for any VIN",
+  "cur": "Kısa listeyi karşılaştırın, istediğiniz VIN için kullanın"
+ },
+ "kvd:kv_plan5_n": {
+  "en": "5 reports",
+  "cur": "5 rapor"
+ },
+ "kvd:kv_plan5_d": {
+  "en": "For dealers and importers",
+  "cur": "Bayiler ve ithalatçılar için"
+ },
+ "kvd:kv_plan_badge": {
+  "en": "BEST FOR BUYERS",
+  "cur": "ALICILAR İÇİN EN İYİSİ"
+ },
+ "kvd:kv_per_report": {
+  "en": "per report",
+  "cur": "rapor başına"
+ },
+ "kvd:kv_you_pay": {
+  "en": "YOU PAY",
+  "cur": "ÖDEYECEĞİNİZ TUTAR"
+ },
+ "kvd:kv_sum_1": {
+  "en": "One payment. Unused reports wait in your account.",
+  "cur": "Tek ödeme. Kullanılmayan raporlar hesabınızda bekler."
+ },
+ "kvd:kv_sum_2": {
+  "en": "Refund if no report can be made for the VIN.",
+  "cur": "VIN için rapor oluşturulamazsa iade edilir."
+ },
+ "kvd:kv_sum_3": {
+  "en": "Every report on the page and as a PDF.",
+  "cur": "Her rapor sayfada ve PDF olarak."
+ },
+ "kvd:kv_continue_single": {
+  "en": "Enter the VIN to continue",
+  "cur": "Devam etmek için VIN'i girin"
+ },
+ "kvd:kv_continue_pay": {
+  "en": "Continue to payment",
+  "cur": "Ödemeye geç"
+ },
+ "kvd:kv_paylogos": {
+  "en": "Payment methods",
+  "cur": "Ödeme yöntemleri"
+ },
+ "kvd:kv_brands_kicker": {
+  "en": "Every brand",
+  "cur": "Tüm markalar"
+ },
+ "kvd:kv_brands_h2": {
+  "en": "Korean or imported.<br/>If it was registered in Korea, we check it.",
+  "cur": "Yerli veya ithal.<br/>Kore'de tescil edildiyse, sorgularız."
+ },
+ "kvd:kv_brands_sub": {
+  "en": "Hyundai and Kia, but also the BMWs, Mercedes and Teslas sold new in Korea and exported later.",
+  "cur": "Hyundai ve Kia'nın yanı sıra Kore'de sıfır satılıp sonradan ihraç edilen BMW, Mercedes ve Tesla'lar da."
+ },
+ "kvd:kv_made_in_korea": {
+  "en": "MADE IN KOREA",
+  "cur": "KORE ÜRETİMİ"
+ },
+ "kvd:kv_imported": {
+  "en": "IMPORTED",
+  "cur": "İTHAL"
+ },
+ "kvd:kv_brands_more": {
+  "en": "Also Chevrolet Korea, Volkswagen, Toyota, Volvo, Porsche and every other brand sold in Korea.",
+  "cur": "Ayrıca Chevrolet Korea, Volkswagen, Toyota, Volvo, Porsche ve Kore'de satılan diğer tüm markalar."
+ },
+ "kvd:kv_faq_kicker": {
+  "en": "FAQ",
+  "cur": "SSS"
+ },
+ "kvd:kv_faq_h2": {
+  "en": "Questions buyers ask",
+  "cur": "Alıcıların sorduğu sorular"
+ },
+ "kvd:kv_faq_help_t": {
+  "en": "New to Korean cars?",
+  "cur": "Kore araçlarına yeni misiniz?"
+ },
+ "kvd:kv_faq_help_d": {
+  "en": "Plates, VINs and what the records mean, explained in one guide.",
+  "cur": "Plakalar, VIN'ler ve kayıtların ne anlama geldiği tek bir rehberde."
+ },
+ "kvd:kv_faq_help_cta": {
+  "en": "Read the guide",
+  "cur": "Rehberi okuyun"
+ },
+ "kvd:kv_faq1_q": {
+  "en": "Which cars can I check?",
+  "cur": "Hangi araçları sorgulayabilirim?"
+ },
+ "kvd:kv_faq1_a": {
+  "en": "Any car that was registered in South Korea, whatever the brand: Hyundai, Kia and Genesis, but also imports such as BMW, Mercedes-Benz, Audi, Toyota or Tesla.",
+  "cur": "Markası ne olursa olsun Güney Kore'de tescil edilmiş her araç: Hyundai, Kia ve Genesis'in yanı sıra BMW, Mercedes-Benz, Audi, Toyota veya Tesla gibi ithal araçlar da."
+ },
+ "kvd:kv_faq2_q": {
+  "en": "Where do I find the VIN?",
+  "cur": "VIN'i nerede bulurum?"
+ },
+ "kvd:kv_faq2_a": {
+  "en": "In the sale listing, on the registration document, at the base of the windscreen on the driver’s side, or on the driver’s door pillar. It is always 17 characters.",
+  "cur": "Satış ilanında, ruhsatta, sürücü tarafında ön camın altında veya sürücü kapısı direğinde. Her zaman 17 karakterdir."
+ },
+ "kvd:kv_faq3_q": {
+  "en": "How fast is the report ready?",
+  "cur": "Rapor ne kadar hızlı hazır olur?"
+ },
+ "kvd:kv_faq3_a": {
+  "en": "Most reports are ready within seconds after payment. It opens on the page and as a PDF, and it is saved to your account. If a report takes longer, we email you when it is ready.",
+  "cur": "Çoğu rapor ödemeden sonra saniyeler içinde hazır olur. Sayfada ve PDF olarak açılır, hesabınıza kaydedilir. Rapor daha uzun sürerse hazır olduğunda size e-posta göndeririz."
+ },
+ "kvd:kv_faq4_q": {
+  "en": "What if the report cannot be made?",
+  "cur": "Rapor oluşturulamazsa ne olur?"
+ },
+ "kvd:kv_faq4_a": {
+  "en": "If no history data is found for your VIN, you get a full refund.",
+  "cur": "VIN'iniz için geçmiş verisi bulunamazsa tam iade alırsınız."
+ },
+ "kvd:kv_faq5_q": {
+  "en": "Does the report replace an inspection?",
+  "cur": "Rapor ekspertizin yerini tutar mı?"
+ },
+ "kvd:kv_faq5_a": {
+  "en": "No. It shows what was recorded. A mechanic tells you what the car is like today. Use both.",
+  "cur": "Hayır. Rapor, nelerin kaydedildiğini gösterir. Aracın bugünkü durumunu ise bir tamirci söyler. İkisini birlikte kullanın."
+ },
+ "kvd:kv_cta_h2": {
+  "en": "Buying a car<br/>from Korea?",
+  "cur": "Kore'den araç mı<br/>alıyorsunuz?"
+ },
+ "kvd:kv_cta_p": {
+  "en": "A few minutes now can save you from a flood car, a rental fleet car or a rolled-back odometer.",
+  "cur": "Şimdi ayıracağınız birkaç dakika sizi sel hasarlı bir araçtan, kiralama filosu aracından veya kilometresi geri alınmış bir araçtan koruyabilir."
+ },
+ "kvd:kv_cta_vin": {
+  "en": "VIN",
+  "cur": "VIN"
+ },
+ "kvd:kv_sr_h2": {
+  "en": "Click through a real report layout.",
+  "cur": "Gerçek bir rapor düzenini inceleyin."
+ },
+ "kvd:kv_sr_sub": {
+  "en": "This is how your report reads, section by section. The car and figures in this sample are fictional.",
+  "cur": "Raporunuz bölüm bölüm böyle görünür. Bu örnekteki araç ve rakamlar kurgusaldır."
+ },
+ "kvd:kv_sr_issued": {
+  "en": "Issued 18 Apr 2025, 14:02 KST",
+  "cur": "18 Nis 2025, 14:02 KST tarihinde düzenlendi"
+ },
+ "kvd:kv_sr_share": {
+  "en": "Share",
+  "cur": "Paylaş"
+ },
+ "kvd:kv_sr_f_mileage": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "kvd:kv_sr_f_first": {
+  "en": "First reg.",
+  "cur": "İlk tescil"
+ },
+ "kvd:kv_sr_f_owners": {
+  "en": "Owners",
+  "cur": "Sahipler"
+ },
+ "kvd:kv_sr_f_fuel": {
+  "en": "Fuel",
+  "cur": "Yakıt"
+ },
+ "kvd:kv_sr_jan2020": {
+  "en": "Jan 2020",
+  "cur": "Oca 2020"
+ },
+ "kvd:kv_sr_diesel": {
+  "en": "Diesel",
+  "cur": "Dizel"
+ },
+ "kvd:kv_sr_sections": {
+  "en": "Report sections",
+  "cur": "Rapor bölümleri"
+ },
+ "kvd:kv_sr_tab_sum": {
+  "en": "Summary",
+  "cur": "Özet"
+ },
+ "kvd:kv_sr_tab_tl": {
+  "en": "Timeline",
+  "cur": "Zaman çizelgesi"
+ },
+ "kvd:kv_sr_tab_acc": {
+  "en": "Accidents and repairs",
+  "cur": "Kazalar ve onarımlar"
+ },
+ "kvd:kv_sr_tab_pho": {
+  "en": "Photos",
+  "cur": "Fotoğraflar"
+ },
+ "kvd:kv_sr_tab_mil": {
+  "en": "Mileage",
+  "cur": "Kilometre"
+ },
+ "kvd:kv_sr_tab_own": {
+  "en": "Owners and use",
+  "cur": "Sahipler ve kullanım"
+ },
+ "kvd:kv_sr_tab_chk": {
+  "en": "Flood, theft, total loss",
+  "cur": "Sel, hırsızlık, pert"
+ },
+ "kvd:kv_sr_tab_spec": {
+  "en": "Vehicle details",
+  "cur": "Araç bilgileri"
+ },
+ "kvd:kv_sr_get": {
+  "en": "Get a report like this",
+  "cur": "Böyle bir rapor alın"
+ },
+ "kvd:kv_sr_prev": {
+  "en": "Previous section",
+  "cur": "Önceki bölüm"
+ },
+ "kvd:kv_sr_next": {
+  "en": "Next section",
+  "cur": "Sonraki bölüm"
+ },
+ "kvd:kv_sr_section": {
+  "en": "Section {n}",
+  "cur": "Bölüm {n}"
+ },
+ "kvd:kv_sr_sum_t": {
+  "en": "Report summary",
+  "cur": "Rapor özeti"
+ },
+ "kvd:kv_sr_sum_s": {
+  "en": "8 checks completed · data as of 18 Apr 2025",
+  "cur": "8 kontrol tamamlandı · veriler 18 Nis 2025 itibarıyla"
+ },
+ "kvd:kv_sr_complete": {
+  "en": "Complete",
+  "cur": "Tamamlandı"
+ },
+ "kvd:kv_sr_status_t": {
+  "en": "3 findings need your attention",
+  "cur": "3 bulgu dikkatinizi gerektiriyor"
+ },
+ "kvd:kv_sr_status_s": {
+  "en": "5 of 8 checks are clear. Review the findings below before you buy.",
+  "cur": "8 kontrolün 5'i temiz. Satın almadan önce aşağıdaki bulguları inceleyin."
+ },
+ "kvd:kv_sr_meter_f": {
+  "en": "3 FINDINGS",
+  "cur": "3 BULGU"
+ },
+ "kvd:kv_sr_meter_c": {
+  "en": "5 CLEAR",
+  "cur": "5 TEMİZ"
+ },
+ "kvd:kv_sr_th_sev": {
+  "en": "Severity",
+  "cur": "Önem"
+ },
+ "kvd:kv_sr_th_find": {
+  "en": "Finding",
+  "cur": "Bulgu"
+ },
+ "kvd:kv_sr_th_det": {
+  "en": "Details",
+  "cur": "Ayrıntılar"
+ },
+ "kvd:kv_sr_high": {
+  "en": "High",
+  "cur": "Yüksek"
+ },
+ "kvd:kv_sr_med": {
+  "en": "Medium",
+  "cur": "Orta"
+ },
+ "kvd:kv_sr_fd1_t": {
+  "en": "Odometer reading decreased",
+  "cur": "Kilometre değeri düştü"
+ },
+ "kvd:kv_sr_fd1_s": {
+  "en": "88,410 km (Jun 2023) → 81,200 km (Oct 2023)",
+  "cur": "88.410 km (Haz 2023) → 81.200 km (Eki 2023)"
+ },
+ "kvd:kv_sr_fd2_t": {
+  "en": "Registered for rental use",
+  "cur": "Kiralık kullanım için tescilli"
+ },
+ "kvd:kv_sr_fd2_s": {
+  "en": "May 2021 – Nov 2022 · 18 months",
+  "cur": "Mayıs 2021 – Kasım 2022 · 18 ay"
+ },
+ "kvd:kv_sr_fd3_t": {
+  "en": "4 insured accidents, 1 at fault",
+  "cur": "4 sigortalı kaza, 1'inde kusurlu"
+ },
+ "kvd:kv_sr_fd3_s": {
+  "en": "Total paid ₩4,441,700 (≈ $3,230)",
+  "cur": "Toplam ödenen ₩4.441.700 (≈ $3,230)"
+ },
+ "kvd:kv_sr_lnk_use": {
+  "en": "Use",
+  "cur": "Kullanım"
+ },
+ "kvd:kv_sr_lnk_acc": {
+  "en": "Accidents",
+  "cur": "Kazalar"
+ },
+ "kvd:kv_sr_k_total": {
+  "en": "Total loss",
+  "cur": "Pert/ağır hasar"
+ },
+ "kvd:kv_sr_k_flood": {
+  "en": "Flood damage",
+  "cur": "Sel hasarı"
+ },
+ "kvd:kv_sr_k_theft": {
+  "en": "Theft",
+  "cur": "Hırsızlık"
+ },
+ "kvd:kv_sr_k_gov": {
+  "en": "Government use",
+  "cur": "Resmi kurum kullanımı"
+ },
+ "kvd:kv_sr_k_acc": {
+  "en": "Accidents",
+  "cur": "Kazalar"
+ },
+ "kvd:kv_sr_k_owner": {
+  "en": "Owner changes",
+  "cur": "Sahip değişiklikleri"
+ },
+ "kvd:kv_sr_k_plate": {
+  "en": "Plate changes",
+  "cur": "Plaka değişiklikleri"
+ },
+ "kvd:kv_sr_k_photos": {
+  "en": "Photos",
+  "cur": "Fotoğraflar"
+ },
+ "kvd:kv_sr_k_flood_s": {
+  "en": "Flood",
+  "cur": "Sel"
+ },
+ "kvd:kv_sr_norecord": {
+  "en": "No record",
+  "cur": "Kayıt yok"
+ },
+ "kvd:kv_sr_norecords": {
+  "en": "No records",
+  "cur": "Kayıt yok"
+ },
+ "kvd:kv_sr_sum_src": {
+  "en": "Sources: Korean insurance claim records, vehicle registration records, auction listings. Figures shown as recorded; dollar amounts are estimates.",
+  "cur": "Kaynaklar: Kore sigorta hasar kayıtları, araç tescil kayıtları, müzayede ilanları. Rakamlar kaydedildiği gibi gösterilir; dolar tutarları tahminidir."
+ },
+ "kvd:kv_sr_tl_s": {
+  "en": "Every recorded event, in order.",
+  "cur": "Kaydedilen her olay, sırasıyla."
+ },
+ "kvd:kv_sr_tl1_w": {
+  "en": "JAN 2020",
+  "cur": "OCA 2020"
+ },
+ "kvd:kv_sr_tl1_t": {
+  "en": "First registered",
+  "cur": "İlk tescil"
+ },
+ "kvd:kv_sr_tl2_w": {
+  "en": "SEP 2020",
+  "cur": "EYL 2020"
+ },
+ "kvd:kv_sr_tl2_t": {
+  "en": "Accident",
+  "cur": "Kaza"
+ },
+ "kvd:kv_sr_tl3_w": {
+  "en": "MAY 2021",
+  "cur": "MAYIS 2021"
+ },
+ "kvd:kv_sr_tl3_t": {
+  "en": "Rental fleet use starts",
+  "cur": "Kiralama filosunda kullanım başladı"
+ },
+ "kvd:kv_sr_tl4_w": {
+  "en": "JAN 2022",
+  "cur": "OCA 2022"
+ },
+ "kvd:kv_sr_tl4_t": {
+  "en": "Accident · own fault",
+  "cur": "Kaza · kendi kusuru"
+ },
+ "kvd:kv_sr_tl5_w": {
+  "en": "NOV 2022",
+  "cur": "KAS 2022"
+ },
+ "kvd:kv_sr_tl5_t": {
+  "en": "New owner, new plate",
+  "cur": "Yeni sahip, yeni plaka"
+ },
+ "kvd:kv_sr_tl6_w": {
+  "en": "OCT 2023",
+  "cur": "EKİ 2023"
+ },
+ "kvd:kv_sr_tl6_t": {
+  "en": "Mileage went down",
+  "cur": "Kilometre geriye gitti"
+ },
+ "kvd:kv_sr_tl7_w": {
+  "en": "MAR 2024",
+  "cur": "MART 2024"
+ },
+ "kvd:kv_sr_tl7_t": {
+  "en": "Accident",
+  "cur": "Kaza"
+ },
+ "kvd:kv_sr_acc_s": {
+  "en": "4 insured events · 5 panels touched · ₩4,441,700 total (≈ $3,230)",
+  "cur": "4 sigortalı olay · 5 parçaya dokunuldu · toplam ₩4.441.700 (≈ $3,230)"
+ },
+ "kvd:kv_sr_as1": {
+  "en": "Insured accidents",
+  "cur": "Sigortalı kazalar"
+ },
+ "kvd:kv_sr_as2": {
+  "en": "Repair cost",
+  "cur": "Onarım bedeli"
+ },
+ "kvd:kv_sr_as3": {
+  "en": "Structural damage",
+  "cur": "Yapısal hasar"
+ },
+ "kvd:kv_sr_as3_v": {
+  "en": "None found",
+  "cur": "Bulunamadı"
+ },
+ "kvd:kv_sr_as3_s": {
+  "en": "Frame and pillars",
+  "cur": "Şasi ve direkler"
+ },
+ "kvd:kv_sr_as4": {
+  "en": "Airbags",
+  "cur": "Hava yastıkları"
+ },
+ "kvd:kv_sr_as4_s": {
+  "en": "Not deployed",
+  "cur": "Açılmadı"
+ },
+ "kvd:kv_sr_car_aria": {
+  "en": "Car seen from above. Front bumper replaced, hood and rear bumper repaired, right front door and left rear quarter painted.",
+  "cur": "Üstten görünen araç. Ön tampon değiştirildi, kaput ve arka tampon onarıldı, sağ ön kapı ile sol arka çamurluk boyandı."
+ },
+ "kvd:kv_sr_replaced": {
+  "en": "Replaced",
+  "cur": "Değiştirildi"
+ },
+ "kvd:kv_sr_repaired": {
+  "en": "Repaired",
+  "cur": "Onarıldı"
+ },
+ "kvd:kv_sr_painted": {
+  "en": "Painted",
+  "cur": "Boyandı"
+ },
+ "kvd:kv_sr_dmg_cap": {
+  "en": "5 panels on repair claims · tap to locate",
+  "cur": "Onarım taleplerinde 5 parça · konumu görmek için dokunun"
+ },
+ "kvd:kv_sr_d1_n": {
+  "en": "Front bumper",
+  "cur": "Ön tampon"
+ },
+ "kvd:kv_sr_d1_s": {
+  "en": "18 Jan 2022 · own fault",
+  "cur": "18 Oca 2022 · kendi kusuru"
+ },
+ "kvd:kv_sr_d2_n": {
+  "en": "Hood",
+  "cur": "Kaput"
+ },
+ "kvd:kv_sr_d2_s": {
+  "en": "18 Jan 2022 · same claim",
+  "cur": "18 Oca 2022 · aynı hasar"
+ },
+ "kvd:kv_sr_d3_n": {
+  "en": "Right front door",
+  "cur": "Sağ ön kapı"
+ },
+ "kvd:kv_sr_d3_s": {
+  "en": "2 Jul 2023 · other party",
+  "cur": "2 Tem 2023 · karşı taraf"
+ },
+ "kvd:kv_sr_d4_n": {
+  "en": "Left rear quarter",
+  "cur": "Sol arka çamurluk"
+ },
+ "kvd:kv_sr_d4_s": {
+  "en": "5 Sep 2020 · other party",
+  "cur": "5 Eyl 2020 · karşı taraf"
+ },
+ "kvd:kv_sr_d5_n": {
+  "en": "Rear bumper",
+  "cur": "Arka tampon"
+ },
+ "kvd:kv_sr_d5_s": {
+  "en": "12 Mar 2024 · other party",
+  "cur": "12 Mar 2024 · karşı taraf"
+ },
+ "kvd:kv_sr_pay_other": {
+  "en": "Other party paid · 3 claims",
+  "cur": "Karşı taraf ödedi · 3 hasar"
+ },
+ "kvd:kv_sr_pay_own": {
+  "en": "Own insurer paid · 1 claim",
+  "cur": "Kendi sigortacısı ödedi · 1 hasar"
+ },
+ "kvd:kv_sr_total": {
+  "en": "Total",
+  "cur": "Toplam"
+ },
+ "kvd:kv_sr_acc_src": {
+  "en": "Source: Korean insurance claim records. Panels as listed on repair claims.",
+  "cur": "Kaynak: Kore sigorta hasar kayıtları. Parçalar onarım hasarlarında listelendiği şekilde gösterilir."
+ },
+ "kvd:kv_sr_pho_s": {
+  "en": "12 photos from listings and auctions, included when the VIN has them.",
+  "cur": "İlanlardan ve açık artırmalardan 12 fotoğraf; VIN için mevcutsa dahil edilir."
+ },
+ "kvd:kv_sr_feb2025": {
+  "en": "Feb 2025",
+  "cur": "Şub 2025"
+ },
+ "kvd:kv_sr_pin1": {
+  "en": "Front bumper · replaced · Jan 2022",
+  "cur": "Ön tampon · değiştirildi · Oca 2022"
+ },
+ "kvd:kv_sr_pin2": {
+  "en": "Hood · repaired · Jan 2022",
+  "cur": "Kaput · onarıldı · Oca 2022"
+ },
+ "kvd:kv_sr_pin4": {
+  "en": "Left rear quarter · painted · Sep 2020",
+  "cur": "Sol arka çamurluk · boyandı · Eyl 2020"
+ },
+ "kvd:kv_sr_pin5": {
+  "en": "Rear bumper · repaired · Mar 2024",
+  "cur": "Arka tampon · onarıldı · Mar 2024"
+ },
+ "kvd:kv_sr_cap1": {
+  "en": "Front left · Dealer listing · Feb 2025 · repaired panels marked",
+  "cur": "Sol ön · Bayi ilanı · Şub 2025 · onarılan parçalar işaretli"
+ },
+ "kvd:kv_sr_cap2": {
+  "en": "Front · Dealer listing · Feb 2025 · bumper replaced, hood repaired",
+  "cur": "Ön · Bayi ilanı · Şub 2025 · tampon değiştirildi, kaput onarıldı"
+ },
+ "kvd:kv_sr_cap3": {
+  "en": "Rear · Dealer listing · Feb 2025 · rear bumper repaired",
+  "cur": "Arka · Bayi ilanı · Şub 2025 · arka tampon onarıldı"
+ },
+ "kvd:kv_sr_cap4": {
+  "en": "Boot · Dealer listing · Feb 2025",
+  "cur": "Bagaj · Bayi ilanı · Şub 2025"
+ },
+ "kvd:kv_sr_cap5": {
+  "en": "Odometer · Dealer listing · Feb 2025 · 117,319 km",
+  "cur": "Kilometre sayacı · Bayi ilanı · Şub 2025 · 117.319 km"
+ },
+ "kvd:kv_sr_cap6": {
+  "en": "Interior · Dealer listing · Feb 2025",
+  "cur": "İç mekan · Bayi ilanı · Şub 2025"
+ },
+ "kvd:kv_sr_mil_s": {
+  "en": "Odometer readings taken at insurance events. Latest: 117,319 km.",
+  "cur": "Sigorta olaylarında alınan kilometre okumaları. Son: 117.319 km."
+ },
+ "kvd:kv_sr_mil_pill": {
+  "en": "1 drop found",
+  "cur": "1 düşüş bulundu"
+ },
+ "kvd:kv_sr_chart_aria": {
+  "en": "Mileage rose to 88,410 km in June 2023, dropped to 81,200 km in October 2023, then rose to 117,319 km",
+  "cur": "Kilometre Haziran 2023'te 88.410 km'ye yükseldi, Ekim 2023'te 81.200 km'ye düştü, ardından 117.319 km'ye yükseldi"
+ },
+ "kvd:kv_sr_jun2023": {
+  "en": "Jun 2023",
+  "cur": "Haz 2023"
+ },
+ "kvd:kv_sr_oct2023": {
+  "en": "Oct 2023",
+  "cur": "Eki 2023"
+ },
+ "kvd:kv_sr_lower": {
+  "en": "lower than before",
+  "cur": "öncekinden düşük"
+ },
+ "kvd:kv_sr_odo_t": {
+  "en": "Dashboard photo · Feb 2025",
+  "cur": "Gösterge paneli fotoğrafı · Şub 2025"
+ },
+ "kvd:kv_sr_odo_s": {
+  "en": "Shows 117,319 km, the same as the latest record. The drop in 2023 is still on file.",
+  "cur": "117.319 km gösteriyor, son kayıtla aynı. 2023'teki düşüş hâlâ kayıtlarda duruyor."
+ },
+ "kvd:kv_sr_own_s": {
+  "en": "Plate changes, owner changes and how the car was used.",
+  "cur": "Plaka değişiklikleri, sahip değişiklikleri ve aracın nasıl kullanıldığı."
+ },
+ "kvd:kv_sr_plates": {
+  "en": "Plates",
+  "cur": "Plakalar"
+ },
+ "kvd:kv_sr_pl1": {
+  "en": "Plate change · new owner",
+  "cur": "Plaka değişikliği · yeni sahip"
+ },
+ "kvd:kv_sr_pl1_d": {
+  "en": "14 NOV 2022",
+  "cur": "14 KAS 2022"
+ },
+ "kvd:kv_sr_pl2": {
+  "en": "First registration",
+  "cur": "İlk tescil"
+ },
+ "kvd:kv_sr_pl2_d": {
+  "en": "21 JAN 2020",
+  "cur": "21 OCA 2020"
+ },
+ "kvd:kv_sr_use": {
+  "en": "Use",
+  "cur": "Kullanım"
+ },
+ "kvd:kv_sr_u1": {
+  "en": "Rental",
+  "cur": "Kiralık"
+ },
+ "kvd:kv_sr_u1_v": {
+  "en": "May 2021 – Nov 2022",
+  "cur": "May 2021 – Kas 2022"
+ },
+ "kvd:kv_sr_u2": {
+  "en": "Commercial / taxi",
+  "cur": "Ticari / taksi"
+ },
+ "kvd:kv_sr_u3": {
+  "en": "Government",
+  "cur": "Resmi kurum"
+ },
+ "kvd:kv_sr_who": {
+  "en": "Who had the car",
+  "cur": "Aracı kimler kullandı"
+ },
+ "kvd:kv_sr_o1": {
+  "en": "Private owner",
+  "cur": "Bireysel sahip"
+ },
+ "kvd:kv_sr_o1_d": {
+  "en": "Jan 2020 – May 2021 · 16 months",
+  "cur": "Oca 2020 – May 2021 · 16 ay"
+ },
+ "kvd:kv_sr_o2": {
+  "en": "Rental company",
+  "cur": "Kiralama şirketi"
+ },
+ "kvd:kv_sr_o2_d": {
+  "en": "May 2021 – Nov 2022 · 18 months",
+  "cur": "May 2021 – Kas 2022 · 18 ay"
+ },
+ "kvd:kv_sr_o3_d": {
+  "en": "Nov 2022 – today · new plate",
+  "cur": "Kas 2022 – bugün · yeni plaka"
+ },
+ "kvd:kv_sr_own_note": {
+  "en": "Ex-rental cars usually have many drivers and higher wear. Ask for service records from that period.",
+  "cur": "Eski kiralık araçlarda genellikle çok sayıda sürücü ve daha fazla aşınma olur. O döneme ait servis kayıtlarını isteyin."
+ },
+ "kvd:kv_sr_chk_s": {
+  "en": "The three records that should stop a purchase.",
+  "cur": "Satın almayı durdurması gereken üç kayıt."
+ },
+ "kvd:kv_sr_allclear": {
+  "en": "All clear",
+  "cur": "Temiz"
+ },
+ "kvd:kv_sr_searched": {
+  "en": "Records searched",
+  "cur": "Taranan kayıtlar"
+ },
+ "kvd:kv_sr_rs1": {
+  "en": "Insurance total-loss claims",
+  "cur": "Sigorta pert (ağır hasar) kayıtları"
+ },
+ "kvd:kv_sr_rs2": {
+  "en": "Flood and water damage claims",
+  "cur": "Sel ve su hasarı kayıtları"
+ },
+ "kvd:kv_sr_rs3": {
+  "en": "Stolen vehicle register",
+  "cur": "Çalıntı araç kaydı"
+ },
+ "kvd:kv_sr_rs4": {
+  "en": "Scrapping and deregistration",
+  "cur": "Hurdaya çıkarma ve tescil silme"
+ },
+ "kvd:kv_sr_chk_note": {
+  "en": "Checked on 18 Apr 2025. A clear result means no record was found in these sources.",
+  "cur": "18 Nis 2025 tarihinde kontrol edildi. Temiz sonuç, bu kaynaklarda kayıt bulunmadığı anlamına gelir."
+ },
+ "kvd:kv_sr_spec_s": {
+  "en": "As registered in Korea.",
+  "cur": "Kore'de tescilli olduğu şekliyle."
+ },
+ "kvd:kv_sr_sp1": {
+  "en": "Make and model",
+  "cur": "Marka ve model"
+ },
+ "kvd:kv_sr_sp2": {
+  "en": "Model year",
+  "cur": "Model yılı"
+ }
+}

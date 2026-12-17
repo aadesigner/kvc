@@ -1,0 +1,18 @@
+{
+  "legal_refunds_title": "Refund Policy",
+  "legal_refunds_intro": "When a purchase counts as delivered, and what we do if delivery fails. This page summarises section 4 of our Terms of Service. If anything differs, the Terms apply.",
+  "legal_refunds_s1_title": "1. When a report counts as delivered",
+  "legal_refunds_s1_body": "A report that is generated and made available in your account is a fulfilled purchase. This includes a report with limited, partial or missing sections because third-party sources held little or no data for that VIN.",
+  "legal_refunds_s2_title": "2. When we do not refund",
+  "legal_refunds_s2_body": "We do not refund solely because a report does not meet your expectations, or because fields are empty where providers had no data.",
+  "legal_refunds_s3_title": "3. When delivery fails",
+  "legal_refunds_s3_body": "If delivery fails for reasons attributable to us, for example a technical failure that prevents delivery of any report, we may restore a credit to your account, grant a complimentary credit, and/or process a monetary refund on request.",
+  "legal_refunds_s4_title": "4. How to request a refund",
+  "legal_refunds_s4_body": "Monetary refunds are handled manually. Contact {{email}} and include the VIN and the email address of your account.",
+  "legal_refunds_s5_title": "5. Credits",
+  "legal_refunds_s5_body": "Credits, where purchased or granted, can be used for reports according to the rules shown in the service. Unused credits do not expire unless we state otherwise when they are purchased or granted.",
+  "legal_refunds_s6_title": "6. Exclusive remedy",
+  "legal_refunds_s6_body": "Where we offer a credit or refund for a specific no-data or failure case, that remedy is your exclusive remedy for that purchase, to the extent permitted by law.",
+  "seo:refunds:title": "Refund Policy | koreavincheck.com",
+  "seo:refunds:description": "When a koreavincheck.com report counts as delivered, when we restore a credit or refund a purchase, and how to request a refund. Based on section 4 of the Terms."
+}
