@@ -58,11 +58,11 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
   };
 
   const tabs: Array<{ id: ClientAreaSection | "buy"; icon: KvdIconName; label?: string; href: string }> = [
-    { id: "reports", icon: "file", label: t("my_reports"), href: dashboardPath(language, "reports") },
-    { id: "loyalty", icon: "shield", label: t("loyalty_nav"), href: dashboardPath(language, "loyalty") },
+    { id: "reports", icon: "file", label: t("nav_tab_reports"), href: dashboardPath(language, "reports") },
+    { id: "loyalty", icon: "shield", label: t("nav_tab_loyalty"), href: dashboardPath(language, "loyalty") },
     { id: "buy", icon: "plus", href: pricingHref },
-    { id: "purchases", icon: "card", label: t("purchases_title"), href: `/${language}/purchases` },
-    { id: "account", icon: "user", label: t("account"), href: dashboardPath(language, "account") },
+    { id: "purchases", icon: "card", label: t("nav_tab_purchases"), href: `/${language}/purchases` },
+    { id: "account", icon: "user", label: t("nav_tab_account"), href: dashboardPath(language, "account") },
   ];
 
   return (
@@ -83,12 +83,12 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
               aria-current={activeSection === item.id ? "page" : undefined}
             >
               <KvdIcon name={item.icon} size={18} />
-              {item.label}
+              <span className="ac-nav-l">{item.label}</span>
             </Link>
           ))}
           <Link href={pricingHref} className={activeSection === "offers" ? "on" : undefined}>
             <KvdIcon name="plus" size={18} />
-            {t("kv_ac_buy")}
+            <span className="ac-nav-l">{t("kv_ac_buy")}</span>
           </Link>
         </nav>
         <div className="ac-credit">
@@ -140,10 +140,11 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
             key={tab.id}
             href={tab.href}
             className={cn(tab.id === "buy" && "buy", activeSection === tab.id && "on")}
-            aria-label={tab.id === "buy" ? t("kv_ac_buy") : undefined}
+            aria-label={tab.id === "buy" ? t("kv_ac_buy") : tab.label}
+            title={tab.label}
           >
             <KvdIcon name={tab.icon} size={tab.id === "buy" ? 22 : 20} />
-            {tab.label}
+            {tab.label ? <span className="ac-tab-l">{tab.label}</span> : null}
           </Link>
         ))}
       </nav>
