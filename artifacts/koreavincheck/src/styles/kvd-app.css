@@ -967,38 +967,62 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 .kvd .pc-pay span{height:54px;padding:0 10px}
 .kvd .pc-pay img{height:42px;max-width:150px}
 
-/* Checkout: denser desktop layout — less padding, shorter pay column when PayPal/card opens */
+/* Checkout desktop: keep payment column compact; restore a full left vehicle preview */
 @media (min-width: 981px) {
-  .kvd .co { padding: 22px 0 48px; }
-  .kvd .co-top-in { height: 58px; }
-  .kvd .co-grid { gap: 22px; grid-template-columns: minmax(0, 1fr) 352px; }
-  .kvd .co-main h1 { font-size: 28px; }
-  .kvd .co-lead { margin: 4px 0 14px; font-size: 14.5px; }
-  .kvd .co-card { padding: 14px 16px; margin-bottom: 10px; border-radius: 16px; }
-  .kvd .co-h { margin-bottom: 10px; gap: 8px; }
-  .kvd .co-h h2 { font-size: 15.5px; }
-  .kvd .co-n { width: 22px; height: 22px; font-size: 12px; border-radius: 7px; }
-  .kvd .co-sum-in { padding: 14px 16px; border-radius: 16px; }
-  .kvd .co-sum h2 { margin: 0 0 8px; font-size: 15.5px; }
-  .kvd .co-rtitle { margin: -4px 0 10px; font-size: 13px; }
-  .kvd .co-sum-in > .co-card { margin: 14px 0 0; padding: 14px 0 0; }
-  .kvd .co-sum-in > .co-card .co-h { margin-bottom: 10px; }
-  .kvd .co-sum-in .co-trust { margin-top: 12px; padding-top: 12px; }
-  .kvd .co-sum-in .co-tot { padding: 10px 0 0; }
-  .kvd .co-sum-in .co-tot-n { font-size: 22px; }
-  /* Align summary with vehicle card (title+lead), not an oversized spacer */
-  .kvd .co-grid > .co-right > .co-sum { margin-top: 72px; }
-  .kvd .co-vehbox .co-vinrow { padding: 12px 14px; }
-  /* Compact locked preview like mobile — 2-col, no mileage chart */
-  .kvd .co-locked { display: grid; grid-template-columns: 1fr 1fr; }
-  .kvd .co-locked > * {
-    display: flex !important; flex-direction: column !important; align-items: flex-start !important;
-    justify-content: flex-start !important; gap: 2px !important; padding: 8px 12px !important;
-    border-bottom: 1px solid var(--line) !important; min-width: 0;
+  .kvd .co { padding: 28px 0 56px; }
+  .kvd .co-grid { gap: 28px; grid-template-columns: minmax(0, 1fr) 360px; }
+  .kvd .co-main h1 { font-size: clamp(28px, 3vw, 34px); }
+  .kvd .co-lead { margin: 6px 0 20px; font-size: 15px; }
+  /* Right pay column stays denser */
+  .kvd .co-sum-in { padding: 16px 18px; border-radius: 18px; }
+  .kvd .co-sum h2 { margin: 0 0 8px; font-size: 16px; }
+  .kvd .co-rtitle { margin: -4px 0 12px; font-size: 13.5px; }
+  .kvd .co-sum-in > .co-card { margin: 16px 0 0; padding: 16px 0 0; }
+  .kvd .co-sum-in > .co-card .co-h { margin-bottom: 12px; }
+  .kvd .co-sum-in .co-trust { margin-top: 14px; padding-top: 14px; }
+  .kvd .co-sum-in .co-tot { padding: 12px 0 0; }
+  .kvd .co-sum-in .co-tot-n { font-size: 24px; }
+  .kvd .co-grid > .co-right > .co-sum { margin-top: 96px; }
+
+  /* Left vehicle card — roomier, list preview (not the mobile 2-col crush) */
+  .kvd .co-main > .co-card { padding: 22px; border-radius: 20px; margin-bottom: 0; }
+  .kvd .co-main > .co-card > .co-h { margin-bottom: 16px; }
+  .kvd .co-main > .co-card > .co-h h2 { font-size: 17px; }
+  .kvd .co-vehbox {
+    border-radius: 18px;
+    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03), 0 18px 40px -28px rgba(20, 24, 60, 0.28);
   }
-  .kvd .co-locked > *:nth-child(odd) { border-inline-end: 1px solid var(--line); }
-  .kvd .co-locked > *:nth-last-child(-n+2) { border-bottom: 0 !important; }
-  .kvd .co-locked .co-mbar { display: none !important; }
+  .kvd .co-vehbox .co-vinrow {
+    padding: 16px 18px;
+    background: linear-gradient(180deg, #F7F8FC 0%, #F3F5FA 100%);
+  }
+  .kvd .co-locked {
+    display: block;
+    background:
+      linear-gradient(180deg, rgba(247, 248, 252, 0.9), rgba(255, 255, 255, 0.4));
+  }
+  .kvd .co-locked > * {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    padding: 14px 20px !important;
+    border-bottom: 1px solid var(--line) !important;
+    border-inline-end: 0 !important;
+    transition: background 0.18s ease;
+  }
+  .kvd .co-locked > *:last-child { border-bottom: 0 !important; }
+  .kvd .co-locked > *:hover { background: rgba(47, 91, 234, 0.035); }
+  .kvd .co-locked .co-mbar { display: block !important; }
+  .kvd .co-locked > *:has(.co-mbar) {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+    background: linear-gradient(90deg, rgba(245, 165, 36, 0.06), transparent 55%);
+  }
 }
 
 /* ================= Credit pack checkout (matches the main checkout look) ================= */

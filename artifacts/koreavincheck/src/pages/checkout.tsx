@@ -2050,25 +2050,36 @@ export default function Checkout({ params }: Props) {
                   initial={{ opacity: 0, scale: 0.97 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.3 }}
-                  className="px-5 sm:px-6 pt-4 pb-3"
+                  className="co-veh-id px-5 sm:px-6 pt-5 pb-4"
                 >
-                  <div className="flex items-center gap-3 min-w-0">
+                  <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
                     <CarMakeLogo
                       make={peekForVin.make}
                       alt={peekForVin.make ?? undefined}
                       priority
                       showFallback={false}
-                      className="h-12 w-12 sm:h-14 sm:w-14 rounded-xl"
-                      iconClassName="h-5 w-5 sm:h-6 sm:w-6"
+                      className="h-12 w-12 sm:h-16 sm:w-16 rounded-xl sm:rounded-2xl ring-1 ring-border/50"
+                      iconClassName="h-5 w-5 sm:h-7 sm:w-7"
                     />
                     <div className="min-w-0 flex-1">
-                      <h2 className="text-foreground dark:text-white font-bold text-base sm:text-lg leading-tight break-words">
+                      <p className="hidden sm:block text-[11px] font-bold uppercase tracking-[0.08em] text-muted-foreground mb-1">
+                        {t("kv_co_vehicle")}
+                      </p>
+                      <h2 className="text-foreground dark:text-white font-bold text-base sm:text-[22px] sm:leading-snug tracking-tight break-words">
                         {vehicleTitle}
                       </h2>
-                      <p className="text-muted-foreground/55 dark:text-white/25 text-[10px] sm:text-[11px] font-mono tracking-wide mt-1 break-all">
+                      <p className="text-muted-foreground/55 dark:text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.08em] mt-1.5 break-all">
                         {peekForVin.vin}
                       </p>
                     </div>
+                    {showLockedPreview ? (
+                      <span
+                        className="hidden sm:grid place-items-center h-10 w-10 shrink-0 rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200/80"
+                        aria-hidden
+                      >
+                        <CheckCircle2 className="h-5 w-5" />
+                      </span>
+                    ) : null}
                   </div>
                 </motion.div>
               ) : peekForVin && vinIsValid && !peekLoadingUi ? (
