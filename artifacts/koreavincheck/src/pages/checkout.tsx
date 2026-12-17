@@ -1178,7 +1178,7 @@ export default function Checkout({ params }: Props) {
       setStatus("error");
       return false;
     }
-  }, [pubSettings?.paypalClientId, pubSettingsLoading, pubSettingsUpdatedAt, resolvedTheme, t]);
+  }, [pubSettings?.paypalClientId, pubSettingsLoading, pubSettingsUpdatedAt, resolvedTheme, t, user?.id]);
 
   useLayoutEffect(() => {
     mountPaypalButtonsRef.current = mountPaypalButtons;
@@ -2568,7 +2568,7 @@ export default function Checkout({ params }: Props) {
                     </div>
                   )}
 
-                  {/* PayPal buttons render here, where the buyer just tapped. */}
+                  {/* PayPal buttons render here after the buyer chooses PayPal and taps proceed. */}
                   {paymentAllowed && !isFreeCoupon && !paypalHidden && (
                     <div ref={paypalContainerRef} className={cn("[color-scheme:none] min-h-0", payMethod === "card" && "hidden")} />
                   )}
