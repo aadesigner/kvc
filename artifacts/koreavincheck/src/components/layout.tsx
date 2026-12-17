@@ -33,7 +33,7 @@ function routeClasses(path: string, lang: string): { page: string; float: boolea
     case seg === "dashboard" || seg === "purchases":
       return { page: "page-app page-account", float: false, bare: true };
     case seg === "checkout" || (seg === "credits" && rest.endsWith("/checkout")):
-      return { page: "page-app page-checkout", float: false, bare: true };
+      return { page: "page-app page-checkout", float: false };
     case seg === "vin" && rest !== "/vin/processing":
       return { page: "page-report", float: false };
     case isListingSlug(seg):

@@ -2201,7 +2201,7 @@
 .kvd .co-ppbtn:hover{filter:brightness(.96)}
 .kvd .co-pay.loading,.kvd .co-ppbtn.loading{opacity:.7;pointer-events:none}
 .kvd .co-err{margin:12px 4px 0;padding:10px 14px;border-radius:12px;background:var(--red-bg);color:var(--red-d);font-weight:700;font-size:14px}
-.kvd .co-sum{position:sticky;top:92px}
+.kvd .co-sum{position:sticky;top:calc(var(--hh) + 16px)}
 .kvd .co-sum-in{padding:22px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(20,24,60,.3)}
 .kvd .co-sum h2{margin:0 0 14px;font-size:17px}
 .kvd .co-sveh{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}

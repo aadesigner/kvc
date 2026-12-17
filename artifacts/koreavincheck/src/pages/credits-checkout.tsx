@@ -1,4 +1,3 @@
-import { CoTop, CoFoot } from "@/components/kvd/checkout-chrome";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "wouter";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -563,7 +562,6 @@ export default function CreditsCheckout({ params }: Props) {
 
   return (
     <div className="cp-root">
-      <CoTop steps={[t("pricing"), t("checkout_step_pay"), t("checkout_step_done")]} current={status === "success" ? 2 : 1} />
       <SEOHead
         title={t("credits_checkout_title")}
         description={t("credits_checkout_desc")}
@@ -571,7 +569,7 @@ export default function CreditsCheckout({ params }: Props) {
         canonicalPath={`/${language}/credits/checkout`}
       />
 
-      <main id="main" className="co cp-page">
+      <div className="co cp-page">
         <div className="wrap">
           <button
             type="button"
@@ -805,8 +803,7 @@ export default function CreditsCheckout({ params }: Props) {
             </div>
           </div>
         </div>
-      </main>
-      <CoFoot />
+      </div>
     </div>
   );
 }

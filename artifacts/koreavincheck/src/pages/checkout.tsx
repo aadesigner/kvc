@@ -9,7 +9,7 @@ import { SEOHead } from "@/components/seo";
 import { PriceAmount } from "@/components/marketing-price";
 import { parseLangFromPath } from "@/lib/seo-config";
 import { Button } from "@/components/ui/button";
-import { CoTop, CoFoot, CoSummaryExtras } from "@/components/kvd/checkout-chrome";
+import { CoSummaryExtras } from "@/components/kvd/checkout-chrome";
 import { KvdIcon } from "@/components/kvd/sprite";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
@@ -1914,7 +1914,6 @@ export default function Checkout({ params }: Props) {
 
   if (!isLoaded || !isSignedIn) return null;
 
-  const coCurrentStep = status === "success" ? 2 : paymentStarted ? 1 : 0;
   const coTotalNode = pricingLoading ? (
     <Skeleton className="h-5 w-16 rounded inline-block" />
   ) : couponResult && finalPrice === 0 ? (
@@ -1931,11 +1930,7 @@ export default function Checkout({ params }: Props) {
         lang={seoLang}
         noIndex
       />
-      <CoTop
-        steps={[t("checkout_step_vin"), t("checkout_step_pay"), t("checkout_step_done")]}
-        current={coCurrentStep}
-      />
-      <main id="main" className="co">
+      <div className="co">
         <div className="wrap co-grid">
           <div className="co-main">
             <button
@@ -2645,8 +2640,7 @@ export default function Checkout({ params }: Props) {
           </aside>
           </div>
         </div>
-      </main>
-      <CoFoot />
+      </div>
     </>
   );
 }
