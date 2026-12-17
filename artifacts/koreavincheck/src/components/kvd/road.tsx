@@ -214,9 +214,9 @@ function runRoad(svg: SVGSVGElement, L10N: Labels): () => void {
     inc.classList.toggle("done", phase === "done");
   };
   const showIncident = (x: number, y: number, idx: number) => {
-    const half = 132;
-    const bx = x + half + 26;
-    const by = y + 44;
+    const half = 98;
+    const bx = x + half + 18;
+    const by = y + 34;
     inc.querySelector(".inc-box")?.setAttribute("transform", `translate(${bx} ${by})`);
     const dot = inc.querySelector(".inc-dot");
     dot?.setAttribute("cx", String(x));
@@ -226,7 +226,7 @@ function runRoad(svg: SVGSVGElement, L10N: Labels): () => void {
     pin?.setAttribute("x1", String(x));
     pin?.setAttribute("y1", String(y));
     pin?.setAttribute("x2", String(bx - half));
-    pin?.setAttribute("y2", String(by - 27));
+    pin?.setAttribute("y2", String(by - 20));
     setPhase(idx, "scan");
     inc.classList.remove("off");
     inc.classList.add("on");
@@ -574,18 +574,18 @@ export const KvdRoad = memo(function KvdRoad() {
         <g className="inc-br">
           <path d="M-27 -9V-15H-21M27 -9V-15H21M-27 9V15H-21M27 9V15H21" />
         </g>
-        <line className="inc-pin" x1="0" y1="0" x2="0" y2="0" stroke="#0B1020" strokeWidth="1.5" />
-        <circle className="inc-dot" r="5" fill="#E63946" stroke="#fff" strokeWidth="2" />
+        <line className="inc-pin" x1="0" y1="0" x2="0" y2="0" stroke="#0B1020" strokeWidth="1.25" />
+        <circle className="inc-dot" r="4" fill="#E63946" stroke="#fff" strokeWidth="1.6" />
         <g className="inc-box">
-          <rect x="-132" y="-50" width="264" height="46" rx="12" fill="#0B1020" />
-          <rect className="inc-bar" x="-120" y="-10" width="240" height="2.4" rx="1.2" fill="#F5A524" />
-          <g transform={`translate(${rtl ? 112 : -112} -27)`}>
-            <circle className="inc-ic-bg" r="10" fill="#E63946" />
-            <path className="inc-ic-warn" d="M0 -4.6V1M0 3.7V3.8" stroke="#fff" strokeWidth="1.9" strokeLinecap="round" fill="none" />
-            <path className="inc-ic-ok" d="M-4.2 0.2L-1.3 3.1L4.4 -2.7" stroke="#fff" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <rect x="-98" y="-38" width="196" height="34" rx="9" fill="#0B1020" />
+          <rect className="inc-bar" x="-88" y="-8" width="176" height="1.8" rx="0.9" fill="#F5A524" />
+          <g transform={`translate(${rtl ? 82 : -82} -21)`}>
+            <circle className="inc-ic-bg" r="7.5" fill="#E63946" />
+            <path className="inc-ic-warn" d="M0 -3.4V0.7M0 2.7V2.8" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+            <path className="inc-ic-ok" d="M-3.1 0.1L-1 2.3L3.3 -2" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
           </g>
-          <text className="inc-t1" x={rtl ? 94 : -94} y="-29" textAnchor="start" direction={rtl ? "rtl" : "ltr"} fill="#fff" fontFamily="Manrope, 'Noto Sans Arabic', sans-serif" fontSize="12.5" fontWeight="800" />
-          <text className="inc-t2" x={rtl ? 94 : -94} y="-15.5" textAnchor="start" direction={rtl ? "rtl" : "ltr"} fill="#B8C0D2" fontFamily="Manrope, 'Noto Sans Arabic', sans-serif" fontSize="11" fontWeight="600" />
+          <text className="inc-t1" x={rtl ? 70 : -70} y="-22" textAnchor="start" direction={rtl ? "rtl" : "ltr"} fill="#fff" fontFamily="Manrope, 'Noto Sans Arabic', sans-serif" fontSize="10" fontWeight="800" />
+          <text className="inc-t2" x={rtl ? 70 : -70} y="-11.5" textAnchor="start" direction={rtl ? "rtl" : "ltr"} fill="#B8C0D2" fontFamily="Manrope, 'Noto Sans Arabic', sans-serif" fontSize="9" fontWeight="600" />
         </g>
       </g>    </svg>
   );
