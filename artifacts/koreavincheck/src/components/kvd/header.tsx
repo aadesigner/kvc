@@ -277,11 +277,6 @@ export function KvdHeader() {
             <LangPicker />
             {isLoaded && isSignedIn ? (
               <>
-                {isAdmin && (
-                  <PrefetchLink className="h-login" href="/adminx">
-                    {t("kv_admin")}
-                  </PrefetchLink>
-                )}
                 <PrefetchLink className="h-user" href={dashboardPath(language, "reports")}>
                   <span className="h-av">{initial}</span>
                   <span>{t("kv_my_reports")}</span>
@@ -317,6 +312,14 @@ export function KvdHeader() {
           </div>
         </div>
       </header>
+      {isLoaded && isSignedIn && isAdmin && (
+        <PrefetchLink className="admin-fab" href="/adminx" aria-label={t("kv_admin")} title={t("kv_admin")}>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </PrefetchLink>
+      )}
     </>
   );
 }
