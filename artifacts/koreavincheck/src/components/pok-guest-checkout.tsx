@@ -174,7 +174,7 @@ export function PokGuestCheckout({ orderId, pokEnv, onSuccess, onError, classNam
         onError={stableOnError}
         options={options}
       />
-      <p className="mt-2.5 flex items-start gap-1.5 text-[11px] leading-snug text-muted-foreground">
+      <p className="mt-1.5 flex items-start gap-1.5 text-[11px] leading-snug text-muted-foreground">
         <Lock className="mt-0.5 h-3 w-3 shrink-0 text-primary/70" aria-hidden />
         <span>{t("checkout_pok_secure_note")}</span>
       </p>

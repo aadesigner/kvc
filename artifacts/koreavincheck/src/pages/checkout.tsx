@@ -121,6 +121,7 @@ type PaypalHostedFieldsInstance = {
 declare global {
   interface Window {
     paypal?: {
+      FUNDING?: { PAYPAL?: string; CARD?: string; CREDIT?: string; PAYLATER?: string };
       Buttons: (opts: Record<string, unknown>) => { render: (el: string | HTMLElement) => Promise<void>; close: () => void };
       HostedFields?: {
         isEligible: () => boolean;
@@ -485,7 +486,8 @@ export default function Checkout({ params }: Props) {
     }
     const script = document.createElement("script");
     script.id = "paypal-sdk";
-    script.src = `https://www.paypal.com/sdk/js?client-id=${pubSettings.paypalClientId}&currency=${currency}&intent=capture&components=${components}`;
+    // Card/paylater/venmo belong on the Card tab (or not at all) — keep the PayPal mount one button tall.
+    script.src = `https://www.paypal.com/sdk/js?client-id=${pubSettings.paypalClientId}&currency=${currency}&intent=capture&components=${components}&disable-funding=card,credit,paylater,venmo`;
     script.async = true;
     document.body.appendChild(script);
     return () => { document.getElementById("paypal-sdk")?.remove(); };
@@ -1111,13 +1113,17 @@ export default function Checkout({ params }: Props) {
     paypalInstanceRef.current = null;
     pendingPaypalOrderRef.current = orderId;
 
+    // One PayPal button only — card/paylater stack belongs on the Card tab (POK), not here.
+    const fundingSource = window.paypal.FUNDING?.PAYPAL;
     const buttons = window.paypal.Buttons({
+      ...(fundingSource ? { fundingSource } : {}),
       style: {
         layout: "vertical",
         color: resolvedTheme === "dark" ? "white" : "blue",
-        shape: "rect",
-        label: "pay",
-        height: 48,
+        shape: "pill",
+        label: "paypal",
+        tagline: false,
+        height: 42,
       },
       createOrder: () => {
         const id = pendingPaypalOrderRef.current;
@@ -1886,9 +1892,9 @@ export default function Checkout({ params }: Props) {
     !isFreeCoupon &&
     status !== "success" &&
     (
-      // PayPal trust strip only before payment is opened; hide once PayPal buttons are shown
+      // Trust strip only before the live pay UI mounts (PayPal buttons / POK form).
       (payMethod === "paypal" && !!pubSettings?.paypalClientId && !paymentStarted)
-      || (payMethod === "card" && !!pubSettings?.pokEnabled)
+      || (payMethod === "card" && !!pubSettings?.pokEnabled && !pokOrderId && !paymentStarted)
     );
   const mileagePreviewStartYear =
     peekForVin?.year && peekForVin.year >= 1980 && peekForVin.year <= 2024
@@ -2389,11 +2395,11 @@ export default function Checkout({ params }: Props) {
 
                   {/* Payment method tabs — stay visible after PayPal/Card is opened */}
                   {showPaymentMethodTabs && (
-                    <div className="flex rounded-xl border border-border/60 overflow-hidden text-sm font-semibold bg-muted/25 p-1 gap-1">
+                    <div className="flex rounded-xl border border-border/60 overflow-hidden text-sm font-semibold bg-muted/25 p-0.5 gap-0.5">
                       <button
                         type="button"
                         className={cn(
-                          "flex-1 py-2.5 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
+                          "flex-1 py-2 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
                           payMethod === "paypal"
                             ? paymentStarted
                               ? "bg-primary text-primary-foreground shadow-sm shadow-primary/20"
@@ -2424,7 +2430,7 @@ export default function Checkout({ params }: Props) {
                       <button
                         type="button"
                         className={cn(
-                          "flex-1 py-2.5 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
+                          "flex-1 py-2 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
                           payMethod === "card"
                             ? paymentStarted
                               ? "bg-primary text-primary-foreground shadow-sm shadow-primary/20"
@@ -2576,7 +2582,7 @@ export default function Checkout({ params }: Props) {
                   {/* Proceed / Pay by Card / Free button */}
                   {showProceedButton && (
                     <Button
-                      className="mt-1.5 w-full h-[54px] text-base font-extrabold rounded-full gap-2 bg-[var(--ink)] text-white hover:bg-[var(--ink-2)] shadow-none"
+                      className="mt-1 w-full h-11 text-[15px] font-extrabold rounded-full gap-2 bg-[var(--ink)] text-white hover:bg-[var(--ink-2)] shadow-none"
                       onClick={() => {
                         if (pokAwaitingConfirmRetry) {
                           const orderId = pokOrderIdRef.current ?? pokOrderId;

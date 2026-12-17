@@ -378,7 +378,7 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 @media (prefers-reduced-motion:reduce){.kvd .hero-skyline .sk-lit{animation:none;opacity:.5}}
 /* ================= Checkout: summary + payment in the right column ================= */
 @media (min-width: 981px) {
-  .kvd .co-right { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .kvd .co-right { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
   .kvd .co-right > .co-card { margin-bottom: 0; }
   .kvd .co-right > .co-sum { order: -1; position: static; }
 }
@@ -967,9 +967,38 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 .kvd .pc-pay span{height:54px;padding:0 10px}
 .kvd .pc-pay img{height:42px;max-width:150px}
 
-/* Checkout: on desktop the order card starts level with the first form card (below the title + lead) */
+/* Checkout: denser desktop layout — less padding, shorter pay column when PayPal/card opens */
 @media (min-width: 981px) {
-  .kvd .co-grid > .co-right > .co-sum { margin-top: 109px; }
+  .kvd .co { padding: 22px 0 48px; }
+  .kvd .co-top-in { height: 58px; }
+  .kvd .co-grid { gap: 22px; grid-template-columns: minmax(0, 1fr) 352px; }
+  .kvd .co-main h1 { font-size: 28px; }
+  .kvd .co-lead { margin: 4px 0 14px; font-size: 14.5px; }
+  .kvd .co-card { padding: 14px 16px; margin-bottom: 10px; border-radius: 16px; }
+  .kvd .co-h { margin-bottom: 10px; gap: 8px; }
+  .kvd .co-h h2 { font-size: 15.5px; }
+  .kvd .co-n { width: 22px; height: 22px; font-size: 12px; border-radius: 7px; }
+  .kvd .co-sum-in { padding: 14px 16px; border-radius: 16px; }
+  .kvd .co-sum h2 { margin: 0 0 8px; font-size: 15.5px; }
+  .kvd .co-rtitle { margin: -4px 0 10px; font-size: 13px; }
+  .kvd .co-sum-in > .co-card { margin: 14px 0 0; padding: 14px 0 0; }
+  .kvd .co-sum-in > .co-card .co-h { margin-bottom: 10px; }
+  .kvd .co-sum-in .co-trust { margin-top: 12px; padding-top: 12px; }
+  .kvd .co-sum-in .co-tot { padding: 10px 0 0; }
+  .kvd .co-sum-in .co-tot-n { font-size: 22px; }
+  /* Align summary with vehicle card (title+lead), not an oversized spacer */
+  .kvd .co-grid > .co-right > .co-sum { margin-top: 72px; }
+  .kvd .co-vehbox .co-vinrow { padding: 12px 14px; }
+  /* Compact locked preview like mobile — 2-col, no mileage chart */
+  .kvd .co-locked { display: grid; grid-template-columns: 1fr 1fr; }
+  .kvd .co-locked > * {
+    display: flex !important; flex-direction: column !important; align-items: flex-start !important;
+    justify-content: flex-start !important; gap: 2px !important; padding: 8px 12px !important;
+    border-bottom: 1px solid var(--line) !important; min-width: 0;
+  }
+  .kvd .co-locked > *:nth-child(odd) { border-inline-end: 1px solid var(--line); }
+  .kvd .co-locked > *:nth-last-child(-n+2) { border-bottom: 0 !important; }
+  .kvd .co-locked .co-mbar { display: none !important; }
 }
 
 /* ================= Credit pack checkout (matches the main checkout look) ================= */
@@ -1033,25 +1062,28 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 @media (min-width:981px){.kvd .cp-page .co-grid > .co-right > .co-sum{margin-top:0}}
 
 /* Payment methods under the plans: even chips, wallets drawn inline */
-.kvd .pc-pay{gap:12px 14px;margin-top:34px}
-.kvd .pc-pay span{min-width:104px;height:54px;padding:0 18px;border-radius:14px;border:1.5px solid var(--line);box-shadow:0 1px 2px rgba(11,16,32,.04);transition:transform .2s var(--ease),box-shadow .2s,border-color .2s}
+.kvd .pc-pay{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 12px;margin-top:34px}
+.kvd .pc-pay span{display:inline-flex;align-items:center;justify-content:center;min-width:96px;height:48px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;box-shadow:0 1px 2px rgba(11,16,32,.04);transition:transform .2s var(--ease),box-shadow .2s,border-color .2s}
 .kvd .pc-pay span:hover{transform:translateY(-2px);border-color:#CFD6E6;box-shadow:0 12px 24px -14px rgba(20,24,60,.35)}
-.kvd .pc-pay img{height:40px;max-width:110px}
-.kvd .pc-w{gap:6px;font-family:var(--sans);white-space:nowrap}
-.kvd .pc-w b{font-style:normal;font-size:22px;line-height:1;letter-spacing:-.02em}
-.kvd .pc-apay svg{fill:#000;margin-top:-2px}
-.kvd .pc-apay b{font-weight:600;color:#000;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",var(--sans)}
-.kvd .pc-gpay b{font-weight:500;color:#5F6368;letter-spacing:-.01em}
-.kvd .pc-spay{gap:5px}
-.kvd .pc-spay b{font-size:15px;font-weight:800;letter-spacing:.14em;color:#1428A0}
-.kvd .pc-spay i{font-style:normal;font-size:19px;font-weight:700;color:#1428A0;letter-spacing:-.01em}
+.kvd .pc-pay img{height:28px;max-width:92px;width:auto;object-fit:contain}
+.kvd .pc-w{gap:5px;font-family:var(--sans);white-space:nowrap}
+.kvd .pc-w b{font-style:normal;font-size:17px;line-height:1;letter-spacing:-.02em}
+.kvd .pc-apay{background:#000!important;border-color:#000!important}
+.kvd .pc-apay svg{fill:#fff;margin-top:-1px;flex:none}
+.kvd .pc-apay b{font-weight:600;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",var(--sans)}
+.kvd .pc-gpay{padding:0 14px}
+.kvd .pc-gpay svg{display:block;flex:none}
+.kvd .pc-spay{gap:4px}
+.kvd .pc-spay b{font-size:13px;font-weight:800;letter-spacing:.02em;color:#1428A0;text-transform:none}
+.kvd .pc-spay i{font-style:normal;font-size:15px;font-weight:700;color:#1428A0;letter-spacing:-.01em}
 @media (max-width:560px){
-  .kvd .pc-pay{gap:10px}
-  .kvd .pc-pay span{min-width:0;height:48px;padding:0 14px}
-  .kvd .pc-pay img{height:28px}
-  .kvd .pc-w b{font-size:19px}
-  .kvd .pc-spay b{font-size:13px}
-  .kvd .pc-spay i{font-size:16px}
+  .kvd .pc-pay{gap:8px;margin-top:22px}
+  .kvd .pc-pay span{min-width:0;flex:1 1 calc(50% - 8px);height:44px;padding:0 12px;border-radius:11px}
+  .kvd .pc-pay img{height:22px;max-width:78px}
+  .kvd .pc-w b{font-size:15px}
+  .kvd .pc-gpay svg{width:52px;height:20px}
+  .kvd .pc-spay b{font-size:12px}
+  .kvd .pc-spay i{font-size:14px}
 }
 
 /* Client area: empty "My reports" state */

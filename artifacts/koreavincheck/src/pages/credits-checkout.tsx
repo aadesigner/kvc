@@ -170,7 +170,7 @@ export default function CreditsCheckout({ params }: Props) {
     }
     const script = document.createElement("script");
     script.id = "paypal-sdk-credits";
-    script.src = `https://www.paypal.com/sdk/js?client-id=${pubSettings.paypalClientId}&currency=USD&intent=capture&components=buttons`;
+    script.src = `https://www.paypal.com/sdk/js?client-id=${pubSettings.paypalClientId}&currency=USD&intent=capture&components=buttons&disable-funding=card,credit,paylater,venmo`;
     script.async = true;
     document.body.appendChild(script);
   }, [pubSettings?.paypalClientId]);
@@ -354,13 +354,16 @@ export default function CreditsCheckout({ params }: Props) {
       markPaypalCreditPackAwaitingApproval(orderId, packId, user.id);
     }
 
+    const fundingSource = window.paypal!.FUNDING?.PAYPAL;
     const buttons = window.paypal!.Buttons({
+      ...(fundingSource ? { fundingSource } : {}),
       style: {
         layout: "vertical",
         color: resolvedTheme === "dark" ? "white" : "blue",
-        shape: "rect",
-        label: "pay",
-        height: 48,
+        shape: "pill",
+        label: "paypal",
+        tagline: false,
+        height: 42,
       },
       createOrder: () => {
         const id = pendingOrderRef.current;
