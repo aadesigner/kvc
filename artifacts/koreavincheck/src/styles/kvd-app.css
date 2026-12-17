@@ -390,18 +390,6 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 /* Checkout order summary: match the kvd price-list look */
 .kvd .co-sum-in .space-y-2.text-sm { font-size: 14.5px; }
 .kvd .co-sum-in .space-y-2.text-sm > div:not(.co-tot) { padding: 6px 0; margin: 0; }
-.kvd .co-sum-in .co-tot {
-  margin-top: 8px; padding: 14px 0 0; background: transparent; border: 0;
-  border-top: 1px dashed var(--line); border-radius: 0; align-items: baseline;
-}
-.kvd .co-sum-in .co-tot-l { font-size: 18px; font-weight: 800; color: var(--ink); }
-.kvd .co-sum-in .co-tot-n { font-size: 26px; font-weight: 900; color: var(--ink); letter-spacing: -.02em; }
-.kvd .co-sum-in .co-tot-n * { color: inherit; }
-.kvd .co-sum-in .co-save {
-  background: var(--green-bg, #E7F7EF); color: var(--green-d); border: 0;
-  padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: 0;
-}
-.kvd .co-sum-in .co-tot-n .text-primary, .kvd .co-sum-in .co-tot-n [class*="text-primary"] { color: inherit; }
 
 /* ================= Footer: balanced 4-column stacks + language pills on the left ================= */
 .kvd .ftop { grid-template-columns: minmax(280px, 1fr) 2.4fr; gap: 64px; }
@@ -430,17 +418,12 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 
 /* ================= Checkout: payment lives inside the order card ================= */
 .kvd .co-sum { position: static; }
-.kvd .co-sum-in > .co-card {
-  margin: 22px 0 0; padding: 22px 0 0; border: 0; border-top: 1px solid var(--line);
-  border-radius: 0; background: transparent;
-}
-.kvd .co-sum .co-h h2 { margin: 0; font-size: 17px; display: block; }
-.kvd .co-sum-in > .co-card .co-h { margin-bottom: 14px; }
 .kvd .co-sum-in .co-trust { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 @media (max-width: 980px) {
   .kvd .co-msum { display: none; }
   .kvd .co-sum, .kvd .co-sum.open { display: block; order: 2; margin: 14px 0 0; }
   .kvd .co-right { display: contents; }
+  .kvd .co-intro { margin-bottom: 16px; }
 }
 
 /* ================= Auth redesign: segmented tabs, badge header, icon inputs ================= */
@@ -967,61 +950,87 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 .kvd .pc-pay span{height:54px;padding:0 10px}
 .kvd .pc-pay img{height:42px;max-width:150px}
 
-/* Checkout desktop: keep payment column compact; restore a full left vehicle preview */
-@media (min-width: 981px) {
-  .kvd .co { padding: 28px 0 56px; }
-  .kvd .co-grid { gap: 28px; grid-template-columns: minmax(0, 1fr) 360px; }
-  .kvd .co-main h1 { font-size: clamp(28px, 3vw, 34px); }
-  .kvd .co-lead { margin: 6px 0 20px; font-size: 15px; }
-  /* Right pay column stays denser */
-  .kvd .co-sum-in { padding: 16px 18px; border-radius: 18px; }
-  .kvd .co-sum h2 { margin: 0 0 8px; font-size: 16px; }
-  .kvd .co-rtitle { margin: -4px 0 12px; font-size: 13.5px; }
-  .kvd .co-sum-in > .co-card { margin: 16px 0 0; padding: 16px 0 0; }
-  .kvd .co-sum-in > .co-card .co-h { margin-bottom: 12px; }
-  .kvd .co-sum-in .co-trust { margin-top: 14px; padding-top: 14px; }
-  .kvd .co-sum-in .co-tot { padding: 12px 0 0; }
-  .kvd .co-sum-in .co-tot-n { font-size: 24px; }
-  .kvd .co-grid > .co-right > .co-sum { margin-top: 96px; }
+/* Checkout page — one composition: intro above, two equal-start columns */
+.kvd .co-intro { max-width: 640px; margin: 0 0 22px; }
+.kvd .co-intro h1 { margin: 0; font-size: clamp(28px, 3vw, 36px); letter-spacing: -.03em; }
+.kvd .co-intro .co-lead { margin: 8px 0 0; font-size: 15.5px; color: var(--muted); }
+.kvd .co-veh-card { padding: 0; overflow: hidden; }
+.kvd .co-veh-card > .co-h {
+  margin: 0; padding: 16px 18px 12px; border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+.kvd .co-veh-card > .co-h h2 { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
+.kvd .co-veh-card .co-vehbox {
+  border: 0; border-radius: 0; box-shadow: none; background: transparent;
+}
+.kvd .co-vehbox .co-vinrow {
+  padding: 14px 18px;
+  background: var(--soft, #F6F8FC);
+  border-bottom: 1px solid var(--line);
+}
+.kvd .co-payblock {
+  margin: 18px 0 0; padding: 18px 0 0;
+  border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent;
+}
+.kvd .co-payblock > .co-h { margin-bottom: 12px; }
+.kvd .co-payblock > .co-h h2 { font-size: 15px; font-weight: 800; }
+.kvd .co-paytabs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px;
+  border-radius: 14px; background: var(--soft-2, #EEF1F7);
+}
+.kvd .co-paytab {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 40px; border: 0; border-radius: 11px; background: transparent;
+  color: var(--muted); font: 700 13.5px var(--sans); cursor: pointer;
+  transition: background .18s, color .18s, box-shadow .18s;
+}
+.kvd .co-paytab:hover { color: var(--ink); }
+.kvd .co-paytab.on {
+  background: #fff; color: var(--ink);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, .08), 0 0 0 1px rgba(15, 23, 42, .04);
+}
+.kvd .co-paytab.live {
+  background: var(--ink); color: #fff; box-shadow: none;
+}
+.kvd .co-paylogos {
+  margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line);
+}
+.kvd .co-paylogos.is-paypal { padding-bottom: 0; }
+.kvd .co-sum-in .co-tot {
+  margin-top: 10px; padding: 14px 0 0; background: transparent; border: 0;
+  border-top: 1px dashed var(--line); border-radius: 0;
+}
+.kvd .co-sum-in .co-tot-l { font-size: 16px; font-weight: 800; color: var(--ink); }
+.kvd .co-sum-in .co-tot-n { font-size: 26px; font-weight: 900; color: var(--ink); letter-spacing: -.02em; }
+.kvd .co-sum-in .co-tot-n * { color: inherit; }
+.kvd .co-sum-in .co-save {
+  background: var(--green-bg, #E7F7EF); color: var(--green-d); border: 0;
+  padding: 4px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+}
 
-  /* Left vehicle card — roomier, list preview (not the mobile 2-col crush) */
-  .kvd .co-main > .co-card { padding: 22px; border-radius: 20px; margin-bottom: 0; }
-  .kvd .co-main > .co-card > .co-h { margin-bottom: 16px; }
-  .kvd .co-main > .co-card > .co-h h2 { font-size: 17px; }
-  .kvd .co-vehbox {
-    border-radius: 18px;
-    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03), 0 18px 40px -28px rgba(20, 24, 60, 0.28);
-  }
-  .kvd .co-vehbox .co-vinrow {
-    padding: 16px 18px;
-    background: linear-gradient(180deg, #F7F8FC 0%, #F3F5FA 100%);
-  }
-  .kvd .co-locked {
-    display: block;
-    background:
-      linear-gradient(180deg, rgba(247, 248, 252, 0.9), rgba(255, 255, 255, 0.4));
-  }
+@media (min-width: 981px) {
+  .kvd .co { padding: 28px 0 64px; }
+  .kvd .co-grid { gap: 28px; grid-template-columns: minmax(0, 1.15fr) minmax(320px, 380px); }
+  .kvd .co-sum-in { padding: 20px; border-radius: 20px; }
+  .kvd .co-sum h2 { margin: 0 0 4px; font-size: 16px; }
+  .kvd .co-rtitle { margin: 0 0 14px; font-size: 13.5px; }
+  .kvd .co-sum-in .co-trust { margin-top: 16px; padding-top: 14px; }
+  .kvd .co-grid > .co-right > .co-sum { margin-top: 0; }
+
+  .kvd .co-veh-card { border-radius: 20px; }
+  .kvd .co-locked { display: block; background: #fff; }
   .kvd .co-locked > * {
-    display: flex !important;
-    flex-direction: row !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 12px !important;
-    padding: 14px 20px !important;
-    border-bottom: 1px solid var(--line) !important;
+    display: flex !important; flex-direction: row !important; align-items: center !important;
+    justify-content: space-between !important; gap: 12px !important;
+    padding: 13px 18px !important; border-bottom: 1px solid var(--line) !important;
     border-inline-end: 0 !important;
-    transition: background 0.18s ease;
   }
   .kvd .co-locked > *:last-child { border-bottom: 0 !important; }
-  .kvd .co-locked > *:hover { background: rgba(47, 91, 234, 0.035); }
   .kvd .co-locked .co-mbar { display: block !important; }
   .kvd .co-locked > *:has(.co-mbar) {
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 10px !important;
-    padding-top: 16px !important;
-    padding-bottom: 16px !important;
-    background: linear-gradient(90deg, rgba(245, 165, 36, 0.06), transparent 55%);
+    flex-direction: column !important; align-items: stretch !important; gap: 8px !important;
+    padding-top: 14px !important; padding-bottom: 14px !important;
+    background: transparent;
   }
 }
 

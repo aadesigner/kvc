@@ -1931,25 +1931,30 @@ export default function Checkout({ params }: Props) {
         noIndex
       />
       <div className="co">
-        <div className="wrap co-grid">
-          <div className="co-main">
-            <button
-              type="button"
-              className="co-msum"
-              aria-expanded={summaryOpen}
-              aria-controls="coSum"
-              onClick={() => setSummaryOpen((o) => !o)}
-            >
-              <span><KvdIcon name="car" size={18} />{t("order_summary")}</span>
-              <b className="co-mtotal">{coTotalNode}</b>
-            </button>
+        <div className="wrap">
+          <button
+            type="button"
+            className="co-msum"
+            aria-expanded={summaryOpen}
+            aria-controls="coSum"
+            onClick={() => setSummaryOpen((o) => !o)}
+          >
+            <span><KvdIcon name="car" size={18} />{t("order_summary")}</span>
+            <b className="co-mtotal">{coTotalNode}</b>
+          </button>
 
-            <VinLookupDisabledBanner className="mb-4" />
+          <VinLookupDisabledBanner className="mb-4" />
+          <header className="co-intro">
             <h1>{t("checkout_title")}</h1>
             <p className="co-lead">{t("checkout_subtitle")}</p>
+          </header>
 
-            <section className="co-card" aria-labelledby="co-veh">
-              <div className="co-h"><span className="co-n">1</span><h2 id="co-veh">{t("kv_co_vehicle")}</h2></div>
+          <div className="co-grid">
+          <div className="co-main">
+            <section className="co-card co-veh-card" aria-labelledby="co-veh">
+              <div className="co-h">
+                <h2 id="co-veh">{t("kv_co_vehicle")}</h2>
+              </div>
               <div className="co-vehbox">
             <div className="co-vinrow">
               <label className="text-[13px] font-bold block mb-2">{t("checkout_vin_label")}</label>
@@ -2050,36 +2055,25 @@ export default function Checkout({ params }: Props) {
                   initial={{ opacity: 0, scale: 0.97 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.3 }}
-                  className="co-veh-id px-5 sm:px-6 pt-5 pb-4"
+                  className="co-veh-id px-5 sm:px-6 pt-4 pb-3.5"
                 >
-                  <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
+                  <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
                     <CarMakeLogo
                       make={peekForVin.make}
                       alt={peekForVin.make ?? undefined}
                       priority
                       showFallback={false}
-                      className="h-12 w-12 sm:h-16 sm:w-16 rounded-xl sm:rounded-2xl ring-1 ring-border/50"
-                      iconClassName="h-5 w-5 sm:h-7 sm:w-7"
+                      className="h-12 w-12 sm:h-14 sm:w-14 rounded-xl ring-1 ring-border/40"
+                      iconClassName="h-5 w-5 sm:h-6 sm:w-6"
                     />
                     <div className="min-w-0 flex-1">
-                      <p className="hidden sm:block text-[11px] font-bold uppercase tracking-[0.08em] text-muted-foreground mb-1">
-                        {t("kv_co_vehicle")}
-                      </p>
-                      <h2 className="text-foreground dark:text-white font-bold text-base sm:text-[22px] sm:leading-snug tracking-tight break-words">
+                      <h2 className="text-foreground font-bold text-base sm:text-lg leading-snug tracking-tight break-words">
                         {vehicleTitle}
                       </h2>
-                      <p className="text-muted-foreground/55 dark:text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.08em] mt-1.5 break-all">
+                      <p className="text-muted-foreground text-[11px] sm:text-xs font-mono tracking-[0.06em] mt-1 break-all">
                         {peekForVin.vin}
                       </p>
                     </div>
-                    {showLockedPreview ? (
-                      <span
-                        className="hidden sm:grid place-items-center h-10 w-10 shrink-0 rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200/80"
-                        aria-hidden
-                      >
-                        <CheckCircle2 className="h-5 w-5" />
-                      </span>
-                    ) : null}
                   </div>
                 </motion.div>
               ) : peekForVin && vinIsValid && !peekLoadingUi ? (
@@ -2228,15 +2222,15 @@ export default function Checkout({ params }: Props) {
                       <span className="tabular-nums">−{fmtPrice(couponDiscountAmount)}</span>
                     </div>
                   )}
-                  <div className="co-tot rounded-xl bg-muted/40 border border-border/50 px-4 py-3 flex justify-between items-center mt-1.5 gap-3">
-                    <span className="co-tot-l font-bold text-base">{t("total")}</span>
+                  <div className="co-tot flex justify-between items-baseline mt-1.5 gap-3">
+                    <span className="co-tot-l">{t("total")}</span>
                     <div className="flex items-center gap-2 flex-wrap justify-end">
                       {!pricingLoading && isDiscount && promoSavePercent > 0 && finalPrice > 0 && (
-                        <Badge className="co-save bg-orange-500 text-white border-0 text-[10px] px-2 py-0.5 font-bold">
+                        <Badge className="co-save">
                           {t("pricing_save").replace("{n}", String(promoSavePercent))}
                         </Badge>
                       )}
-                      <span className="co-tot-n text-2xl sm:text-3xl font-black text-primary tabular-nums tracking-tight">
+                      <span className="co-tot-n tabular-nums">
                         {pricingLoading ? (
                           <Skeleton className="h-8 w-24 rounded inline-block" />
                         ) : couponResult && finalPrice === 0 ? (
@@ -2245,7 +2239,7 @@ export default function Checkout({ params }: Props) {
                           <PriceAmount
                             amount={finalPrice}
                             currencySymbol={currencySymbol}
-                            centsClassName="text-[0.62em] text-primary"
+                            centsClassName="text-[0.62em]"
                           />
                         )}
                       </span>
@@ -2318,10 +2312,10 @@ export default function Checkout({ params }: Props) {
                 </div>
                 )}
               </div>
-            <section className="co-card" aria-labelledby="co-pay">
-              <div className="co-h"><span className="co-n">2</span><h2 id="co-pay">{t("kv_co_payment")}</h2></div>
+            <section className="co-payblock" aria-labelledby="co-pay">
+              <div className="co-h"><h2 id="co-pay">{t("kv_co_payment")}</h2></div>
                 {/* Payment section */}
-                <div className="space-y-2">
+                <div className="co-paystack space-y-2.5">
                   {showVehicleTooOldNotice && (
                     <div className="flex items-start gap-3 p-4 rounded-xl border border-amber-200 dark:border-amber-700/60 bg-amber-50 dark:bg-amber-950/30">
                       <AlertTriangle className="h-4 w-4 text-amber-500 shrink-0 mt-0.5" />
@@ -2401,16 +2395,13 @@ export default function Checkout({ params }: Props) {
 
                   {/* Payment method tabs — stay visible after PayPal/Card is opened */}
                   {showPaymentMethodTabs && (
-                    <div className="flex rounded-xl border border-border/60 overflow-hidden text-sm font-semibold bg-muted/25 p-0.5 gap-0.5">
+                    <div className="co-paytabs">
                       <button
                         type="button"
                         className={cn(
-                          "flex-1 py-2 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
-                          payMethod === "paypal"
-                            ? paymentStarted
-                              ? "bg-primary text-primary-foreground shadow-sm shadow-primary/20"
-                              : "bg-background text-foreground shadow-sm ring-1 ring-border/50"
-                            : "text-muted-foreground/80 hover:text-foreground hover:bg-background/50",
+                          "co-paytab",
+                          payMethod === "paypal" && "on",
+                          payMethod === "paypal" && paymentStarted && "live",
                         )}
                         onClick={() => {
                           if (payMethod === "paypal") return;
@@ -2436,12 +2427,9 @@ export default function Checkout({ params }: Props) {
                       <button
                         type="button"
                         className={cn(
-                          "flex-1 py-2 rounded-lg flex items-center justify-center gap-1.5 transition-all duration-200",
-                          payMethod === "card"
-                            ? paymentStarted
-                              ? "bg-primary text-primary-foreground shadow-sm shadow-primary/20"
-                              : "bg-background text-foreground shadow-sm ring-1 ring-border/50"
-                            : "text-muted-foreground/80 hover:text-foreground hover:bg-background/50",
+                          "co-paytab",
+                          payMethod === "card" && "on",
+                          payMethod === "card" && paymentStarted && "live",
                         )}
                         onClick={() => {
                           if (payMethod === "card") return;
@@ -2588,7 +2576,7 @@ export default function Checkout({ params }: Props) {
                   {/* Proceed / Pay by Card / Free button */}
                   {showProceedButton && (
                     <Button
-                      className="mt-1 w-full h-11 text-[15px] font-extrabold rounded-full gap-2 bg-[var(--ink)] text-white hover:bg-[var(--ink-2)] shadow-none"
+                      className="co-cta mt-1 w-full h-11 text-[15px] font-extrabold rounded-full gap-2 bg-[var(--ink)] text-white hover:bg-[#1B2340] shadow-none"
                       onClick={() => {
                         if (pokAwaitingConfirmRetry) {
                           const orderId = pokOrderIdRef.current ?? pokOrderId;
@@ -2636,11 +2624,7 @@ export default function Checkout({ params }: Props) {
                   ) : null}
                 </div>
             {showPaymentLogos && (
-              <div className={cn(
-                CHECKOUT_PANEL,
-                "mt-4 px-4 border-border/50 shadow-none",
-                payMethod === "paypal" ? "pt-2.5 pb-1" : "py-2.5",
-              )}>
+              <div className={cn("co-paylogos", payMethod === "paypal" ? "is-paypal" : "is-card")}>
                 <CheckoutPaymentLogos provider={payMethod === "card" ? "pok" : "paypal"} />
               </div>
             )}
@@ -2649,6 +2633,7 @@ export default function Checkout({ params }: Props) {
               <CoSummaryExtras />
             </div>
           </aside>
+          </div>
           </div>
         </div>
       </div>

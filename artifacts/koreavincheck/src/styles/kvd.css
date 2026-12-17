@@ -2454,7 +2454,7 @@
   .kvd .co-top .brand span{font-size:15px}
   .kvd .co-msum{margin:0 0 12px;padding:11px 14px;font-size:14px}
   /* Title + subtitle stay for screen readers but no longer take screen space on phones. */
-  .kvd .co-main h1,.kvd .co-lead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .kvd .co-intro h1,.kvd .co-intro .co-lead,.kvd .co-main h1,.kvd .co-lead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   /* Locked report preview: 2-column compact grid, no mileage bar. */
   .kvd .co-locked{display:grid;grid-template-columns:1fr 1fr}
   .kvd .co-locked>*{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:3px!important;padding:9px 12px!important;border-bottom:1px solid var(--line)!important;min-width:0}
@@ -2467,6 +2467,8 @@
   .kvd .co-empty{padding-top:14px!important;padding-bottom:14px!important;gap:8px!important}
   .kvd .co-empty>div:first-child{height:44px!important;width:44px!important}
   .kvd .co-card{padding:14px;margin-bottom:10px;border-radius:16px}
+  .kvd .co-veh-card{padding:0}
+  .kvd .co-veh-card > .co-h{padding:12px 14px 10px;margin:0}
   .kvd .co-h{margin-bottom:10px;gap:8px}
   .kvd .co-h h2{font-size:15.5px}
   .kvd .co-n{width:22px;height:22px;font-size:12px;border-radius:7px}
@@ -2555,7 +2557,7 @@
   .kvd .ac-set .input input{height:44px}
 }
 @media (max-width:980px){.kvd .co-main>*:not(.co-bar){width:100%}}
-@media (max-width:640px){.kvd main h1.co-h1,.kvd .co-main h1{font-size:22px!important;line-height:1.2!important;text-align:start}}
+@media (max-width:640px){.kvd main h1.co-h1,.kvd .co-intro h1,.kvd .co-main h1{font-size:22px!important;line-height:1.2!important;text-align:start}}
 @media (max-width:900px){.kvd .ac-top .ac-user{margin-inline-start:auto!important}}
 /* Checkout selection: light blue with a check badge instead of dark */
 .kvd .co-pkg input{accent-color:var(--blue)}
