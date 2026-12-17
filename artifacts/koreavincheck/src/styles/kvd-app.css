@@ -15,13 +15,15 @@
   .kvd.kvd-flow .seo-hero { padding-top: 48px; }
   @media (max-width: 700px) { .kvd.kvd-flow .seo-hero { padding-top: 28px; } }
 
-  /* Header: signed-in pill is available on every page (reference shows it on app pages only) */
+  /* Header: signed-in pill on desktop; on mobile use the menu (no initial circle) */
   .kvd .h-user { display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px 4px 4px; border-radius: 999px; border: 1px solid var(--line); background: #fff; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 14px; }
   .kvd .h-user:hover { border-color: var(--ink); }
   @media (max-width: 1080px) {
-    .kvd .h-user span:last-child { display: none; }
-    .kvd .h-user { padding: 3px; }
+    .kvd .h-user,
+    .kvd.page-report .h-user { display: none; }
   }
+  /* Checkout already has payment UI — never pin the “Check a car” sticky CTA */
+  .kvd.page-checkout .mcta { display: none !important; }
   .kvd .nav-m .btn { justify-content: center; }
   .kvd .langpick a img { border-radius: 2px; }
 

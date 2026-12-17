@@ -48,15 +48,23 @@ function FooterCol({ title, children }: { title: string; children: React.ReactNo
   );
 }
 
+function isCheckoutPath(path: string, lang: string): boolean {
+  const rest = path.replace(new RegExp(`^/${lang}`), "").replace(/\/+$/, "") || "/";
+  const seg = rest.split("/")[1] ?? "";
+  return seg === "checkout" || (seg === "credits" && rest.endsWith("/checkout"));
+}
+
 /** Pill pinned to the bottom of the screen on phones; hides near forms and the footer. */
 export function KvdMobileCta() {
   const { t, language } = useTranslation();
   const [location, setLocation] = useLocation();
   const [shown, setShown] = useState(false);
   const linkRef = useRef<HTMLAnchorElement>(null);
+  const onCheckout = isCheckoutPath(location, language);
 
   useEffect(() => {
     setShown(false);
+    if (onCheckout) return;
     if (!("IntersectionObserver" in window)) return;
     const seen = new Set<Element>();
     let blocked = false;
@@ -103,7 +111,7 @@ export function KvdMobileCta() {
       document.removeEventListener("focusin", onFocusIn);
       document.removeEventListener("focusout", onFocusOut);
     };
-  }, [location]);
+  }, [location, onCheckout]);
 
   const onClick = useCallback(
     (e: React.MouseEvent) => {
@@ -119,6 +127,8 @@ export function KvdMobileCta() {
     },
     [language, setLocation],
   );
+
+  if (onCheckout) return null;
 
   return (
     <div className={cn("mcta", shown && "show")} id="mcta" aria-hidden={!shown}>
