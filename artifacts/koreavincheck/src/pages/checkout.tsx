@@ -2030,7 +2030,7 @@ export default function Checkout({ params }: Props) {
             {/* Vehicle identity — only when decoder result looks valid */}
             <div className={cn(!showLockedPreview && "border-b")}>
               {!vinIsValid ? (
-                <div className="flex flex-col items-center justify-center px-5 sm:px-6 py-8 sm:py-7 text-center text-muted-foreground gap-2.5">
+                <div className="co-empty flex flex-col items-center justify-center px-5 sm:px-6 py-8 sm:py-7 text-center text-muted-foreground gap-2.5">
                   <div className="h-14 w-14 rounded-2xl bg-muted/50 flex items-center justify-center ring-1 ring-border/40">
                     <Car className="h-7 w-7 opacity-30" />
                   </div>
@@ -2094,7 +2094,7 @@ export default function Checkout({ params }: Props) {
 
             {/* Locked data rows — demo-card style */}
             {showLockedPreview && (
-            <div className="border-t border-border/40 dark:border-white/[0.05] bg-muted/15 dark:bg-white/[0.015]">
+            <div className="co-locked border-t border-border/40 dark:border-white/[0.05] bg-muted/15 dark:bg-white/[0.015]">
               {LOCKED_ROWS.map(({ icon: Icon, labelKey, blur, blurKey }, i) => (
                 <motion.div
                   key={labelKey}
@@ -2125,13 +2125,13 @@ export default function Checkout({ params }: Props) {
                           </div>
                         </div>
                       </div>
-                      <div className="h-1.5 rounded-full bg-muted/80 dark:bg-white/8 overflow-hidden">
+                      <div className="co-mbar h-1.5 rounded-full bg-muted/80 dark:bg-white/8 overflow-hidden">
                         <div
                           className="h-1.5 rounded-full bg-orange-500 dark:bg-orange-500/85 blur-[1.5px] w-[89%] select-none"
                           aria-hidden
                         />
                       </div>
-                      <div className="flex justify-between text-[10px] tabular-nums text-muted-foreground/70 select-none" aria-hidden>
+                      <div className="co-mbar flex justify-between text-[10px] tabular-nums text-muted-foreground/70 select-none" aria-hidden>
                         <span className="blur-[2.5px]">{mileagePreviewStartYear}</span>
                         <span className="blur-[2.5px]">{mileagePreviewEndYear}</span>
                       </div>
