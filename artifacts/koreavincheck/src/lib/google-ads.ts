@@ -5,7 +5,7 @@
  */
 
 export const GOOGLE_ADS_ID = "AW-16905205316";
-export const GOOGLE_ADS_PURCHASE_LABEL = "b0oCCNyMt8cdEMTsg_0-";
+export const GOOGLE_ADS_PURCHASE_LABEL = "LEaoCOqs3M4dEMTsg_0-";
 export const GOOGLE_ADS_PURCHASE_SEND_TO = `${GOOGLE_ADS_ID}/${GOOGLE_ADS_PURCHASE_LABEL}`;
 
 const ADS_LOADER_ATTR = "data-koreavincheck-ads-loader";
@@ -21,7 +21,13 @@ declare global {
   }
 }
 
+/** Dedupe survives refresh and new tabs (localStorage), with sessionStorage as fallback. */
 function sessionGet(key: string): string | null {
+  try {
+    if (localStorage.getItem(key) === "1") return "1";
+  } catch {
+    /* unavailable */
+  }
   try {
     return sessionStorage.getItem(key);
   } catch {
@@ -30,6 +36,11 @@ function sessionGet(key: string): string | null {
 }
 
 function sessionSet(key: string, value: string): void {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* private mode */
+  }
   try {
     sessionStorage.setItem(key, value);
   } catch {
@@ -113,6 +124,8 @@ export function trackGoogleAdsPurchase(opts: {
   transactionId: string;
   value: number;
   currency: string;
+  /** Buyer email for Enhanced Conversions (gtag hashes it before sending). Optional. */
+  email?: string | null;
 }): boolean {
   const transactionId = opts.transactionId.trim();
   const currency = opts.currency.trim().toUpperCase();
@@ -127,6 +140,9 @@ export function trackGoogleAdsPurchase(opts: {
   ensureGtag();
 
   try {
+    const email = opts.email?.trim().toLowerCase();
+    if (email) window.gtag!("set", "user_data", { email });
+
     window.gtag!("event", "conversion", {
       send_to: GOOGLE_ADS_PURCHASE_SEND_TO,
       value,

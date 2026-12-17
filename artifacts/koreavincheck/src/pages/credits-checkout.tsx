@@ -43,6 +43,7 @@ import { cn } from "@/lib/utils";
 import { KvdIcon } from "@/components/kvd/sprite";
 import { isPaypalHiddenForCheckout } from "@/lib/payment-method-policy";
 import { preconnectPokHosts } from "@/lib/pok-preconnect";
+import { trackGoogleAdsPurchase } from "@/lib/google-ads";
 
 type PublicSettings = {
   paypalClientId: string | null;
@@ -189,6 +190,8 @@ export default function CreditsCheckout({ params }: Props) {
         error?: string;
         code?: string;
         creditBalance?: number;
+        amount?: number;
+        currency?: string;
       };
       if (!resp.ok || !data.success) {
         setErrorMsg(translateClientError(t, data.code, data.error) || t("checkout_error_capture"));
@@ -196,6 +199,15 @@ export default function CreditsCheckout({ params }: Props) {
         return;
       }
       clearPaypalCreditPackSession();
+      // Google Ads purchase — only after the server confirmed the PayPal capture.
+      if (data.amount != null && data.currency) {
+        trackGoogleAdsPurchase({
+          transactionId: orderId,
+          value: data.amount,
+          currency: data.currency,
+          email: user?.email,
+        });
+      }
       setStatus("success");
       refreshClientAreaAfterUnlock(queryClient);
       await refreshUser();
@@ -203,7 +215,7 @@ export default function CreditsCheckout({ params }: Props) {
       setErrorMsg(t("checkout_error_capture"));
       setStatus("error");
     }
-  }, [basePath, queryClient, refreshUser, t]);
+  }, [basePath, queryClient, refreshUser, t, user?.email]);
 
   const finalizePokCapture = useCallback(async (orderId: string) => {
     if (pokConfirmingRef.current) return;
@@ -240,6 +252,15 @@ export default function CreditsCheckout({ params }: Props) {
         return;
       }
       clearPokCheckoutSession();
+      // Google Ads purchase — only after the server confirmed the POK payment.
+      if (outcome.data.amount != null && outcome.data.currency) {
+        trackGoogleAdsPurchase({
+          transactionId: orderId,
+          value: outcome.data.amount,
+          currency: outcome.data.currency,
+          email: user?.email,
+        });
+      }
       setStatus("success");
       refreshClientAreaAfterUnlock(queryClient);
       await refreshUser();
@@ -250,7 +271,7 @@ export default function CreditsCheckout({ params }: Props) {
     } finally {
       pokConfirmingRef.current = false;
     }
-  }, [basePath, queryClient, refreshUser, t]);
+  }, [basePath, queryClient, refreshUser, t, user?.email]);
 
   useLayoutEffect(() => {
     finalizeRef.current = finalizeCapture;

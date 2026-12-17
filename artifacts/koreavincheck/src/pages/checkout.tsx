@@ -1054,6 +1054,7 @@ export default function Checkout({ params }: Props) {
           transactionId: orderId,
           value: purchaseValue,
           currency: purchaseCurrency,
+          email: user?.email,
         });
       }
       paypalFlowPhaseRef.current = "fulfilling";
@@ -1067,7 +1068,7 @@ export default function Checkout({ params }: Props) {
       setStatus("error");
       paypalFlowPhaseRef.current = "idle";
     }
-  }, [t, finalPrice, currency]);
+  }, [t, finalPrice, currency, user?.email]);
 
   const mountPaypalButtons = useCallback(async (nvin: string, orderId: string): Promise<boolean> => {
     if (!checkoutActiveRef.current) return false;
@@ -1736,6 +1737,7 @@ export default function Checkout({ params }: Props) {
           transactionId: orderId,
           value: purchaseValue,
           currency: purchaseCurrency,
+          email: user?.email,
         });
       }
       clearPokCheckoutSession();
@@ -1753,7 +1755,7 @@ export default function Checkout({ params }: Props) {
     } finally {
       pokConfirmingRef.current = false;
     }
-  }, [basePath, pokPaymentId, t, finalPrice, currency]);
+  }, [basePath, pokPaymentId, t, finalPrice, currency, user?.email]);
 
   const handlePokSuccess = async () => {
     const orderId = pokOrderIdRef.current ?? pokOrderId;

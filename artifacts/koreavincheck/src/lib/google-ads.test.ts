@@ -65,6 +65,24 @@ describe("google-ads helpers", () => {
     });
   });
 
+  it("uses the Google Ads conversion label from the Ads account", () => {
+    expect(GOOGLE_ADS_PURCHASE_SEND_TO).toBe("AW-16905205316/LEaoCOqs3M4dEMTsg_0-");
+  });
+
+  it("sends the buyer email for enhanced conversions before the conversion event", () => {
+    const gtag = window.gtag as ReturnType<typeof vi.fn>;
+    expect(
+      trackGoogleAdsPurchase({
+        transactionId: "ORDER7",
+        value: 35.97,
+        currency: "USD",
+        email: "  Buyer@Example.com ",
+      }),
+    ).toBe(true);
+    expect(gtag.mock.calls[0]).toEqual(["set", "user_data", { email: "buyer@example.com" }]);
+    expect(gtag.mock.calls[1][1]).toBe("conversion");
+  });
+
   it("does not fire for free/zero value", () => {
     const gtag = window.gtag as ReturnType<typeof vi.fn>;
     expect(trackGoogleAdsPurchase({ transactionId: "FREE1", value: 0, currency: "EUR" })).toBe(false);

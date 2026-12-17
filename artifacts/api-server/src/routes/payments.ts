@@ -989,6 +989,8 @@ router.post("/payments/capture-credit-pack-order", paypalCaptureLimiter, require
       paymentId: payment.id,
       creditsAdded: 0,
       creditBalance: user?.creditBalance ?? 0,
+      amount: Number(payment.amount),
+      currency: payment.currency,
     });
     return;
   }
@@ -1017,6 +1019,8 @@ router.post("/payments/capture-credit-pack-order", paypalCaptureLimiter, require
       paymentId: payment.id,
       creditsAdded: result.creditsAdded,
       creditBalance: result.creditBalance,
+      amount: Number(payment.amount),
+      currency: payment.currency,
     });
   };
 
@@ -1143,6 +1147,8 @@ router.post("/payments/capture-credit-pack-order", paypalCaptureLimiter, require
         paymentId: fresh.id,
         creditsAdded: 0,
         creditBalance: user?.creditBalance ?? 0,
+        amount: Number(fresh.amount),
+        currency: fresh.currency,
       });
       return;
     }
@@ -1836,6 +1842,8 @@ router.post("/payments/confirm-pok-credit-pack-order", pokConfirmLimiter, requir
       creditBalance: result.creditBalance ?? 0,
       alreadyCompleted: result.alreadyCompleted,
       retryable: false,
+      amount: Number(result.payment.amount),
+      currency: result.payment.currency,
     });
     return;
   }
