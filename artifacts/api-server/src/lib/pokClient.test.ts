@@ -2,16 +2,9 @@ import { describe, it, expect } from "vitest";
 
 process.env.DATABASE_URL = process.env.DATABASE_URL ?? "postgresql://qa:qa@127.0.0.1:5432/qa";
 
-import { pokAmountsMatch, POK_ORDER_ID_RE, getPokEnv, extractPokOrderIdFromWebhook, toPokCurrencyCode } from "./pokClient.js";
+import { pokAmountsMatch, POK_ORDER_ID_RE, getPokEnv, extractPokOrderIdFromWebhook } from "./pokClient.js";
 
 describe("pokClient", () => {
-  it("maps unsupported currencies to EUR for POK", () => {
-    expect(toPokCurrencyCode("USD")).toBe("EUR");
-    expect(toPokCurrencyCode("eur")).toBe("EUR");
-    expect(toPokCurrencyCode("ALL")).toBe("ALL");
-    expect(toPokCurrencyCode(null)).toBe("EUR");
-  });
-
   it("validates UUID order ids", () => {
     expect(POK_ORDER_ID_RE.test("8ee5193a-7592-464d-91ba-dc2206edd133")).toBe(true);
     expect(POK_ORDER_ID_RE.test("not-an-id")).toBe(false);

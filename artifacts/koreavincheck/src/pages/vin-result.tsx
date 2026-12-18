@@ -38,12 +38,14 @@ import { buildAccidentPrintHighlights, buildInsurancePrintHighlights, buildMilea
 import { CarstatUsaPdfReport } from "@/components/carstat-usa-pdf-report";
 import { CarstatVhrReport } from "@/components/carstat-vhr-report";
 import { VinReportHero } from "@/components/vin-report-hero";
-import { ReportHead, ReportEnd, type ReportFact } from "@/components/kvd/report-head";import {
+import { ReportHead, ReportEnd, type ReportFact } from "@/components/kvd/report-head";
+import {
   VinReportStatusGrid,
   buildUnlockStatusFlags,
   statusGridMilesParen,
 } from "@/components/vin-report-status-grid";
 import { VinReportSection, VinReportSectionHeader } from "@/components/vin-report-section";
+import { VinReportExplorer, type VinReportNavItem } from "@/components/vin-report-explorer";
 import {
   SalvageMeaningHint,
   MileageRollbackHint,
@@ -1172,10 +1174,29 @@ export default function VinResult({ params }: Props) {
       />
       )}
 
-      <div className="vin-report-screen space-y-4 sm:space-y-6">
+      {(() => {
+        const explorerNav: VinReportNavItem[] = [
+          { id: "vin-report-overview", label: t("kv_sr_tab_sum"), icon: "shield", badge: accidentSignals > 0 ? accidentSignals : "✓", tone: accidentSignals > 0 ? "r" : "g" },
+          { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: !isPendingManual && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
+          { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: !isPendingManual && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
+          { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && !isPendingManual, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
+          { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection && !isPendingManual, badge: data?.ownerCount ?? null, tone: isHighOwnerCount(data?.ownerCount) ? "r" : "n" },
+          { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: !isPendingManual && showSafetySection, badge: (data?.isSalvage || data?.isStolen) ? "!" : "✓", tone: (data?.isSalvage || data?.isStolen) ? "r" : "g" },
+          { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: !isPendingManual },
+        ];
+        const sideFacts = [
+          odometer != null ? { label: t("kv_sr_f_mileage"), value: `${odometer.toLocaleString()} km` } : null,
+          data?.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
+          data?.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
+          data?.year ? { label: t("year"), value: String(data.year) } : null,
+        ].filter((f): f is { label: string; value: string } => f != null);
+
+        const body = (
+          <>
       {isPendingManual ? (
         <PendingVinTopNotice vin={lookup.vin} />
       ) : null}
+      <div id="vin-report-overview" className="rx-panel scroll-mt-24">
       <VinReportHero
         vehicleTitle={displayVehicleTitle}
         vin={lookup.vin}
@@ -1248,12 +1269,14 @@ export default function VinResult({ params }: Props) {
           />
         )}
       </VinReportHero>
+      </div>
 
       {isPendingManual ? (
         <PendingVinSearchPanel />
       ) : null}
 
       {!isPendingManual && shouldShowReportTimeline(timelineEvents) ? (
+        <div id="vin-report-timeline" className="rx-panel scroll-mt-24">
         <ReportHistoryTimeline
           events={timelineEvents}
           t={t}
@@ -1262,103 +1285,16 @@ export default function VinResult({ params }: Props) {
           vehicleCountry={data?.country}
           krwPerUsd={krwPerUsd}
         />
+        </div>
       ) : null}
 
-      {/* ── 2-Column Content Grid ── */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start print-two-col min-w-0">
-
-        {/* LEFT COLUMN — accidents, safety, mileage, ownership */}
-        <div className="space-y-4 sm:space-y-6 order-2 lg:order-2 min-w-0">
-
-        {/* Mileage + pending search */}
-        {showMileageSection && !isPendingManual ? (
-        <ReportReveal delay={0.1} y={16}>
-          <div id="vin-report-mileage" className="scroll-mt-24">
-          <VinReportSection accent="orange">
-            <VinReportSectionHeader
-              icon={Gauge}
-              accent="orange"
-              title={mileageHistory.length > 1 ? t("mileage_history") : t("report_mileage")}
-              trailing={
-                odometer && odoCol ? (
-                  <div
-                    className={cn(
-                      "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-white shadow-sm",
-                      odoCol.bar,
-                    )}
-                  >
-                    <div className="h-2 w-2 rounded-full shrink-0 bg-white/90" />
-                    <AnimatedMileageBadge
-                      odometer={odometer}
-                      className="text-xs font-semibold tabular-nums"
-                    />
-                  </div>
-                ) : null
-              }
-            />
-          <div className="px-6 py-5">
-            {mileageHistory.length > 1 ? (
-              <>
-                {odometer && odoCol ? (
-                  <VinMileageGauge
-                    odometer={odometer}
-                    odoMax={odoMax}
-                    t={t}
-                    size="sm"
-                    showScale={false}
-                    recordedDate={mileageRecordedDate}
-                    className="mb-5 pb-4 border-b border-border/60"
-                  />
-                ) : null}
-                {mileageRollback ? (
-                  <div className="flex items-start gap-2 p-3 rounded-xl mb-4 bg-amber-50 dark:bg-amber-950/50 border border-amber-200/60 dark:border-amber-800/40">
-                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-1.5">
-                        <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
-                          {t("mileage_rollback_warning")}
-                        </p>
-                        <MileageRollbackHint className="shrink-0" />
-                      </div>
-                    </div>
-                  </div>
-                ) : null}
-                <MileageTimeline history={mileageHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
-              </>
-            ) : odometer && odoCol ? (
-              <>
-                <VinMileageGauge odometer={odometer} odoMax={odoMax} t={t} recordedDate={mileageRecordedDate} />
-                <div className={cn(
-                  "flex items-center gap-2 p-3 rounded-xl mt-4",
-                  mileageStatus?.warn
-                    ? "bg-amber-50 dark:bg-amber-950/50"
-                    : "bg-green-50 dark:bg-green-950/50",
-                )}>
-                  {mileageStatus?.warn ? (
-                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0" />
-                  ) : (
-                    <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
-                  )}
-                  <p className={cn(
-                    "text-xs font-medium flex-1",
-                    mileageStatus?.warn
-                      ? "text-amber-700 dark:text-amber-400"
-                      : "text-green-700 dark:text-green-400",
-                  )}>{mileageStatus?.text}</p>
-                  {mileageStatus?.warn ? <MileageRollbackHint className="shrink-0" /> : null}
-                </div>
-              </>
-            ) : null}
-          </div>
-          </VinReportSection>
-          </div>
-        </ReportReveal>
-        ) : null}
+      {/* Document sections — single column like homepage sample */}
+        <div className="space-y-8 min-w-0">
 
         {/* Accident History */}
         {!isPendingManual && showAccidentsSection && (
         <ReportReveal delay={0.14} y={16}>
-          <div id="vin-report-accidents" className="scroll-mt-24">
+          <div id="vin-report-accidents" className="rx-panel scroll-mt-24">
           <VinReportSection accent="rose">
             <VinReportSectionHeader
               icon={AlertTriangle}
@@ -1366,7 +1302,7 @@ export default function VinResult({ params }: Props) {
               title={t("accident_history")}
               trailing={<PassPill ok={false} labelOk="" labelFail={formatAccidentCount(t, accidents.length)} />}
             />
-          <div className="px-6 py-5">
+          <div className="py-2">
               <div className="space-y-4">
                 {accidents.map((acc, i) => (
                   <div
@@ -1522,6 +1458,7 @@ export default function VinResult({ params }: Props) {
 
         {!isPendingManual && showAccidentsClear && (
         <ReportReveal delay={0.14} y={16}>
+          <div id="vin-report-accidents" className="rx-panel scroll-mt-24">
           <VinReportSection accent="emerald">
             <VinReportSectionHeader
               icon={ShieldCheck}
@@ -1529,7 +1466,7 @@ export default function VinResult({ params }: Props) {
               title={t("accident_history")}
               trailing={<PassPill ok labelOk={t("no_accidents")} labelFail="" />}
             />
-            <div className="px-6 py-5">
+            <div className="py-2">
               <div className="rounded-xl p-4 flex items-start gap-3 bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800/40">
                 <div className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0 mt-0.5 bg-green-100 dark:bg-green-900/40">
                   <ShieldCheck className="h-4 w-4 text-green-600" />
@@ -1543,8 +1480,94 @@ export default function VinResult({ params }: Props) {
               </div>
             </div>
           </VinReportSection>
+          </div>
         </ReportReveal>
         )}
+
+        {/* Mileage + pending search */}
+        {showMileageSection && !isPendingManual ? (
+        <ReportReveal delay={0.1} y={16}>
+          <div id="vin-report-mileage" className="rx-panel scroll-mt-24">
+          <VinReportSection accent="orange">
+            <VinReportSectionHeader
+              icon={Gauge}
+              accent="orange"
+              title={mileageHistory.length > 1 ? t("mileage_history") : t("report_mileage")}
+              trailing={
+                odometer && odoCol ? (
+                  <div
+                    className={cn(
+                      "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-white shadow-sm",
+                      odoCol.bar,
+                    )}
+                  >
+                    <div className="h-2 w-2 rounded-full shrink-0 bg-white/90" />
+                    <AnimatedMileageBadge
+                      odometer={odometer}
+                      className="text-xs font-semibold tabular-nums"
+                    />
+                  </div>
+                ) : null
+              }
+            />
+          <div className="px-6 py-5">
+            {mileageHistory.length > 1 ? (
+              <>
+                {odometer && odoCol ? (
+                  <VinMileageGauge
+                    odometer={odometer}
+                    odoMax={odoMax}
+                    t={t}
+                    size="sm"
+                    showScale={false}
+                    recordedDate={mileageRecordedDate}
+                    className="mb-5 pb-4 border-b border-border/60"
+                  />
+                ) : null}
+                {mileageRollback ? (
+                  <div className="flex items-start gap-2 p-3 rounded-xl mb-4 bg-amber-50 dark:bg-amber-950/50 border border-amber-200/60 dark:border-amber-800/40">
+                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center gap-1.5">
+                        <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
+                          {t("mileage_rollback_warning")}
+                        </p>
+                        <MileageRollbackHint className="shrink-0" />
+                      </div>
+                    </div>
+                  </div>
+                ) : null}
+                <MileageTimeline history={mileageHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
+              </>
+            ) : odometer && odoCol ? (
+              <>
+                <VinMileageGauge odometer={odometer} odoMax={odoMax} t={t} recordedDate={mileageRecordedDate} />
+                <div className={cn(
+                  "flex items-center gap-2 p-3 rounded-xl mt-4",
+                  mileageStatus?.warn
+                    ? "bg-amber-50 dark:bg-amber-950/50"
+                    : "bg-green-50 dark:bg-green-950/50",
+                )}>
+                  {mileageStatus?.warn ? (
+                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0" />
+                  ) : (
+                    <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
+                  )}
+                  <p className={cn(
+                    "text-xs font-medium flex-1",
+                    mileageStatus?.warn
+                      ? "text-amber-700 dark:text-amber-400"
+                      : "text-green-700 dark:text-green-400",
+                  )}>{mileageStatus?.text}</p>
+                  {mileageStatus?.warn ? <MileageRollbackHint className="shrink-0" /> : null}
+                </div>
+              </>
+            ) : null}
+          </div>
+          </VinReportSection>
+          </div>
+        </ReportReveal>
+        ) : null}
 
         {!isPendingManual && (
           <OtherMediaSection
@@ -1581,9 +1604,78 @@ export default function VinResult({ params }: Props) {
         </ReportReveal>
         )}
 
+        {/* Ownership */}
+        {showOwnershipSection && !isPendingManual && (
+        <ReportReveal y={16} inView>
+          <div id="vin-report-ownership" className="rx-panel scroll-mt-24">
+          <VinReportSection accent={ownershipSectionAccent(data?.ownerCount)}>
+            <VinReportSectionHeader
+              icon={Users}
+              accent={ownershipSectionAccent(data?.ownerCount)}
+              title={t("ownership_history")}
+              subtitle={t("owner_privacy_note")}
+              trailing={
+                data?.ownerCount != null ? (
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
+                    <Badge variant="secondary" className="text-xs">
+                      {data.ownerCount} {data.ownerCount === 1 ? t("owner_single") : t("owner_many_suffix")}
+                    </Badge>
+                  </div>
+                ) : null
+              }
+            />
+          <div className="py-2">
+            {ownerHistory && ownerHistory.length > 0 ? (
+              <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
+            ) : data?.ownerCount != null ? (
+              <div className="flex items-center gap-4">
+                <div className={cn(
+                  "h-14 w-14 rounded-2xl border-2 flex items-center justify-center shrink-0",
+                  data.ownerCount > 8
+                    ? "bg-red-50 dark:bg-red-950/30 border-red-200 dark:border-red-800/40"
+                    : data.ownerCount > 5
+                      ? "bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-800/40"
+                      : data.ownerCount <= 2
+                        ? "bg-green-50 dark:bg-green-950/30 border-green-200 dark:border-green-800/40"
+                        : "bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800/40"
+                )}>
+                  <span className={cn(
+                    "text-2xl font-black",
+                    data.ownerCount > 8
+                      ? "text-red-700 dark:text-red-400"
+                      : data.ownerCount > 5
+                        ? "text-orange-600 dark:text-orange-400"
+                        : data.ownerCount <= 2
+                          ? "text-green-600 dark:text-green-400"
+                          : "text-amber-600 dark:text-amber-400"
+                  )}>
+                    {data.ownerCount}
+                  </span>
+                </div>
+                <div className="min-w-0">
+                  <div className="flex items-center gap-1.5">
+                    <p className="font-bold text-sm">
+                      {data.ownerCount === 1 ? t("owner_single") : `${data.ownerCount} ${t("owner_many_suffix")}`}
+                    </p>
+                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
+                  </div>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    {data.ownerCount <= 2 ? t("owner_low") : t("owner_many_suffix")}
+                  </p>
+                </div>
+              </div>
+            ) : null}
+          </div>
+          </VinReportSection>
+          </div>
+        </ReportReveal>
+        )}
+
         {/* Safety Status — Salvage & Theft combined */}
         {!isPendingManual && showSafetySection && (
         <ReportReveal y={16} inView>
+          <div id="vin-report-safety" className="rx-panel scroll-mt-24">
           <VinReportSection accent={safetySectionAccent(data?.isSalvage, data?.isStolen)}>
             <VinReportSectionHeader
               icon={ShieldCheck}
@@ -1602,7 +1694,7 @@ export default function VinResult({ params }: Props) {
                 ) : null
               }
             />
-          <div className="px-6 py-5 grid sm:grid-cols-2 gap-3">
+          <div className="py-2 grid sm:grid-cols-2 gap-3">
             {/* Salvage box */}
             {hasSalvageData ? (
               <div className={cn(
@@ -1677,6 +1769,7 @@ export default function VinResult({ params }: Props) {
             )}
           </div>
           </VinReportSection>
+          </div>
         </ReportReveal>
         )}
 
@@ -1710,123 +1803,12 @@ export default function VinResult({ params }: Props) {
                 ) : null
               }
             />
-          <div className="px-4 py-4 sm:px-6 sm:py-5">
+          <div className="py-2">
             <AuctionHistoryTimeline history={auctionHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
           </div>
           </VinReportSection>
         </ReportReveal>
         )}
-
-        {/* Ownership */}
-        {showOwnershipSection && !isPendingManual && (
-        <ReportReveal y={16} inView>
-          <VinReportSection accent={ownershipSectionAccent(data?.ownerCount)}>
-            <VinReportSectionHeader
-              icon={Users}
-              accent={ownershipSectionAccent(data?.ownerCount)}
-              title={t("ownership_history")}
-              subtitle={t("owner_privacy_note")}
-              trailing={
-                data?.ownerCount != null ? (
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                    <Badge variant="secondary" className="text-xs">
-                      {data.ownerCount} {data.ownerCount === 1 ? t("owner_single") : t("owner_many_suffix")}
-                    </Badge>
-                  </div>
-                ) : null
-              }
-            />
-          <div className="px-6 py-5">
-            {ownerHistory && ownerHistory.length > 0 ? (
-              <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
-            ) : data?.ownerCount != null ? (
-              <div className="flex items-center gap-4">
-                <div className={cn(
-                  "h-14 w-14 rounded-2xl border-2 flex items-center justify-center shrink-0",
-                  data.ownerCount > 8
-                    ? "bg-red-50 dark:bg-red-950/30 border-red-200 dark:border-red-800/40"
-                    : data.ownerCount > 5
-                      ? "bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-800/40"
-                      : data.ownerCount <= 2
-                        ? "bg-green-50 dark:bg-green-950/30 border-green-200 dark:border-green-800/40"
-                        : "bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800/40"
-                )}>
-                  <span className={cn(
-                    "text-2xl font-black",
-                    data.ownerCount > 8
-                      ? "text-red-700 dark:text-red-400"
-                      : data.ownerCount > 5
-                        ? "text-orange-600 dark:text-orange-400"
-                        : data.ownerCount <= 2
-                          ? "text-green-600 dark:text-green-400"
-                          : "text-amber-600 dark:text-amber-400"
-                  )}>
-                    {data.ownerCount}
-                  </span>
-                </div>
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <p className="font-bold text-sm">
-                      {data.ownerCount === 1 ? t("owner_single") : `${data.ownerCount} ${t("owner_many_suffix")}`}
-                    </p>
-                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                  </div>
-                  <p className="text-xs text-muted-foreground mt-0.5">
-                    {data.ownerCount <= 2 ? t("owner_low") : t("owner_many_suffix")}
-                  </p>
-                </div>
-              </div>
-            ) : null}
-          </div>
-          </VinReportSection>
-        </ReportReveal>
-        )}
-
-        </div>{/* END LEFT COLUMN */}
-
-        {/* RIGHT COLUMN — photos, vehicle info, market data (shown left on desktop) */}
-        <div className="space-y-4 sm:space-y-6 order-1 lg:order-1 min-w-0 overflow-hidden print-two-col-left">
-
-          {/* Vehicle Info — hidden while manual report is pending */}
-          {!isPendingManual ? (
-          <ReportReveal delay={0.05} y={16}>
-            <VinReportSection accent="sky">
-              <VinReportSectionHeader icon={Car} accent="sky" title={t("vehicle_info")} />
-              <VehicleIdentitySheet
-                fields={[
-                  { key: "make", label: t("make"), value: data?.make },
-                  { key: "model", label: t("model"), value: data?.model },
-                  { key: "year", label: t("year"), value: data?.year ? String(data.year) : null },
-                  { key: "trim", label: t("trim_generation"), value: data?.trim },
-                  { key: "fuel", label: t("fuel_type"), value: translateFuelType(t, data?.fuelType) ?? cleanLabel(data?.fuelType) },
-                  { key: "transmission", label: t("transmission"), value: translateValue(data?.transmission, TRANSMISSION_KEYS, t) },
-                  { key: "country", label: t("country"), value: fmtCountry(data?.country) },
-                  { key: "engine", label: t("engine"), value: data?.engine },
-                  { key: "hp", label: t("hp"), value: data?.hp ? `${data.hp} hp` : null },
-                  {
-                    key: "body",
-                    label: t("body_type"),
-                    value:
-                      translateValue(data?.bodyType, BODY_KEYS, t)
-                      ?? translateKoreanProviderText(t, data?.bodyType ?? "")
-                      ?? cleanLabel(data?.bodyType),
-                  },
-                  {
-                    key: "color",
-                    label: t("color"),
-                    value:
-                      translateColor(t, data?.color)
-                      ?? translateKoreanProviderText(t, data?.color ?? "")
-                      ?? cleanLabel(data?.color)
-                      ?? data?.color,
-                  },
-                  { key: "cylinders", label: t("cylinders"), value: data?.cylinders ? `${data.cylinders} cyl` : null },
-                ]}
-              />
-            </VinReportSection>
-          </ReportReveal>
-          ) : null}
 
           {!isPendingManual && data?.isFlooded != null ? (
             <ReportReveal y={16} inView>
@@ -1918,10 +1900,49 @@ export default function VinResult({ params }: Props) {
             />
           )}
 
-        </div>{/* END RIGHT COLUMN */}
+        {/* Specs last — matches sample / sidebar order */}
+        {!isPendingManual ? (
+          <ReportReveal delay={0.05} y={16}>
+            <div id="vin-report-specs" className="rx-panel scroll-mt-24">
+            <VinReportSection accent="sky">
+              <VinReportSectionHeader icon={Car} accent="sky" title={t("vehicle_info")} />
+              <VehicleIdentitySheet
+                fields={[
+                  { key: "make", label: t("make"), value: data?.make },
+                  { key: "model", label: t("model"), value: data?.model },
+                  { key: "year", label: t("year"), value: data?.year ? String(data.year) : null },
+                  { key: "trim", label: t("trim_generation"), value: data?.trim },
+                  { key: "fuel", label: t("fuel_type"), value: translateFuelType(t, data?.fuelType) ?? cleanLabel(data?.fuelType) },
+                  { key: "transmission", label: t("transmission"), value: translateValue(data?.transmission, TRANSMISSION_KEYS, t) },
+                  { key: "country", label: t("country"), value: fmtCountry(data?.country) },
+                  { key: "engine", label: t("engine"), value: data?.engine },
+                  { key: "hp", label: t("hp"), value: data?.hp ? `${data.hp} hp` : null },
+                  {
+                    key: "body",
+                    label: t("body_type"),
+                    value:
+                      translateValue(data?.bodyType, BODY_KEYS, t)
+                      ?? translateKoreanProviderText(t, data?.bodyType ?? "")
+                      ?? cleanLabel(data?.bodyType),
+                  },
+                  {
+                    key: "color",
+                    label: t("color"),
+                    value:
+                      translateColor(t, data?.color)
+                      ?? translateKoreanProviderText(t, data?.color ?? "")
+                      ?? cleanLabel(data?.color)
+                      ?? data?.color,
+                  },
+                  { key: "cylinders", label: t("cylinders"), value: data?.cylinders ? `${data.cylinders} cyl` : null },
+                ]}
+              />
+            </VinReportSection>
+            </div>
+          </ReportReveal>
+        ) : null}
 
-      </div>{/* END 2-COLUMN GRID */}
-      </div>{/* END vin-report-screen */}
+        </div>
 
       {!isPendingManual && (
       <div id="vin-report-share" className="scroll-mt-24">
@@ -1943,9 +1964,28 @@ export default function VinResult({ params }: Props) {
       {!isPendingManual && (
       <PrintReportBranding vin={lookup.vin} variant="bottom" />
       )}
-      </div>{/* END rp-body */}
+          </>
+        );
+
+        return !isPendingManual ? (
+          <VinReportExplorer
+            title={displayVehicleTitle || lookup.vin}
+            vin={lookup.vin}
+            year={data?.year}
+            photo={photos[0] ?? null}
+            facts={sideFacts}
+            nav={explorerNav}
+            sectionsLabel={t("kv_sr_sections")}
+          >
+            {body}
+          </VinReportExplorer>
+        ) : (
+          <div className="vin-report-screen space-y-4 sm:space-y-6">{body}</div>
+        );
+      })()}
 
       {!isPendingManual ? <ReportEnd /> : null}
+      </div>
     </div>
   );
 }

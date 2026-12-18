@@ -4,7 +4,7 @@ export const pricingTable = pgTable("pricing", {
   id: serial("id").primaryKey(),
   basePrice: real("base_price").notNull().default(24.99),
   discountPrice: real("discount_price").notNull().default(13.99),
-  currency: text("currency").notNull().default("EUR"),
+  currency: text("currency").notNull().default("USD"),
   discountEnabled: boolean("discount_enabled").notNull().default(true),
   updatedAt: timestamp("updated_at").notNull().defaultNow(),
 });

@@ -2367,8 +2367,8 @@
 .kvd .rx-full .rx-side{position:sticky;top:calc(var(--hh) + 16px);align-self:start;max-height:calc(100vh - var(--hh) - 32px);overflow:auto;border-radius:28px 0 0 28px}
 .kvd .rx-full .rx-foot,.kvd .rx-full .rx-next{display:none!important}
 .kvd .rx-full .rx-main{display:block!important;min-height:0}
-.kvd .rx-full .rx-main>.rx-panel{display:block!important;visibility:visible!important;pointer-events:auto!important;animation:none!important;padding-bottom:36px;margin-bottom:36px;border-bottom:1px dashed var(--line);scroll-margin-top:calc(var(--hh) + 24px)}
-.kvd .rx-full .rx-main>.rx-panel:last-of-type{border-bottom:0;margin-bottom:0}
+.kvd .rx-full .rx-main .rx-panel{display:block!important;visibility:visible!important;pointer-events:auto!important;animation:none!important;padding-bottom:36px;margin-bottom:36px;border-bottom:1px dashed var(--line);scroll-margin-top:calc(var(--hh) + 24px)}
+.kvd .rx-full .rx-main .rx-panel:last-of-type{border-bottom:0;margin-bottom:0}
 .kvd .rx-full .reveal{opacity:1!important;transform:none!important}
 .kvd .rp-end{padding:20px 0 72px}
 .kvd .rp-end-in{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:24px 28px;border-radius:24px;background:var(--ink);color:#fff}

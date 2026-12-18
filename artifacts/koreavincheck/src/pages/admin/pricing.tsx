@@ -61,7 +61,7 @@ export default function AdminPricing() {
         ...form,
         basePrice: roundCurrencyAmount(form.basePrice),
         discountPrice: roundCurrencyAmount(form.discountPrice),
-        currency: "EUR",
+        currency: "USD",
       },
     });
   };
@@ -154,13 +154,10 @@ export default function AdminPricing() {
               <div className="space-y-1.5">
                 <Label>Currency</Label>
                 <Input
-                  value="EUR"
+                  value="USD"
                   readOnly
                   className="max-w-[100px] uppercase"
                 />
-                <p className="text-[11px] text-muted-foreground">
-                  EUR only — card payments (POK) do not support USD.
-                </p>
               </div>
 
               <div className="flex items-center gap-3 p-4 border rounded-lg">

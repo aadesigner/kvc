@@ -2,13 +2,12 @@ import type { ElementType, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 /**
- * Shared share-card surface for VIN report sections.
- * Matches kvd document cards (`.ac-sec` / sample `.rx` paper) — line border, soft radius.
- * Decorations live in CSS ::before/::after — no extra DOM per card.
+ * Inside the `.rx` document, sections are panels — not nested shadcn cards.
+ * Border/radius come from panel separators in `.rx-full`.
  */
 export const VIN_REPORT_SECTION_SURFACE = cn(
-  "vin-report-section relative overflow-hidden rounded-[22px] border border-[var(--line)] bg-white",
-  "shadow-none",
+  "vin-report-section relative overflow-hidden bg-transparent",
+  "border-0 shadow-none rounded-none",
   "print:shadow-none",
 );
 
@@ -109,7 +108,7 @@ export function VinReportSectionHeader({
   return (
     <div
       className={cn(
-        "rx-head !mb-0 !border-b border-[var(--line)] px-5 pb-4 pt-5 sm:px-6 sm:pb-5 sm:pt-6",
+        "rx-head !mb-0 px-0 pb-3 pt-0 sm:pb-4",
         className,
       )}
     >
@@ -120,12 +119,12 @@ export function VinReportSectionHeader({
             {title}
           </h2>
         ) : (
-          <h3 className="m-0 text-[19px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[21px]">
+          <h3 className="m-0 text-[17px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[18px]">
             {title}
           </h3>
         )}
         {subtitle ? (
-          <p className="mt-1 mb-0 text-[13.5px] leading-snug text-[var(--muted)] line-clamp-2 sm:text-[14.5px]">
+          <p className="mt-1 mb-0 text-[13px] leading-snug text-[var(--muted)] line-clamp-2 sm:text-[13.5px]">
             {subtitle}
           </p>
         ) : null}

@@ -16,7 +16,7 @@ describe("pricingDefaults", () => {
     expect(normalizeCatalogPrice(10.99, "sale")).toBe(10.99);
   });
 
-  it("migrates older catalog prices to €24.99 list and €13.99 sale", () => {
+  it("migrates older catalog prices to $24.99 list and $13.99 sale", () => {
     expect(normalizeCatalogPrice(15.99, "sale")).toBe(13.99);
     expect(normalizeCatalogPrice(19.99, "sale")).toBe(13.99);
     expect(normalizeCatalogPrice(14.99, "sale")).toBe(13.99);
@@ -28,17 +28,17 @@ describe("pricingDefaults", () => {
     expect(normalizeCatalogPrice(29.9, "list")).toBe(24.99);
   });
 
-  it("normalizes pricing rows to EUR catalog amounts", () => {
+  it("normalizes pricing rows to USD catalog amounts", () => {
     expect(
       normalizePricingAmounts({
         basePrice: 29.99,
         discountPrice: 14.99,
-        currency: "USD",
+        currency: "EUR",
       }),
     ).toEqual({
       basePrice: DEFAULT_PRICING.basePrice,
       discountPrice: DEFAULT_PRICING.discountPrice,
-      currency: "EUR",
+      currency: "USD",
     });
   });
 });

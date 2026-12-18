@@ -212,7 +212,7 @@ export async function trackPurchase(payment: Payment): Promise<void> {
     if (!vin) return;
 
     const value = Number(payment.amount);
-    const currency = (payment.currency || "EUR").trim().toUpperCase();
+    const currency = (payment.currency || "USD").trim().toUpperCase();
     if (!Number.isFinite(value) || !currency) return;
 
     // Claim the send slot first so concurrent capture/webhook cannot double-send.

@@ -114,6 +114,7 @@ import { RegistryHistorySection } from "@/components/registry-history-section";
 import { ServiceHistorySection } from "@/components/service-history-section";
 import { VehicleExtrasSection } from "@/components/vehicle-extras-section";
 import { VehicleIdentitySheet } from "@/components/vehicle-identity-sheet";
+import { VinReportExplorer, type VinReportNavItem } from "@/components/vin-report-explorer";
 import { OwnerHistoryTimeline } from "@/components/owner-history-timeline";
 import { AuctionHistoryTimeline } from "@/components/auction-history-timeline";
 import { ReportHistoryTimeline } from "@/components/report-history-timeline";
@@ -1109,7 +1110,26 @@ export default function VinPublic({ params }: Props) {
           />
         )}
 
-        <div className="vin-report-screen space-y-4 sm:space-y-6">
+        {(() => {
+          const explorerNav: VinReportNavItem[] = [
+            { id: "vin-report-overview", label: t("kv_sr_tab_sum"), icon: "shield", badge: accidentSignals > 0 ? accidentSignals : "✓", tone: accidentSignals > 0 ? "r" : "g" },
+            { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: data.isUnlocked && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
+            { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: data.isUnlocked && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
+            { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && data.isUnlocked, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
+            { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection, badge: data.ownerCount ?? null, tone: isHighOwnerCount(data.ownerCount) ? "r" : "n" },
+            { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: showSafetySection, badge: (data.salvage || data.stolen) ? "!" : "✓", tone: (data.salvage || data.stolen) ? "r" : "g" },
+            { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: data.isUnlocked },
+          ];
+          const sideFacts = [
+            odometer != null ? { label: t("kv_sr_f_mileage"), value: `${odometer.toLocaleString()} km` } : null,
+            data.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
+            data.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
+            data.year ? { label: t("year"), value: String(data.year) } : null,
+          ].filter((f): f is { label: string; value: string } => f != null);
+
+          const body = (
+            <>
+        <div id="vin-report-overview" className="rx-panel scroll-mt-24">
         <VinReportHero
           vehicleTitle={vehicleTitle}
           vin={vin}
@@ -1192,8 +1212,10 @@ export default function VinPublic({ params }: Props) {
             />
           ) : null}
         </VinReportHero>
+        </div>
 
         {data.isUnlocked && shouldShowReportTimeline(timelineEvents) ? (
+          <div id="vin-report-timeline" className="rx-panel scroll-mt-24">
           <ReportHistoryTimeline
             events={timelineEvents}
             t={t}
@@ -1202,6 +1224,7 @@ export default function VinPublic({ params }: Props) {
             vehicleCountry={data.country}
             krwPerUsd={krwPerUsd}
           />
+          </div>
         ) : !data.isUnlocked ? (
           <VinLockedTimelinePreview
             t={t}
@@ -1210,10 +1233,8 @@ export default function VinPublic({ params }: Props) {
           />
         ) : null}
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start print-two-col min-w-0">
+        <div className="space-y-8 min-w-0">
 
-          {/* RIGHT COLUMN — accidents, safety, mileage, owners */}
-          <div className="space-y-4 sm:space-y-6 min-w-0 order-2 lg:order-2 print:order-2">
             {!data.isUnlocked ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
                 <VinLockedSectionCard
@@ -1263,15 +1284,14 @@ export default function VinPublic({ params }: Props) {
             {/* Accident History */}
             {showAccidentsSection && (
             <ReportReveal delay={0.15} y={12}>
-              <div id="vin-report-accidents" className="scroll-mt-24">
+              <div id="vin-report-accidents" className="rx-panel scroll-mt-24">
               <VinReportSection accent="rose">
                 <VinReportSectionHeader
-                  variant="public"
                   icon={AlertTriangle}
                   accent="rose"
                   title={t("vin_public_accidents_section")}
                 />
-              <div className="px-6 py-5">
+              <div className="py-2">
                 <div className="space-y-3">
                   {accidents.map((acc, i) => {
                         const style = accidentSeverityStyle(acc.severity);
@@ -1448,15 +1468,15 @@ export default function VinPublic({ params }: Props) {
 
             {showAccidentsClear && (
             <ReportReveal delay={0.15} y={12}>
+              <div id="vin-report-accidents" className="rx-panel scroll-mt-24">
               <VinReportSection accent="emerald">
                 <VinReportSectionHeader
-                  variant="public"
                   icon={ShieldCheck}
                   accent="emerald"
                   title={t("vin_public_accidents_section")}
                   trailing={<PassPill ok labelOk={t("vin_public_no_accidents")} labelFail="" />}
                 />
-                <div className="px-6 py-5">
+                <div className="py-2">
                   <div className="rounded-xl p-4 flex items-start gap-3 bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800/40">
                     <div className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0 mt-0.5 bg-green-100 dark:bg-green-900/40">
                       <ShieldCheck className="h-4 w-4 text-green-600" />
@@ -1470,6 +1490,7 @@ export default function VinPublic({ params }: Props) {
                   </div>
                 </div>
               </VinReportSection>
+              </div>
             </ReportReveal>
             )}
 
@@ -1511,9 +1532,9 @@ export default function VinPublic({ params }: Props) {
             {/* Safety Status — Salvage & Theft */}
             {showSafetySection && (
             <ReportReveal delay={0.18} y={12}>
+              <div id="vin-report-safety" className="rx-panel scroll-mt-24">
               <VinReportSection accent={safetySectionAccent(data.salvage, data.stolen)}>
                 <VinReportSectionHeader
-                  variant="public"
                   icon={ShieldCheck}
                   accent={safetySectionAccent(data.salvage, data.stolen)}
                   title={t("safety_status")}
@@ -1530,7 +1551,7 @@ export default function VinPublic({ params }: Props) {
                     ) : null
                   }
                 />
-              <div className="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="py-2 grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {data.salvage != null && (
                 <div className="flex items-center gap-3">
                   {data.salvage === true
@@ -1576,6 +1597,7 @@ export default function VinPublic({ params }: Props) {
                 )}
               </div>
               </VinReportSection>
+              </div>
             </ReportReveal>
             )}
 
@@ -1619,10 +1641,9 @@ export default function VinPublic({ params }: Props) {
             {/* Mileage Timeline */}
             {showMileageSection && (
             <ReportReveal delay={0.2} y={12}>
-              <div id="vin-report-mileage" className="scroll-mt-24">
+              <div id="vin-report-mileage" className="rx-panel scroll-mt-24">
               <VinReportSection accent="orange">
                 <VinReportSectionHeader
-                  variant="public"
                   icon={Gauge}
                   accent="orange"
                   title={t("vin_public_mileage_section")}
@@ -1643,7 +1664,7 @@ export default function VinPublic({ params }: Props) {
                     ) : null
                   }
                 />
-              <div className="px-4 py-3">
+              <div className="py-2">
                 {odometer != null && odoCol ? (
                   <VinMileageGauge
                     odometer={odometer}
@@ -1676,20 +1697,20 @@ export default function VinPublic({ params }: Props) {
             {/* Owner History */}
             {showOwnershipSection && (
             <ReportReveal delay={0.22} y={12}>
+              <div id="vin-report-ownership" className="rx-panel scroll-mt-24">
               <VinReportSection accent={ownershipSectionAccent(data.ownerCount)}>
                 <VinReportSectionHeader
-                  variant="public"
                   icon={Users}
                   accent={ownershipSectionAccent(data.ownerCount)}
                   title={t("vin_result_owners_title")}
                   trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
                 />
               {ownerHistory.length > 0 ? (
-                <div className="px-6 py-5">
+                <div className="py-2">
                   <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data.year} vehicleCountry={data.country} />
                 </div>
               ) : data.ownerCount != null ? (
-                <div className="px-6 py-5">
+                <div className="py-2">
                   <div className="flex items-center gap-1.5">
                     <p className="text-sm font-semibold">
                       {data.ownerCount === 1 ? t("owner_single") : `${data.ownerCount} ${t("owner_many_suffix")}`}
@@ -1699,29 +1720,12 @@ export default function VinPublic({ params }: Props) {
                 </div>
               ) : null}
               </VinReportSection>
+              </div>
             </ReportReveal>
             )}
 
               </>
             )}
-
-          </div>{/* END RIGHT COLUMN */}
-
-          {/* LEFT COLUMN — photos, specs, market */}
-          <div className="space-y-4 sm:space-y-6 min-w-0 order-1 lg:order-1 print:order-1 overflow-hidden">
-
-            {/* Vehicle Specs */}
-            <ReportReveal delay={0.1} y={12}>
-              <VinReportSection accent="sky">
-                <VinReportSectionHeader
-                  variant="public"
-                  icon={Car}
-                  accent="sky"
-                  title={t("report_specs")}
-                />
-                <VehicleIdentitySheet fields={vehicleSpecFields} />
-              </VinReportSection>
-            </ReportReveal>
 
             {data.isUnlocked && data.flooded != null ? (
               <ReportReveal y={16} inView>
@@ -1878,12 +1882,23 @@ export default function VinPublic({ params }: Props) {
               </>
             )}
 
-          </div>{/* END LEFT COLUMN */}
+            <ReportReveal delay={0.1} y={12}>
+              <div id="vin-report-specs" className={cn(data.isUnlocked && "rx-panel scroll-mt-24")}>
+              <VinReportSection accent="sky">
+                <VinReportSectionHeader
+                  icon={Car}
+                  accent="sky"
+                  title={t("report_specs")}
+                />
+                <VehicleIdentitySheet fields={vehicleSpecFields} />
+              </VinReportSection>
+              </div>
+            </ReportReveal>
 
-        </div>{/* END 2-COLUMN GRID */}
-        </div>{/* END vin-report-screen */}
+        </div>
 
         {data.isUnlocked && (
+          <div id="vin-report-share" className="scroll-mt-24">
           <VinReportShareCard
             vin={vin}
             language={language}
@@ -1896,9 +1911,29 @@ export default function VinPublic({ params }: Props) {
             }}
             basePath={basePath}
           />
+          </div>
         )}
 
         <PrintReportBranding vin={vin} variant="bottom" />
+            </>
+          );
+
+          return data.isUnlocked ? (
+            <VinReportExplorer
+              title={vehicleTitle || vin}
+              vin={vin}
+              year={data.year}
+              photo={photos[0] ?? data.thumbnailUrl ?? null}
+              facts={sideFacts}
+              nav={explorerNav}
+              sectionsLabel={t("kv_sr_sections")}
+            >
+              {body}
+            </VinReportExplorer>
+          ) : (
+            <div className="vin-report-screen space-y-4 sm:space-y-6">{body}</div>
+          );
+        })()}
       </div>
 
       {/* ── Sticky Unlock Bar (+ optional email login hint) ── */}

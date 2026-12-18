@@ -73,7 +73,7 @@ export function loyaltyTimeline(catalogSale: number, progress: number): LoyaltyT
 export function buildLoyaltySnapshot(
   progress: number,
   catalogSalePrice: number,
-  currency = "EUR",
+  currency = "USD",
 ): LoyaltySnapshot {
   const p = Math.max(0, Math.floor(Number(progress) || 0));
   const sale = roundCurrencyAmount(Number(catalogSalePrice) || 0);
@@ -85,7 +85,7 @@ export function buildLoyaltySnapshot(
     levelLabel: loyaltyLevelLabel(level),
     nextPrice,
     catalogSalePrice: sale,
-    currency: currency || "EUR",
+    currency: currency || "USD",
     timeline: loyaltyTimeline(sale, p),
     atFloor: nextPrice <= LOYALTY_FLOOR + 1e-9,
   };

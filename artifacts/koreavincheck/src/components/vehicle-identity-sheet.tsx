@@ -47,28 +47,28 @@ export function VehicleIdentitySheet({ fields, className }: Props) {
   if (!title && !year && rows.length === 0) return null;
 
   return (
-    <div className={cn("px-5 py-5 sm:px-6 sm:py-6", className)}>
+    <div className={cn(className)}>
       <div
         className={cn(
           "flex justify-between gap-4",
-          rows.length > 0 && "mb-4 border-b border-[var(--line)] pb-4",
+          rows.length > 0 && "mb-3 border-b border-[var(--line)] pb-3",
           trim ? "items-start" : "items-center",
         )}
       >
         <div className="min-w-0">
           {title ? (
-            <p className="m-0 text-[22px] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)] sm:text-[26px]">
+            <p className="m-0 text-lg font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-xl">
               {title}
             </p>
           ) : (
             <p className="m-0 text-sm font-medium text-[var(--muted)]">{t("vehicle_info")}</p>
           )}
           {trim ? (
-            <p className="mt-1.5 mb-0 text-[14.5px] text-[var(--muted)]">{trim}</p>
+            <p className="mt-1 mb-0 text-[13.5px] text-[var(--muted)]">{trim}</p>
           ) : null}
         </div>
         {year ? (
-          <span className="pill info shrink-0 !px-3 !py-1.5 !text-[13px] !font-extrabold tabular-nums">
+          <span className="pill info shrink-0 !px-2.5 !py-1 !text-[12px] !font-extrabold tabular-nums">
             {year}
           </span>
         ) : null}

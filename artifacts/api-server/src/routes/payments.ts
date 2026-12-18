@@ -43,7 +43,6 @@ import {
   getPokSdkOrder,
   resolvePokConfig,
   resolvePokWebhookUrl,
-  toPokCurrencyCode,
 } from "../lib/pokClient.js";
 import {
   isPokSdkOrderAlreadySettled,
@@ -1226,7 +1225,7 @@ router.post("/payments/redeem-credit", requireAuth, async (req, res) => {
         userId,
         vin: normalizedVin,
         amount: 0,
-        currency: "EUR",
+        currency: "USD",
         status: "completed",
         kind: "credit_redemption",
         credits: 1,
@@ -1275,7 +1274,7 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
   let normalizedVin = "";
   let couponCodeLog: string | null = null;
   let finalPriceLog: number | null = null;
-  let currencyLog = "EUR";
+  let currencyLog = "USD";
   let responded = false;
 
   const sendJson = (status: number, body: Record<string, unknown>) => {
@@ -1358,7 +1357,7 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
 
     const catalogSale = Number(pricing.discountEnabled ? pricing.discountPrice : pricing.basePrice);
     const basePrice = nextLoyaltyPrice(catalogSale, progress);
-    const currency = String(pricing.currency || "EUR").trim() || "EUR";
+    const currency = String(pricing.currency || "USD").trim() || "USD";
     currencyLog = currency;
 
     let finalPrice = basePrice;
@@ -1614,12 +1613,9 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
 
     // Create POK order first (network). Reserve coupon only after success so we don't
     // hold a coupon row lock during the external HTTP call.
-    // POK only accepts ALL|EUR — store the currency we actually send so confirm matches.
-    const pokCurrency = toPokCurrencyCode(currency);
-    currencyLog = pokCurrency;
     const order = await createPokSdkOrder({
       amount: chargeAmount,
-      currencyCode: pokCurrency,
+      currencyCode: currency,
       description: vinReportPaymentLabel(normalizedVin),
       merchantCustomReference: `vin|${userId}|${normalizedVin}|${Date.now()}`,
       config: pokConfig,
@@ -1645,7 +1641,7 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
       userId,
       vin: normalizedVin,
       amount: chargeAmount,
-      currency: pokCurrency,
+      currency,
       status: "pending",
       kind: "vin_report",
       pokOrderId: order.id,
@@ -1673,7 +1669,7 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
       userId,
       vin: normalizedVin,
       amount: chargeAmount,
-      currency: pokCurrency,
+      currency,
       couponCode: appliedCoupon?.code ?? null,
     });
 
@@ -1683,7 +1679,7 @@ router.post("/payments/create-pok-order", pokOrderCreateLimiter, requireAuth, as
       finalPrice: chargeAmount,
       discountAmount,
       vin: normalizedVin,
-      currency: pokCurrency,
+      currency,
       pokEnv: pokConfig.env,
     });
   } catch (err) {

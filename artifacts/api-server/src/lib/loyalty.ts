@@ -85,7 +85,7 @@ export async function resolveLoyaltySingleReportPrice(
 export async function getUserLoyaltySnapshot(
   userId: string,
   catalogSalePrice: number,
-  currency = "EUR",
+  currency = "USD",
 ): Promise<LoyaltySnapshot> {
   const progress = await getUserLoyaltyProgress(userId);
   return buildLoyaltySnapshot(progress, catalogSalePrice, currency);

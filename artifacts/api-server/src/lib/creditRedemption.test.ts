@@ -18,8 +18,8 @@ describe("creditPacks", () => {
   });
 
   it("has expected totals and PayPal/POK amount strings", () => {
-    expect(getCreditPack("pack3")).toMatchObject({ credits: 3, totalPrice: 35.97, unitPrice: 11.99, currency: "EUR" });
-    expect(getCreditPack("pack5")).toMatchObject({ credits: 5, totalPrice: 49.95, unitPrice: 9.99, currency: "EUR" });
+    expect(getCreditPack("pack3")).toMatchObject({ credits: 3, totalPrice: 35.97, unitPrice: 11.99, currency: "USD" });
+    expect(getCreditPack("pack5")).toMatchObject({ credits: 5, totalPrice: 49.95, unitPrice: 9.99, currency: "USD" });
 
     expect(creditPackAmountValue(getCreditPack("pack3"))).toBe("35.97");
     expect(creditPackAmountValue(getCreditPack("pack5"))).toBe("49.95");
