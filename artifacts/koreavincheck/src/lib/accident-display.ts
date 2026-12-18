@@ -280,51 +280,50 @@ export type AccidentSeverityStyle = {
   amount: string;
 };
 
-/** Color coding: yellow = small · orange = moderate · red = major / total loss · muted = unknown */
+/** Homepage kvd tones only — red / amber / soft, no Tailwind dark: kmcheck chips. */
 export function accidentSeverityStyle(sev: string | null | undefined): AccidentSeverityStyle {
   const s = sev?.toLowerCase().trim() ?? "";
 
   if (s === "total_loss" || s.includes("total")) {
     return {
-      card: "border-red-300 dark:border-red-800 bg-red-100 dark:bg-red-950/50",
-      dot: "bg-red-600",
-      text: "text-red-800 dark:text-red-300 font-semibold text-sm",
-      amount: "text-red-800 dark:text-red-300 bg-red-100 dark:bg-red-950/50",
+      card: "border-[var(--line)] bg-[var(--red-bg)]",
+      dot: "bg-[var(--red)]",
+      text: "text-[var(--red-d)] font-semibold text-sm",
+      amount: "text-[var(--red-d)] bg-white",
     };
   }
 
   if (s.includes("major") || s.includes("severe")) {
     return {
-      card: "border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-950/40",
-      dot: "bg-red-500",
-      text: "text-red-700 dark:text-red-400 font-semibold text-sm",
-      amount: "text-red-700 dark:text-red-400 bg-red-50 dark:bg-red-950/40",
+      card: "border-[var(--line)] bg-[var(--red-bg)]",
+      dot: "bg-[var(--red)]",
+      text: "text-[var(--red-d)] font-semibold text-sm",
+      amount: "text-[var(--red-d)] bg-white",
     };
   }
 
   if (s.includes("moderate")) {
     return {
-      card: "border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-950/40",
-      dot: "bg-orange-500",
-      text: "text-orange-700 dark:text-orange-400 font-semibold text-sm",
-      amount: "text-orange-700 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40",
+      card: "border-[var(--line)] bg-[var(--amber-bg)]",
+      dot: "bg-[var(--amber)]",
+      text: "text-[#8A5A00] font-semibold text-sm",
+      amount: "text-[#8A5A00] bg-white",
     };
   }
 
   if (s.includes("minor") || s.includes("light")) {
     return {
-      card: "border-yellow-200 dark:border-yellow-800 bg-yellow-50 dark:bg-yellow-950/30",
-      dot: "bg-yellow-500",
-      text: "text-yellow-800 dark:text-yellow-400 font-semibold text-sm",
-      amount: "text-yellow-800 dark:text-yellow-400 bg-yellow-50 dark:bg-yellow-950/40",
+      card: "border-[var(--line)] bg-[var(--soft)]",
+      dot: "bg-[var(--blue)]",
+      text: "text-[var(--ink)] font-semibold text-sm",
+      amount: "text-[var(--ink-2)] bg-white",
     };
   }
 
-  // No amount / unknown severity — neutral, not yellow "small".
   return {
-    card: "border-border bg-muted/40",
-    dot: "bg-muted-foreground/60",
-    text: "text-foreground font-semibold text-sm",
-    amount: "text-muted-foreground bg-muted",
+    card: "border-[var(--line)] bg-white",
+    dot: "bg-[var(--faint)]",
+    text: "text-[var(--ink)] font-semibold text-sm",
+    amount: "text-[var(--muted)] bg-[var(--soft)]",
   };
 }

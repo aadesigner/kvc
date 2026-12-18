@@ -3,6 +3,7 @@ import { PrefetchLink } from "@/components/prefetch-link";
 import { Crumbs, type Crumb } from "@/components/kvd/blocks";
 import { KvdIcon } from "@/components/kvd/sprite";
 import { dashboardPath } from "@/lib/dashboard-nav";
+import { cn } from "@/lib/utils";
 
 export type ReportFact = { label: string; value: string; tone?: "bad" | "ok" };
 
@@ -20,7 +21,10 @@ export function formatReportDate(iso: string | null | undefined, language: strin
   }
 }
 
-/** Top of the signed-in report: photo, title, VIN, actions and the key facts (design reference `report.html` `.rp-head`). */
+/**
+ * Signed-in report document head — crumbs, identity, actions, key facts.
+ * Photo stays modest here; the hero gallery owns the large images.
+ */
 export function ReportHead({
   crumbs,
   title,
@@ -40,26 +44,37 @@ export function ReportHead({
 }) {
   const { t, language } = useTranslation();
   const issued = formatReportDate(issuedAt, language);
+
   return (
     <section className="rp-head print:hidden">
       <div className="wrap">
         <Crumbs items={crumbs} />
+
         <div className="rp-row">
           <div className="rp-id">
             {photo ? (
-              <div className="rp-ph">
-                <img src={photo} alt={title} loading="eager" decoding="async" />
-                <span className="rp-ok">{t("kv_rp_verified")}</span>
-              </div>
+              <figure className="rp-ph">
+                <img src={photo} alt="" loading="eager" decoding="async" />
+                <figcaption className="rp-ok">{t("kv_rp_verified")}</figcaption>
+              </figure>
             ) : null}
-            <div>
-              <h1><bdi dir="ltr">{title}</bdi></h1>
+            <div className="rp-id-copy">
+              <p className="rp-kicker">{t("kv_rp_report_label")}</p>
+              <h1>
+                <bdi dir="ltr">{title}</bdi>
+              </h1>
               <p className="rp-meta">
                 <span className="mono">VIN {vin}</span>
+                {issued ? (
+                  <>
+                    <span className="rp-dot" aria-hidden />
+                    <span>{t("kv_rp_issued").replace("{date}", issued)}</span>
+                  </>
+                ) : null}
               </p>
-              {issued ? <p className="rp-sub">{t("kv_rp_issued").replace("{date}", issued)}</p> : null}
             </div>
           </div>
+
           <div className="rp-actions">
             <button type="button" className="btn btn-line" onClick={() => window.print()}>
               <KvdIcon name="file" size={16} />
@@ -68,22 +83,25 @@ export function ReportHead({
             <button
               type="button"
               className="btn btn-dark"
-              onClick={() => document.getElementById(shareTargetId)?.scrollIntoView({ behavior: "smooth", block: "center" })}
+              onClick={() =>
+                document.getElementById(shareTargetId)?.scrollIntoView({ behavior: "smooth", block: "center" })
+              }
             >
               <KvdIcon name="share" size={16} />
               {t("kv_rp_share")}
             </button>
           </div>
         </div>
+
         {facts.length > 0 ? (
-          <div className="rp-facts">
+          <dl className="rp-facts">
             {facts.map((f) => (
-              <div className={f.tone} key={f.label}>
-                <span>{f.label}</span>
-                <b>{f.value}</b>
+              <div key={f.label} className={cn(f.tone)}>
+                <dt>{f.label}</dt>
+                <dd>{f.value}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         ) : null}
       </div>
     </section>

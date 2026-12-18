@@ -11,7 +11,6 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useLocation } from "wouter";
 import { PrefetchLink } from "@/components/prefetch-link";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
   ArrowLeft, ShieldCheck, AlertTriangle, Car, MapPin, Gauge,
@@ -1225,13 +1224,8 @@ export default function VinResult({ params }: Props) {
               trailing={<PassPill ok={false} labelOk="" labelFail={formatAccidentCount(t, accidents.length)} />}
             />
           <div className="py-2">
-              <div className="space-y-4">
-                {accidents.map((acc, i) => (
-                  <div
-                    key={i}
-                    className="relative pl-5"
-                  >
-                    {(() => {
+              <ol className="dmg-list">
+                {accidents.map((acc, i) => {
                       const sty = accidentSeverityStyle(acc.severity);
                       const isOpen = expandedAccidents.has(i);
                       const sevKey = (acc.severity ?? "").toLowerCase().trim();
@@ -1257,121 +1251,82 @@ export default function VinResult({ params }: Props) {
                           ? acc.severity.replace(/_/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase())
                           : null)
                         || null;
+                      const when = acc.date
+                        ? localizeAccidentDate(acc.date, language, data?.year, data?.country)
+                        : null;
+                      const where = acc.location
+                        ? (formatLocationLabel(acc.location, language, countryLabels) || acc.location)
+                        : fmtCountry(acc.country);
                       const renderMoney = (amount: number) =>
                         moneyCode === "KRW" ? (
                           <KoreanWonAmount krw={amount} krwPerUsd={krwPerUsd} />
                         ) : (
                           formatAmountPlain(amount, moneyCode)
                         );
+                      const pillTone =
+                        sevKey.includes("major") || sevKey.includes("severe") || sevKey.includes("total")
+                          ? "warn"
+                          : sevKey.includes("moderate")
+                            ? "amber"
+                            : "info";
                       return (
-                        <>
-                          <div className={`absolute left-0 top-3 h-2.5 w-2.5 rounded-full shrink-0 ${sty.dot}`} />
-                          {i < accidents.length - 1 && (
-                            <div className="absolute left-[4.5px] top-6 bottom-0 w-px bg-border" />
-                          )}
-                          <div className={`border rounded-xl overflow-hidden ${sty.card}`}>
-                            <button
-                              className="w-full text-left px-4 py-3 flex items-center justify-between gap-3"
-                              onClick={() => toggleAccident(i)}
-                            >
-                              <div className="min-w-0">
-                                {acc.date && (
-                                  <p className="text-xs text-muted-foreground mb-0.5">
-                                    {localizeAccidentDate(acc.date, language, data?.year, data?.country)}
-                                  </p>
-                                )}
-                                {headerLabel && <p className={sty.text}>{headerLabel}</p>}
-                                {(acc.location || acc.country) && (
-                                  <p className="text-xs text-muted-foreground flex items-center gap-1 mt-0.5">
-                                    <MapPin className="h-3 w-3" />
-                                    {acc.location
-                                      ? (formatLocationLabel(acc.location, language, countryLabels) || acc.location)
-                                      : fmtCountry(acc.country)}
-                                  </p>
-                                )}
-                              </div>
-                              <div className="flex items-center gap-2 shrink-0">
-                                {costs.lossAmount != null && (
-                                  <span className={cn("text-xs font-bold tabular-nums rounded-full px-2 py-0.5", sty.amount)}>
-                                    {renderMoney(costs.lossAmount)}
-                                  </span>
-                                )}
-                                <ChevronDown className={cn("h-4 w-4 text-muted-foreground transition-transform duration-200", isOpen ? "rotate-180" : "")} />
-                              </div>
-                            </button>
-                            {isOpen && (
-                              <div className="px-4 pb-4 border-t pt-3 space-y-2">
-                                {acc.type && !/^\d+$/.test(acc.type) && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("accident_type")}:</span>
-                                    <span className="font-medium">
-                                      {formatAccidentType(t, acc.type)}
-                                    </span>
-                                  </div>
-                                )}
-                                {acc.primaryDamage && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("primary_damage")}:</span>
-                                    <span className="font-medium">{translateDamageLabel(t, acc.primaryDamage)}</span>
-                                  </div>
-                                )}
-                                {acc.secondaryDamage && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("secondary_damage")}:</span>
-                                    <span className="font-medium">{translateDamageLabel(t, acc.secondaryDamage)}</span>
-                                  </div>
-                                )}
-                                {acc.airbagDeployed != null && (
-                                  <div className="flex gap-2 text-sm items-center">
-                                    <span className="text-muted-foreground shrink-0">{t("airbag_deployed")}:</span>
-                                    <span className={cn("inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold",
-                                      acc.airbagDeployed
-                                        ? "bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-400"
-                                        : "bg-green-100 dark:bg-green-950/50 text-green-700 dark:text-green-400"
-                                    )}>
-                                      {acc.airbagDeployed ? t("airbag_yes") : t("airbag_no")}
-                                    </span>
-                                  </div>
-                                )}
-                                {acc.odometerAtLoss != null && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("odometer_at_loss")}:</span>
-                                    <span className="font-medium">{acc.odometerAtLoss.toLocaleString()} km</span>
-                                  </div>
-                                )}
-                                {costs.lossAmount != null && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("loss_amount")}:</span>
-                                    <span className="font-medium">{renderMoney(costs.lossAmount)}</span>
-                                  </div>
-                                )}
-                                {costs.partCost != null && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("insurance_claim_part_cost")}:</span>
-                                    <span className="font-medium">{renderMoney(costs.partCost)}</span>
-                                  </div>
-                                )}
-                                {costs.laborCost != null && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("insurance_claim_labor_cost")}:</span>
-                                    <span className="font-medium">{renderMoney(costs.laborCost)}</span>
-                                  </div>
-                                )}
-                                {costs.paintingCost != null && (
-                                  <div className="flex gap-2 text-sm">
-                                    <span className="text-muted-foreground shrink-0">{t("insurance_claim_painting_cost")}:</span>
-                                    <span className="font-medium">{renderMoney(costs.paintingCost)}</span>
-                                  </div>
-                                )}
-                              </div>
-                            )}
-                          </div>
-                        </>
+                        <li key={i}>
+                          <button
+                            type="button"
+                            className={cn(isOpen && "on")}
+                            onClick={() => toggleAccident(i)}
+                          >
+                            <span className="no">{i + 1}</span>
+                            <span>
+                              <b className={sty.text}>{headerLabel || t("accident_history")}</b>
+                              <small>
+                                {[when, where].filter(Boolean).join(" · ")}
+                              </small>
+                            </span>
+                            <span className="dmg-r">
+                              {tierLabel ? <span className={cn("pill", pillTone)}>{tierLabel}</span> : null}
+                              {costs.lossAmount != null ? <em>{renderMoney(costs.lossAmount)}</em> : null}
+                            </span>
+                          </button>
+                          {isOpen ? (
+                            <div className="own-note !mt-2 space-y-1.5">
+                              {acc.type && !/^\d+$/.test(acc.type) ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("accident_type")}: </span>{formatAccidentType(t, acc.type)}</p>
+                              ) : null}
+                              {acc.primaryDamage ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("primary_damage")}: </span>{translateDamageLabel(t, acc.primaryDamage)}</p>
+                              ) : null}
+                              {acc.secondaryDamage ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("secondary_damage")}: </span>{translateDamageLabel(t, acc.secondaryDamage)}</p>
+                              ) : null}
+                              {acc.airbagDeployed != null ? (
+                                <p className="m-0 text-[13px] flex items-center gap-2">
+                                  <span className="text-[var(--muted)]">{t("airbag_deployed")}:</span>
+                                  <KvdPassPill
+                                    ok={!acc.airbagDeployed}
+                                    labelOk={t("airbag_no")}
+                                    labelFail={t("airbag_yes")}
+                                  />
+                                </p>
+                              ) : null}
+                              {acc.odometerAtLoss != null ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("odometer_at_loss")}: </span>{acc.odometerAtLoss.toLocaleString()} km</p>
+                              ) : null}
+                              {costs.partCost != null ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_part_cost")}: </span>{renderMoney(costs.partCost)}</p>
+                              ) : null}
+                              {costs.laborCost != null ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_labor_cost")}: </span>{renderMoney(costs.laborCost)}</p>
+                              ) : null}
+                              {costs.paintingCost != null ? (
+                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_painting_cost")}: </span>{renderMoney(costs.paintingCost)}</p>
+                              ) : null}
+                            </div>
+                          ) : null}
+                        </li>
                       );
-                    })()}
-                  </div>
-                ))}
-              </div>
+                })}
+              </ol>
           </div>
           </VinReportSection>
           </div>
@@ -1444,7 +1399,7 @@ export default function VinResult({ params }: Props) {
                     size="sm"
                     showScale={false}
                     recordedDate={mileageRecordedDate}
-                    className="mb-5 pb-4 border-b border-border/60"
+                    className="mb-5 pb-4 border-b border-[var(--line)]"
                   />
                 ) : null}
                 {mileageRollback ? (
@@ -1528,9 +1483,9 @@ export default function VinResult({ params }: Props) {
                 data?.ownerCount != null ? (
                   <div className="flex items-center gap-1.5 shrink-0">
                     {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                    <Badge variant="secondary" className="text-xs">
+                    <span className="pill neutral">
                       {data.ownerCount} {data.ownerCount === 1 ? t("owner_single") : t("owner_many_suffix")}
-                    </Badge>
+                    </span>
                   </div>
                 ) : null
               }
@@ -1692,9 +1647,7 @@ export default function VinResult({ params }: Props) {
               title={t("auction_history")}
               trailing={
                 auctionHistory && auctionHistory.length > 0 ? (
-                  <Badge variant="secondary" className="text-xs tabular-nums">
-                    {auctionHistory.length}
-                  </Badge>
+                  <span className="pill neutral tabular-nums">{auctionHistory.length}</span>
                 ) : null
               }
             />

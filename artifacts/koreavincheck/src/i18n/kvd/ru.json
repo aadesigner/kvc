@@ -521,6 +521,7 @@
   "kv_br_ft_imp": "Импортные марки",
   "kv_br_home_more": "Также {list} и любые другие марки, которые продавались в Корее.",
   "kv_footer_refunds": "Политика возврата",
+  "kv_rp_report_label": "Отчёт об истории автомобиля",
   "kv_rp_verified": "VIN проверен",
   "kv_rp_issued": "Отчёт сформирован {date}",
   "kv_rp_print": "Печать",

@@ -521,6 +521,7 @@
   "kv_br_ft_imp": "العلامات التجارية المستوردة",
   "kv_br_home_more": "وأيضاً {list} وكل علامة أخرى بيعت في كوريا.",
   "kv_footer_refunds": "سياسة استرداد المبالغ",
+  "kv_rp_report_label": "تقرير سجل المركبة",
   "kv_rp_verified": "VIN موثّق",
   "kv_rp_issued": "صدر التقرير في {date}",
   "kv_rp_print": "طباعة",

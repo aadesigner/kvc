@@ -53,38 +53,38 @@ const MIN_SCORE = 2.0;
 const MAX_SCORE = 9.5;
 const SCORE_REDUCTION = 0.5;
 
+/** Homepage kvd tokens only — no Tailwind green/red/amber or dark: kmcheck classes. */
 const GREEN = {
-  textColor: "text-green-700 dark:text-green-400",
-  bgColor: "bg-green-50 dark:bg-green-950/60",
-  borderColor: "border-green-200 dark:border-green-800",
-  trackColor: "#16a34a",
-  accentBar: "from-emerald-400/55 via-primary/40 to-emerald-300/30",
-  accentGlow: "from-emerald-500/10 via-primary/5 to-transparent",
-  /** Soft hero corner wash (bottom-right) — keep very low opacity. */
+  textColor: "text-[var(--green-d)]",
+  bgColor: "bg-[var(--green-bg)]",
+  borderColor: "border-[#BFE7D4]",
+  trackColor: "#12A26B",
+  accentBar: "from-[var(--green)]/50 via-[var(--blue)]/35 to-[var(--green)]/25",
+  accentGlow: "from-[var(--green)]/10 via-[var(--blue)]/5 to-transparent",
   cornerWash:
-    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(16,185,129,0.045),transparent_68%)] dark:bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(52,211,153,0.05),transparent_68%)]",
+    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(18,162,107,0.05),transparent_68%)]",
 };
 
 const AMBER = {
-  textColor: "text-amber-700 dark:text-amber-400",
-  bgColor: "bg-amber-50 dark:bg-amber-950/60",
-  borderColor: "border-amber-200 dark:border-amber-800",
-  trackColor: "#d97706",
-  accentBar: "from-amber-400/55 via-orange-300/40 to-amber-300/25",
-  accentGlow: "from-amber-500/10 via-orange-400/5 to-transparent",
+  textColor: "text-[#8A5A00]",
+  bgColor: "bg-[var(--amber-bg)]",
+  borderColor: "border-[#F2DDA8]",
+  trackColor: "#F5B83D",
+  accentBar: "from-[var(--amber)]/55 via-[#F5B83D]/35 to-[var(--amber)]/20",
+  accentGlow: "from-[var(--amber)]/10 via-transparent to-transparent",
   cornerWash:
-    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(245,158,11,0.04),transparent_68%)] dark:bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(251,191,36,0.045),transparent_68%)]",
+    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(245,184,61,0.05),transparent_68%)]",
 };
 
 const RED = {
-  textColor: "text-red-700 dark:text-red-400",
-  bgColor: "bg-red-50 dark:bg-red-950/60",
-  borderColor: "border-red-200 dark:border-red-800",
-  trackColor: "#dc2626",
-  accentBar: "from-red-500/55 via-red-400/45 to-orange-400/30",
-  accentGlow: "from-red-500/10 via-red-400/5 to-transparent",
+  textColor: "text-[var(--red-d)]",
+  bgColor: "bg-[var(--red-bg)]",
+  borderColor: "border-[#F6C9CD]",
+  trackColor: "#E63946",
+  accentBar: "from-[var(--red)]/50 via-[var(--violet)]/30 to-[var(--blue)]/25",
+  accentGlow: "from-[var(--red)]/10 via-transparent to-transparent",
   cornerWash:
-    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(239,68,68,0.04),transparent_68%)] dark:bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(248,113,113,0.045),transparent_68%)]",
+    "bg-[radial-gradient(ellipse_70%_60%_at_100%_100%,rgba(230,57,70,0.045),transparent_68%)]",
 };
 
 /**

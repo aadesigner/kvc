@@ -4,7 +4,6 @@ import {
   Car, ChevronLeft, ChevronRight, Lock, MapPin, ImageOff,
   CheckCircle2, XCircle, Gauge, ShieldCheck, ShieldAlert,
 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { useTranslation } from "@/i18n/context";
 import { formatCountryName, countryLabelsFromT, resolveCountryIso2 } from "@/lib/format-country-name";
@@ -152,22 +151,21 @@ function HeroPhotoPlaceholder({
     return (
       <div
         className={cn(
-          "absolute inset-0 flex flex-col items-center justify-center overflow-hidden bg-muted/40",
+          "absolute inset-0 flex flex-col items-center justify-center overflow-hidden bg-[var(--soft)]",
           className,
         )}
       >
-        <div className="absolute inset-0 bg-muted-foreground/[0.03]" />
         {!reduceMotion && (
           <motion.div
-            className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 dark:via-white/5 to-transparent"
+            className="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent"
             animate={{ x: ["-100%", "100%"] }}
             transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", repeatDelay: 1.2 }}
           />
         )}
         <div className="relative z-[1] flex flex-col items-center justify-center gap-2.5 px-4">
-          <Car className="h-11 w-11 sm:h-12 sm:w-12 text-muted-foreground/18" aria-hidden />
+          <Car className="h-11 w-11 sm:h-12 sm:w-12 text-[var(--faint)]" aria-hidden />
           {label ? (
-            <p className="text-[11px] sm:text-xs font-medium text-muted-foreground/80 text-center leading-snug">
+            <p className="text-[11px] sm:text-xs font-medium text-[var(--muted)] text-center leading-snug">
               {label}
             </p>
           ) : null}
@@ -183,26 +181,26 @@ function HeroPhotoPlaceholder({
     <div
       className={cn(
         "absolute inset-0 flex flex-col items-center justify-center gap-2 sm:gap-3 px-4 sm:px-5",
-        "bg-gradient-to-br from-muted/80 via-muted/40 to-muted/20",
+        "bg-[var(--soft)]",
         className,
       )}
     >
       <div
         aria-hidden
         className={cn(
-          "pointer-events-none absolute border border-dashed border-border/70 rounded-lg sm:rounded-xl",
+          "pointer-events-none absolute border border-dashed border-[var(--line)] rounded-[14px]",
           compact ? "inset-2" : "inset-2.5 sm:inset-4",
         )}
       />
       <div
         className={cn(
-          "relative flex items-center justify-center rounded-xl sm:rounded-2xl bg-background/70 border border-border/60 shadow-sm",
+          "relative flex items-center justify-center rounded-[14px] bg-white border border-[var(--line)] shadow-[var(--shadow-sm)]",
           compact ? "h-8 w-8 sm:h-14 sm:w-14" : "h-9 w-9 sm:h-14 sm:w-14",
         )}
       >
         <ImageOff
           className={cn(
-            "text-muted-foreground/55",
+            "text-[var(--faint)]",
             compact ? "h-4 w-4 sm:h-7 sm:w-7" : "h-[1.125rem] w-[1.125rem] sm:h-7 sm:w-7",
           )}
           aria-hidden
@@ -210,7 +208,7 @@ function HeroPhotoPlaceholder({
       </div>
       <p
         className={cn(
-          "relative max-w-[16rem] text-center font-semibold text-muted-foreground tracking-tight leading-snug",
+          "relative max-w-[16rem] text-center font-semibold text-[var(--muted)] tracking-tight leading-snug",
           compact ? "text-[11px] sm:text-sm" : "text-[11px] sm:text-sm",
         )}
       >
@@ -308,6 +306,8 @@ type HeroPhotoGalleryProps = {
   className?: string;
   photoPlaceholderLabel?: string;
   pendingPhotoScan?: boolean;
+  /** Show thumbnail strip under the stage (sample `.gallery`). */
+  showThumbs?: boolean;
 };
 
 function HeroPhotoGallery({
@@ -323,6 +323,7 @@ function HeroPhotoGallery({
   className,
   photoPlaceholderLabel,
   pendingPhotoScan = false,
+  showThumbs = false,
 }: HeroPhotoGalleryProps) {
   const { t } = useTranslation();
   const touchX = useRef(0);
@@ -335,8 +336,8 @@ function HeroPhotoGallery({
   const showNav = photos.length > 1 && !locked;
   const emptyCompact = photos.length === 0 && !pendingPhotoScan;
   const photoFrameClass = emptyCompact
-    ? "aspect-[2.4/1] max-h-[120px] sm:aspect-auto sm:max-h-none sm:min-h-full sm:h-full"
-    : "aspect-[4/3] max-h-[250px] sm:aspect-auto sm:max-h-none sm:min-h-full sm:h-full";
+    ? "aspect-[2.4/1] max-h-[120px] sm:aspect-[16/10] sm:max-h-none"
+    : "aspect-[16/10] min-h-[200px] sm:min-h-[280px] max-h-[min(52vh,520px)]";
   const bufferIndices = useMemo(() => {
     const n = photos.length;
     if (n === 0) return [];
@@ -431,7 +432,7 @@ function HeroPhotoGallery({
   );
 
   const navBtnClass =
-    "absolute top-1/2 -translate-y-1/2 flex h-9 w-9 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-black/55 sm:bg-background/90 backdrop-blur-sm border border-white/25 sm:border shadow-sm text-white sm:text-foreground hover:bg-black/70 sm:hover:bg-background active:scale-95 z-10 print:hidden";
+    "absolute top-1/2 -translate-y-1/2 flex h-9 w-9 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-black/55 sm:bg-white/95 backdrop-blur-sm border border-white/25 sm:border-[var(--line)] shadow-[var(--shadow-sm)] text-white sm:text-[var(--ink)] hover:bg-black/70 sm:hover:bg-white active:scale-95 z-10 print:hidden";
 
   if (locked) {
     const previewIdx = firstAvailablePhotoIndex(effectivePhotos, failedByUrl, 0);
@@ -443,7 +444,7 @@ function HeroPhotoGallery({
     return (
       <div
         className={cn(
-          "relative w-full overflow-hidden bg-muted/40 print-vin-hero-photo",
+          "relative w-full overflow-hidden bg-[var(--soft-2)] print-vin-hero-photo",
           photoFrameClass,
           className,
         )}
@@ -451,8 +452,8 @@ function HeroPhotoGallery({
         {previewSrc && !failedByUrl[previewSrc] ? (
           <>
             {!previewReady && (
-              <div className="absolute inset-0 z-[1] flex items-center justify-center bg-muted/55 pointer-events-none">
-                <div className="h-7 w-7 rounded-full border-2 border-muted-foreground/25 border-t-muted-foreground/70 animate-spin" />
+              <div className="absolute inset-0 z-[1] flex items-center justify-center bg-[var(--soft)]/80 pointer-events-none">
+                <div className="h-7 w-7 rounded-full border-2 border-[var(--line)] border-t-[var(--ink)] animate-spin" />
               </div>
             )}
             <HeroPhotoFrame
@@ -475,9 +476,9 @@ function HeroPhotoGallery({
         )}
 
         {lockedLabel && (
-          <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 rounded-full bg-background/95 border border-border/80 shadow-md px-2.5 py-1 print:hidden z-10">
-            <Lock className="h-3 w-3 text-primary" />
-            <span className="text-[10px] font-semibold text-foreground/80">{lockedLabel}</span>
+          <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 rounded-full bg-white border border-[var(--line)] shadow-[var(--shadow-sm)] px-2.5 py-1 print:hidden z-10">
+            <Lock className="h-3 w-3 text-[var(--blue)]" />
+            <span className="text-[10px] font-semibold text-[var(--ink)]">{lockedLabel}</span>
           </div>
         )}
         <div
@@ -488,108 +489,129 @@ function HeroPhotoGallery({
     );
   }
 
+  const thumbCount = Math.min(photos.length, 7);
+  const extraThumbs = photos.length - thumbCount;
+
   return (
-    <div
-      className={cn(
-        "relative w-full overflow-hidden bg-muted/40 print-vin-hero-photo group/gallery",
-        photoFrameClass,
-        photoClickable && "cursor-zoom-in",
-        className,
-      )}
-      onClick={photoClickable ? () => onPhotoClick?.(photoIdx) : undefined}
-      onTouchStart={showNav ? (e) => { touchX.current = e.touches[0].clientX; } : undefined}
-      onTouchEnd={showNav ? (e) => {
-        const dx = e.changedTouches[0].clientX - touchX.current;
-        if (Math.abs(dx) > 40) go(photoIdx + (dx < 0 ? 1 : -1));
-      } : undefined}
-    >
-      {currentPhoto && !failedByUrl[currentPhoto] ? (
-        <>
-          {!loadedByUrl[currentPhoto] && (
-            <div className="absolute inset-0 z-[3] flex items-center justify-center bg-muted/55 dark:bg-muted/45 pointer-events-none">
-              <div className="h-8 w-8 rounded-full border-2 border-muted-foreground/30 border-t-muted-foreground/80 animate-spin" />
+    <div className={cn("gallery w-full", className)}>
+      <figure className="ph-main !m-0">
+        <div
+          className={cn(
+            "relative w-full overflow-hidden bg-[var(--soft-2)] print-vin-hero-photo group/gallery ph-stage",
+            photoFrameClass,
+            photoClickable && "cursor-zoom-in",
+          )}
+          onClick={photoClickable ? () => onPhotoClick?.(photoIdx) : undefined}
+          onTouchStart={showNav ? (e) => { touchX.current = e.touches[0].clientX; } : undefined}
+          onTouchEnd={showNav ? (e) => {
+            const dx = e.changedTouches[0].clientX - touchX.current;
+            if (Math.abs(dx) > 40) go(photoIdx + (dx < 0 ? 1 : -1));
+          } : undefined}
+        >
+          {currentPhoto && !failedByUrl[currentPhoto] ? (
+            <>
+              {!loadedByUrl[currentPhoto] && (
+                <div className="absolute inset-0 z-[3] flex items-center justify-center bg-[var(--soft)]/80 pointer-events-none">
+                  <div className="h-8 w-8 rounded-full border-2 border-[var(--line)] border-t-[var(--ink)] animate-spin" />
+                </div>
+              )}
+              {bufferIndices.map((i) => {
+                const url = effectivePhotos[i];
+                if (!url || failedByUrl[url]) return null;
+                const isActive = i === photoIdx;
+                return (
+                  <HeroPhotoFrame
+                    key={`${i}-${url}`}
+                    src={url}
+                    alt={isActive ? vehicleTitle : ""}
+                    priority={isActive}
+                    isActive={isActive}
+                    onLoaded={() => markLoadedUrl(url)}
+                    onFailed={() => handlePhotoFailed(i, url)}
+                    className={cn(
+                      isActive ? "z-[2] group-hover/gallery:scale-[1.015] transition-transform duration-500" : "z-[1]",
+                    )}
+                  />
+                );
+              })}
+            </>
+          ) : (
+            <HeroPhotoPlaceholder
+              vehicleTitle={vehicleTitle}
+              label={photoPlaceholderLabel}
+              pendingScan={pendingPhotoScan}
+              compact={emptyCompact}
+            />
+          )}
+
+          {locked && lockedLabel && (
+            <div className="absolute top-3 right-3 flex items-center gap-1.5 rounded-full bg-white border border-[var(--line)] shadow-[var(--shadow-sm)] px-2.5 py-1 print:hidden z-10">
+              <Lock className="h-3 w-3 text-[var(--muted)]" />
+              <span className="text-[10px] font-medium text-[var(--muted)]">{lockedLabel}</span>
             </div>
           )}
-          {bufferIndices.map((i) => {
-            const url = effectivePhotos[i];
-            if (!url || failedByUrl[url]) return null;
-            const isActive = i === photoIdx;
-            return (
-              <HeroPhotoFrame
-                key={`${i}-${url}`}
-                src={url}
-                alt={isActive ? vehicleTitle : ""}
-                priority={isActive}
-                isActive={isActive}
-                onLoaded={() => markLoadedUrl(url)}
-                onFailed={() => handlePhotoFailed(i, url)}
-                className={cn(
-                  isActive ? "z-[2] group-hover/gallery:scale-[1.02] transition-transform duration-300" : "z-[1]",
-                )}
-              />
-            );
-          })}
-        </>
-      ) : (
-        <HeroPhotoPlaceholder
-          vehicleTitle={vehicleTitle}
-          label={photoPlaceholderLabel}
-          pendingScan={pendingPhotoScan}
-          compact={emptyCompact}
-        />
-      )}
 
-      {locked && lockedLabel && (
-        <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 rounded-full bg-background/95 border shadow-sm px-2.5 py-1 print:hidden z-10">
-          <Lock className="h-3 w-3 text-muted-foreground" />
-          <span className="text-[10px] font-medium text-muted-foreground">{lockedLabel}</span>
-        </div>
-      )}
+          {photos.length > 0 && (
+            <div className="absolute top-3 left-3 pointer-events-none z-10 print:hidden">
+              <div className="rounded-full bg-black/55 backdrop-blur-sm px-2.5 py-1 text-[11px] font-semibold text-white/95 tabular-nums">
+                {`${photoIdx + 1} / ${photos.length}`}
+              </div>
+            </div>
+          )}
 
-      {photos.length > 0 && (
-        <div className="absolute top-2.5 left-2.5 pointer-events-none z-10 print:hidden">
-          <div className="rounded-full bg-black/50 backdrop-blur-sm px-2.5 py-1 text-[10px] font-medium text-white/95 tabular-nums">
-            {`${photoIdx + 1}/${photos.length}`}
-          </div>
-        </div>
-      )}
-
-      {showNav && (
-        <>
-          <button
-            type="button"
-            aria-label={t("vin_hero_prev_photo")}
-            className={cn(navBtnClass, "left-2")}
-            onClick={(e) => { e.stopPropagation(); go(photoIdx - 1); }}
-          >
-            <ChevronLeft className="h-4 w-4" />
-          </button>
-          <button
-            type="button"
-            aria-label={t("vin_hero_next_photo")}
-            className={cn(navBtnClass, "right-2")}
-            onClick={(e) => { e.stopPropagation(); go(photoIdx + 1); }}
-          >
-            <ChevronRight className="h-4 w-4" />
-          </button>
-
-          <div className="absolute bottom-2.5 inset-x-0 flex justify-center gap-1.5 pointer-events-none z-10 print:hidden">
-            {photos.map((_, i) => (
+          {showNav && (
+            <>
               <button
-                key={i}
                 type="button"
-                aria-label={`${t("vin_hero_go_to_photo")} ${i + 1}`}
-                aria-current={i === photoIdx ? "true" : undefined}
-                className={cn(
-                  "h-1.5 rounded-full transition-all duration-200 pointer-events-auto",
-                  i === photoIdx ? "w-5 bg-white shadow-sm" : "w-1.5 bg-white/50 hover:bg-white/70",
-                )}
-                onClick={(e) => { e.stopPropagation(); onIndexChange(i); }}
+                aria-label={t("vin_hero_prev_photo")}
+                className={cn(navBtnClass, "left-3")}
+                onClick={(e) => { e.stopPropagation(); go(photoIdx - 1); }}
+              >
+                <ChevronLeft className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                aria-label={t("vin_hero_next_photo")}
+                className={cn(navBtnClass, "right-3")}
+                onClick={(e) => { e.stopPropagation(); go(photoIdx + 1); }}
+              >
+                <ChevronRight className="h-4 w-4" />
+              </button>
+            </>
+          )}
+        </div>
+        {photos.length > 0 ? (
+          <figcaption>
+            <span className="ph-cap truncate">{vehicleTitle}</span>
+            <span className="ph-n">{photoIdx + 1} / {photos.length}</span>
+          </figcaption>
+        ) : null}
+      </figure>
+
+      {showThumbs && showNav ? (
+        <div className="ph-thumbs print:hidden">
+          {photos.slice(0, thumbCount).map((url, i) => (
+            <button
+              key={`${i}-${url}`}
+              type="button"
+              className={cn("ph-thumb", photoIdx === i && "on")}
+              aria-label={`${t("vin_hero_go_to_photo")} ${i + 1}`}
+              aria-pressed={photoIdx === i}
+              onClick={() => onIndexChange(i)}
+            >
+              <img
+                src={urlOverrides[i] ?? url}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                referrerPolicy="no-referrer"
+                className="h-full w-full object-cover"
               />
-            ))}
-          </div>
-        </>
-      )}
+            </button>
+          ))}
+          {extraThumbs > 0 ? <span className="ph-more">+{extraThumbs}</span> : null}
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -610,20 +632,17 @@ function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
   const c = 2 * Math.PI * r;
   const dash = (pct / 100) * c;
   const stroke = scoreData.trackColor
-    ?? (tier === "clean" ? "#16a34a" : tier === "caution" ? "#d97706" : "#dc2626");
+    ?? (tier === "clean" ? "#12A26B" : tier === "caution" ? "#F5B83D" : "#E63946");
 
   return (
     <div
       className={cn(
-        "flex min-w-[4rem] sm:min-w-[3.75rem] flex-col items-center gap-0.5",
-        "rounded-xl border px-2 py-1.5",
-        scoreData.bgColor,
-        scoreData.borderColor,
+        "flex min-w-[4.25rem] flex-col items-center gap-0.5 rounded-[14px] border border-[var(--line)] bg-white px-2.5 py-2 shadow-[var(--shadow-sm)]",
       )}
     >
-      <div className="relative flex h-10 w-10 sm:h-9 sm:w-9 items-center justify-center">
+      <div className="relative flex h-10 w-10 items-center justify-center">
         <svg viewBox="0 0 40 40" className="absolute inset-0 h-full w-full -rotate-90" aria-hidden>
-          <circle cx="20" cy="20" r={r} fill="none" className="stroke-muted-foreground/12" strokeWidth="3" />
+          <circle cx="20" cy="20" r={r} fill="none" stroke="var(--line)" strokeWidth="3" />
           <circle
             cx="20"
             cy="20"
@@ -635,11 +654,11 @@ function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
             strokeDasharray={`${dash} ${c}`}
           />
         </svg>
-        <span className={cn("relative text-[15px] sm:text-sm font-bold tabular-nums leading-none", scoreData.textColor)}>
+        <span className={cn("relative text-[15px] font-extrabold tabular-nums leading-none", scoreData.textColor)}>
           {scoreData.score}
         </span>
       </div>
-      <p className={cn("text-[9px] font-semibold leading-tight text-center max-w-[4.5rem]", scoreData.textColor)}>
+      <p className={cn("text-[10px] font-bold leading-tight text-center max-w-[4.75rem]", scoreData.textColor)}>
         {scoreData.label}
       </p>
     </div>
@@ -683,187 +702,192 @@ export function VinReportHero({
   const isRiskAccent = scoreData?.riskTier === "risk" || (scoreData && parseFloat(scoreData.score) < 6);
   const useLockedPanel = locked && !!lockedPanel;
 
+  /** Document mode: page head already has title/VIN — lead with a large gallery. */
+  const galleryLed = hideIdentity && !locked;
+
   return (
     <div
       className={cn(
-        "vin-report-hero relative overflow-hidden rounded-[22px] border border-[var(--line)] bg-white",
-        "shadow-sm dark:shadow-[0_4px_20px_-8px_rgba(0,0,0,0.4)]",
+        "vin-report-hero relative overflow-hidden bg-white",
+        galleryLed
+          ? "rounded-[24px] border border-[var(--line)] shadow-[var(--shadow)]"
+          : "rounded-[22px] border border-[var(--line)] shadow-sm",
         "print:shadow-none",
       )}
     >
       {showScoreAccent ? (
-        <>
-          <div
-            className={cn(
-              "absolute inset-x-0 top-0 z-20 h-[2px] bg-gradient-to-r",
-              scoreData.accentBar,
-              isRiskAccent && "vin-hero-accent-risk",
-            )}
-            aria-hidden
-          />
-          {/* Soft top lightening — CSS gradient only (no blur / shadow / animation) */}
-          <div
-            className={cn(
-              "pointer-events-none absolute inset-x-0 top-0 z-10 h-8 bg-gradient-to-b print:hidden",
-              scoreData.accentGlow,
-            )}
-            aria-hidden
-          />
-        </>
-      ) : (
         <div
-          aria-hidden
-          className="absolute inset-x-0 top-0 z-20 h-px bg-gradient-to-r from-transparent via-border to-transparent print:hidden"
-        />
-      )}
-      {/* Trust-tier corner wash — green / amber / red, kept very soft */}
-      {!locked && scoreData?.cornerWash ? (
-        <div
-          aria-hidden
           className={cn(
-            "pointer-events-none absolute inset-0 z-[1] print:hidden",
-            scoreData.cornerWash,
+            "absolute inset-x-0 top-0 z-20 h-[2px] bg-gradient-to-r",
+            scoreData.accentBar,
+            isRiskAccent && "vin-hero-accent-risk",
           )}
+          aria-hidden
         />
       ) : null}
-      <div className="relative z-[2] sm:grid sm:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] sm:items-stretch">
-        {/* Left — photo gallery */}
-        <div className="flex min-h-0 flex-col bg-muted/25 p-0.5 sm:border-r border-border/50 print:bg-muted/20 sm:self-stretch">
-          <HeroPhotoGallery
-            photos={photos}
-            photoAlternates={photoAlternates}
-            photoIdx={photoIdx}
-            onIndexChange={setPhotoIdx}
-            vehicleTitle={vehicleTitle}
-            locked={locked}
-            lockedLabel={lockedLabel}
-            photoClickable={photoClickable}
-            onPhotoClick={onPhotoClick}
-            photoPlaceholderLabel={photoPlaceholderLabel}
-            pendingPhotoScan={pendingPhotoScan}
-            className="sm:flex-1 rounded-[3px] overflow-hidden"
-          />
-        </div>
 
-        {/* Right — vehicle details + status badges */}
-        <div className="flex flex-col min-w-0">
-          <div className="px-3 sm:px-5 py-3 sm:py-5 flex-1 print:py-2 print:px-3">
-            <div className="mb-1">
-              {unlockedLabel && !locked && (
-                <span className="pill info mb-2 !text-[10.5px] print:hidden">
-                  {unlockedLabel}
-                </span>
+      {galleryLed ? (
+        <div className="relative z-[2] flex flex-col">
+          <div className="p-3 sm:p-5 pb-0">
+            <HeroPhotoGallery
+              photos={photos}
+              photoAlternates={photoAlternates}
+              photoIdx={photoIdx}
+              onIndexChange={setPhotoIdx}
+              vehicleTitle={vehicleTitle}
+              locked={locked}
+              lockedLabel={lockedLabel}
+              photoClickable={photoClickable}
+              onPhotoClick={onPhotoClick}
+              photoPlaceholderLabel={photoPlaceholderLabel}
+              pendingPhotoScan={pendingPhotoScan}
+              showThumbs={photos.length > 1}
+            />
+          </div>
+
+          {(unlockedLabel || scoreData) ? (
+            <div className="flex items-center justify-between gap-3 px-3 sm:px-5 pt-3">
+              {unlockedLabel ? (
+                <span className="pill info !text-[10.5px] print:hidden">{unlockedLabel}</span>
+              ) : (
+                <span />
               )}
-              <div className={cn("flex items-center gap-3", hideIdentity ? "justify-end" : "justify-between")}>
-                <div className={cn("min-w-0 flex-1", hideIdentity && "hidden")}>
-                  <h1 className="text-xl sm:text-2xl lg:text-[1.75rem] font-extrabold tracking-[-0.03em] text-[var(--ink)] leading-tight">
-                    {vehicleTitle}
-                  </h1>
-                  {displayTrim ? (
-                    <p className="mt-1.5 text-[14.5px] text-[var(--muted)] leading-snug">
-                      {displayTrim}
-                    </p>
+              {scoreData ? <HeroScoreBadge scoreData={scoreData} /> : null}
+            </div>
+          ) : null}
+
+          {showStatsRow && children ? (
+            <div className="px-3 sm:px-5 py-4 sm:py-5 vin-hero-stats w-full min-w-0">
+              {children}
+            </div>
+          ) : null}
+        </div>
+      ) : (
+        <div className="relative z-[2] sm:grid sm:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] sm:items-stretch">
+          <div className="flex min-h-0 flex-col p-2 sm:p-3 sm:border-r border-[var(--line)] sm:self-stretch">
+            <HeroPhotoGallery
+              photos={photos}
+              photoAlternates={photoAlternates}
+              photoIdx={photoIdx}
+              onIndexChange={setPhotoIdx}
+              vehicleTitle={vehicleTitle}
+              locked={locked}
+              lockedLabel={lockedLabel}
+              photoClickable={photoClickable}
+              onPhotoClick={onPhotoClick}
+              photoPlaceholderLabel={photoPlaceholderLabel}
+              pendingPhotoScan={pendingPhotoScan}
+              showThumbs={photos.length > 1}
+              className="sm:flex-1"
+            />
+          </div>
+
+          <div className="flex flex-col min-w-0">
+            <div className="px-3 sm:px-5 py-3 sm:py-5 flex-1 print:py-2 print:px-3">
+              <div className="mb-1">
+                {unlockedLabel && !locked && (
+                  <span className="pill info mb-2 !text-[10.5px] print:hidden">
+                    {unlockedLabel}
+                  </span>
+                )}
+                <div className="flex items-center gap-3 justify-between">
+                  <div className="min-w-0 flex-1">
+                    <h1 className="text-xl sm:text-2xl lg:text-[1.75rem] font-extrabold tracking-[-0.03em] text-[var(--ink)] leading-tight">
+                      {vehicleTitle}
+                    </h1>
+                    {displayTrim ? (
+                      <p className="mt-1.5 text-[14.5px] text-[var(--muted)] leading-snug">
+                        {displayTrim}
+                      </p>
+                    ) : null}
+                  </div>
+                  {scoreData ? (
+                    <div className="shrink-0 self-center">
+                      <HeroScoreBadge scoreData={scoreData} />
+                    </div>
                   ) : null}
                 </div>
-                {scoreData ? (
-                  <div className="shrink-0 self-center">
-                    <HeroScoreBadge scoreData={scoreData} />
+                <div
+                  className={cn(
+                    "mt-2.5 inline-flex max-w-full items-center gap-2 rounded-[12px] border border-[var(--line)]",
+                    "bg-[var(--soft)] px-2.5 py-1.5",
+                  )}
+                >
+                  <span className="shrink-0 rounded-md bg-white px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--muted)] ring-1 ring-[var(--line)]" style={{ fontFamily: "var(--mono)" }}>
+                    {t("vin")}
+                  </span>
+                  <span className="min-w-0 truncate font-mono text-[11px] sm:text-xs tracking-[0.12em] text-[var(--ink)] select-all">
+                    {vin}
+                  </span>
+                </div>
+                {pendingEta ? (
+                  <div className="mt-3.5 pt-3.5 border-t border-[var(--line)] max-w-md">
+                    <div className="rounded-[14px] border border-[var(--line)] bg-[var(--blue-bg)] px-3 py-2.5">
+                      <p className="text-sm sm:text-[15px] font-medium text-[var(--ink)] leading-snug">
+                        {t("pending_report_eta_title")}
+                      </p>
+                      <p className="mt-1 text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+                        {t("pending_report_eta_body")}
+                      </p>
+                    </div>
                   </div>
                 ) : null}
               </div>
-              <div
-                className={cn(
-                  "mt-2.5 inline-flex max-w-full items-center gap-2 rounded-[12px] border border-[var(--line)]",
-                  "bg-[var(--soft)] px-2.5 py-1.5",
-                  hideIdentity && "hidden",
-                )}
-              >
-                <span className="shrink-0 rounded-md bg-white px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--muted)] ring-1 ring-[var(--line)]" style={{ fontFamily: "var(--mono)" }}>
-                  {t("vin")}
-                </span>
-                <span className="min-w-0 truncate font-mono text-[11px] sm:text-xs tracking-[0.12em] text-[var(--ink)] select-all">
-                  {vin}
-                </span>
-              </div>
-              {pendingEta ? (
-                <div className="mt-3.5 pt-3.5 border-t border-border/50 max-w-md">
-                  <div className="rounded-lg border border-sky-500/20 bg-sky-500/[0.06] px-3 py-2.5">
-                    <p className="text-sm sm:text-[15px] font-medium text-foreground leading-snug">
-                      {t("pending_report_eta_title")}
-                    </p>
-                    <p className="mt-1 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                      {t("pending_report_eta_body")}
-                    </p>
+
+              {(() => {
+                const showOriginChip = Boolean(displayCountry && !children);
+                const showSummary = Boolean(showDesktopSummary && !useLockedPanel && !children);
+                const showLocked = Boolean(useLockedPanel);
+                if (!showOriginChip && !showSummary && !showLocked) return null;
+                return (
+                  <div className="space-y-2 pt-3 mt-3 border-t border-[var(--line)]">
+                    {showOriginChip && (
+                      <div className="pt-0.5">
+                        <div className="inline-flex max-w-full items-center gap-2.5 rounded-[14px] border border-[var(--line)] bg-[var(--soft)] pl-1.5 pr-3 py-1.5">
+                          <span className="relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-[10px] bg-white ring-1 ring-[var(--line)]">
+                            {countryFlagCode ? (
+                              <FlagImg
+                                code={countryFlagCode}
+                                size={22}
+                                className="rounded-sm"
+                                alt={formatImageFlagAlt(displayCountry!, t)}
+                              />
+                            ) : (
+                              <MapPin className="h-3.5 w-3.5 text-[var(--blue)]" />
+                            )}
+                          </span>
+                          <span className="min-w-0 flex flex-col gap-0.5">
+                            <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]">
+                              {t("country")}
+                            </span>
+                            <span className="truncate text-sm font-bold tracking-tight text-[var(--ink)] leading-none">
+                              {displayCountry}
+                            </span>
+                          </span>
+                        </div>
+                      </div>
+                    )}
+                    {showSummary ? <HeroSummaryList items={summaryItems!} /> : null}
+                    {showLocked ? lockedPanel : null}
                   </div>
-                </div>
-              ) : null}
+                );
+              })()}
             </div>
 
-            {(() => {
-              const showOriginChip = Boolean(displayCountry && !children);
-              const showSummary = Boolean(showDesktopSummary && !useLockedPanel && !children);
-              const showLocked = Boolean(useLockedPanel);
-              if (!showOriginChip && !showSummary && !showLocked) return null;
-              return (
-                <div className="space-y-2 pt-3 mt-3 border-t border-border/50">
-                  {showOriginChip && (
-                    <div className="pt-0.5">
-                      <div
-                        className={cn(
-                          "group inline-flex max-w-full items-center gap-2.5 rounded-xl border border-border/60",
-                          "bg-gradient-to-r from-muted/50 via-muted/30 to-transparent",
-                          "pl-1.5 pr-3 py-1.5 shadow-[inset_0_1px_0_0_hsl(var(--foreground)/0.04)]",
-                        )}
-                      >
-                        <span
-                          className={cn(
-                            "relative flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg",
-                            "bg-background ring-1 ring-border/60 shadow-sm",
-                          )}
-                        >
-                          {countryFlagCode ? (
-                            <FlagImg
-                              code={countryFlagCode}
-                              size={22}
-                              className="rounded-sm"
-                              alt={formatImageFlagAlt(displayCountry!, t)}
-                            />
-                          ) : (
-                            <MapPin className="h-3.5 w-3.5 text-primary/80" />
-                          )}
-                        </span>
-                        <span className="min-w-0 flex flex-col gap-0.5">
-                          <span className="flex items-center gap-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-                            <MapPin className="h-2.5 w-2.5 shrink-0 opacity-70" />
-                            {t("country")}
-                          </span>
-                          <span className="truncate text-sm font-bold tracking-tight text-foreground leading-none">
-                            {displayCountry}
-                          </span>
-                        </span>
-                      </div>
-                    </div>
-                  )}
-                  {showSummary ? <HeroSummaryList items={summaryItems!} /> : null}
-                  {showLocked ? lockedPanel : null}
-                </div>
-              );
-            })()}
+            {!useLockedPanel && showStatsRow ? (
+              <div
+                className={cn(
+                  "px-2.5 sm:px-5 pb-3 sm:pb-5 pt-2.5 border-t border-[var(--line)] vin-hero-stats",
+                  "w-full min-w-0",
+                  "print:py-1.5 print:px-2",
+                )}
+              >
+                {children}
+              </div>
+            ) : null}
           </div>
-
-          {!useLockedPanel && showStatsRow ? (
-          <div
-            className={cn(
-              "px-2.5 sm:px-5 pb-3 sm:pb-5 pt-2.5 bg-muted/15 border-t border-border/40 vin-hero-stats",
-              "w-full min-w-0",
-              "print:py-1.5 print:px-2",
-            )}
-          >
-            {children}
-          </div>
-          ) : null}
         </div>
-      </div>
+      )}
     </div>
   );
 }

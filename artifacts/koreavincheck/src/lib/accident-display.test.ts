@@ -64,7 +64,7 @@ describe("resolveAccidentSeverityForDisplay", () => {
 describe("accidentSeverityStyle", () => {
   it("uses neutral styling for unknown severity", () => {
     const style = accidentSeverityStyle("unknown");
-    expect(style.card).toContain("border-border");
+    expect(style.card).toContain("bg-white");
     expect(style.dot).not.toContain("yellow");
   });
 });
