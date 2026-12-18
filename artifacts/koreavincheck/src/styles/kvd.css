@@ -2377,10 +2377,9 @@
 
 /* ================= Full report page ================= */
 .kvd.page-report{background:var(--soft);color:var(--ink);color-scheme:light}
-/* Solid white nav over the soft grey page — frosted glass reads as grey here */
-.kvd.page-report .header{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:1px solid var(--line)!important;padding:0!important}
-.kvd.page-report .hbar{background:#fff!important;border:0!important;border-radius:0;box-shadow:none!important;max-width:none;width:100%;margin:0;height:var(--hh,72px);padding:0 24px}
-.kvd.page-report .header.scrolled .hbar{background:#fff!important;box-shadow:none!important}
+/* Keep floating pill nav — just make the bar opaque white so soft grey page doesn’t show through */
+.kvd.page-report .hbar{background:#fff!important;border-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none}
+.kvd.page-report .header.scrolled .hbar{background:#fff!important}
 .kvd .rp-head{padding:12px 0 0;background:#fff;border-bottom:1px solid var(--line)}
 .kvd .rp-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;padding-bottom:0}
 .kvd .rp-id{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
