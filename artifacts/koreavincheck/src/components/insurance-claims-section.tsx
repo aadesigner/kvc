@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { FileText, Calendar } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { ChevronDown } from "lucide-react";
 import { sortHistoryNewestFirst } from "@/lib/history-sort";
 import { sliceForHistoryPreview } from "@/lib/history-section-limit";
 import { HistoryShowAllButton } from "@/components/history-show-all-button";
@@ -22,6 +21,7 @@ import {
 import type { Language } from "@/i18n/context";
 import { VinReportSection, VinReportSectionHeader } from "@/components/vin-report-section";
 import { ReportReveal } from "@/components/report-reveal";
+import { cn } from "@/lib/utils";
 
 type Props = {
   claims: InsuranceClaimEntry[];
@@ -57,8 +57,6 @@ function ClaimRow({
   krwPerUsd,
   t,
   language,
-  index,
-  total,
   hasKoreanInsuranceClaims,
 }: {
   claim: InsuranceClaimEntry;
@@ -67,10 +65,9 @@ function ClaimRow({
   krwPerUsd?: number | null;
   t: Props["t"];
   language: Language;
-  index: number;
-  total: number;
   hasKoreanInsuranceClaims: boolean;
 }) {
+  const [open, setOpen] = useState(false);
   const typeLabel = translateInsuranceClaimType(t, claim.type);
   const displayDate = localizeInsuranceClaimDate(claim.date, language, vehicleYear, country);
   const currencyCode = resolveAmountDisplayCurrency({
@@ -84,79 +81,91 @@ function ClaimRow({
   const visibleLabor = hasVisibleCostBreakdownAmount(claim.laborCost, moneyOpts) ? Number(claim.laborCost) : null;
   const visiblePaint = hasVisibleCostBreakdownAmount(claim.paintingCost, moneyOpts) ? Number(claim.paintingCost) : null;
   const hasBreakdown = visiblePart != null || visibleLabor != null || visiblePaint != null;
-  // Grid already shows parts/labor/paint — don't repeat "Pjesë ₩…, Punë ₩…" under the card.
   const descriptionForUi = stripInsuranceCostBreakdownFromDescription(claim.description, {
     stripBreakdown: hasBreakdown,
     stripLossNarrative: visibleLoss != null,
-    // Provider descriptions sometimes include a long "component operations list"
-    // (e.g. "No. 1 Muffler (Detachable); ...") that is redundant below the grid.
     stripComponentList: true,
   });
   const displayDescription = descriptionForUi
     ? translateInsuranceClaimDescription(t, descriptionForUi)
     : null;
+  const canExpand = hasBreakdown || !!displayDescription;
 
-  return (
-    <div className="relative pl-4">
-      <div className="absolute left-0 top-2.5 h-2 w-2 rounded-full shrink-0 bg-sky-500" />
-      {index < total - 1 && (
-        <div className="absolute left-[3.5px] top-5 bottom-0 w-px bg-border" />
-      )}
-      <div className="border rounded-lg bg-muted/20 overflow-hidden">
-        <div className="px-3 py-2 space-y-0.5">
-          <div className="flex items-start justify-between gap-2">
-            <div className="min-w-0">
-              {displayDate ? (
-                <p className="text-[11px] font-medium text-muted-foreground flex items-center gap-1">
-                  <Calendar className="h-3 w-3 shrink-0" />
-                  {displayDate}
-                </p>
-              ) : null}
-              {typeLabel && (
-                <p className="text-xs font-semibold text-foreground mt-0.5 leading-snug">{typeLabel}</p>
-              )}
-            </div>
-            {visibleLoss != null && (
-              <span className="text-[11px] tabular-nums text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/40 rounded-full px-2 py-0.5 shrink-0">
-                <ClaimAmount amount={visibleLoss} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
-              </span>
-            )}
-          </div>
-          {hasBreakdown && (
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 pt-1.5 border-t border-border/60">
-              {visiblePart != null && (
-                <div>
-                  <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_part_cost")}</p>
-                  <p className="text-[11px] font-medium tabular-nums">
-                    <ClaimAmount amount={visiblePart} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
-                  </p>
-                </div>
-              )}
-              {visibleLabor != null && (
-                <div>
-                  <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_labor_cost")}</p>
-                  <p className="text-[11px] font-medium tabular-nums">
-                    <ClaimAmount amount={visibleLabor} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
-                  </p>
-                </div>
-              )}
-              {visiblePaint != null && (
-                <div>
-                  <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_painting_cost")}</p>
-                  <p className="text-[11px] font-medium tabular-nums">
-                    <ClaimAmount amount={visiblePaint} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
-                  </p>
-                </div>
-              )}
-            </div>
-          )}
-          {displayDescription ? (
-            <p className="text-[11px] text-muted-foreground pt-0.5 leading-snug">{displayDescription}</p>
+  const body = (
+    <>
+      <div className="ev-row">
+        <div className="ev-main">
+          {displayDate ? <div className="when">{displayDate}</div> : null}
+          {typeLabel ? <div className="what">{typeLabel}</div> : null}
+          {displayDescription && !open ? (
+            <p className="ev-sub line-clamp-2">{displayDescription}</p>
+          ) : null}
+        </div>
+        <div className="flex items-center gap-2 shrink-0">
+          {visibleLoss != null ? (
+            <span className="amt">
+              <ClaimAmount amount={visibleLoss} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
+            </span>
+          ) : null}
+          {canExpand ? (
+            <span className="ev-toggle" aria-hidden>
+              <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", open && "rotate-180")} />
+            </span>
           ) : null}
         </div>
       </div>
-    </div>
+      {canExpand && open ? (
+        <div className="ev-detail">
+          {hasBreakdown ? (
+            <dl className="ev-dl">
+              {visiblePart != null ? (
+                <div>
+                  <dt>{t("insurance_claim_part_cost")}</dt>
+                  <dd>
+                    <ClaimAmount amount={visiblePart} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
+                  </dd>
+                </div>
+              ) : null}
+              {visibleLabor != null ? (
+                <div>
+                  <dt>{t("insurance_claim_labor_cost")}</dt>
+                  <dd>
+                    <ClaimAmount amount={visibleLabor} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
+                  </dd>
+                </div>
+              ) : null}
+              {visiblePaint != null ? (
+                <div>
+                  <dt>{t("insurance_claim_painting_cost")}</dt>
+                  <dd>
+                    <ClaimAmount amount={visiblePaint} currencyCode={currencyCode} krwPerUsd={krwPerUsd} />
+                  </dd>
+                </div>
+              ) : null}
+            </dl>
+          ) : null}
+          {displayDescription ? (
+            <p className={cn("ev-sub", hasBreakdown && "mt-2.5")}>{displayDescription}</p>
+          ) : null}
+        </div>
+      ) : null}
+    </>
   );
+
+  if (canExpand) {
+    return (
+      <button
+        type="button"
+        className={cn("ev amber", open && "ev-open")}
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+      >
+        {body}
+      </button>
+    );
+  }
+
+  return <div className="ev amber">{body}</div>;
 }
 
 function ClaimsList({
@@ -180,7 +189,7 @@ function ClaimsList({
 
   return (
     <>
-      <div className="space-y-2.5">
+      <div className="road road-tight">
         {visible.map((claim, i) => (
           <ClaimRow
             key={`${claim.date}-${claim.type}-${i}`}
@@ -190,8 +199,6 @@ function ClaimsList({
             krwPerUsd={krwPerUsd}
             t={t}
             language={language}
-            index={i}
-            total={visible.length}
             hasKoreanInsuranceClaims={hasKoreanInsuranceClaims}
           />
         ))}
@@ -201,7 +208,6 @@ function ClaimsList({
         expanded={expanded}
         onToggle={() => setExpanded((v) => !v)}
         t={t}
-        className="mt-2.5"
       />
     </>
   );
@@ -229,17 +235,16 @@ export function InsuranceClaimsSection({
         <VinReportSection accent="sky">
           <VinReportSectionHeader
             variant="public"
-            icon={FileText}
             accent="sky"
             title={t("report_insurance_claims")}
             trailing={
-              <Badge variant="secondary" className="text-[11px] sm:text-xs shrink-0">
+              <span className="pill warn tabular-nums">
                 {formatInsuranceClaimsCount(t, sortedClaims.length)}
-              </Badge>
+              </span>
             }
           />
-          <div className="px-4 py-2.5 sm:px-5 sm:py-3 space-y-2">
-            <p className="text-[11px] text-muted-foreground leading-snug">{note}</p>
+          <div className="space-y-3">
+            <p className="m-0 text-[13px] text-[var(--muted)] leading-snug">{note}</p>
             <ClaimsList claims={sortedClaims} country={country} vehicleYear={vehicleYear} krwPerUsd={krwPerUsd} t={t} language={language} />
           </div>
         </VinReportSection>
@@ -249,22 +254,18 @@ export function InsuranceClaimsSection({
 
   return (
     <ReportReveal delay={delay} y={16} inView className={className}>
-
       <VinReportSection accent="sky">
         <VinReportSectionHeader
-          icon={FileText}
           accent="sky"
           title={t("report_insurance_claims")}
           subtitle={note}
           trailing={
-            <Badge variant="secondary" className="text-xs shrink-0">
+            <span className="pill warn tabular-nums">
               {formatInsuranceClaimsCount(t, sortedClaims.length)}
-            </Badge>
+            </span>
           }
         />
-        <div className="px-4 py-3">
-          <ClaimsList claims={sortedClaims} country={country} vehicleYear={vehicleYear} krwPerUsd={krwPerUsd} t={t} language={language} />
-        </div>
+        <ClaimsList claims={sortedClaims} country={country} vehicleYear={vehicleYear} krwPerUsd={krwPerUsd} t={t} language={language} />
       </VinReportSection>
     </ReportReveal>
   );

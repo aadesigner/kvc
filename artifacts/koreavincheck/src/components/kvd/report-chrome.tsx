@@ -107,6 +107,8 @@ export type KvdFact = {
   label: string;
   value: ReactNode;
   ok?: boolean;
+  /** When set, colors the value (e.g. mileage tier) instead of ok/green. */
+  valueClass?: string;
 };
 
 /** Sample `.kfacts` grid. */
@@ -117,7 +119,7 @@ export function KvdFacts({ facts, className }: { facts: KvdFact[]; className?: s
       {facts.map((f) => (
         <div key={f.key}>
           <small>{f.label}</small>
-          <b className={f.ok === true ? "g" : undefined}>{f.value}</b>
+          <b className={cn(f.valueClass ?? (f.ok === true ? "g" : undefined))}>{f.value}</b>
         </div>
       ))}
     </div>

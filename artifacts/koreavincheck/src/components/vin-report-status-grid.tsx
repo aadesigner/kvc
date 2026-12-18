@@ -26,6 +26,8 @@ type Props = {
   onMileageClick?: () => void;
   mileageManipulated?: boolean;
   mileageManipulatedLabel?: string;
+  /** Mileage value color class from `mileageColor().text`. */
+  mileageValueClass?: string;
   originLabel?: string | null;
   originFlagCode?: string | null;
   originEyebrow?: string;
@@ -55,6 +57,7 @@ export function VinReportStatusGrid({
   onMileageClick,
   mileageManipulated = false,
   mileageManipulatedLabel,
+  mileageValueClass,
   originLabel,
   flags,
   lead,
@@ -100,19 +103,27 @@ export function VinReportStatusGrid({
   const facts: KvdFact[] = [];
   if (odometerKm != null && odometerKm > 0) {
     const miles = formatMiles?.(odometerKm);
+    const mileageTone = mileageManipulated
+      ? "text-[var(--red-d)]"
+      : mileageValueClass;
     facts.push({
       key: "mileage",
       label: mileageLabel,
       value: (
         <button
           type="button"
-          className={cn("lnk !p-0 !font-extrabold", !onMileageClick && "pointer-events-none")}
+          className={cn(
+            "lnk !p-0 !font-extrabold !no-underline",
+            mileageTone,
+            !onMileageClick && "pointer-events-none",
+          )}
           onClick={onMileageClick}
         >
           {odometerKm.toLocaleString()} km
-          {miles ? <small className="!mt-0 !inline ml-1 opacity-70">{miles}</small> : null}
+          {miles ? <small className={cn("!mt-0 !inline ml-1", mileageTone ? "opacity-80" : "opacity-70")}>{miles}</small> : null}
         </button>
       ),
+      valueClass: mileageTone,
       ok: !mileageManipulated,
     });
   }

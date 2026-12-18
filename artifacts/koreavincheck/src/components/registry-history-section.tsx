@@ -1,20 +1,5 @@
 import { useState } from "react";
-import {
-  ClipboardList,
-  Gauge,
-  MapPin,
-  Wallet,
-  Calendar,
-  ChevronDown,
-  Shield,
-  Car,
-  FileWarning,
-  UserRound,
-  ClipboardCheck,
-  Ship,
-} from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { HistoryShowAllButton } from "@/components/history-show-all-button";
 import { VinReportSection, VinReportSectionHeader } from "@/components/vin-report-section";
@@ -54,78 +39,27 @@ type Props = {
   delay?: number;
 };
 
-const TYPE_VISUAL: Record<string, { icon: LucideIcon; dot: string; ring: string; badge: string }> = {
-  inspection: {
-    icon: ClipboardCheck,
-    dot: "bg-violet-500",
-    ring: "ring-violet-500/30",
-    badge: "bg-violet-500/10 text-violet-800 dark:text-violet-300",
-  },
-  owner_change: {
-    icon: UserRound,
-    dot: "bg-blue-500",
-    ring: "ring-blue-500/30",
-    badge: "bg-blue-500/10 text-blue-800 dark:text-blue-300",
-  },
-  insurance_event: {
-    icon: Shield,
-    dot: "bg-amber-500",
-    ring: "ring-amber-500/30",
-    badge: "bg-amber-500/10 text-amber-800 dark:text-amber-300",
-  },
-  new_car_delivery: {
-    icon: Car,
-    dot: "bg-emerald-500",
-    ring: "ring-emerald-500/30",
-    badge: "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
-  },
-  first_registration: {
-    icon: Car,
-    dot: "bg-emerald-500",
-    ring: "ring-emerald-500/30",
-    badge: "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
-  },
-  delivery: {
-    icon: Car,
-    dot: "bg-emerald-500",
-    ring: "ring-emerald-500/30",
-    badge: "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300",
-  },
-  registration_change: {
-    icon: ClipboardList,
-    dot: "bg-sky-500",
-    ring: "ring-sky-500/30",
-    badge: "bg-sky-500/10 text-sky-800 dark:text-sky-300",
-  },
-  recall: {
-    icon: FileWarning,
-    dot: "bg-red-500",
-    ring: "ring-red-500/30",
-    badge: "bg-red-500/10 text-red-800 dark:text-red-300",
-  },
-  no_insurance: {
-    icon: Shield,
-    dot: "bg-muted-foreground/70",
-    ring: "ring-muted-foreground/25",
-    badge: "bg-muted text-muted-foreground",
-  },
-  export: {
-    icon: Ship,
-    dot: "bg-teal-500",
-    ring: "ring-teal-500/30",
-    badge: "bg-teal-500/10 text-teal-800 dark:text-teal-300",
-  },
-};
+type EvTone = "red" | "blue" | "green" | "amber" | "violet" | "";
 
-const DEFAULT_VISUAL = {
-  icon: ClipboardList,
-  dot: "bg-violet-500",
-  ring: "ring-violet-500/30",
-  badge: "bg-violet-500/10 text-violet-800 dark:text-violet-300",
-};
-
-function typeVisual(type?: string | null) {
-  return TYPE_VISUAL[type ?? ""] ?? DEFAULT_VISUAL;
+function toneForType(type?: string | null, isRecallKind?: boolean): { tone: EvTone; flag?: boolean } {
+  if (isRecallKind || type === "recall") return { tone: "red", flag: true };
+  switch (type) {
+    case "insurance_event":
+    case "no_insurance":
+      return { tone: "amber" };
+    case "owner_change":
+    case "registration_change":
+    case "export":
+      return { tone: "blue" };
+    case "new_car_delivery":
+    case "first_registration":
+    case "delivery":
+      return { tone: "green" };
+    case "inspection":
+      return { tone: "violet" };
+    default:
+      return { tone: "" };
+  }
 }
 
 function EventDetails({
@@ -147,19 +81,15 @@ function EventDetails({
   if (!rows.length) return null;
 
   return (
-    <dl className="space-y-2 pt-2.5 border-t border-border/50">
+    <dl className="ev-dl">
       {rows.map((row, i) => (
         <div
           key={`${row.label}-${i}`}
-          className={cn(
-            "min-w-0",
-            /defect|description|details/i.test(row.label) && "sm:col-span-2",
-          )}
+          className={cn(/defect|description|details/i.test(row.label) && "sm:col-span-2")}
+          style={/defect|description|details/i.test(row.label) ? { gridColumn: "1 / -1" } : undefined}
         >
-          <dt className="text-[10px] font-normal text-muted-foreground mb-0.5">
-            {translateRegistryFieldLabel(t, row.label)}
-          </dt>
-          <dd className="text-xs font-normal text-foreground mt-0.5 whitespace-pre-wrap break-words leading-relaxed">
+          <dt>{translateRegistryFieldLabel(t, row.label)}</dt>
+          <dd>
             {isKoreanCountry(country) && (textContainsWon(row.value) || isRegistryAmountLabel(row.label)) ? (
               <KoreanWonAmount text={row.value} krwPerUsd={krwPerUsd} amountLabel={row.label} />
             ) : (
@@ -179,8 +109,6 @@ function RegistryEventCard({
   krwPerUsd,
   t,
   language,
-  index,
-  total,
   isLatest,
   isRecall,
 }: {
@@ -190,8 +118,6 @@ function RegistryEventCard({
   krwPerUsd?: number | null;
   t: Props["t"];
   language: Language;
-  index: number;
-  total: number;
   isLatest: boolean;
   isRecall?: boolean;
 }) {
@@ -209,8 +135,7 @@ function RegistryEventCard({
   const details = priced.rows;
   const displayAmount = priced.amount;
   const hasDetails = details.length > 0;
-  const visual = typeVisual(event.type);
-  const TypeIcon = visual.icon;
+  const { tone, flag } = toneForType(event.type, isRecall);
   const typeLabel = translateRegistryEventType(t, event.type, expanded.title ?? event.title, language);
   const subtitle = localizeRegistrySubtitle(t, language, event.subtitle, country, krwPerUsd);
   const normLabel = (value: string) =>
@@ -228,141 +153,89 @@ function RegistryEventCard({
     ? formatLocationLabel(event.location, language, countryLabels)
     : null;
   const date = localizeRegistryDate(language, event.date, vehicleYear, country);
-  const isLast = index === total - 1;
   const recallStatus = isRecall ? getRecallCompletionStatus(event) : null;
 
-  return (
-    <div className="relative pl-5">
-      <div
-        className={cn(
-          "absolute left-0 top-3.5 h-2.5 w-2.5 rounded-full border-2 border-background ring-2",
-          visual.dot,
-          visual.ring,
-        )}
-      />
-      {!isLast && <div className="absolute left-[4.5px] top-6 bottom-0 w-px bg-border" />}
-
-      <div className={cn("pb-3", isLast && "pb-0")}>
-        <div className="relative rounded-lg border border-border/70 bg-muted/15 overflow-hidden">
-          <button
-            type="button"
-            className={cn(
-              "w-full text-left px-3 py-2.5 transition-colors",
-              hasDetails && "hover:bg-muted/35 cursor-pointer",
-              !hasDetails && "cursor-default",
-            )}
-            onClick={() => hasDetails && setOpen((v) => !v)}
-            disabled={!hasDetails}
-            aria-expanded={hasDetails ? open : undefined}
-          >
-            <div className="flex items-start gap-2.5">
-              <div className={cn("h-7 w-7 rounded-md flex items-center justify-center shrink-0", visual.badge)}>
-                <TypeIcon className="h-3.5 w-3.5" />
-              </div>
-              <div className="flex-1 min-w-0 space-y-1">
-                <div className="flex items-start justify-between gap-2">
-                  <div className="min-w-0 space-y-0.5">
-                    {date && (
-                      <p className="text-[10px] font-normal text-muted-foreground flex items-center gap-1">
-                        <Calendar className="h-3 w-3 shrink-0" />
-                        {date}
-                      </p>
-                    )}
-                    <p className="text-xs font-medium text-foreground leading-snug">{typeLabel}</p>
-                    {recallStatus === "done" && (
-                      <Badge
-                        className="mt-1 max-w-full border-0 bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 text-[10px] px-1.5 py-0.5 font-medium leading-tight whitespace-normal text-left"
-                      >
-                        {t("recall_status_done")}
-                      </Badge>
-                    )}
-                    {recallStatus === "not_done" && (
-                      <Badge
-                        className="mt-1 max-w-full border-0 bg-amber-500/15 text-amber-900 dark:text-amber-300 text-[10px] px-1.5 py-0.5 font-medium leading-tight whitespace-normal text-left"
-                      >
-                        {t("recall_status_not_done")}
-                      </Badge>
-                    )}
-                  </div>
-                  <div className="flex flex-col items-end gap-1 shrink-0 pt-0.5">
-                    {isLatest && (
-                      <Badge variant="secondary" className="text-[10px] px-1.5 py-0 font-normal">
-                        {t("latest")}
-                      </Badge>
-                    )}
-                    {hasDetails && (
-                      <ChevronDown
-                        className={cn(
-                          "h-3.5 w-3.5 text-muted-foreground transition-transform",
-                          open && "rotate-180",
-                        )}
+  const body = (
+    <>
+      <div className="ev-row">
+        <div className="ev-main">
+          {date ? <div className="when">{date}</div> : null}
+          <div className="what">{typeLabel}</div>
+          {recallStatus === "done" ? (
+            <span className="pill ok !mt-1 !self-start">{t("recall_status_done")}</span>
+          ) : null}
+          {recallStatus === "not_done" ? (
+            <span className="pill warn !mt-1 !self-start">{t("recall_status_not_done")}</span>
+          ) : null}
+          {isLatest ? <span className="pill info !mt-1 !self-start">{t("latest")}</span> : null}
+          {showSubtitle ? (
+            <p className={cn("ev-sub", isRecall ? "line-clamp-4" : "line-clamp-2")}>{subtitle}</p>
+          ) : null}
+          {(event.mileage != null || displayAmount || location) ? (
+            <div className="ev-chips">
+              {event.mileage != null ? (
+                <span className="ev-chip">
+                  <b>{formatRegistryMileage(event.mileage)}</b>
+                </span>
+              ) : null}
+              {displayAmount ? (
+                <span className="ev-chip">
+                  <b>
+                    {isKoreanCountry(country) ? (
+                      <KoreanWonAmount
+                        text={displayAmount}
+                        krwPerUsd={krwPerUsd}
+                        amountLabel={event.type === "new_car_delivery" ? "New car list price" : undefined}
                       />
+                    ) : (
+                      event.amount
                     )}
-                  </div>
-                </div>
-
-                {showSubtitle && (
-                  <p
-                    className={cn(
-                      "text-[11px] font-normal text-muted-foreground leading-snug whitespace-pre-wrap break-words",
-                      // Recalls carry long defect text — show more on the card; full text in expand.
-                      isRecall ? "line-clamp-4" : "line-clamp-2",
-                    )}
-                  >
-                    {subtitle}
-                  </p>
-                )}
-
-                {(event.mileage != null || event.amount || location) && (
-                  <div className="flex flex-wrap gap-1.5 pt-0.5">
-                    {event.mileage != null && (
-                      <span className="inline-flex items-center gap-1 text-[10px] font-normal bg-background/70 border border-border/50 rounded-md px-1.5 py-0.5 tabular-nums text-muted-foreground">
-                        <Gauge className="h-2.5 w-2.5 shrink-0" />
-                        {formatRegistryMileage(event.mileage)}
-                      </span>
-                    )}
-                    {displayAmount && (
-                      <span className="inline-flex items-center gap-1 text-[10px] font-normal bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 rounded-md px-1.5 py-0.5">
-                        <Wallet className="h-2.5 w-2.5 shrink-0" />
-                        {isKoreanCountry(country) ? (
-                          <KoreanWonAmount
-                            text={displayAmount}
-                            krwPerUsd={krwPerUsd}
-                            amountLabel={event.type === "new_car_delivery" ? "New car list price" : undefined}
-                          />
-                        ) : (
-                          event.amount
-                        )}
-                      </span>
-                    )}
-                    {location && (
-                      <span className="inline-flex items-center gap-1 text-[10px] font-normal bg-background/70 border border-border/50 rounded-md px-1.5 py-0.5 max-w-full text-muted-foreground">
-                        <MapPin className="h-2.5 w-2.5 shrink-0" />
-                        <span className="truncate">{location}</span>
-                      </span>
-                    )}
-                  </div>
-                )}
-              </div>
+                  </b>
+                </span>
+              ) : null}
+              {location ? (
+                <span className="ev-chip">
+                  <span className="truncate">{location}</span>
+                </span>
+              ) : null}
             </div>
-          </button>
-
-          {hasDetails && open && (
-            <div className="px-3 pb-2.5 pt-0">
-              <EventDetails
-                event={{ ...event, title: expanded.title ?? event.title, details }}
-                country={country}
-                vehicleYear={vehicleYear}
-                krwPerUsd={krwPerUsd}
-                t={t}
-                language={language}
-              />
-            </div>
-          )}
+          ) : null}
         </div>
+        {hasDetails ? (
+          <span className="ev-toggle" aria-hidden>
+            <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", open && "rotate-180")} />
+          </span>
+        ) : null}
       </div>
-    </div>
+      {hasDetails && open ? (
+        <div className="ev-detail">
+          <EventDetails
+            event={{ ...event, title: expanded.title ?? event.title, details }}
+            country={country}
+            vehicleYear={vehicleYear}
+            krwPerUsd={krwPerUsd}
+            t={t}
+            language={language}
+          />
+        </div>
+      ) : null}
+    </>
   );
+
+  if (hasDetails) {
+    return (
+      <button
+        type="button"
+        className={cn("ev", tone, flag && "flag", open && "ev-open")}
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+      >
+        {body}
+      </button>
+    );
+  }
+
+  return <div className={cn("ev", tone, flag && "flag")}>{body}</div>;
 }
 
 export function RegistryHistorySection({
@@ -385,8 +258,7 @@ export function RegistryHistorySection({
   const visibleEvents = sliceForHistoryPreview(sortedEvents, expanded);
   const isRecall = kind === "recall";
   const isEvents = kind === "events";
-  const HeaderIcon = isRecall ? FileWarning : ClipboardList;
-  const accent = isRecall ? "rose" as const : isEvents ? "sky" as const : "purple" as const;
+  const accent = isRecall ? ("rose" as const) : isEvents ? ("sky" as const) : ("purple" as const);
   const titleKey = isRecall
     ? "report_recall_history"
     : isEvents
@@ -402,21 +274,20 @@ export function RegistryHistorySection({
     <VinReportSection className={className} accent={accent}>
       <VinReportSectionHeader
         variant={variant === "public" ? "public" : "report"}
-        icon={HeaderIcon}
         accent={accent}
         title={t(titleKey)}
         subtitle={variant === "report" ? t(noteKey) : undefined}
         trailing={
-          <Badge variant="secondary" className="text-xs shrink-0">
+          <span className={cn("pill tabular-nums", isRecall ? "warn" : "neutral")}>
             {formatRegistryEventsCount(t, sortedEvents.length)}
-          </Badge>
+          </span>
         }
       />
-      <div className="px-4 py-3">
-        {variant === "public" && (
-          <p className="text-[11px] text-muted-foreground mb-2.5 leading-snug">{t(noteKey)}</p>
-        )}
-        <div className="space-y-0">
+      <div>
+        {variant === "public" ? (
+          <p className="m-0 mb-3 text-[13px] text-[var(--muted)] leading-snug">{t(noteKey)}</p>
+        ) : null}
+        <div className="road road-tight">
           {visibleEvents.map((event, i) => (
             <RegistryEventCard
               key={`${event.type}-${event.date}-${i}`}
@@ -426,8 +297,6 @@ export function RegistryHistorySection({
               krwPerUsd={krwPerUsd}
               t={t}
               language={language}
-              index={i}
-              total={visibleEvents.length}
               isLatest={i === 0 && sortedEvents.length > 1}
               isRecall={isRecall}
             />
@@ -438,7 +307,6 @@ export function RegistryHistorySection({
           expanded={expanded}
           onToggle={() => setExpanded((v) => !v)}
           t={t}
-          className="mt-2"
         />
       </div>
     </VinReportSection>

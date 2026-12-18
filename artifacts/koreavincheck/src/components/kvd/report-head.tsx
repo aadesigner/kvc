@@ -6,7 +6,13 @@ import { KvdIcon } from "@/components/kvd/sprite";
 import { dashboardPath } from "@/lib/dashboard-nav";
 import { cn } from "@/lib/utils";
 
-export type ReportFact = { label: string; value: string; tone?: "bad" | "ok" };
+export type ReportFact = {
+  label: string;
+  value: string;
+  tone?: "bad" | "ok";
+  /** Optional color class for the value (e.g. mileage tier). */
+  valueClass?: string;
+};
 
 const INTL_LOCALE: Record<string, string> = { en: "en-GB", ru: "ru-RU", ar: "ar-u-nu-latn" };
 
@@ -105,7 +111,7 @@ export function ReportHead({
             {facts.map((f) => (
               <div key={f.label} className={cn(f.tone)}>
                 <dt>{f.label}</dt>
-                <dd>{f.value}</dd>
+                <dd className={f.valueClass}>{f.value}</dd>
               </div>
             ))}
           </dl>

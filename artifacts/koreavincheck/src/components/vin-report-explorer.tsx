@@ -13,7 +13,7 @@ export type VinReportNavItem = {
   show?: boolean;
 };
 
-type SideFact = { label: string; value: string };
+type SideFact = { label: string; value: string; valueClass?: string };
 
 type Props = {
   title: string;
@@ -121,7 +121,7 @@ export function VinReportExplorer({
                 {facts.map((f) => (
                   <div key={f.label}>
                     <dt>{f.label}</dt>
-                    <dd>{f.value}</dd>
+                    <dd className={f.valueClass}>{f.value}</dd>
                   </div>
                 ))}
               </dl>

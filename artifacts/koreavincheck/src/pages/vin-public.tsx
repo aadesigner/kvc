@@ -1026,19 +1026,25 @@ export default function VinPublic({ params }: Props) {
         {(() => {
           const explorerNav: VinReportNavItem[] = [
             { id: "vin-report-overview", label: t("kv_sr_tab_sum"), icon: "shield", badge: accidentSignals > 0 ? accidentSignals : "✓", tone: accidentSignals > 0 ? "r" : "g" },
+            { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: true },
             { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: data.isUnlocked && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
             { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: data.isUnlocked && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
             { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && data.isUnlocked, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
             { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection, badge: data.ownerCount ?? null, tone: isHighOwnerCount(data.ownerCount) ? "r" : "n" },
             { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: showSafetySection, badge: (data.salvage || data.stolen) ? "!" : "✓", tone: (data.salvage || data.stolen) ? "r" : "g" },
-            { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: data.isUnlocked },
           ];
           const sideFacts = [
-            odometer != null ? { label: t("kv_sr_f_mileage"), value: `${odometer.toLocaleString()} km` } : null,
+            odometer != null
+              ? {
+                  label: t("kv_sr_f_mileage"),
+                  value: `${odometer.toLocaleString()} km`,
+                  valueClass: mileageRollback ? "text-[#FF8A94]" : odoCol?.textOnDark,
+                }
+              : null,
             data.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
             data.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
             data.year ? { label: t("year"), value: String(data.year) } : null,
-          ].filter((f): f is { label: string; value: string } => f != null);
+          ].filter((f): f is { label: string; value: string; valueClass?: string } => f != null);
 
           const body = (
             <>
@@ -1088,6 +1094,7 @@ export default function VinPublic({ params }: Props) {
               }
               mileageManipulated={mileageRollback}
               mileageManipulatedLabel={t("mileage_manipulated_badge")}
+              mileageValueClass={odoCol?.text}
               originLabel={fmtCountry(data.country)}
               originFlagCode={resolveCountryIso2(data.country)?.toLowerCase() ?? null}
               originEyebrow={t("country")}
@@ -1132,6 +1139,19 @@ export default function VinPublic({ params }: Props) {
           ) : null}
         </VinReportHero>
         </div>
+
+        <ReportReveal delay={0.1} y={12}>
+          <div id="vin-report-specs" className={cn(data.isUnlocked && "rx-panel scroll-mt-24")}>
+            <VinReportSection accent="sky">
+              <VinReportSectionHeader
+                icon={Car}
+                accent="sky"
+                title={t("report_specs")}
+              />
+              <VehicleIdentitySheet fields={vehicleSpecFields} />
+            </VinReportSection>
+          </div>
+        </ReportReveal>
 
         {data.isUnlocked && shouldShowReportTimeline(timelineEvents) ? (
           <div id="vin-report-timeline" className="rx-panel scroll-mt-24">
@@ -1814,19 +1834,6 @@ export default function VinPublic({ params }: Props) {
 
               </>
             )}
-
-            <ReportReveal delay={0.1} y={12}>
-              <div id="vin-report-specs" className={cn(data.isUnlocked && "rx-panel scroll-mt-24")}>
-              <VinReportSection accent="sky">
-                <VinReportSectionHeader
-                  icon={Car}
-                  accent="sky"
-                  title={t("report_specs")}
-                />
-                <VehicleIdentitySheet fields={vehicleSpecFields} />
-              </VinReportSection>
-              </div>
-            </ReportReveal>
 
         </div>
 

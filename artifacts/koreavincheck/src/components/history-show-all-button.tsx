@@ -21,12 +21,7 @@ export function HistoryShowAllButton({ total, expanded, onToggle, t, className }
     <button
       type="button"
       onClick={onToggle}
-      className={cn(
-        "group w-full flex items-center justify-center gap-1.5 rounded-lg border border-primary/20",
-        "bg-primary/5 hover:bg-primary/10 text-primary text-xs font-semibold",
-        "py-2 px-3 transition-colors",
-        className,
-      )}
+      className={cn("hist-more", className)}
     >
       <span>{label}</span>
       <ChevronDown

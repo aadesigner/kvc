@@ -972,7 +972,16 @@ export default function VinResult({ params }: Props) {
   const headFacts: ReportFact[] = isPendingManual
     ? []
     : [
-        odometer ? { label: t("kv_rp_f_mileage"), value: `${odometer.toLocaleString(language === "ar" ? "en" : language)} km` } : null,
+        odometer
+          ? {
+              label: t("kv_rp_f_mileage"),
+              value: `${odometer.toLocaleString(language === "ar" ? "en" : language)} km`,
+              valueClass: mileageRollback
+                ? "text-[var(--red-d)]"
+                : odoCol?.text,
+              tone: mileageRollback ? ("bad" as const) : undefined,
+            }
+          : null,
         firstRegistration
           ? {
               label: t("kv_rp_f_first_reg"),
@@ -1087,15 +1096,21 @@ export default function VinResult({ params }: Props) {
       {(() => {
         const explorerNav: VinReportNavItem[] = [
           { id: "vin-report-overview", label: t("kv_sr_tab_sum"), icon: "shield", badge: accidentSignals > 0 ? accidentSignals : "✓", tone: accidentSignals > 0 ? "r" : "g" },
+          { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: !isPendingManual },
           { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: !isPendingManual && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
           { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: !isPendingManual && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
           { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && !isPendingManual, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
           { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection && !isPendingManual, badge: data?.ownerCount ?? null, tone: isHighOwnerCount(data?.ownerCount) ? "r" : "n" },
           { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: !isPendingManual && showSafetySection, badge: (data?.isSalvage || data?.isStolen) ? "!" : "✓", tone: (data?.isSalvage || data?.isStolen) ? "r" : "g" },
-          { id: "vin-report-specs", label: t("kv_sr_tab_spec"), icon: "car", show: !isPendingManual },
         ];
         const sideFacts = [
-          odometer != null ? { label: t("kv_sr_f_mileage"), value: `${odometer.toLocaleString()} km` } : null,
+          odometer != null
+            ? {
+                label: t("kv_sr_f_mileage"),
+                value: `${odometer.toLocaleString()} km`,
+                valueClass: mileageRollback ? "text-[#FF8A94]" : odoCol?.textOnDark,
+              }
+            : null,
           data?.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
           data?.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
           data?.year ? { label: t("year"), value: String(data.year) } : null,
@@ -1142,6 +1157,7 @@ export default function VinResult({ params }: Props) {
             }
             mileageManipulated={mileageRollback}
             mileageManipulatedLabel={t("mileage_manipulated_badge")}
+            mileageValueClass={odoCol?.text}
             originLabel={fmtCountry(data?.country)}
             originFlagCode={resolveCountryIso2(data?.country)?.toLowerCase() ?? null}
             originEyebrow={t("country")}
@@ -1195,6 +1211,47 @@ export default function VinResult({ params }: Props) {
 
       {isPendingManual ? (
         <PendingVinSearchPanel />
+      ) : null}
+
+      {!isPendingManual ? (
+        <ReportReveal delay={0.05} y={16}>
+          <div id="vin-report-specs" className="rx-panel scroll-mt-24">
+            <VinReportSection accent="sky">
+              <VinReportSectionHeader icon={Car} accent="sky" title={t("vehicle_info")} />
+              <VehicleIdentitySheet
+                fields={[
+                  { key: "make", label: t("make"), value: data?.make },
+                  { key: "model", label: t("model"), value: data?.model },
+                  { key: "year", label: t("year"), value: data?.year ? String(data.year) : null },
+                  { key: "trim", label: t("trim_generation"), value: data?.trim },
+                  { key: "fuel", label: t("fuel_type"), value: translateFuelType(t, data?.fuelType) ?? cleanLabel(data?.fuelType) },
+                  { key: "transmission", label: t("transmission"), value: translateValue(data?.transmission, TRANSMISSION_KEYS, t) },
+                  { key: "country", label: t("country"), value: fmtCountry(data?.country) },
+                  { key: "engine", label: t("engine"), value: data?.engine },
+                  { key: "hp", label: t("hp"), value: data?.hp ? `${data.hp} hp` : null },
+                  {
+                    key: "body",
+                    label: t("body_type"),
+                    value:
+                      translateValue(data?.bodyType, BODY_KEYS, t)
+                      ?? translateKoreanProviderText(t, data?.bodyType ?? "")
+                      ?? cleanLabel(data?.bodyType),
+                  },
+                  {
+                    key: "color",
+                    label: t("color"),
+                    value:
+                      translateColor(t, data?.color)
+                      ?? translateKoreanProviderText(t, data?.color ?? "")
+                      ?? cleanLabel(data?.color)
+                      ?? data?.color,
+                  },
+                  { key: "cylinders", label: t("cylinders"), value: data?.cylinders ? `${data.cylinders} cyl` : null },
+                ]}
+              />
+            </VinReportSection>
+          </div>
+        </ReportReveal>
       ) : null}
 
       {!isPendingManual && shouldShowReportTimeline(timelineEvents) ? (
@@ -1648,7 +1705,7 @@ export default function VinResult({ params }: Props) {
               title={t("auction_history")}
               trailing={
                 auctionHistory && auctionHistory.length > 0 ? (
-                  <span className="pill neutral tabular-nums">{auctionHistory.length}</span>
+                  <span className="pill info tabular-nums">{auctionHistory.length}</span>
                 ) : null
               }
             />
@@ -1748,48 +1805,6 @@ export default function VinResult({ params }: Props) {
               reveal={{ inView: true }}
             />
           )}
-
-        {/* Specs last — matches sample / sidebar order */}
-        {!isPendingManual ? (
-          <ReportReveal delay={0.05} y={16}>
-            <div id="vin-report-specs" className="rx-panel scroll-mt-24">
-            <VinReportSection accent="sky">
-              <VinReportSectionHeader icon={Car} accent="sky" title={t("vehicle_info")} />
-              <VehicleIdentitySheet
-                fields={[
-                  { key: "make", label: t("make"), value: data?.make },
-                  { key: "model", label: t("model"), value: data?.model },
-                  { key: "year", label: t("year"), value: data?.year ? String(data.year) : null },
-                  { key: "trim", label: t("trim_generation"), value: data?.trim },
-                  { key: "fuel", label: t("fuel_type"), value: translateFuelType(t, data?.fuelType) ?? cleanLabel(data?.fuelType) },
-                  { key: "transmission", label: t("transmission"), value: translateValue(data?.transmission, TRANSMISSION_KEYS, t) },
-                  { key: "country", label: t("country"), value: fmtCountry(data?.country) },
-                  { key: "engine", label: t("engine"), value: data?.engine },
-                  { key: "hp", label: t("hp"), value: data?.hp ? `${data.hp} hp` : null },
-                  {
-                    key: "body",
-                    label: t("body_type"),
-                    value:
-                      translateValue(data?.bodyType, BODY_KEYS, t)
-                      ?? translateKoreanProviderText(t, data?.bodyType ?? "")
-                      ?? cleanLabel(data?.bodyType),
-                  },
-                  {
-                    key: "color",
-                    label: t("color"),
-                    value:
-                      translateColor(t, data?.color)
-                      ?? translateKoreanProviderText(t, data?.color ?? "")
-                      ?? cleanLabel(data?.color)
-                      ?? data?.color,
-                  },
-                  { key: "cylinders", label: t("cylinders"), value: data?.cylinders ? `${data.cylinders} cyl` : null },
-                ]}
-              />
-            </VinReportSection>
-            </div>
-          </ReportReveal>
-        ) : null}
 
         </div>
 
