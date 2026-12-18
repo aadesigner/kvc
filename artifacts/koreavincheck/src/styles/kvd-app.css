@@ -77,7 +77,16 @@
 .kvd .ac-pending-t b{display:block;font:700 14px var(--mono);letter-spacing:.04em;overflow:hidden;text-overflow:ellipsis}
 .kvd .ac-check .vin-form{margin:0;max-width:none}
 .kvd .ac-out{background:none;border:0;cursor:pointer;font:700 14px var(--sans);text-align:start}
-@media (max-width:600px){.kvd .ac-grid-3{grid-template-columns:1fr}.kvd .ac-pending{flex-wrap:wrap}}
+@media (max-width:900px){
+  .kvd .ac-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .kvd .ac-grid-3 .ac-check{grid-column:1/-1}
+  .kvd .ac-grid-3 .ac-stat,
+  .kvd .ac-grid-3 .ac-stat:last-child{grid-column:auto}
+}
+@media (max-width:600px){
+  .kvd .ac-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .kvd .ac-pending{flex-wrap:wrap}
+}
 
 /* ---- content pages (legal / guides) ---- */
 .kvd .legal .updated{font:600 12px var(--mono);letter-spacing:.08em;color:var(--muted);margin:0 0 6px;text-transform:uppercase}

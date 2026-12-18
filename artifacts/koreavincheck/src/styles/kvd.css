@@ -2363,8 +2363,9 @@
   .kvd .ac-tabbar a.buy{align-self:center;justify-self:center;width:46px;height:46px;padding:0;justify-content:center;border-radius:15px;background:var(--grad);color:#fff;overflow:visible}
 }
 @media (max-width:600px){
-  .kvd .ac-grid{grid-template-columns:1fr 1fr}
-  .kvd .ac-grid .ac-stat:last-child{grid-column:1/-1}
+  .kvd .ac-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .kvd .ac-grid .ac-check{grid-column:1/-1}
+  .kvd .ac-grid .ac-stat:last-child{grid-column:auto}
   .kvd .ac-sec{padding:16px}
   .kvd .ac-sh{flex-wrap:wrap}
   .kvd .ac-rep{grid-template-columns:76px minmax(0,1fr);gap:4px 12px;padding:10px}
