@@ -192,8 +192,8 @@ const EMAIL_MERGE_PATCHES = [
 ];
 
 const PRICING_DATA_PATCHES = [
-  // Single report: $13.99 sale, $24.99 list. Does not touch payment rows or pack prices.
-  `UPDATE pricing SET currency = 'USD' WHERE currency IS DISTINCT FROM 'USD'`,
+  // Single report: €13.99 sale, €24.99 list. POK only accepts ALL|EUR. Does not touch payment rows or pack prices.
+  `UPDATE pricing SET currency = 'EUR' WHERE currency IS DISTINCT FROM 'EUR'`,
   `UPDATE pricing SET discount_price = 13.99 WHERE ABS(discount_price - 15.99) < 0.011 OR ABS(discount_price - 15.9) < 0.011 OR ABS(discount_price - 14.99) < 0.011 OR ABS(discount_price - 14.9) < 0.011 OR ABS(discount_price - 15) < 0.011 OR ABS(discount_price - 9.9) < 0.011 OR ABS(discount_price - 19.99) < 0.011`,
   `UPDATE pricing SET base_price = 24.99 WHERE ABS(base_price - 12.99) < 0.011 OR ABS(base_price - 29.9) < 0.011 OR ABS(base_price - 30) < 0.011 OR ABS(base_price - 29.99) < 0.011`,
 ];

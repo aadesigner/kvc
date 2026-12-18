@@ -240,6 +240,12 @@ export type CreatePokOrderInput = {
   config?: PokConfig;
 };
 
+/** POK SDK orders only accept ALL or EUR — never USD (docs.pokpay.io). */
+export function toPokCurrencyCode(currency: string | null | undefined): "EUR" | "ALL" {
+  const c = (currency ?? "").trim().toUpperCase();
+  return c === "ALL" ? "ALL" : "EUR";
+}
+
 export async function createPokSdkOrder(input: CreatePokOrderInput): Promise<PokSdkOrder> {
   const config = input.config ?? (await resolvePokConfig());
   if (!config) throw new Error("POK_NOT_CONFIGURED");
@@ -251,6 +257,7 @@ export async function createPokSdkOrder(input: CreatePokOrderInput): Promise<Pok
   // POK CreateSdkOrderPayload types `amount` as string; send a clean 2-decimal value.
   // Omit `products` — amount alone is valid per docs and matches the path that works for full-price orders.
   const amountValue = amount.toFixed(2);
+  const currencyCode = toPokCurrencyCode(input.currencyCode);
 
   const body = await pokFetch<PokEnvelope<{ sdkOrder?: PokSdkOrder; id?: string }>>(
     config,
@@ -259,7 +266,7 @@ export async function createPokSdkOrder(input: CreatePokOrderInput): Promise<Pok
       method: "POST",
       body: JSON.stringify({
         amount: amountValue,
-        currencyCode: input.currencyCode,
+        currencyCode,
         autoCapture: true,
         shippingCost: 0,
         description: input.description,

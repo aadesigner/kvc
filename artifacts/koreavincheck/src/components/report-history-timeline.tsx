@@ -41,6 +41,7 @@ const TYPE_LABEL_KEY: Record<TimelineEventType, string> = {
   registry: "report_timeline_registry",
 };
 
+/** Solid fills — legend chips + popover accents. */
 const TYPE_DOT: Record<TimelineEventType, string> = {
   production: "bg-slate-500 dark:bg-slate-300",
   accident: "bg-red-500",
@@ -50,6 +51,18 @@ const TYPE_DOT: Record<TimelineEventType, string> = {
   auction: "bg-violet-500",
   owner: "bg-sky-500",
   registry: "bg-teal-500",
+};
+
+/** Chart markers: white core + colored ring (matches kvd sample-report dots). */
+const TYPE_MARKER_RING: Record<TimelineEventType, string> = {
+  production: "border-slate-400 bg-white dark:border-slate-300",
+  accident: "border-[#E63946] bg-white",
+  insurance: "border-amber-500 bg-white",
+  mileage: "border-[#2F5BEA] bg-white",
+  service: "border-emerald-500 bg-white",
+  auction: "border-[#7C4DFF] bg-white",
+  owner: "border-sky-500 bg-white",
+  registry: "border-teal-500 bg-white",
 };
 
 function defaultEnabledTypes(present: TimelineEventType[]): Set<TimelineEventType> {
@@ -625,7 +638,12 @@ type PlotMarker = {
   y: number;
 };
 
-function mergeMarkersByProximity(markers: PlotMarker[], zoomScale: number): PlotMarker[] {
+function mergeMarkersByProximity(
+  markers: PlotMarker[],
+  zoomScale: number,
+  series: MileagePoint[],
+  axisMax: number,
+): PlotMarker[] {
   if (markers.length <= 1) return markers;
   // Quadratic falloff — by ~1.5–2× nearby dates already split if there is room.
   const threshold = PROXIMITY_X_THRESHOLD / Math.pow(Math.max(zoomScale, 1), 2);
@@ -655,8 +673,10 @@ function mergeMarkersByProximity(markers: PlotMarker[], zoomScale: number): Plot
           MARKER_TYPE_ORDER.indexOf(a.type) - MARKER_TYPE_ORDER.indexOf(b.type) ||
           a.id.localeCompare(b.id),
       );
+    // Average X for the cluster, but always snap Y onto the mileage line (never average off-path).
     const x = group.reduce((sum, g) => sum + g.x, 0) / group.length;
-    const y = group.reduce((sum, g) => sum + g.y, 0) / group.length;
+    const avgSortKey = events.reduce((sum, e) => sum + e.sortKey, 0) / Math.max(1, events.length);
+    const y = yOf(interpolateKm(avgSortKey, series), axisMax);
     return {
       id: group
         .map((g) => g.id)
@@ -1106,22 +1126,21 @@ function TimelineMarker({
         >
           <span
             className={cn(
-              "relative flex items-center justify-center rounded-full",
-              "ring-[2.5px] ring-background shadow-md shadow-black/10",
+              "relative flex items-center justify-center rounded-full border-[2.5px]",
+              "shadow-[0_2px_8px_-2px_rgba(11,16,32,.28)]",
               "transition-transform duration-150",
               open ? "scale-110" : "group-hover:scale-105",
               clustered
-                ? "h-5 w-5 sm:h-6 sm:w-6 bg-primary"
+                ? "h-5 w-5 border-[#2F5BEA] bg-[#2F5BEA] sm:h-6 sm:w-6"
                 : accident
-                  ? "h-4 w-4 sm:h-[1.125rem] sm:w-[1.125rem]"
+                  ? cn("h-4 w-4 sm:h-[1.125rem] sm:w-[1.125rem]", TYPE_MARKER_RING.accident)
                   : markerType === "production"
-                    ? "h-2.5 w-2.5 sm:h-3 sm:w-3 bg-slate-400 dark:bg-slate-300"
-                    : "h-3 w-3 sm:h-3.5 sm:w-3.5",
-              !clustered && markerType !== "production" && TYPE_DOT[markerType],
+                    ? cn("h-2.5 w-2.5 sm:h-3 sm:w-3", TYPE_MARKER_RING.production)
+                    : cn("h-3 w-3 sm:h-3.5 sm:w-3.5", TYPE_MARKER_RING[markerType]),
             )}
           >
             {clustered ? (
-              <span className="text-[9px] font-bold leading-none tabular-nums text-primary-foreground sm:text-[10px]">
+              <span className="text-[9px] font-bold leading-none tabular-nums text-white sm:text-[10px]">
                 {bubbleCount}
               </span>
             ) : null}
@@ -1323,7 +1342,9 @@ export function ReportHistoryTimeline({
     const max = events[events.length - 1]!.sortKey;
     const span = Math.max(0, max - min);
     const series = buildMileageSeries(events);
-    const maxKm = Math.max(0, ...series.map((p) => p.km), ...events.map((e) => e.mileage ?? 0));
+    // Axis follows the mileage line only — registry/service km must not inflate the scale
+    // (markers sit on the line; their own odometer stays in the popover).
+    const maxKm = Math.max(0, ...series.map((p) => p.km));
     const axisMax = maxKm > 0 ? maxKm : 1;
 
     const startYear = Number(events[0]!.dayKey.slice(0, 4));
@@ -1356,9 +1377,9 @@ export function ReportHistoryTimeline({
       .filter((group) => shouldShowTimelineMarkerGroup(group, { latestMileageDay }))
       .map((group) => {
         const lead = group[0]!;
-        const km =
-          Math.max(0, ...group.map((e) => (e.mileage != null && e.mileage > 0 ? e.mileage : 0)))
-          || interpolateKm(lead.sortKey, series);
+        // Always plot on the mileage polyline — event odometer can disagree with the
+        // official mileage series (registry/service) and used to float dots off the line.
+        const km = interpolateKm(lead.sortKey, series);
         const x = Math.min(VIEW_W - PAD.r, Math.max(PAD.l, xOf(lead.sortKey, min, span)));
         const y = yOf(km, axisMax);
         return {
@@ -1379,6 +1400,8 @@ export function ReportHistoryTimeline({
       lineD,
       areaD,
       markers,
+      series,
+      axisMax,
     };
   }, [events]);
 
@@ -1404,7 +1427,7 @@ export function ReportHistoryTimeline({
         return { ...marker, events: kept, id: kept.map((e) => e.id).join("+") };
       })
       .filter((m): m is PlotMarker => m != null);
-    return mergeMarkersByProximity(filtered, chartZoomUi.zoom.scale);
+    return mergeMarkersByProximity(filtered, chartZoomUi.zoom.scale, layout.series, layout.axisMax);
   }, [layout, events, enabledTypes, chartZoomUi.zoom.scale]);
 
   if (!layout || events.length === 0) return null;
@@ -1434,10 +1457,15 @@ export function ReportHistoryTimeline({
             aria-hidden
           >
             <defs>
-              <linearGradient id={opts.gradientId} x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="hsl(var(--primary))" stopOpacity="0.2" />
-                <stop offset="55%" stopColor="hsl(var(--primary))" stopOpacity="0.06" />
-                <stop offset="100%" stopColor="hsl(var(--primary))" stopOpacity="0" />
+              <linearGradient id={`${opts.gradientId}-fill`} x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stopColor="#2F5BEA" stopOpacity="0.18" />
+                <stop offset="55%" stopColor="#2F5BEA" stopOpacity="0.05" />
+                <stop offset="100%" stopColor="#2F5BEA" stopOpacity="0" />
+              </linearGradient>
+              <linearGradient id={`${opts.gradientId}-stroke`} x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stopColor="#E63946" />
+                <stop offset="55%" stopColor="#7C4DFF" />
+                <stop offset="100%" stopColor="#2F5BEA" />
               </linearGradient>
             </defs>
 
@@ -1449,7 +1477,7 @@ export function ReportHistoryTimeline({
                 x2={VIEW_W - PAD.r}
                 y1={(tick.topPct / 100) * VIEW_H}
                 y2={(tick.topPct / 100) * VIEW_H}
-                className="stroke-border/25"
+                stroke="#E6E8EF"
                 strokeWidth="1"
                 vectorEffect="non-scaling-stroke"
               />
@@ -1460,8 +1488,8 @@ export function ReportHistoryTimeline({
               x2={VIEW_W - PAD.r}
               y1={layout.baselineY}
               y2={layout.baselineY}
-              className="stroke-foreground/12"
-              strokeWidth="1"
+              stroke="#E6E8EF"
+              strokeWidth="1.25"
               vectorEffect="non-scaling-stroke"
             />
 
@@ -1474,35 +1502,24 @@ export function ReportHistoryTimeline({
                   x2={x}
                   y1={layout.baselineY}
                   y2={layout.baselineY + 5}
-                  className="stroke-foreground/18"
+                  stroke="#C3CAD7"
                   strokeWidth="1"
                   vectorEffect="non-scaling-stroke"
                 />
               );
             })}
 
-            {layout.areaD ? <path d={layout.areaD} fill={`url(#${opts.gradientId})`} /> : null}
+            {layout.areaD ? <path d={layout.areaD} fill={`url(#${opts.gradientId}-fill)`} /> : null}
             {layout.lineD ? (
-              <>
-                <path
-                  d={layout.lineD}
-                  className="stroke-primary/20"
-                  fill="none"
-                  strokeWidth="7"
-                  strokeLinejoin="round"
-                  strokeLinecap="round"
-                  vectorEffect="non-scaling-stroke"
-                />
-                <path
-                  d={layout.lineD}
-                  className="stroke-primary"
-                  fill="none"
-                  strokeWidth="2.5"
-                  strokeLinejoin="round"
-                  strokeLinecap="round"
-                  vectorEffect="non-scaling-stroke"
-                />
-              </>
+              <path
+                d={layout.lineD}
+                fill="none"
+                stroke={`url(#${opts.gradientId}-stroke)`}
+                strokeWidth="3.5"
+                strokeLinejoin="round"
+                strokeLinecap="round"
+                vectorEffect="non-scaling-stroke"
+              />
             ) : null}
           </svg>
 
@@ -1593,7 +1610,7 @@ export function ReportHistoryTimeline({
   };
 
   const legend = presentTypes.length > 0 ? (
-    <div className="flex flex-wrap items-center gap-1.5 border-t border-border/40 px-3 py-2.5 sm:gap-2 sm:px-5">
+    <div className="flex flex-wrap items-center gap-1.5 border-t border-[var(--line,#E6E8EF)] px-3 py-2.5 sm:gap-2 sm:px-5">
       <p className="sr-only">{t("report_timeline_filter_hint")}</p>
       {presentTypes.map((type) => {
         const on = enabledTypes.has(type);
@@ -1605,15 +1622,15 @@ export function ReportHistoryTimeline({
             onClick={() => toggleType(type)}
             className={cn(
               "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1",
-              "text-[11px] font-medium transition-colors sm:text-xs",
+              "text-[11px] font-semibold tracking-tight transition-colors sm:text-xs",
               on
-                ? "bg-muted/70 text-foreground ring-1 ring-border/70"
-                : "text-muted-foreground/50 hover:bg-muted/40 hover:text-muted-foreground",
+                ? "bg-[#F4F6FB] text-[var(--ink,#0B1020)] ring-1 ring-[var(--line,#E6E8EF)]"
+                : "text-muted-foreground/45 hover:bg-[#F4F6FB]/70 hover:text-muted-foreground",
             )}
           >
             <span
               className={cn(
-                "h-2 w-2 shrink-0 rounded-full transition-opacity",
+                "h-2 w-2 shrink-0 rounded-full border-2 border-white shadow-sm transition-opacity",
                 TYPE_DOT[type],
                 !on && "opacity-30",
               )}
@@ -1633,8 +1650,8 @@ export function ReportHistoryTimeline({
         className,
       )}
     >
-      <div className="flex items-center justify-between gap-3 border-b border-border/40 px-3 py-2.5 sm:px-5 sm:py-3">
-        <h2 className="text-sm font-semibold tracking-tight text-foreground">
+      <div className="flex items-center justify-between gap-3 border-b border-[var(--line,#E6E8EF)] px-3 py-2.5 sm:px-5 sm:py-3">
+        <h2 className="text-sm font-bold tracking-tight text-[var(--ink,#0B1020)]">
           {t("report_timeline_title")}
         </h2>
         <div className="flex items-center gap-1.5">

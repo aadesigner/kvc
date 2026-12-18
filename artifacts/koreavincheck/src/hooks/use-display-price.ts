@@ -40,8 +40,8 @@ export function useDisplayPrice(): DisplayPriceResult {
   // Match server: always show catalog defaults when `/api/payments/current-pricing` is slow or unreachable.
   const active = pricing ?? DEFAULT_PRICING;
 
-  const currency = "USD";
-  const currencySymbol = "$";
+  const currency = (active.currency || DEFAULT_PRICING.currency).toUpperCase();
+  const currencySymbol = currency === "EUR" ? "€" : currency === "USD" ? "$" : currency;
 
   const fmtPrice = (amount: number): string => formatDisplayPrice(amount, currencySymbol);
 

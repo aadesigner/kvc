@@ -2,6 +2,6 @@
 export const DEFAULT_PRICING = {
   basePrice: 24.99,
   discountPrice: 13.99,
-  currency: "USD" as const,
+  currency: "EUR" as const,
   discountEnabled: true,
 };

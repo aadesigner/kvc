@@ -2456,7 +2456,7 @@ router.patch("/admin/pricing", requireAdmin, async (req, res) => {
         ...updates,
         basePrice: normalized.basePrice,
         discountPrice: normalized.discountPrice,
-        currency: "USD",
+        currency: "EUR",
         updatedAt: new Date(),
       })
       .where(eq(pricingTable.id, existing.id))
@@ -2467,7 +2467,7 @@ router.patch("/admin/pricing", requireAdmin, async (req, res) => {
     const [created] = await db.insert(pricingTable).values({
       basePrice: normalized.basePrice,
       discountPrice: normalized.discountPrice,
-      currency: "USD",
+      currency: "EUR",
       discountEnabled: updates.discountEnabled ?? true,
     }).returning();
     invalidatePricingCache();

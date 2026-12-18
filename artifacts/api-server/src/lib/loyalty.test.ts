@@ -46,12 +46,12 @@ describe("loyalty ladder", () => {
     expect(steps[2]).toMatchObject({ level: 2, price: 11.99, status: "upcoming" });
   });
 
-  it("marks floor as current once the dollar steps reach $10.99", () => {
-    const snap = buildLoyaltySnapshot(12, 13.99, "USD");
+  it("marks floor as current once the euro steps reach €10.99", () => {
+    const snap = buildLoyaltySnapshot(12, 13.99, "EUR");
     expect(snap.nextPrice).toBe(10.99);
     expect(snap.atFloor).toBe(true);
     expect(snap.level).toBe(2);
-    expect(snap.currency).toBe("USD");
+    expect(snap.currency).toBe("EUR");
     expect(snap.timeline[2]?.status).toBe("current");
     expect(snap.timeline.filter((s) => s.status === "done")).toHaveLength(2);
   });

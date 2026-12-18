@@ -5,7 +5,7 @@ export interface CreditPack {
   credits: number;
   unitPrice: number;
   totalPrice: number;
-  currency: "USD";
+  currency: "EUR";
 }
 
 function pack(id: CreditPackId, credits: number, unitPrice: number): CreditPack {
@@ -14,7 +14,7 @@ function pack(id: CreditPackId, credits: number, unitPrice: number): CreditPack 
     credits,
     unitPrice,
     totalPrice: Math.round(unitPrice * credits * 100) / 100,
-    currency: "USD",
+    currency: "EUR",
   };
 }
 

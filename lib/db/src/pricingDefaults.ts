@@ -1,8 +1,9 @@
-/** Default VIN report pricing when no row exists in `pricing` table. */
+/** Default VIN report pricing when no row exists in `pricing` table.
+ * Currency is EUR — POK card checkout only accepts ALL|EUR (not USD). */
 export const DEFAULT_PRICING = {
   basePrice: 24.99,
   discountPrice: 13.99,
-  currency: "USD" as const,
+  currency: "EUR" as const,
   discountEnabled: true,
 };
 
@@ -14,7 +15,7 @@ export function roundCurrencyAmount(amount: number): number {
   return Math.trunc(amount * 100 + 1e-8) / 100;
 }
 
-/** Snap older catalog amounts onto the current list ($24.99) and sale ($13.99). Loyalty steps stay put. */
+/** Snap older catalog amounts onto the current list (€24.99) and sale (€13.99). Loyalty steps stay put. */
 export function normalizeCatalogPrice(amount: number, kind: "list" | "sale"): number {
   const canonical = kind === "list" ? CATALOG_LIST_PRICE : CATALOG_SALE_PRICE;
   const truncated = roundCurrencyAmount(amount);
@@ -33,6 +34,6 @@ export function normalizePricingAmounts<T extends { basePrice: number; discountP
     ...row,
     basePrice: normalizeCatalogPrice(row.basePrice, "list"),
     discountPrice: normalizeCatalogPrice(row.discountPrice, "sale"),
-    currency: "USD",
+    currency: "EUR",
   } as T;
 }
