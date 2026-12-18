@@ -41,8 +41,15 @@ type Props = {
 
 type EvTone = "red" | "blue" | "green" | "amber" | "violet" | "";
 
-function toneForType(type?: string | null, isRecallKind?: boolean): { tone: EvTone; flag?: boolean } {
-  if (isRecallKind || type === "recall") return { tone: "red", flag: true };
+function toneForType(
+  type?: string | null,
+  isRecallKind?: boolean,
+  recallStatus?: "done" | "not_done" | null,
+): { tone: EvTone; flag?: boolean } {
+  if (isRecallKind || type === "recall") {
+    if (recallStatus === "done") return { tone: "green" };
+    return { tone: "red", flag: true };
+  }
   switch (type) {
     case "insurance_event":
     case "no_insurance":
@@ -135,7 +142,8 @@ function RegistryEventCard({
   const details = priced.rows;
   const displayAmount = priced.amount;
   const hasDetails = details.length > 0;
-  const { tone, flag } = toneForType(event.type, isRecall);
+  const recallStatus = isRecall || event.type === "recall" ? getRecallCompletionStatus(event) : null;
+  const { tone, flag } = toneForType(event.type, isRecall, recallStatus);
   const typeLabel = translateRegistryEventType(t, event.type, expanded.title ?? event.title, language);
   const subtitle = localizeRegistrySubtitle(t, language, event.subtitle, country, krwPerUsd);
   const normLabel = (value: string) =>
@@ -153,7 +161,6 @@ function RegistryEventCard({
     ? formatLocationLabel(event.location, language, countryLabels)
     : null;
   const date = localizeRegistryDate(language, event.date, vehicleYear, country);
-  const recallStatus = isRecall ? getRecallCompletionStatus(event) : null;
 
   const body = (
     <>
