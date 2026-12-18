@@ -1658,20 +1658,18 @@ export default function VinPublic({ params }: Props) {
                   title={t("vin_result_owners_title")}
                   trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
                 />
-              {ownerHistory.length > 0 ? (
-                <div className="py-2">
-                  <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data.year} vehicleCountry={data.country} />
-                </div>
-              ) : data.ownerCount != null ? (
-                <div className="py-2">
-                  <div className="flex items-center gap-1.5">
-                    <p className="text-sm font-semibold">
-                      {data.ownerCount === 1 ? t("owner_single") : `${data.ownerCount} ${t("owner_many_suffix")}`}
-                    </p>
-                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                  </div>
-                </div>
-              ) : null}
+              <div className="py-2">
+                {ownerHistory.length > 0 || data.ownerCount != null ? (
+                  <OwnerHistoryTimeline
+                    history={ownerHistory}
+                    t={t}
+                    language={language}
+                    vehicleYear={data.year}
+                    vehicleCountry={data.country}
+                    ownerCount={data.ownerCount}
+                  />
+                ) : null}
+              </div>
               </VinReportSection>
               </div>
             </ReportReveal>

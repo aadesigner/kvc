@@ -1539,27 +1539,15 @@ export default function VinResult({ params }: Props) {
               trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
             />
           <div className="py-2">
-            {ownerHistory && ownerHistory.length > 0 ? (
+            {(ownerHistory && ownerHistory.length > 0) || data?.ownerCount != null ? (
               <OwnerHistoryTimeline
-                history={ownerHistory}
+                history={ownerHistory ?? []}
                 t={t}
                 language={language}
                 vehicleYear={data?.year}
                 vehicleCountry={data?.country}
                 ownerCount={data?.ownerCount}
               />
-            ) : data?.ownerCount != null ? (
-              <OwnerHistoryTimeline
-                history={[]}
-                t={t}
-                language={language}
-                vehicleYear={data?.year}
-                vehicleCountry={data?.country}
-                ownerCount={data.ownerCount}
-              />
-            ) : null}
-            {showHighOwnerHint && !(ownerHistory && ownerHistory.length > 0) ? (
-              <div className="mt-3"><HighOwnerCountHint /></div>
             ) : null}
           </div>
           </VinReportSection>

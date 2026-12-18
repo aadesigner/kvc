@@ -1840,7 +1840,6 @@
 .kvd .own-sum-copy{min-width:0;flex:1}
 .kvd .own-sum-copy b{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
 .kvd .own-sum-copy small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
-.kvd .own-sum .pill{flex:none}
 .kvd .otl{display:flex;gap:3px;height:10px;margin:0 0 12px;border-radius:6px;overflow:hidden}
 .kvd .otl i{display:block}.kvd .otl .p{background:var(--blue)}.kvd .otl .r{background:var(--red)}.kvd .otl .p2{background:var(--violet)}
 .kvd .otl-l{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -1852,7 +1851,6 @@
   .kvd .own-sum{gap:10px;padding:12px}
   .kvd .own-sum-n{min-width:40px;height:40px;font-size:20px}
   .kvd .own-sum-copy b{font-size:14px}
-  .kvd .own-sum .pill{display:none}
 }
 .kvd .chk-list ul{list-style:none;margin:10px 0 0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .kvd .chk-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;font-size:14px;font-weight:600}
