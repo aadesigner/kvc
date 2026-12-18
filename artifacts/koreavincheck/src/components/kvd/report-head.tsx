@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { useTranslation } from "@/i18n/context";
 import { PrefetchLink } from "@/components/prefetch-link";
 import { Crumbs, type Crumb } from "@/components/kvd/blocks";
@@ -33,6 +34,7 @@ export function ReportHead({
   issuedAt,
   facts,
   shareTargetId,
+  score,
 }: {
   crumbs: Crumb[];
   title: string;
@@ -41,6 +43,8 @@ export function ReportHead({
   issuedAt?: string | null;
   facts: ReportFact[];
   shareTargetId: string;
+  /** Compact rating — sits on the identity row (not its own band). */
+  score?: ReactNode;
 }) {
   const { t, language } = useTranslation();
   const issued = formatReportDate(issuedAt, language);
@@ -75,21 +79,24 @@ export function ReportHead({
             </div>
           </div>
 
-          <div className="rp-actions">
-            <button type="button" className="btn btn-line" onClick={() => window.print()}>
-              <KvdIcon name="file" size={16} />
-              {t("kv_rp_print")}
-            </button>
-            <button
-              type="button"
-              className="btn btn-dark"
-              onClick={() =>
-                document.getElementById(shareTargetId)?.scrollIntoView({ behavior: "smooth", block: "center" })
-              }
-            >
-              <KvdIcon name="share" size={16} />
-              {t("kv_rp_share")}
-            </button>
+          <div className="rp-aside">
+            {score ? <div className="rp-score">{score}</div> : null}
+            <div className="rp-actions">
+              <button type="button" className="btn btn-line" onClick={() => window.print()}>
+                <KvdIcon name="file" size={16} />
+                {t("kv_rp_print")}
+              </button>
+              <button
+                type="button"
+                className="btn btn-dark"
+                onClick={() =>
+                  document.getElementById(shareTargetId)?.scrollIntoView({ behavior: "smooth", block: "center" })
+                }
+              >
+                <KvdIcon name="share" size={16} />
+                {t("kv_rp_share")}
+              </button>
+            </div>
           </div>
         </div>
 

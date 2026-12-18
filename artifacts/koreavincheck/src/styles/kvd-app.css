@@ -350,8 +350,8 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 .kvd .brands-more a:hover{text-decoration:underline}
 
 /* Signed-in report: header band sits in normal flow below the header (no floating overlap) */
-.kvd.page-report .rp-head{padding-top:28px}
-.kvd.page-report .rp-body{padding-top:28px;padding-bottom:28px}
+.kvd.page-report .rp-head{padding-top:16px}
+.kvd.page-report .rp-body{padding-top:16px;padding-bottom:24px}
 .kvd.page-report .rp-end{padding-top:0}
 @media print{.kvd.page-report .rp-body{padding:0}}
 

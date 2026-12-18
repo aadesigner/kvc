@@ -308,6 +308,10 @@ type HeroPhotoGalleryProps = {
   pendingPhotoScan?: boolean;
   /** Show thumbnail strip under the stage (sample `.gallery`). */
   showThumbs?: boolean;
+  /** Optional overlay (e.g. unlocked pill) — top-right of the stage. */
+  stageOverlay?: React.ReactNode;
+  /** Hide the title/counter strip under the stage (page head already shows identity). */
+  hideCaption?: boolean;
 };
 
 function HeroPhotoGallery({
@@ -324,6 +328,8 @@ function HeroPhotoGallery({
   photoPlaceholderLabel,
   pendingPhotoScan = false,
   showThumbs = false,
+  stageOverlay,
+  hideCaption = false,
 }: HeroPhotoGalleryProps) {
   const { t } = useTranslation();
   const touchX = useRef(0);
@@ -337,7 +343,9 @@ function HeroPhotoGallery({
   const emptyCompact = photos.length === 0 && !pendingPhotoScan;
   const photoFrameClass = emptyCompact
     ? "aspect-[2.4/1] max-h-[120px] sm:aspect-[16/10] sm:max-h-none"
-    : "aspect-[16/10] min-h-[200px] sm:min-h-[280px] max-h-[min(52vh,520px)]";
+    : hideCaption
+      ? "aspect-[2/1] sm:aspect-[16/9] min-h-[160px] sm:min-h-[200px] max-h-[min(36vh,360px)]"
+      : "aspect-[16/10] min-h-[180px] sm:min-h-[240px] max-h-[min(42vh,420px)]";
   const bufferIndices = useMemo(() => {
     const n = photos.length;
     if (n === 0) return [];
@@ -559,6 +567,12 @@ function HeroPhotoGallery({
             </div>
           )}
 
+          {stageOverlay ? (
+            <div className="absolute top-3 right-3 z-20 print:hidden pointer-events-auto">
+              {stageOverlay}
+            </div>
+          ) : null}
+
           {showNav && (
             <>
               <button
@@ -580,7 +594,7 @@ function HeroPhotoGallery({
             </>
           )}
         </div>
-        {photos.length > 0 ? (
+        {photos.length > 0 && !hideCaption ? (
           <figcaption>
             <span className="ph-cap truncate">{vehicleTitle}</span>
             <span className="ph-n">{photoIdx + 1} / {photos.length}</span>
@@ -624,7 +638,7 @@ function resolveScoreTier(scoreData: VinHeroScore): "clean" | "caution" | "risk"
   return "risk";
 }
 
-function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
+export function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
   const tier = resolveScoreTier(scoreData);
   const scoreNum = parseFloat(scoreData.score);
   const pct = Number.isFinite(scoreNum) ? Math.max(0, Math.min(100, (scoreNum / 10) * 100)) : 0;
@@ -635,12 +649,8 @@ function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
     ?? (tier === "clean" ? "#12A26B" : tier === "caution" ? "#F5B83D" : "#E63946");
 
   return (
-    <div
-      className={cn(
-        "flex min-w-[4.25rem] flex-col items-center gap-0.5 rounded-[14px] border border-[var(--line)] bg-white px-2.5 py-2 shadow-[var(--shadow-sm)]",
-      )}
-    >
-      <div className="relative flex h-10 w-10 items-center justify-center">
+    <div className="inline-flex items-center gap-2 rounded-[12px] border border-[var(--line)] bg-white px-2 py-1.5 shadow-[var(--shadow-sm)]">
+      <div className="relative flex h-8 w-8 shrink-0 items-center justify-center">
         <svg viewBox="0 0 40 40" className="absolute inset-0 h-full w-full -rotate-90" aria-hidden>
           <circle cx="20" cy="20" r={r} fill="none" stroke="var(--line)" strokeWidth="3" />
           <circle
@@ -654,11 +664,11 @@ function HeroScoreBadge({ scoreData }: { scoreData: VinHeroScore }) {
             strokeDasharray={`${dash} ${c}`}
           />
         </svg>
-        <span className={cn("relative text-[15px] font-extrabold tabular-nums leading-none", scoreData.textColor)}>
+        <span className={cn("relative text-[13px] font-extrabold tabular-nums leading-none", scoreData.textColor)}>
           {scoreData.score}
         </span>
       </div>
-      <p className={cn("text-[10px] font-bold leading-tight text-center max-w-[4.75rem]", scoreData.textColor)}>
+      <p className={cn("m-0 text-[11px] font-bold leading-tight max-w-[5rem]", scoreData.textColor)}>
         {scoreData.label}
       </p>
     </div>
@@ -728,7 +738,7 @@ export function VinReportHero({
 
       {galleryLed ? (
         <div className="relative z-[2] flex flex-col">
-          <div className="p-3 sm:p-5 pb-0">
+          <div className="p-2 sm:p-2.5 pb-0">
             <HeroPhotoGallery
               photos={photos}
               photoAlternates={photoAlternates}
@@ -742,22 +752,17 @@ export function VinReportHero({
               photoPlaceholderLabel={photoPlaceholderLabel}
               pendingPhotoScan={pendingPhotoScan}
               showThumbs={photos.length > 1}
+              hideCaption
+              stageOverlay={
+                unlockedLabel ? (
+                  <span className="pill info !text-[10.5px] shadow-[var(--shadow-sm)]">{unlockedLabel}</span>
+                ) : null
+              }
             />
           </div>
 
-          {(unlockedLabel || scoreData) ? (
-            <div className="flex items-center justify-between gap-3 px-3 sm:px-5 pt-3">
-              {unlockedLabel ? (
-                <span className="pill info !text-[10.5px] print:hidden">{unlockedLabel}</span>
-              ) : (
-                <span />
-              )}
-              {scoreData ? <HeroScoreBadge scoreData={scoreData} /> : null}
-            </div>
-          ) : null}
-
           {showStatsRow && children ? (
-            <div className="px-3 sm:px-5 py-4 sm:py-5 vin-hero-stats w-full min-w-0">
+            <div className="px-2 sm:px-2.5 py-2.5 sm:py-3 vin-hero-stats w-full min-w-0">
               {children}
             </div>
           ) : null}

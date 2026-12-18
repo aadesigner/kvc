@@ -36,7 +36,7 @@ import { VinReportShareCard } from "@/components/vin-report-share-card";
 import { buildAccidentPrintHighlights, buildInsurancePrintHighlights, buildMileagePrintRows, buildOwnerPrintRows, buildRegistryPrintRows, buildAuctionPrintRows } from "@/lib/build-print-summary";
 import { CarstatUsaPdfReport } from "@/components/carstat-usa-pdf-report";
 import { CarstatVhrReport } from "@/components/carstat-vhr-report";
-import { VinReportHero } from "@/components/vin-report-hero";
+import { VinReportHero, HeroScoreBadge } from "@/components/vin-report-hero";
 import { ReportHead, ReportEnd, type ReportFact } from "@/components/kvd/report-head";
 import {
   VinReportStatusGrid,
@@ -1025,6 +1025,7 @@ export default function VinResult({ params }: Props) {
           issuedAt={lookup.createdAt}
           facts={headFacts}
           shareTargetId="vin-report-share"
+          score={displayScoreData ? <HeroScoreBadge scoreData={displayScoreData} /> : null}
         />
       ) : null}
 
