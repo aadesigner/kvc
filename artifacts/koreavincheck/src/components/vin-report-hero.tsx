@@ -497,9 +497,6 @@ function HeroPhotoGallery({
     );
   }
 
-  const thumbCount = Math.min(photos.length, 7);
-  const extraThumbs = photos.length - thumbCount;
-
   return (
     <div className={cn("gallery w-full", className)}>
       <figure className="ph-main !m-0">
@@ -604,7 +601,7 @@ function HeroPhotoGallery({
 
       {showThumbs && showNav ? (
         <div className="ph-thumbs print:hidden">
-          {photos.slice(0, thumbCount).map((url, i) => (
+          {photos.map((url, i) => (
             <button
               key={`${i}-${url}`}
               type="button"
@@ -623,7 +620,6 @@ function HeroPhotoGallery({
               />
             </button>
           ))}
-          {extraThumbs > 0 ? <span className="ph-more">+{extraThumbs}</span> : null}
         </div>
       ) : null}
     </div>

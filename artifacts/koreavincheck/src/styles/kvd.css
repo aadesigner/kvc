@@ -944,12 +944,12 @@
 .kvd .ph-stage svg{animation:kvd-rxin .35s var(--ease)}
 .kvd .ph-main figcaption{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;background:#fff;border-top:1px solid var(--line);font-size:13.5px;font-weight:700}
 .kvd .ph-n{font:600 12px var(--mono);color:var(--muted)}
-.kvd .ph-thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.kvd .ph-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}
 .kvd .ph-thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;aspect-ratio:16/10;cursor:pointer;background:var(--soft-2);transition:border-color .2s,transform .2s var(--ease)}
 .kvd .ph-thumb:hover{transform:translateY(-2px)}
 .kvd .ph-thumb.on{border-color:var(--ink)}
-.kvd .ph-more{display:grid;place-items:center;border-radius:12px;background:var(--soft-2);font-weight:800;color:var(--muted);aspect-ratio:16/10}
-@media (max-width:600px){.kvd .ph-thumbs{grid-template-columns:repeat(4,1fr)}}
+.kvd .ph-more{display:none}
+@media (max-width:600px){.kvd .ph-thumbs{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}}
 /* Teaser band */
 .kvd .teaser{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:48px;border-radius:var(--r-xl);background:var(--ink);color:#fff}
 .kvd .teaser::before{content:"";position:absolute;z-index:-1;right:-120px;bottom:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(closest-side,rgba(124,77,255,.55),rgba(124,77,255,0))}
@@ -2129,7 +2129,7 @@
 .kvd .vis-photo .pin em{opacity:1}
 @media (max-width:600px){.kvd .vis-photo{height:190px}.kvd .vis-photo .pin em{display:none}}
 .kvd .vis-photo .pin em{display:none}
-.kvd .ph-thumbs{grid-template-columns:repeat(7,minmax(0,1fr))}@media (max-width:600px){.kvd .ph-thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kvd .ph-thumbs{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))}@media (max-width:600px){.kvd .ph-thumbs{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}}
 .kvd .odo-fig{display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:10px;border-radius:16px;background:var(--soft);border:1px solid var(--line)}
 .kvd .odo-fig .photo-real{flex:none;width:150px;height:96px;border-radius:12px}
 .kvd .odo-fig b{display:block;font-size:14px}.kvd .odo-fig span{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
