@@ -51,6 +51,7 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
     { id: "help", icon: "mail", label: t("help"), href: dashboardPath(language, "help") },
   ];
   const pricingHref = `/${language}/pricing`;
+  const checkVinHref = `/${language}#vin`;
 
   const onLogout = async () => {
     await logout();
@@ -60,7 +61,7 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
   const tabs: Array<{ id: ClientAreaSection | "buy"; icon: KvdIconName; label?: string; href: string }> = [
     { id: "reports", icon: "file", label: t("nav_tab_reports"), href: dashboardPath(language, "reports") },
     { id: "loyalty", icon: "shield", label: t("nav_tab_loyalty"), href: dashboardPath(language, "loyalty") },
-    { id: "buy", icon: "plus", href: pricingHref },
+    { id: "buy", icon: "plus", href: checkVinHref },
     { id: "purchases", icon: "card", label: t("nav_tab_purchases"), href: `/${language}/purchases` },
     { id: "account", icon: "user", label: t("nav_tab_account"), href: dashboardPath(language, "account") },
   ];
@@ -140,8 +141,8 @@ export function ClientAreaLayout({ children, before, title, subtitle, className 
             key={tab.id}
             href={tab.href}
             className={cn(tab.id === "buy" && "buy", activeSection === tab.id && "on")}
-            aria-label={tab.id === "buy" ? t("kv_ac_buy") : tab.label}
-            title={tab.label}
+            aria-label={tab.id === "buy" ? t("kv_ac_check_h") : tab.label}
+            title={tab.id === "buy" ? t("kv_ac_check_h") : tab.label}
           >
             <KvdIcon name={tab.icon} size={tab.id === "buy" ? 22 : 20} />
             {tab.label ? <span className="ac-tab-l">{tab.label}</span> : null}
