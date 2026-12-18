@@ -119,12 +119,12 @@ export function VinReportSectionHeader({
             {title}
           </h2>
         ) : (
-          <h3 className="m-0 text-[17px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[18px]">
+          <h3 className="m-0 text-[21px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[24px]">
             {title}
           </h3>
         )}
         {subtitle ? (
-          <p className="mt-1 mb-0 text-[13px] leading-snug text-[var(--muted)] line-clamp-2 sm:text-[13.5px]">
+          <p className="mt-1 mb-0 text-[13.5px] leading-snug text-[var(--muted)] line-clamp-2 sm:text-[14.5px]">
             {subtitle}
           </p>
         ) : null}

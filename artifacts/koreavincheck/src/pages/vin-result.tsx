@@ -46,6 +46,7 @@ import {
 } from "@/components/vin-report-status-grid";
 import { VinReportSection, VinReportSectionHeader } from "@/components/vin-report-section";
 import { VinReportExplorer, type VinReportNavItem } from "@/components/vin-report-explorer";
+import { KvdPassPill, KvdCheckTiles, KvdCheckList } from "@/components/kvd/report-chrome";
 import {
   SalvageMeaningHint,
   MileageRollbackHint,
@@ -351,29 +352,7 @@ function translateValue(raw: string | null | undefined, map: Record<string, stri
 // ── Score: see lib/vin-condition-score.ts ─────────────────────────────────────
 
 function PassPill({ ok, labelOk, labelFail }: { ok: boolean; labelOk: string; labelFail: string }) {
-  const label = ok ? labelOk : labelFail;
-  return (
-    <div
-      className={cn(
-        "inline-flex max-w-full items-center justify-center gap-1 sm:gap-1.5 rounded-full border px-2.5 py-1 sm:px-3",
-        ok
-          ? "bg-green-50 dark:bg-green-950/60 border-green-200 dark:border-green-800"
-          : "bg-red-50 dark:bg-red-950/60 border-red-200 dark:border-red-800",
-      )}
-    >
-      {ok
-        ? <CheckCircle2 className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-green-600 shrink-0" />
-        : <XCircle className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-red-600 shrink-0" />}
-      <span
-        className={cn(
-          "text-[10px] sm:text-xs font-semibold leading-snug text-left",
-          ok ? "text-green-700 dark:text-green-400" : "text-red-700 dark:text-red-400",
-        )}
-      >
-        {label}
-      </span>
-    </div>
-  );
+  return <KvdPassPill ok={ok} labelOk={labelOk} labelFail={labelFail} />;
 }
 
 
@@ -443,122 +422,53 @@ function MileageTimeline({
     history.filter((e) => e.odometer),
   );
   if (sorted.length === 0) return null;
+
+  // Detect drop vs previous (older) reading for sample-style red rows.
+  const dropAt = new Set<number>();
+  for (let i = 0; i < sorted.length - 1; i++) {
+    const newer = sorted[i]!.odometer!;
+    const older = sorted[i + 1]!.odometer!;
+    if (newer < older) dropAt.add(i);
+  }
+
   return (
-    <div>
-      {sorted.map((entry, i) => {
-        const isFirst = i === 0;
-        const isLast = i === sorted.length - 1;
-        const km = entry.odometer!;
-        const col = mileageColor(km);
-        const cond = translateLotStatus(t, cleanStr(entry.condition));
-        const primaryDmg = translateDamageLabel(t, cleanStr(entry.primaryDamage) ?? cleanStr(entry.damage));
-        const secondaryDmg = translateDamageLabel(t, cleanStr(entry.secondaryDamage));
-        const sourceLabel = formatMileageHistorySource(entry.source, t, { isLatest: isFirst });
-        const statusRaw = translateLotStatus(t, cleanStr(entry.lotStatus));
-        // Don't repeat "Copart" under the source line, or show lot numbers.
-        const statusClean = statusRaw && !/#\d{4,}\b/.test(statusRaw) ? statusRaw : null;
-        const status =
-          statusClean
-          && (!sourceLabel || statusClean.toLowerCase() !== sourceLabel.toLowerCase())
-            ? statusClean
+    <table className="specs">
+      <tbody>
+        {sorted.map((entry, i) => {
+          const km = entry.odometer!;
+          const isDrop = dropAt.has(i);
+          const when = entry.date
+            ? localizeProviderDate(entry.date, language, vehicleYear, vehicleCountry)
+            : t("latest");
+          const sourceLabel = formatMileageHistorySource(entry.source, t, { isLatest: i === 0 });
+          const locationLabel = entry.location
+            ? (formatLocationLabel(entry.location, language, countryLabelsFromT(t)) || cleanStr(entry.location))
             : null;
-        const titleLabel = translateTitleStatus(t, cleanStr(entry.titleStatus));
-        const servicesNote = cleanStr(entry.description);
-        const locationLabel = entry.location
-          ? (formatLocationLabel(entry.location, language, countryLabelsFromT(t)) || cleanStr(entry.location))
-          : null;
-        return (
-          <div key={i} className="relative pl-7">
-            <div className={cn(
-              "absolute left-0 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-background ring-2",
-              col.dot
-            )} />
-            {!isLast && <div className="absolute left-[6px] top-5 bottom-0 w-0.5 bg-border" />}
-            <div className={cn("pb-5", isLast && "pb-0")}>
-                {entry.date ? (
-                  <p className="text-xs text-muted-foreground mb-0.5">
-                    {localizeProviderDate(entry.date, language, vehicleYear, vehicleCountry)}
-                  </p>
+          const meta = [sourceLabel, locationLabel].filter(Boolean).join(" · ");
+          return (
+            <tr key={i}>
+              <th scope="row">
+                {when}
+                {meta ? (
+                  <span className="mt-0.5 block font-medium normal-case tracking-normal text-[12px] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
+                    {meta}
+                  </span>
                 ) : null}
-              <div className="flex items-baseline gap-1.5 flex-wrap">
-                <span className={cn("font-black tabular-nums", col.text, isFirst ? "text-2xl" : "text-lg")}>
-                  {isFirst ? (
-                    <AnimatedMileageKm value={km} />
-                  ) : (
-                    km.toLocaleString()
-                  )}
-                </span>
-                <span className="text-sm text-muted-foreground">{entry.unit ?? "km"}</span>
-                {isFirst && <Badge variant="secondary" className="text-[10px] ml-1">{t("latest")}</Badge>}
-              </div>
-              {sourceLabel ? (
-                <p className="text-xs text-muted-foreground mt-1">
-                  {sourceLabel}
-                </p>
-              ) : null}
-              {entry.auctionPrice != null && (
-                <p className="text-xs font-semibold text-blue-700 dark:text-blue-400 flex items-center gap-1 mt-1">
-                  <DollarSign className="h-3 w-3 shrink-0" />
-                  {formatAmountPlain(
-                    entry.auctionPrice,
-                    normalizeAmountCurrency(entry.currency)
-                      ?? (entry.auctionPrice >= 1_000_000 && /encar|korean/i.test(entry.source ?? "")
-                        ? "KRW"
-                        : null)
-                      ?? (/european/i.test(entry.source ?? "") ? "EUR" : null)
-                      ?? resolveAmountDisplayCurrency({
-                        currency: entry.currency,
-                        vehicleCountry,
-                      }),
-                  )}
-                </p>
-              )}
-              {locationLabel && (
-                <p className="text-xs text-muted-foreground flex items-center gap-1 mt-1">
-                  <MapPin className="h-3 w-3 shrink-0" />
-                  {locationLabel}
-                </p>
-              )}
-              {(cond || primaryDmg || secondaryDmg || status || titleLabel) && (
-                <div className="flex flex-wrap gap-2 mt-1.5">
-                  {cond && (
-                    <span className="text-xs bg-muted rounded-md px-2 py-0.5 text-muted-foreground">
-                      {t("condition")}: {cond}
-                    </span>
-                  )}
-                  {primaryDmg && (
-                    <span className="text-xs bg-muted rounded-md px-2 py-0.5 text-muted-foreground">
-                      {t("primary_damage")}: {primaryDmg}
-                    </span>
-                  )}
-                  {secondaryDmg && (
-                    <span className="text-xs bg-muted rounded-md px-2 py-0.5 text-muted-foreground">
-                      {t("secondary_damage")}: {secondaryDmg}
-                    </span>
-                  )}
-                  {titleLabel && (
-                    <span className="text-xs bg-amber-500/10 text-amber-800 dark:text-amber-300 rounded-md px-2 py-0.5">
-                      {t("mileage_title")}: {titleLabel}
-                    </span>
-                  )}
-                  {status && (
-                    <span className="text-xs bg-muted rounded-md px-2 py-0.5 text-muted-foreground">
-                      {status}
-                    </span>
-                  )}
-                </div>
-              )}
-              {servicesNote && (
-                <p className="text-sm text-muted-foreground mt-1.5 leading-snug">
-                  <span className="font-medium text-foreground/80">{t("mileage_description")}: </span>
-                  {servicesNote}
-                </p>
-              )}
-            </div>
-          </div>
-        );
-      })}
-    </div>
+              </th>
+              <td
+                className="mono"
+                style={isDrop ? { color: "var(--red-d)", fontWeight: 800 } : undefined}
+              >
+                {i === 0 ? <AnimatedMileageKm value={km} /> : km.toLocaleString()}
+                {" "}
+                {entry.unit ?? "km"}
+                {isDrop ? ` · ↓` : ""}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
   );
 }
 
@@ -1236,6 +1146,18 @@ export default function VinResult({ params }: Props) {
             originFlagCode={resolveCountryIso2(data?.country)?.toLowerCase() ?? null}
             originEyebrow={t("country")}
             tForFlagAlt={t}
+            severityCol={t("kv_sr_th_sev")}
+            findingCol={t("kv_sr_th_find")}
+            detailCol={t("kv_sr_th_det")}
+            findingsIssueLabel={t("kv_sr_med")}
+            findingsOkLabel={t("kv_sr_complete")}
+            clearLabel={t("kv_sr_norecord")}
+            statusTitle={
+              accidentSignals > 0 || mileageRollback || data?.isSalvage || data?.isStolen
+                ? t("kv_sr_status_t")
+                : undefined
+            }
+            statusSubtitle={t("kv_sr_status_s")}
             lead={
               accidentSignals > 0 ? (
                 <div className="!hidden print:!block">
@@ -1467,17 +1389,18 @@ export default function VinResult({ params }: Props) {
               trailing={<PassPill ok labelOk={t("no_accidents")} labelFail="" />}
             />
             <div className="py-2">
-              <div className="rounded-xl p-4 flex items-start gap-3 bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800/40">
-                <div className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0 mt-0.5 bg-green-100 dark:bg-green-900/40">
-                  <ShieldCheck className="h-4 w-4 text-green-600" />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-sm font-bold text-green-700 dark:text-green-400">{t("no_accidents")}</p>
-                  <p className="text-xs text-muted-foreground/80 mt-0.5 leading-snug">
-                    {t("print_summary_no_accidents")}
-                  </p>
-                </div>
-              </div>
+              <KvdCheckTiles
+                items={[
+                  {
+                    key: "acc-clear",
+                    icon: "wreck",
+                    title: t("accident_history"),
+                    value: t("kv_sr_norecords"),
+                    ok: true,
+                  },
+                ]}
+              />
+              <p className="own-note">{t("print_summary_no_accidents")}</p>
             </div>
           </VinReportSection>
           </div>
@@ -1525,15 +1448,13 @@ export default function VinResult({ params }: Props) {
                   />
                 ) : null}
                 {mileageRollback ? (
-                  <div className="flex items-start gap-2 p-3 rounded-xl mb-4 bg-amber-50 dark:bg-amber-950/50 border border-amber-200/60 dark:border-amber-800/40">
-                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-1.5">
-                        <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
-                          {t("mileage_rollback_warning")}
-                        </p>
+                  <div className="status !mb-4">
+                    <div className="status-ic"><AlertTriangle className="h-5 w-5" /></div>
+                    <div className="status-txt">
+                      <b>{t("mileage_rollback_warning")}</b>
+                      <span className="inline-flex items-center gap-1.5">
                         <MileageRollbackHint className="shrink-0" />
-                      </div>
+                      </span>
                     </div>
                   </div>
                 ) : null}
@@ -1542,25 +1463,14 @@ export default function VinResult({ params }: Props) {
             ) : odometer && odoCol ? (
               <>
                 <VinMileageGauge odometer={odometer} odoMax={odoMax} t={t} recordedDate={mileageRecordedDate} />
-                <div className={cn(
-                  "flex items-center gap-2 p-3 rounded-xl mt-4",
-                  mileageStatus?.warn
-                    ? "bg-amber-50 dark:bg-amber-950/50"
-                    : "bg-green-50 dark:bg-green-950/50",
-                )}>
+                <p className={cn("own-note !mt-4", mileageStatus?.warn && "!bg-[var(--amber-bg)]")}>
+                  {mileageStatus?.text}
                   {mileageStatus?.warn ? (
-                    <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0" />
-                  ) : (
-                    <CheckCircle2 className="h-4 w-4 text-green-600 shrink-0" />
-                  )}
-                  <p className={cn(
-                    "text-xs font-medium flex-1",
-                    mileageStatus?.warn
-                      ? "text-amber-700 dark:text-amber-400"
-                      : "text-green-700 dark:text-green-400",
-                  )}>{mileageStatus?.text}</p>
-                  {mileageStatus?.warn ? <MileageRollbackHint className="shrink-0" /> : null}
-                </div>
+                    <span className="ml-2 inline-flex align-middle">
+                      <MileageRollbackHint className="shrink-0" />
+                    </span>
+                  ) : null}
+                </p>
               </>
             ) : null}
           </div>
@@ -1629,41 +1539,31 @@ export default function VinResult({ params }: Props) {
             {ownerHistory && ownerHistory.length > 0 ? (
               <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
             ) : data?.ownerCount != null ? (
-              <div className="flex items-center gap-4">
-                <div className={cn(
-                  "h-14 w-14 rounded-2xl border-2 flex items-center justify-center shrink-0",
-                  data.ownerCount > 8
-                    ? "bg-red-50 dark:bg-red-950/30 border-red-200 dark:border-red-800/40"
-                    : data.ownerCount > 5
-                      ? "bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-800/40"
-                      : data.ownerCount <= 2
-                        ? "bg-green-50 dark:bg-green-950/30 border-green-200 dark:border-green-800/40"
-                        : "bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800/40"
-                )}>
-                  <span className={cn(
-                    "text-2xl font-black",
-                    data.ownerCount > 8
-                      ? "text-red-700 dark:text-red-400"
-                      : data.ownerCount > 5
-                        ? "text-orange-600 dark:text-orange-400"
-                        : data.ownerCount <= 2
-                          ? "text-green-600 dark:text-green-400"
-                          : "text-amber-600 dark:text-amber-400"
-                  )}>
-                    {data.ownerCount}
-                  </span>
-                </div>
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <p className="font-bold text-sm">
-                      {data.ownerCount === 1 ? t("owner_single") : `${data.ownerCount} ${t("owner_many_suffix")}`}
-                    </p>
-                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                  </div>
-                  <p className="text-xs text-muted-foreground mt-0.5">
-                    {data.ownerCount <= 2 ? t("owner_low") : t("owner_many_suffix")}
-                  </p>
-                </div>
+              <div className="mini own-tl !mt-0">
+                <ul className="otl-l" style={{ gridTemplateColumns: "1fr" }}>
+                  <li>
+                    <span
+                      className="dotk"
+                      style={{
+                        background: data.ownerCount <= 2
+                          ? "var(--green-d)"
+                          : data.ownerCount > 5
+                            ? "var(--red)"
+                            : "var(--amber)",
+                      }}
+                    />
+                    <b>
+                      {data.ownerCount === 1
+                        ? t("owner_single")
+                        : `${data.ownerCount} ${t("owner_many_suffix")}`}
+                    </b>
+                    <small>
+                      {data.ownerCount <= 2 ? t("owner_low") : t("owner_many_suffix")}
+                      {showHighOwnerHint ? " · " : ""}
+                    </small>
+                  </li>
+                </ul>
+                {showHighOwnerHint ? <HighOwnerCountHint /> : null}
               </div>
             ) : null}
           </div>
@@ -1694,79 +1594,74 @@ export default function VinResult({ params }: Props) {
                 ) : null
               }
             />
-          <div className="py-2 grid sm:grid-cols-2 gap-3">
-            {/* Salvage box */}
-            {hasSalvageData ? (
-              <div className={cn(
-                "rounded-xl p-4 flex items-start gap-3",
-                data!.isSalvage ? "bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800/40"
-                               : "bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800/40"
-              )}>
-                <div className={cn(
-                  "h-9 w-9 rounded-lg flex items-center justify-center shrink-0 mt-0.5",
-                  data!.isSalvage ? "bg-red-100 dark:bg-red-900/40" : "bg-green-100 dark:bg-green-900/40"
-                )}>
-                  {data!.isSalvage
-                    ? <AlertTriangle className="h-4 w-4 text-red-600" />
-                    : <ShieldCheck className="h-4 w-4 text-green-600" />}
-                </div>
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">{t("report_salvage")}</p>
-                    {data!.isSalvage ? <SalvageMeaningHint /> : null}
-                  </div>
-                  <p className={cn("text-sm font-bold mt-0.5", data!.isSalvage ? "text-red-700 dark:text-red-400" : "text-green-700 dark:text-green-400")}>
-                    {data!.isSalvage ? t("salvage_flagged") : t("mock_value_salvage")}
-                  </p>
-                  <p className="text-xs text-muted-foreground/80 mt-0.5 leading-snug">
-                    {data!.isSalvage ? (translateTitleStatus(t, data!.titleStatus) ?? t("salvage_flagged_desc")) : t("salvage_clear_desc")}
-                  </p>
-                </div>
+          <div className="py-2 space-y-4">
+            <KvdCheckTiles
+              items={[
+                ...(hasSalvageData
+                  ? [{
+                      key: "salvage",
+                      icon: "wreck" as const,
+                      title: t("report_salvage"),
+                      value: data!.isSalvage ? t("salvage_flagged") : t("kv_sr_norecords"),
+                      ok: !data!.isSalvage,
+                    }]
+                  : []),
+                ...(hasTheftData
+                  ? [{
+                      key: "theft",
+                      icon: "lock" as const,
+                      title: t("report_theft"),
+                      value: data!.isStolen ? t("theft_flagged") : t("kv_sr_norecords"),
+                      ok: !data!.isStolen,
+                    }]
+                  : []),
+              ]}
+            />
+            <KvdCheckList
+              title={t("kv_sr_searched")}
+              rows={[
+                ...(hasSalvageData
+                  ? [{
+                      key: "salvage-row",
+                      label: t("report_salvage"),
+                      ok: !data!.isSalvage,
+                      okLabel: t("kv_clear"),
+                      failLabel: t("salvage_flagged"),
+                    }]
+                  : []),
+                ...(hasTheftData
+                  ? [{
+                      key: "theft-row",
+                      label: t("report_theft"),
+                      ok: !data!.isStolen,
+                      okLabel: t("kv_clear"),
+                      failLabel: t("theft_flagged"),
+                    }]
+                  : []),
+                ...(cleanStr(data?.titleStatus)
+                  ? [{
+                      key: "title-row",
+                      label: t("title_status"),
+                      ok: !data?.isSalvage,
+                      okLabel: translateTitleStatus(t, data?.titleStatus) ?? t("kv_clear"),
+                      failLabel: translateTitleStatus(t, data?.titleStatus) ?? t("issue_found"),
+                    }]
+                  : []),
+              ]}
+              note={
+                data?.isSalvage
+                  ? (translateTitleStatus(t, data.titleStatus) ?? t("salvage_flagged_desc"))
+                  : undefined
+              }
+            />
+            {data?.isSalvage === true ? (
+              <div className="flex items-center gap-1.5">
+                <SalvageMeaningHint />
+                {titleHintKind ? <TitleBrandHint kind={titleHintKind} /> : null}
               </div>
+            ) : titleHintKind ? (
+              <TitleBrandHint kind={titleHintKind} />
             ) : null}
-
-            {/* Theft box */}
-            {hasTheftData ? (
-              <div className={cn(
-                "rounded-xl p-4 flex items-start gap-3",
-                data!.isStolen ? "bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800/40"
-                              : "bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800/40"
-              )}>
-                <div className={cn(
-                  "h-9 w-9 rounded-lg flex items-center justify-center shrink-0 mt-0.5",
-                  data!.isStolen ? "bg-red-100 dark:bg-red-900/40" : "bg-green-100 dark:bg-green-900/40"
-                )}>
-                  {data!.isStolen
-                    ? <AlertTriangle className="h-4 w-4 text-red-600" />
-                    : <Lock className="h-4 w-4 text-green-600" />}
-                </div>
-                <div className="min-w-0">
-                  <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">{t("report_theft")}</p>
-                  <p className={cn("text-sm font-bold mt-0.5", data!.isStolen ? "text-red-700 dark:text-red-400" : "text-green-700 dark:text-green-400")}>
-                    {data!.isStolen ? t("theft_flagged") : t("mock_value_stolen")}
-                  </p>
-                  <p className="text-xs text-muted-foreground/80 mt-0.5 leading-snug">
-                    {data!.isStolen ? t("theft_flagged_desc") : t("theft_clear_desc")}
-                  </p>
-                </div>
-              </div>
-            ) : null}
-
-            {/* Title status — full-width row if present */}
-            {cleanStr(data?.titleStatus) && (
-              <div className="sm:col-span-2 flex items-center gap-3 pt-3 border-t">
-                <div className="h-8 w-8 rounded-lg bg-muted flex items-center justify-center shrink-0">
-                  <ShieldCheck className="h-4 w-4 text-muted-foreground" />
-                </div>
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">{t("title_status")}</p>
-                    {titleHintKind ? <TitleBrandHint kind={titleHintKind} /> : null}
-                  </div>
-                  <p className="text-sm font-semibold">{translateTitleStatus(t, data?.titleStatus)}</p>
-                </div>
-              </div>
-            )}
           </div>
           </VinReportSection>
           </div>

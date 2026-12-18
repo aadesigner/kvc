@@ -328,6 +328,12 @@
 .kvd .tile svg{margin:0 auto 8px;color:var(--green-d)}
 .kvd .tile b{display:block;font-size:14px}
 .kvd .tile span{font-size:12px;font-weight:700;color:var(--green-d)}
+.kvd .tile.warn{background:var(--red-bg)}
+.kvd .tile.warn svg,.kvd .tile.warn span{color:var(--red-d)}
+.kvd .tile.amber{background:var(--amber-bg)}
+.kvd .tile.amber svg,.kvd .tile.amber span{color:#8A5A00}
+.kvd .tiles.tiles-1{grid-template-columns:1fr}
+.kvd .tiles.tiles-2{grid-template-columns:1fr 1fr}
 
 /* Sample report */
 .kvd .rtabs{display:inline-flex;gap:6px;margin-top:36px;padding:6px;border-radius:18px;background:var(--soft-2)}

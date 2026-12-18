@@ -1,11 +1,15 @@
 import type { ReactNode } from "react";
-import { AlertTriangle, CheckCircle2, XCircle, MapPin } from "lucide-react";
-import { cn } from "@/lib/utils";
-import { mileageColor } from "@/lib/mileage-color";
-import { formatMilesInParens } from "@/lib/format-km-with-miles";
+import { KvdIcon } from "@/components/kvd/sprite";
+import {
+  KvdFacts,
+  KvdFindings,
+  KvdPassPill,
+  type KvdFact,
+  type KvdFinding,
+} from "@/components/kvd/report-chrome";
 import { SalvageMeaningHint } from "@/components/salvage-meaning-hint";
-import { FlagImg } from "@/components/flag-img";
-import { formatImageFlagAlt } from "@/lib/flag-alt";
+import { formatMilesInParens } from "@/lib/format-km-with-miles";
+import { cn } from "@/lib/utils";
 
 export type UnlockStatusFlag = {
   key: string;
@@ -19,13 +23,9 @@ type Props = {
   odometerKm?: number | null;
   formatMiles?: (km: number) => string;
   mileageLabel?: string;
-  /** Jump to the mileage section (e.g. mobile scroll). */
   onMileageClick?: () => void;
-  /** True when history has a later reading lower than an earlier one. */
   mileageManipulated?: boolean;
-  /** Short badge text, e.g. "Manipulated". */
   mileageManipulatedLabel?: string;
-  /** Localized country / market name shown beside mileage on desktop. */
   originLabel?: string | null;
   originFlagCode?: string | null;
   originEyebrow?: string;
@@ -33,102 +33,21 @@ type Props = {
   flags: UnlockStatusFlag[];
   lead?: ReactNode;
   className?: string;
+  /** Optional copy for the amber status banner when issues exist. */
+  statusTitle?: string;
+  statusSubtitle?: string;
+  findingsOkLabel?: string;
+  findingsIssueLabel?: string;
+  severityCol?: string;
+  findingCol?: string;
+  detailCol?: string;
+  clearLabel?: string;
 };
 
-const ODO_GAUGE_MAX_KM = 300_000;
-
-function StatusRow({
-  ok,
-  label,
-  trailing,
-  onClick,
-  className,
-}: {
-  ok: boolean;
-  label: string;
-  trailing?: ReactNode;
-  onClick?: () => void;
-  className?: string;
-}) {
-  const Comp = onClick ? "button" : "div";
-  return (
-    <Comp
-      type={onClick ? "button" : undefined}
-      onClick={onClick}
-      className={cn(
-        "flex w-full items-center gap-2 rounded-[14px] border px-3 py-2.5 text-left",
-        ok
-          ? "border-[#BFE7D4] bg-[var(--green-bg,#E8F7EF)]"
-          : "border-[#F6C9CD] bg-[var(--red-bg,#FDEBEC)]",
-        onClick && "cursor-pointer transition-[transform,box-shadow] hover:-translate-y-px hover:shadow-[0_8px_18px_-14px_rgba(11,16,32,.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue)]/35",
-        className,
-      )}
-    >
-      {ok ? (
-        <CheckCircle2 className="h-4 w-4 shrink-0 text-[var(--green-d,#0F7A45)]" />
-      ) : (
-        <XCircle className="h-4 w-4 shrink-0 text-[var(--red-d,#B42318)]" />
-      )}
-      <span
-        className={cn(
-          "min-w-0 flex-1 text-left text-[12.5px] font-bold leading-snug sm:text-[13.5px]",
-          ok ? "text-[var(--green-d,#0F7A45)]" : "text-[var(--red-d,#B42318)]",
-        )}
-      >
-        {label}
-      </span>
-      {trailing}
-    </Comp>
-  );
-}
-
-function OriginCard({
-  label,
-  flagCode,
-  eyebrow,
-  tForFlagAlt,
-  className,
-}: {
-  label: string;
-  flagCode?: string | null;
-  eyebrow?: string;
-  tForFlagAlt?: (key: string) => string;
-  className?: string;
-}) {
-  return (
-    <div
-      className={cn(
-        "flex min-w-0 items-center gap-2.5 rounded-[14px] border border-[var(--line)] bg-white px-3 py-2.5",
-        className,
-      )}
-    >
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-[12px] bg-[var(--soft,#F4F6FA)] ring-1 ring-[var(--line)]">
-        {flagCode ? (
-          <FlagImg
-            code={flagCode}
-            size={22}
-            className="rounded-sm"
-            alt={tForFlagAlt ? formatImageFlagAlt(label, tForFlagAlt) : ""}
-          />
-        ) : (
-          <MapPin className="h-3.5 w-3.5 text-[var(--muted)]" />
-        )}
-      </span>
-      <span className="min-w-0 flex flex-col gap-0.5">
-        {eyebrow ? (
-          <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
-            {eyebrow}
-          </span>
-        ) : null}
-        <span className="text-[13px] font-extrabold leading-snug break-words text-[var(--ink)] sm:text-[14px]">
-          {label}
-        </span>
-      </span>
-    </div>
-  );
-}
-
-/** Unlocked report status: mileage + origin row, then flags in a 2×2 grid. */
+/**
+ * Overview status in homepage sample language:
+ * amber `.status` banner when issues, `.findings` rows, `.kfacts` key stats.
+ */
 export function VinReportStatusGrid({
   odometerKm,
   formatMiles,
@@ -137,118 +56,162 @@ export function VinReportStatusGrid({
   mileageManipulated = false,
   mileageManipulatedLabel,
   originLabel,
-  originFlagCode,
-  originEyebrow,
-  tForFlagAlt,
   flags,
   lead,
   className,
+  statusTitle,
+  statusSubtitle,
+  findingsOkLabel = "Clear",
+  findingsIssueLabel = "Attention",
+  severityCol = "Severity",
+  findingCol = "Finding",
+  detailCol = "Details",
+  clearLabel,
 }: Props) {
-  const odoCol = odometerKm != null && odometerKm > 0 ? mileageColor(odometerKm) : null;
-  const milesText =
-    odometerKm != null && formatMiles ? formatMiles(odometerKm) : null;
-  const gaugePct =
-    odometerKm != null && odometerKm > 0
-      ? Math.min(100, Math.round((odometerKm / ODO_GAUGE_MAX_KM) * 100))
-      : 0;
-  const hasMileage = Boolean(odoCol && odometerKm != null);
-  const hasOrigin = Boolean(originLabel?.trim());
-  const MileageBox = onMileageClick ? "button" : "div";
+  const issueFlags = flags.filter((f) => !f.ok);
+  const clearFlags = flags.filter((f) => f.ok);
+  const issueCount = issueFlags.length + (mileageManipulated ? 1 : 0);
+  const clearCount = clearFlags.length;
+  const totalChecks = flags.length + (mileageManipulated ? 1 : 0);
+
+  const findings: KvdFinding[] = [];
+  if (mileageManipulated) {
+    findings.push({
+      key: "mileage-manip",
+      severity: "high",
+      severityLabel: findingsIssueLabel,
+      title: mileageManipulatedLabel ?? "Mileage anomaly",
+      detail: odometerKm != null ? `${odometerKm.toLocaleString()} km` : undefined,
+      actionLabel: mileageLabel,
+      onAction: onMileageClick,
+    });
+  }
+  for (const f of issueFlags) {
+    findings.push({
+      key: f.key,
+      severity: f.key === "accidents" || f.key === "salvage" || f.key === "stolen" ? "high" : "med",
+      severityLabel: findingsIssueLabel,
+      title: f.label,
+      actionLabel: f.onClick ? f.label : undefined,
+      onAction: f.onClick,
+    });
+  }
+
+  const facts: KvdFact[] = [];
+  if (odometerKm != null && odometerKm > 0) {
+    const miles = formatMiles?.(odometerKm);
+    facts.push({
+      key: "mileage",
+      label: mileageLabel,
+      value: (
+        <button
+          type="button"
+          className={cn("lnk !p-0 !font-extrabold", !onMileageClick && "pointer-events-none")}
+          onClick={onMileageClick}
+        >
+          {odometerKm.toLocaleString()} km
+          {miles ? <small className="!mt-0 !inline ml-1 opacity-70">{miles}</small> : null}
+        </button>
+      ),
+      ok: !mileageManipulated,
+    });
+  }
+  if (originLabel?.trim()) {
+    facts.push({
+      key: "origin",
+      label: "Origin",
+      value: originLabel,
+    });
+  }
+  // Compact key facts — mirror sample kfacts (not every flag as a cell).
+  const accidentFlag = flags.find((f) => f.key === "accidents");
+  const salvageFlag = flags.find((f) => f.key === "salvage");
+  const stolenFlag = flags.find((f) => f.key === "stolen");
+  const floodFlag = flags.find((f) => f.key === "flood");
+  if (salvageFlag) {
+    facts.push({
+      key: "fact-salvage",
+      label: salvageFlag.label,
+      value: salvageFlag.ok ? (clearLabel ?? "✓") : "!",
+      ok: salvageFlag.ok,
+    });
+  }
+  if (stolenFlag) {
+    facts.push({
+      key: "fact-stolen",
+      label: stolenFlag.label,
+      value: stolenFlag.ok ? (clearLabel ?? "✓") : "!",
+      ok: stolenFlag.ok,
+    });
+  }
+  if (floodFlag) {
+    facts.push({
+      key: "fact-flood",
+      label: floodFlag.label,
+      value: floodFlag.ok ? (clearLabel ?? "✓") : "!",
+      ok: floodFlag.ok,
+    });
+  }
+  if (accidentFlag) {
+    facts.push({
+      key: "fact-acc",
+      label: accidentFlag.label,
+      value: accidentFlag.ok ? (clearLabel ?? "✓") : accidentFlag.label,
+      ok: accidentFlag.ok,
+    });
+  }
+
+  const showBanner = issueCount > 0;
+  const bannerTitle =
+    statusTitle
+    ?? (issueCount > 0
+      ? `${issueCount} note${issueCount === 1 ? "" : "s"} need attention`
+      : "");
+  const bannerSub =
+    statusSubtitle
+    ?? (totalChecks > 0
+      ? `${clearCount} of ${totalChecks} checks clear`
+      : undefined);
 
   return (
-    <div className={cn("w-full min-w-0 space-y-1.5", className)}>
+    <div className={cn("w-full min-w-0 space-y-4", className)}>
       {lead}
 
-      {(hasMileage || hasOrigin) && (
-        <div
-          className={cn(
-            "flex flex-row items-stretch gap-1.5",
-          )}
-        >
-          {hasMileage && odometerKm != null && odoCol ? (
-            <MileageBox
-              type={onMileageClick ? "button" : undefined}
-              onClick={onMileageClick}
-              className={cn(
-                "relative min-w-0 overflow-hidden rounded-[14px] border px-3 py-2.5 sm:px-3.5 sm:py-3 text-left",
-                mileageManipulated
-                  ? "border-[#F2DDA8] bg-[var(--amber-bg,#FFF6E0)]"
-                  : "border-[var(--line)] bg-white",
-                hasOrigin ? "w-1/2 flex-[0_0_50%]" : "w-full",
-                onMileageClick
-                  && "cursor-pointer transition-[transform,box-shadow] hover:-translate-y-px hover:shadow-[0_8px_18px_-14px_rgba(11,16,32,.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue)]/35",
-              )}
-            >
-              <div className="relative min-w-0">
-                  <p className="m-0 text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
-                    {mileageLabel}
-                  </p>
-                  <p className={cn("mt-1 mb-0 text-lg sm:text-xl font-extrabold tabular-nums leading-none tracking-tight", odoCol.text)}>
-                    {odometerKm.toLocaleString()}
-                    <span className="ml-1 text-[11px] sm:text-xs font-bold opacity-70">km</span>
-                    {milesText ? (
-                      <span className="ml-1.5 text-[11px] sm:text-xs font-medium text-[var(--muted)]">
-                        {milesText}
-                      </span>
-                    ) : null}
-                  </p>
-                  <div className="meter mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--soft,#F4F6FA)]">
-                    <div
-                      className={cn("h-full rounded-full transition-[width] duration-500", odoCol.bar)}
-                      style={{ width: `${Math.max(4, gaugePct)}%` }}
-                    />
-                  </div>
-                  {mileageManipulated ? (
-                    <span className="pill amber mt-2 inline-flex max-w-full items-center gap-1 !px-2 !py-0.5">
-                      <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden />
-                      <span className="text-[10px] font-bold leading-none truncate">
-                        {mileageManipulatedLabel ?? "Manipulated"}
-                      </span>
-                    </span>
-                  ) : null}
-                </div>
-            </MileageBox>
-          ) : null}
-
-          {hasOrigin && originLabel ? (
-            <OriginCard
-              label={originLabel}
-              flagCode={originFlagCode}
-              eyebrow={originEyebrow}
-              tForFlagAlt={tForFlagAlt}
-              className={cn(
-                hasMileage ? "w-1/2 flex-[0_0_50%]" : "w-full",
-              )}
-            />
-          ) : null}
+      {showBanner ? (
+        <div className="status">
+          <div className="status-ic">
+            <KvdIcon name="alert" size={22} />
+          </div>
+          <div className="status-txt">
+            <b>{bannerTitle}</b>
+            {bannerSub ? <span>{bannerSub}</span> : null}
+          </div>
+          <div className="status-meter" aria-hidden="true">
+            <div className="meter">
+              {Array.from({ length: Math.max(totalChecks, 1) }).map((_, i) => (
+                <i key={i} className={i < issueCount ? "f" : undefined} />
+              ))}
+            </div>
+            <div className="meter-l">
+              <span>{issueCount} issue{issueCount === 1 ? "" : "s"}</span>
+              <span>{clearCount} clear</span>
+            </div>
+          </div>
         </div>
-      )}
-
-      {(hasMileage || hasOrigin) && flags.length > 0 ? (
-        <div
-          aria-hidden
-          className="-mx-2.5 sm:-mx-5 !mt-2.5 border-t border-[var(--line)]"
-        />
-      ) : null}
-
-      {flags.length > 0 ? (
-        <div
-          className={cn(
-            "grid grid-cols-2 gap-1.5",
-            (hasMileage || hasOrigin) && "!mt-0 pt-2.5",
-          )}
-        >
-          {flags.map((f) => (
-            <StatusRow
-              key={f.key}
-              ok={f.ok}
-              label={f.label}
-              trailing={f.trailing}
-              onClick={f.onClick}
-            />
-          ))}
+      ) : flags.length > 0 ? (
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <KvdPassPill ok labelOk={clearLabel ?? findingsOkLabel} labelFail="" />
         </div>
       ) : null}
+
+      <KvdFindings
+        findings={findings}
+        severityCol={severityCol}
+        findingCol={findingCol}
+        detailCol={detailCol}
+      />
+
+      <KvdFacts facts={facts.slice(0, 8)} className="!mt-0" />
     </div>
   );
 }
