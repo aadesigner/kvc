@@ -1536,48 +1536,30 @@ export default function VinResult({ params }: Props) {
               icon={Users}
               accent={ownershipSectionAccent(data?.ownerCount)}
               title={t("ownership_history")}
-              subtitle={t("owner_privacy_note")}
-              trailing={
-                data?.ownerCount != null ? (
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-                    <span className="pill neutral">
-                      {data.ownerCount} {data.ownerCount === 1 ? t("owner_single") : t("owner_many_suffix")}
-                    </span>
-                  </div>
-                ) : null
-              }
+              trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
             />
           <div className="py-2">
             {ownerHistory && ownerHistory.length > 0 ? (
-              <OwnerHistoryTimeline history={ownerHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
+              <OwnerHistoryTimeline
+                history={ownerHistory}
+                t={t}
+                language={language}
+                vehicleYear={data?.year}
+                vehicleCountry={data?.country}
+                ownerCount={data?.ownerCount}
+              />
             ) : data?.ownerCount != null ? (
-              <div className="mini own-tl !mt-0">
-                <ul className="otl-l" style={{ gridTemplateColumns: "1fr" }}>
-                  <li>
-                    <span
-                      className="dotk"
-                      style={{
-                        background: data.ownerCount <= 2
-                          ? "var(--green-d)"
-                          : data.ownerCount > 5
-                            ? "var(--red)"
-                            : "var(--amber)",
-                      }}
-                    />
-                    <b>
-                      {data.ownerCount === 1
-                        ? t("owner_single")
-                        : `${data.ownerCount} ${t("owner_many_suffix")}`}
-                    </b>
-                    <small>
-                      {data.ownerCount <= 2 ? t("owner_low") : t("owner_many_suffix")}
-                      {showHighOwnerHint ? " · " : ""}
-                    </small>
-                  </li>
-                </ul>
-                {showHighOwnerHint ? <HighOwnerCountHint /> : null}
-              </div>
+              <OwnerHistoryTimeline
+                history={[]}
+                t={t}
+                language={language}
+                vehicleYear={data?.year}
+                vehicleCountry={data?.country}
+                ownerCount={data.ownerCount}
+              />
+            ) : null}
+            {showHighOwnerHint && !(ownerHistory && ownerHistory.length > 0) ? (
+              <div className="mt-3"><HighOwnerCountHint /></div>
             ) : null}
           </div>
           </VinReportSection>
