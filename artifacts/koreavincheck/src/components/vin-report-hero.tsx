@@ -81,35 +81,35 @@ const SUMMARY_ICON: Record<VinHeroSummaryItem["kind"], typeof CheckCircle2> = {
 function summaryToneClasses(tone: VinHeroSummaryItem["tone"], kind: VinHeroSummaryItem["kind"]) {
   if (tone === "positive") {
     return {
-      row: "text-green-700 dark:text-green-400",
-      icon: "text-green-600 dark:text-green-500",
+      row: "text-[var(--green-d)]",
+      icon: "text-[var(--green-d)]",
       Icon: CheckCircle2,
     };
   }
   if (tone === "negative") {
     if (kind === "accidents") {
       return {
-        row: "text-orange-700 dark:text-orange-400",
-        icon: "text-orange-600 dark:text-orange-500",
+        row: "text-[#8A5A00]",
+        icon: "text-[#B57A00]",
         Icon: XCircle,
       };
     }
     return {
-      row: "text-red-700 dark:text-red-400",
-      icon: "text-red-600 dark:text-red-500",
+      row: "text-[var(--red-d)]",
+      icon: "text-[var(--red-d)]",
       Icon: XCircle,
     };
   }
   if (tone === "muted") {
     return {
-      row: "text-muted-foreground",
-      icon: "text-muted-foreground/70",
+      row: "text-[var(--muted)]",
+      icon: "text-[var(--muted)]",
       Icon: SUMMARY_ICON[kind],
     };
   }
   return {
-    row: "text-foreground",
-    icon: "text-primary",
+    row: "text-[var(--ink)]",
+    icon: "text-[var(--blue)]",
     Icon: SUMMARY_ICON[kind],
   };
 }
@@ -750,20 +750,17 @@ export function VinReportHero({
           <div className="px-3 sm:px-5 py-3 sm:py-5 flex-1 print:py-2 print:px-3">
             <div className="mb-1">
               {unlockedLabel && !locked && (
-                <Badge
-                  variant="outline"
-                  className="mb-2 text-[10px] font-semibold border-primary/25 text-primary bg-primary/[0.07] print:hidden"
-                >
+                <span className="pill info mb-2 !text-[10.5px] print:hidden">
                   {unlockedLabel}
-                </Badge>
+                </span>
               )}
               <div className={cn("flex items-center gap-3", hideIdentity ? "justify-end" : "justify-between")}>
                 <div className={cn("min-w-0 flex-1", hideIdentity && "hidden")}>
-                  <h1 className="text-xl sm:text-2xl lg:text-[1.65rem] font-bold tracking-tight text-foreground leading-tight">
+                  <h1 className="text-xl sm:text-2xl lg:text-[1.75rem] font-extrabold tracking-[-0.03em] text-[var(--ink)] leading-tight">
                     {vehicleTitle}
                   </h1>
                   {displayTrim ? (
-                    <p className="mt-1.5 text-sm text-muted-foreground leading-snug">
+                    <p className="mt-1.5 text-[14.5px] text-[var(--muted)] leading-snug">
                       {displayTrim}
                     </p>
                   ) : null}
@@ -776,15 +773,15 @@ export function VinReportHero({
               </div>
               <div
                 className={cn(
-                  "mt-2.5 inline-flex max-w-full items-center gap-2 rounded-lg border border-border/70",
-                  "bg-muted/30 px-2.5 py-1.5 shadow-[inset_0_1px_0_0_hsl(var(--foreground)/0.03)]",
+                  "mt-2.5 inline-flex max-w-full items-center gap-2 rounded-[12px] border border-[var(--line)]",
+                  "bg-[var(--soft)] px-2.5 py-1.5",
                   hideIdentity && "hidden",
                 )}
               >
-                <span className="shrink-0 rounded-md bg-background/80 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.14em] text-muted-foreground ring-1 ring-border/60">
+                <span className="shrink-0 rounded-md bg-white px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--muted)] ring-1 ring-[var(--line)]" style={{ fontFamily: "var(--mono)" }}>
                   {t("vin")}
                 </span>
-                <span className="min-w-0 truncate font-mono text-[11px] sm:text-xs tracking-[0.12em] text-foreground/90 select-all">
+                <span className="min-w-0 truncate font-mono text-[11px] sm:text-xs tracking-[0.12em] text-[var(--ink)] select-all">
                   {vin}
                 </span>
               </div>

@@ -3,8 +3,8 @@ import { cn } from "@/lib/utils";
 
 /**
  * Shared share-card surface for VIN report sections.
- * Decorations (hairline + soft wash) live in CSS ::before/::after — no extra DOM per card.
- * Print flattens via .vin-report-section rules in index.css.
+ * Matches kvd document cards (`.ac-sec` / sample `.rx` paper) — line border, soft radius.
+ * Decorations live in CSS ::before/::after — no extra DOM per card.
  */
 export const VIN_REPORT_SECTION_SURFACE = cn(
   "vin-report-section relative overflow-hidden rounded-[22px] border border-[var(--line)] bg-white",
@@ -28,38 +28,28 @@ export type VinReportSectionAccent =
   | "amber"
   | "slate";
 
-const ACCENT_CHIP: Record<VinReportSectionAccent, string> = {
-  primary: "bg-primary/10 text-primary",
-  orange: "bg-orange-500/10 text-orange-500",
-  sky: "bg-sky-500/10 text-sky-500",
-  purple: "bg-purple-500/10 text-purple-500",
-  emerald: "bg-emerald-500/10 text-emerald-500",
-  rose: "bg-rose-500/10 text-rose-500",
-  amber: "bg-amber-500/10 text-amber-500",
-  slate: "bg-slate-500/10 text-slate-500",
-};
-
+/** Kept for call-site compatibility; headers no longer paint rainbow chips. */
 export const ACCENT_HEADER_WASH: Record<VinReportSectionAccent, string> = {
-  primary: "bg-primary/[0.03]",
-  orange: "bg-orange-500/[0.03]",
-  sky: "bg-sky-500/[0.03]",
-  purple: "bg-purple-500/[0.03]",
-  emerald: "bg-emerald-500/[0.03]",
-  rose: "bg-rose-500/[0.03]",
-  amber: "bg-amber-500/[0.03]",
-  slate: "bg-slate-500/[0.03]",
+  primary: "",
+  orange: "",
+  sky: "",
+  purple: "",
+  emerald: "",
+  rose: "",
+  amber: "",
+  slate: "",
 };
 
-/** Drives top hairline + corner wash via --vr-accent (see index.css). */
+/** Drives top hairline via --vr-accent (see index.css) — brand blue only. */
 const ACCENT_FOCUS_VAR: Record<VinReportSectionAccent, string> = {
-  primary: "[--vr-accent:hsl(var(--primary))]",
-  orange: "[--vr-accent:#f97316]",
-  sky: "[--vr-accent:#0ea5e9]",
-  purple: "[--vr-accent:#a855f7]",
-  emerald: "[--vr-accent:#10b981]",
-  rose: "[--vr-accent:#f43f5e]",
-  amber: "[--vr-accent:#f59e0b]",
-  slate: "[--vr-accent:#64748b]",
+  primary: "[--vr-accent:var(--blue,#2F5BEA)]",
+  orange: "[--vr-accent:var(--blue,#2F5BEA)]",
+  sky: "[--vr-accent:var(--blue,#2F5BEA)]",
+  purple: "[--vr-accent:var(--blue,#2F5BEA)]",
+  emerald: "[--vr-accent:var(--blue,#2F5BEA)]",
+  rose: "[--vr-accent:var(--blue,#2F5BEA)]",
+  amber: "[--vr-accent:var(--blue,#2F5BEA)]",
+  slate: "[--vr-accent:var(--blue,#2F5BEA)]",
 };
 
 type VinReportSectionProps = {
@@ -67,7 +57,7 @@ type VinReportSectionProps = {
   className?: string;
   /** When false, omit CSS decoration class. Default true. */
   decorated?: boolean;
-  /** Matches header chip color — top focus / wash use this instead of brand green. */
+  /** Kept for API compat — visual accent is unified to brand blue. */
   accent?: VinReportSectionAccent;
 };
 
@@ -100,51 +90,45 @@ type VinReportSectionHeaderProps = {
   /** Public-style uppercase muted title vs report-style bold title. */
   variant?: "report" | "public";
   className?: string;
+  /** Optional mono eyebrow above the title (kvd `.rx-sec`). */
+  sectionLabel?: ReactNode;
 };
 
+/**
+ * Section chrome aligned with kvd `.rx-head` — large title, muted subcopy, no rainbow icon chips.
+ * `icon` is accepted for call-site compatibility but not rendered (sample report has no icon tiles).
+ */
 export function VinReportSectionHeader({
   title,
   subtitle,
-  icon: Icon,
-  accent = "primary",
   trailing,
   variant = "report",
   className,
+  sectionLabel,
 }: VinReportSectionHeaderProps) {
   return (
     <div
       className={cn(
-        "px-4 py-3 sm:px-5 sm:py-4 border-b border-[var(--line)] flex items-center justify-between gap-2",
-        ACCENT_HEADER_WASH[accent],
+        "rx-head !mb-0 !border-b border-[var(--line)] px-5 pb-4 pt-5 sm:px-6 sm:pb-5 sm:pt-6",
         className,
       )}
     >
-      <div className="flex items-center gap-2 min-w-0">
-        {Icon ? (
-          <div
-            className={cn(
-              "rounded-md flex items-center justify-center shrink-0",
-              variant === "public" ? "h-7 w-7 rounded-lg" : "h-6 w-6",
-              ACCENT_CHIP[accent],
-            )}
-          >
-            <Icon className="h-3.5 w-3.5" />
-          </div>
+      <div className="min-w-0 flex-1">
+        {sectionLabel ? <span className="rx-sec">{sectionLabel}</span> : null}
+        {variant === "public" ? (
+          <h2 className="m-0 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--muted)] sm:text-xs">
+            {title}
+          </h2>
+        ) : (
+          <h3 className="m-0 text-[19px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[21px]">
+            {title}
+          </h3>
+        )}
+        {subtitle ? (
+          <p className="mt-1 mb-0 text-[13.5px] leading-snug text-[var(--muted)] line-clamp-2 sm:text-[14.5px]">
+            {subtitle}
+          </p>
         ) : null}
-        <div className="min-w-0">
-          {variant === "public" ? (
-            <h2 className="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-muted-foreground truncate">
-              {title}
-            </h2>
-          ) : (
-            <h2 className="font-extrabold text-[15px] leading-tight truncate tracking-tight">{title}</h2>
-          )}
-          {subtitle ? (
-            <div className="text-[10px] sm:text-[11px] text-muted-foreground leading-tight mt-0.5 line-clamp-2">
-              {subtitle}
-            </div>
-          ) : null}
-        </div>
       </div>
       {trailing ? <div className="shrink-0 flex items-center gap-2">{trailing}</div> : null}
     </div>

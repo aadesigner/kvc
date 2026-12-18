@@ -2376,13 +2376,13 @@ html.dark.admin-theme-active[data-admin-theme="orbit"] .admin-mood-gauge__amount
    * VIN report section chrome: hairline + soft corner wash via pseudo-elements
    * (no extra DOM nodes per card). Disabled on print; hairline-only on small screens.
    */
-  /* KoreaVINCheck report document feel — soft blue rail + paper cards */
+  /* KoreaVINCheck report document feel — kvd paper cards (match .ac-sec / sample) */
   .vin-report-section {
-    border-radius: 0.5rem;
+    border-radius: 22px;
   }
 
   .vin-report-section--decorated {
-    --vr-accent: hsl(var(--primary));
+    --vr-accent: var(--blue, #2F5BEA);
   }
 
   .vin-report-section--decorated::before {
@@ -2396,7 +2396,7 @@ html.dark.admin-theme-active[data-admin-theme="orbit"] .admin-mood-gauge__amount
     background: linear-gradient(
       90deg,
       transparent,
-      color-mix(in srgb, var(--vr-accent) 40%, transparent),
+      color-mix(in srgb, var(--vr-accent) 35%, transparent),
       transparent
     );
   }
@@ -2412,7 +2412,7 @@ html.dark.admin-theme-active[data-admin-theme="orbit"] .admin-mood-gauge__amount
       z-index: 0;
       background: radial-gradient(
         ellipse 70% 50% at 100% 0%,
-        color-mix(in srgb, var(--vr-accent) 6%, transparent),
+        color-mix(in srgb, var(--vr-accent) 5%, transparent),
         transparent 55%
       );
     }
@@ -2448,8 +2448,8 @@ html.dark.admin-theme-active[data-admin-theme="orbit"] .admin-mood-gauge__amount
       height: min(22rem, 45vh);
       border-radius: 1.5rem;
       background: radial-gradient(
-        ellipse 75% 65% at 50% 0%,
-        hsl(var(--primary) / 0.05),
+        ellipse 75% 65% at 90% 0%,
+        rgba(124, 77, 255, 0.08),
         transparent 60%
       );
       z-index: 0;

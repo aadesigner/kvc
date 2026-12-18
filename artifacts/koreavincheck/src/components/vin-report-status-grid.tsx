@@ -56,23 +56,23 @@ function StatusRow({
       type={onClick ? "button" : undefined}
       onClick={onClick}
       className={cn(
-        "flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 sm:px-3 text-left w-full",
+        "flex w-full items-center gap-2 rounded-[14px] border px-3 py-2.5 text-left",
         ok
-          ? "border-emerald-200/70 bg-emerald-50/70 dark:border-emerald-800/45 dark:bg-emerald-950/35"
-          : "border-red-200/70 bg-red-50/70 dark:border-red-800/45 dark:bg-red-950/35",
-        onClick && "cursor-pointer transition-colors hover:brightness-[0.98] dark:hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40",
+          ? "border-[#BFE7D4] bg-[var(--green-bg,#E8F7EF)]"
+          : "border-[#F6C9CD] bg-[var(--red-bg,#FDEBEC)]",
+        onClick && "cursor-pointer transition-[transform,box-shadow] hover:-translate-y-px hover:shadow-[0_8px_18px_-14px_rgba(11,16,32,.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue)]/35",
         className,
       )}
     >
       {ok ? (
-        <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" />
+        <CheckCircle2 className="h-4 w-4 shrink-0 text-[var(--green-d,#0F7A45)]" />
       ) : (
-        <XCircle className="h-3.5 w-3.5 shrink-0 text-red-600 dark:text-red-400" />
+        <XCircle className="h-4 w-4 shrink-0 text-[var(--red-d,#B42318)]" />
       )}
       <span
         className={cn(
-          "min-w-0 flex-1 text-left text-[10px] sm:text-[11px] font-semibold leading-snug",
-          ok ? "text-emerald-800 dark:text-emerald-300" : "text-red-800 dark:text-red-300",
+          "min-w-0 flex-1 text-left text-[12.5px] font-bold leading-snug sm:text-[13.5px]",
+          ok ? "text-[var(--green-d,#0F7A45)]" : "text-[var(--red-d,#B42318)]",
         )}
       >
         {label}
@@ -98,12 +98,11 @@ function OriginCard({
   return (
     <div
       className={cn(
-        "flex min-w-0 items-center gap-2 rounded-xl border border-border/55",
-        "bg-gradient-to-br from-muted/45 via-muted/25 to-transparent px-2.5 py-2",
+        "flex min-w-0 items-center gap-2.5 rounded-[14px] border border-[var(--line)] bg-white px-3 py-2.5",
         className,
       )}
     >
-      <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-background ring-1 ring-border/50 shadow-sm">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-[12px] bg-[var(--soft,#F4F6FA)] ring-1 ring-[var(--line)]">
         {flagCode ? (
           <FlagImg
             code={flagCode}
@@ -112,16 +111,16 @@ function OriginCard({
             alt={tForFlagAlt ? formatImageFlagAlt(label, tForFlagAlt) : ""}
           />
         ) : (
-          <MapPin className="h-3.5 w-3.5 text-muted-foreground" />
+          <MapPin className="h-3.5 w-3.5 text-[var(--muted)]" />
         )}
       </span>
       <span className="min-w-0 flex flex-col gap-0.5">
         {eyebrow ? (
-          <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+          <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
             {eyebrow}
           </span>
         ) : null}
-        <span className="text-xs sm:text-[13px] font-bold text-foreground leading-snug break-words">
+        <span className="text-[13px] font-extrabold leading-snug break-words text-[var(--ink)] sm:text-[14px]">
           {label}
         </span>
       </span>
@@ -171,52 +170,38 @@ export function VinReportStatusGrid({
               type={onMileageClick ? "button" : undefined}
               onClick={onMileageClick}
               className={cn(
-                "relative min-w-0 overflow-hidden rounded-xl border px-2.5 py-2 sm:px-3.5 sm:py-2.5 text-left",
+                "relative min-w-0 overflow-hidden rounded-[14px] border px-3 py-2.5 sm:px-3.5 sm:py-3 text-left",
                 mileageManipulated
-                  ? "border-amber-300/80 bg-gradient-to-br from-amber-50/80 via-background to-muted/40 dark:border-amber-700/55 dark:from-amber-950/40"
-                  : "border-border/55 bg-gradient-to-br from-background via-background to-muted/40",
-                "shadow-[inset_0_1px_0_0_hsl(var(--foreground)/0.04)]",
+                  ? "border-[#F2DDA8] bg-[var(--amber-bg,#FFF6E0)]"
+                  : "border-[var(--line)] bg-white",
                 hasOrigin ? "w-1/2 flex-[0_0_50%]" : "w-full",
                 onMileageClick
-                  && "cursor-pointer transition-colors hover:brightness-[0.98] dark:hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40",
+                  && "cursor-pointer transition-[transform,box-shadow] hover:-translate-y-px hover:shadow-[0_8px_18px_-14px_rgba(11,16,32,.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--blue)]/35",
               )}
             >
-              <div
-                aria-hidden
-                className={cn(
-                  "vin-mileage-wash pointer-events-none absolute -right-6 -top-8 h-24 w-24 rounded-full blur-2xl opacity-[0.10]",
-                  odoCol.bar,
-                )}
-              />
               <div className="relative min-w-0">
-                  <p className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                  <p className="m-0 text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
                     {mileageLabel}
                   </p>
-                  <p className={cn("mt-0.5 text-base sm:text-xl font-black tabular-nums leading-none tracking-tight", odoCol.text)}>
+                  <p className={cn("mt-1 mb-0 text-lg sm:text-xl font-extrabold tabular-nums leading-none tracking-tight", odoCol.text)}>
                     {odometerKm.toLocaleString()}
-                    <span className="ml-1 text-[10px] sm:text-xs font-bold opacity-70">km</span>
+                    <span className="ml-1 text-[11px] sm:text-xs font-bold opacity-70">km</span>
                     {milesText ? (
-                      <span className="ml-1.5 text-[10px] sm:text-xs font-medium text-muted-foreground opacity-90">
+                      <span className="ml-1.5 text-[11px] sm:text-xs font-medium text-[var(--muted)]">
                         {milesText}
                       </span>
                     ) : null}
                   </p>
-                  <div className="mt-1.5 sm:mt-2 h-1 sm:h-1.5 w-full overflow-hidden rounded-full bg-muted/80 ring-1 ring-inset ring-border/40">
+                  <div className="meter mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--soft,#F4F6FA)]">
                     <div
                       className={cn("h-full rounded-full transition-[width] duration-500", odoCol.bar)}
                       style={{ width: `${Math.max(4, gaugePct)}%` }}
                     />
                   </div>
                   {mileageManipulated ? (
-                    <span
-                      className={cn(
-                        "mt-1.5 inline-flex max-w-full items-center gap-1 rounded-md border px-1.5 py-0.5",
-                        "border-amber-300/80 bg-amber-50 text-amber-800",
-                        "dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-300",
-                      )}
-                    >
+                    <span className="pill amber mt-2 inline-flex max-w-full items-center gap-1 !px-2 !py-0.5">
                       <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden />
-                      <span className="text-[9px] sm:text-[10px] font-bold leading-none truncate">
+                      <span className="text-[10px] font-bold leading-none truncate">
                         {mileageManipulatedLabel ?? "Manipulated"}
                       </span>
                     </span>
@@ -242,7 +227,7 @@ export function VinReportStatusGrid({
       {(hasMileage || hasOrigin) && flags.length > 0 ? (
         <div
           aria-hidden
-          className="-mx-2.5 sm:-mx-5 !mt-2.5 border-t border-border/40"
+          className="-mx-2.5 sm:-mx-5 !mt-2.5 border-t border-[var(--line)]"
         />
       ) : null}
 

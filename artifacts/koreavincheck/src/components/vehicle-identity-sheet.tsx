@@ -27,7 +27,7 @@ function fieldValue(fields: VehicleIdentityField[], key: string) {
   return match?.value?.trim() || null;
 }
 
-/** Featured make/model + year, then a two-column spec sheet — koreavincheck card language. */
+/** Featured make/model + year, then a kvd `.specs` table — sample-report language. */
 export function VehicleIdentitySheet({ fields, className }: Props) {
   const { t } = useTranslation();
   const make = fieldValue(fields, "make");
@@ -41,54 +41,50 @@ export function VehicleIdentitySheet({ fields, className }: Props) {
       key: field.key,
       label: field.label,
       value: formatSpecValue(field.key, String(field.value)),
+      mono: field.key === "vin" || field.key === "engine",
     }));
 
   if (!title && !year && rows.length === 0) return null;
 
   return (
-    <div className={cn(className)}>
+    <div className={cn("px-5 py-5 sm:px-6 sm:py-6", className)}>
       <div
         className={cn(
-          "flex justify-between gap-4 border-b border-border/60 px-5 py-4 sm:px-6",
+          "flex justify-between gap-4",
+          rows.length > 0 && "mb-4 border-b border-[var(--line)] pb-4",
           trim ? "items-start" : "items-center",
         )}
       >
         <div className="min-w-0">
           {title ? (
-            <p className="text-xl font-bold leading-tight tracking-tight text-foreground sm:text-2xl">
+            <p className="m-0 text-[22px] font-extrabold leading-tight tracking-[-0.03em] text-[var(--ink)] sm:text-[26px]">
               {title}
             </p>
           ) : (
-            <p className="text-sm font-medium text-muted-foreground">{t("vehicle_info")}</p>
+            <p className="m-0 text-sm font-medium text-[var(--muted)]">{t("vehicle_info")}</p>
           )}
           {trim ? (
-            <p className="mt-1.5 text-sm text-muted-foreground">{trim}</p>
+            <p className="mt-1.5 mb-0 text-[14.5px] text-[var(--muted)]">{trim}</p>
           ) : null}
         </div>
         {year ? (
-          <div className="shrink-0 rounded-xl border border-primary/20 bg-primary/[0.07] px-3 py-2 text-center">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-              {t("year")}
-            </p>
-            <p className="mt-0.5 text-xl font-black tabular-nums leading-none text-primary">{year}</p>
-          </div>
+          <span className="pill info shrink-0 !px-3 !py-1.5 !text-[13px] !font-extrabold tabular-nums">
+            {year}
+          </span>
         ) : null}
       </div>
 
       {rows.length > 0 ? (
-        <dl className="grid grid-cols-1 sm:grid-cols-2">
-          {rows.map((row) => (
-            <div
-              key={`${row.key}-${row.label}`}
-              className="flex items-baseline justify-between gap-4 border-b border-border/50 px-5 py-3 last:border-b-0 sm:px-6 sm:odd:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              <dt className="shrink-0 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
-                {row.label}
-              </dt>
-              <dd className="min-w-0 text-right text-sm font-semibold text-foreground">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
+        <table className="specs">
+          <tbody>
+            {rows.map((row) => (
+              <tr key={`${row.key}-${row.label}`}>
+                <th scope="row">{row.label}</th>
+                <td className={row.mono ? "mono" : undefined}>{row.value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       ) : null}
     </div>
   );
