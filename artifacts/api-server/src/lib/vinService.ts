@@ -1986,21 +1986,26 @@ export async function fetchFromProvider(
 
     // Post-pay retrieve: GetCarAPI → Carstat local → USA (Carfax/AutoCheck) → VHR.
     // Each source returns its own report — never merge Carfax/AutoCheck with VHR/local.
-    // GetCarAPI hit → try retrieve; on rate-limit/credits/transient, fall through.
+    // GetCarAPI hit → try retrieve; on empty data / rate-limit / credits / transient, fall through
+    // so a Carstat-existing VIN is not parked in pending_manual after a GetCar false positive.
     if (source === "getcarapi" && getCarCfg) {
       try {
         const body = await fetchGetCarApiReport(normalized);
         return normalizeGetCarApiResponse(body);
       } catch (err) {
-        if (transientFallback(err)) {
+        const errCode = err && typeof err === "object" && "code" in err
+          ? String((err as { code?: unknown }).code ?? "")
+          : "";
+        if (opts?.strictSource) {
+          logger.error({ err, vin: normalized }, "Error fetching from GetCarAPI");
+          throw err;
+        }
+        if (errCode === "VIN_NO_DATA" || transientFallback(err)) {
           logger.warn(
-            { err, vin: normalized },
+            { err, vin: normalized, errCode: errCode || undefined },
             "GetCarAPI retrieve failed — falling back to Carstat local / USA / VHR",
           );
           source = null;
-        } else if (opts?.strictSource) {
-          logger.error({ err, vin: normalized }, "Error fetching from GetCarAPI");
-          throw err;
         } else {
           logger.error({ err, vin: normalized }, "Error fetching from GetCarAPI");
           throw err;
