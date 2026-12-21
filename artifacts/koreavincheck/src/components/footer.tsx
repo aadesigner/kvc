@@ -54,13 +54,23 @@ function isCheckoutPath(path: string, lang: string): boolean {
   return seg === "checkout" || (seg === "credits" && rest.endsWith("/checkout"));
 }
 
+/** Pages where the floating “Check a car’s history” pill is not useful. */
+function hidesMobileCta(path: string, lang: string): boolean {
+  const rest = path.replace(new RegExp(`^/${lang}`), "").replace(/\/+$/, "") || "/";
+  const seg = rest.split("/")[1] ?? "";
+  if (isCheckoutPath(path, lang)) return true;
+  if (["sign-in", "sign-up", "forgot-password", "reset-password", "set-password"].includes(seg)) return true;
+  if (seg === "vin" && rest !== "/vin/processing") return true;
+  return false;
+}
+
 /** Pill pinned to the bottom of the screen on phones; hides near forms and the footer. */
 export function KvdMobileCta() {
   const { t, language } = useTranslation();
   const [location, setLocation] = useLocation();
   const [shown, setShown] = useState(false);
   const linkRef = useRef<HTMLAnchorElement>(null);
-  const onCheckout = isCheckoutPath(location, language);
+  const onCheckout = hidesMobileCta(location, language);
 
   useEffect(() => {
     setShown(false);

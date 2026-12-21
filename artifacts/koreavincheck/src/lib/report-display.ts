@@ -737,6 +737,14 @@ export function isPlausibleFirstRegistrationDate(
   return y >= vehicleYear - 1 && y <= vehicleYear + 1;
 }
 
+/** A first-registration value that only contains a year, such as "2018", "2018년", or "2018-00-00". */
+function yearOnlyFirstRegistration(value: string | null | undefined): string | null {
+  const text = String(value ?? "").trim();
+  if (!text) return null;
+  const match = text.match(/^(19\d{2}|20\d{2})(?:\s*년)?(?:[-./]\s*0{1,2}){0,2}\.?$/);
+  return match?.[1] ?? null;
+}
+
 /** Prefer registry / extras first-registration date for the mileage timeline start. */
 export function resolveFirstRegistrationDate(
   registry?: Array<{ type?: string | null; date?: string | null; title?: string | null }> | null,
@@ -765,6 +773,56 @@ export function resolveFirstRegistrationDate(
       ? `${ym[1]}-${String(Number(ym[2])).padStart(2, "0")}-01`
       : value;
     if (isPlausibleFirstRegistrationDate(normalized, vehicleYear)) return normalized.slice(0, 10);
+  }
+  return null;
+}
+
+function plausibleYearOnly(year: string, vehicleYear?: number | null): boolean {
+  if (vehicleYear == null || vehicleYear < 1980 || vehicleYear > 2100) return true;
+  const y = Number(year);
+  return y >= vehicleYear - 1 && y <= vehicleYear + 1;
+}
+
+/** Header display only: keep the existing first-registration date, or show a year when month and day are missing. */
+export function resolveFirstRegistrationDisplay(
+  registry?: Array<{
+    type?: string | null;
+    date?: string | null;
+    title?: string | null;
+    subtitle?: string | null;
+    details?: Array<{ label?: string | null; value?: string | null }> | null;
+  }> | null,
+  extras?: Array<{ key?: string | null; label?: string | null; value?: string | null }> | null,
+  vehicleYear?: number | null,
+): string | null {
+  const existing = resolveFirstRegistrationDate(registry, extras, vehicleYear);
+  if (existing) return existing;
+
+  for (const row of registry ?? []) {
+    const type = (row.type ?? "").trim().toLowerCase();
+    const title = (row.title ?? "").trim().toLowerCase();
+    if (
+      type !== "first_registration"
+      && type !== "delivery"
+      && !/first\s*regist|initial\s*regist/.test(title)
+    ) continue;
+    const candidates = [
+      cleanDisplayText(row.date),
+      cleanDisplayText(row.subtitle),
+      ...(row.details ?? [])
+        .filter((detail) => /date|registration|regist|일자|등록/i.test(String(detail.label ?? "")))
+        .map((detail) => cleanDisplayText(detail.value)),
+    ];
+    for (const candidate of candidates) {
+      const year = yearOnlyFirstRegistration(candidate);
+      if (year && plausibleYearOnly(year, vehicleYear)) return year;
+    }
+  }
+  for (const extra of extras ?? []) {
+    const blob = `${extra.key ?? ""} ${extra.label ?? ""}`.toLowerCase();
+    if (!/first_registration|first\s*regist|initial\s*regist/.test(blob)) continue;
+    const year = yearOnlyFirstRegistration(cleanDisplayText(extra.value));
+    if (year && plausibleYearOnly(year, vehicleYear)) return year;
   }
   return null;
 }

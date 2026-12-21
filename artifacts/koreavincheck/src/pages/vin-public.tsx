@@ -143,6 +143,7 @@ import {
   ensureExportMileageHistory,
   ensureExportRegistryEvent,
   resolveFirstRegistrationDate,
+  resolveFirstRegistrationDisplay,
   formatMileageHistorySource,
   sanitizeOwnerHistory,
   sanitizeServiceHistory,
@@ -1033,12 +1034,23 @@ export default function VinPublic({ params }: Props) {
             { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection, badge: data.ownerCount ?? null, tone: isHighOwnerCount(data.ownerCount) ? "r" : "n" },
             { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: showSafetySection, badge: (data.salvage || data.stolen) ? "!" : "✓", tone: (data.salvage || data.stolen) ? "r" : "g" },
           ];
+          const publicFirstRegistration =
+            resolveFirstRegistrationDisplay(data.registryHistory, data.vehicleExtras, data.year)
+            ?? resolveFirstRegistrationDisplay(registryHistory, data.vehicleExtras, data.year);
           const sideFacts = [
             odometer != null
               ? {
                   label: t("kv_sr_f_mileage"),
                   value: `${odometer.toLocaleString()} km`,
                   valueClass: mileageRollback ? "text-[#FF8A94]" : odoCol?.textOnDark,
+                }
+              : null,
+            data.isUnlocked && publicFirstRegistration
+              ? {
+                  label: t("kv_rp_f_first_reg"),
+                  value: /^\d{4}$/.test(publicFirstRegistration)
+                    ? publicFirstRegistration
+                    : localizeProviderDate(publicFirstRegistration, language, data.year, data.country) ?? publicFirstRegistration,
                 }
               : null,
             data.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
@@ -1096,6 +1108,14 @@ export default function VinPublic({ params }: Props) {
               mileageManipulatedLabel={t("mileage_manipulated_badge")}
               mileageValueClass={odoCol?.text}
               originLabel={fmtCountry(data.country)}
+              firstRegistrationLabel={t("kv_rp_f_first_reg")}
+              firstRegistrationValue={
+                publicFirstRegistration
+                  ? (/^\d{4}$/.test(publicFirstRegistration)
+                      ? publicFirstRegistration
+                      : localizeProviderDate(publicFirstRegistration, language, data.year, data.country) ?? publicFirstRegistration)
+                  : null
+              }
               originFlagCode={resolveCountryIso2(data.country)?.toLowerCase() ?? null}
               originEyebrow={t("country")}
               tForFlagAlt={t}

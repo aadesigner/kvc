@@ -31,6 +31,8 @@ type Props = {
   originLabel?: string | null;
   originFlagCode?: string | null;
   originEyebrow?: string;
+  firstRegistrationLabel?: string;
+  firstRegistrationValue?: string | null;
   tForFlagAlt?: (key: string) => string;
   flags: UnlockStatusFlag[];
   lead?: ReactNode;
@@ -59,6 +61,8 @@ export function VinReportStatusGrid({
   mileageManipulatedLabel,
   mileageValueClass,
   originLabel,
+  firstRegistrationLabel,
+  firstRegistrationValue,
   flags,
   lead,
   className,
@@ -125,6 +129,13 @@ export function VinReportStatusGrid({
       ),
       valueClass: mileageTone,
       ok: !mileageManipulated,
+    });
+  }
+  if (firstRegistrationValue?.trim()) {
+    facts.push({
+      key: "first-registration",
+      label: firstRegistrationLabel ?? "First registration",
+      value: firstRegistrationValue,
     });
   }
   if (originLabel?.trim()) {

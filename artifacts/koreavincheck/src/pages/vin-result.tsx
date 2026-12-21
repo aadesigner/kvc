@@ -140,6 +140,7 @@ import {
   ensureExportMileageHistory,
   ensureExportRegistryEvent,
   resolveFirstRegistrationDate,
+  resolveFirstRegistrationDisplay,
   formatMileageHistorySource,
   sanitizeOwnerHistory,
   sanitizeServiceHistory,
@@ -959,7 +960,9 @@ export default function VinResult({ params }: Props) {
       : undefined;
 
   // Key facts for the report header (display only, derived from the data above).
-  const firstRegistration = resolveFirstRegistrationDate(registryHistory, data?.vehicleExtras, data?.year);
+  const firstRegistration =
+    resolveFirstRegistrationDisplay(data?.registryHistory, data?.vehicleExtras, data?.year)
+    ?? resolveFirstRegistrationDisplay(registryHistory, data?.vehicleExtras, data?.year);
   const findingsCount =
     accidentSignals +
     (data?.isSalvage === true ? 1 : 0) +
@@ -985,7 +988,9 @@ export default function VinResult({ params }: Props) {
         firstRegistration
           ? {
               label: t("kv_rp_f_first_reg"),
-              value: localizeProviderDate(firstRegistration, language, data?.year, data?.country) ?? firstRegistration,
+              value: /^\d{4}$/.test(firstRegistration)
+                ? firstRegistration
+                : localizeProviderDate(firstRegistration, language, data?.year, data?.country) ?? firstRegistration,
             }
           : null,
         data?.ownerCount != null ? { label: t("kv_rp_f_owners"), value: String(data.ownerCount) } : null,

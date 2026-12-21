@@ -22,8 +22,39 @@
     .kvd .h-user,
     .kvd.page-report .h-user { display: none; }
   }
-  /* Checkout already has payment UI — never pin the “Check a car” sticky CTA */
-  .kvd.page-checkout .mcta { display: none !important; }
+  /* Checkout, sign-in/sign-up, and VIN report pages do not need the floating “Check a car” CTA */
+  .kvd.page-checkout .mcta,
+  .kvd.page-auth .mcta,
+  .kvd.page-report .mcta { display: none !important; }
+
+  /* Homepage sample report: the active photo needs its own height so the large image shows above the thumbnails. */
+  .kvd.page-home .rx .ph-stage { aspect-ratio: 16 / 10; }
+
+  /* Generated VIN report sections: keep the top divider farther from the section heading. */
+  .kvd.page-report .vin-report-section--decorated { padding-top: 18px; }
+
+  /* More room between generated VIN report sections.
+     Sections wrapped by reveal animations are each the last panel in their wrapper,
+     so the gap is applied to the blocks that sit next to each other. */
+  @media screen {
+    .kvd.page-report .rx-full .rx-main > * + *,
+    .kvd.page-report .rx-full .rx-main .space-y-8 > * + *,
+    .kvd.page-report .vin-report-screen > * + *,
+    .kvd.page-report .vin-report-screen .space-y-8 > * + * {
+      margin-top: 44px;
+    }
+    .kvd.page-report .rx-full .rx-main .rx-panel {
+      padding-bottom: 44px;
+    }
+    .kvd.page-report .rx-full .rx-main > .rx-mnav + * {
+      margin-top: 14px;
+    }
+  }
+
+  /* On generated VIN pages the top navbar scrolls away with the page. */
+  .kvd.page-report .header {
+    position: static;
+  }
   .kvd .nav-m .btn { justify-content: center; }
   .kvd .langpick a img { border-radius: 2px; }
 
