@@ -132,7 +132,7 @@ import {
 import {
   cleanDisplayStr,
   hasMileageData,
-  hasOwnershipData,
+  displayOwnerCount,
   hasSafetyData,
   sanitizeAccidents,
   sanitizeAuctionHistory,
@@ -845,7 +845,8 @@ export default function VinPublic({ params }: Props) {
     && accidents.length === 0
     && (isEventsLayout || data.accidentCount === 0);
   const showMileageSection = data.isUnlocked && hasMileageData(odometer, mileageHistory);
-  const showOwnershipSection = data.isUnlocked && hasOwnershipData(ownerHistory, data.ownerCount);
+  const showOwnershipSection = data.isUnlocked;
+  const shownOwnerCount = displayOwnerCount(data.ownerCount);
   const showAuctionSection = data.isUnlocked && auctionHistory.length > 0;
   const showSafetySection = data.isUnlocked && hasSafetyData(data.salvage, data.stolen);
   const showRecallSection = data.isUnlocked && recallHistory.length > 0;
@@ -1010,7 +1011,7 @@ export default function VinPublic({ params }: Props) {
             ownerRows={ownerPrintRows}
             registryRows={registryPrintRows}
             auctionRows={auctionPrintRows}
-            ownerCount={data.ownerCount}
+            ownerCount={shownOwnerCount}
             isSalvage={data.salvage}
             isStolen={data.stolen}
             isTaxi={taxiOrRentalUse}
@@ -1031,7 +1032,7 @@ export default function VinPublic({ params }: Props) {
             { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: data.isUnlocked && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
             { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: data.isUnlocked && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
             { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && data.isUnlocked, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
-            { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection, badge: data.ownerCount ?? null, tone: isHighOwnerCount(data.ownerCount) ? "r" : "n" },
+            { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection, badge: shownOwnerCount, tone: isHighOwnerCount(shownOwnerCount) ? "r" : "n" },
             { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: showSafetySection, badge: (data.salvage || data.stolen) ? "!" : "✓", tone: (data.salvage || data.stolen) ? "r" : "g" },
           ];
           const publicFirstRegistration =
@@ -1053,7 +1054,7 @@ export default function VinPublic({ params }: Props) {
                     : localizeProviderDate(publicFirstRegistration, language, data.year, data.country) ?? publicFirstRegistration,
                 }
               : null,
-            data.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
+            data.isUnlocked ? { label: t("kv_sr_f_owners"), value: String(shownOwnerCount) } : null,
             data.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
             data.year ? { label: t("year"), value: String(data.year) } : null,
           ].filter((f): f is { label: string; value: string; valueClass?: string } => f != null);
@@ -1679,16 +1680,14 @@ export default function VinPublic({ params }: Props) {
                   trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
                 />
               <div className="py-2">
-                {ownerHistory.length > 0 || data.ownerCount != null ? (
-                  <OwnerHistoryTimeline
-                    history={ownerHistory}
-                    t={t}
-                    language={language}
-                    vehicleYear={data.year}
-                    vehicleCountry={data.country}
-                    ownerCount={data.ownerCount}
-                  />
-                ) : null}
+                <OwnerHistoryTimeline
+                  history={ownerHistory}
+                  t={t}
+                  language={language}
+                  vehicleYear={data.year}
+                  vehicleCountry={data.country}
+                  ownerCount={shownOwnerCount}
+                />
               </div>
               </VinReportSection>
               </div>
@@ -1865,7 +1864,7 @@ export default function VinPublic({ params }: Props) {
               thumbnailUrl: photos[0] ?? data.thumbnailUrl ?? null,
               odometer,
               accidentCount: accidentSignals,
-              ownerCount: data.ownerCount ?? null,
+              ownerCount: shownOwnerCount,
             }}
             basePath={basePath}
           />

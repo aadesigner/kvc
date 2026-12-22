@@ -129,7 +129,7 @@ import type { VehicleExtraEntry } from "@/components/vehicle-extras-section";
 import {
   cleanDisplayStr,
   hasMileageData,
-  hasOwnershipData,
+  displayOwnerCount,
   hasSafetyData,
   sanitizeAccidents,
   sanitizeAuctionHistory,
@@ -900,7 +900,8 @@ export default function VinResult({ params }: Props) {
     && accidents.length === 0
     && (isEventsLayout || data?.accidentCount === 0);
   const showMileageSection = hasMileageData(odometer, mileageHistory);
-  const showOwnershipSection = hasOwnershipData(ownerHistory, data?.ownerCount);
+  const showOwnershipSection = true;
+  const shownOwnerCount = displayOwnerCount(data?.ownerCount);
   const showAuctionSection = auctionHistory.length > 0;
   const showSafetySection = hasSafetyData(data?.isSalvage, data?.isStolen);
   const showRecallSection = recallHistory.length > 0;
@@ -993,7 +994,7 @@ export default function VinResult({ params }: Props) {
                 : localizeProviderDate(firstRegistration, language, data?.year, data?.country) ?? firstRegistration,
             }
           : null,
-        data?.ownerCount != null ? { label: t("kv_rp_f_owners"), value: String(data.ownerCount) } : null,
+        { label: t("kv_rp_f_owners"), value: String(shownOwnerCount) },
         data?.engine ? { label: t("kv_rp_f_engine"), value: data.engine } : null,
         {
           label: t("kv_rp_f_findings"),
@@ -1084,7 +1085,7 @@ export default function VinResult({ params }: Props) {
         ownerRows={ownerPrintRows}
         registryRows={registryPrintRows}
         auctionRows={auctionPrintRows}
-        ownerCount={data?.ownerCount}
+        ownerCount={shownOwnerCount}
         isSalvage={data?.isSalvage}
         isStolen={data?.isStolen}
         isTaxi={taxiOrRentalUse}
@@ -1105,7 +1106,7 @@ export default function VinResult({ params }: Props) {
           { id: "vin-report-timeline", label: t("kv_sr_tab_tl"), icon: "road", show: !isPendingManual && shouldShowReportTimeline(timelineEvents), badge: timelineEvents.length || null, tone: "n" },
           { id: "vin-report-accidents", label: t("kv_sr_tab_acc"), icon: "wreck", show: !isPendingManual && (showAccidentsSection || showAccidentsClear), badge: showAccidentsSection ? accidentSignals : "✓", tone: showAccidentsSection ? "r" : "g" },
           { id: "vin-report-mileage", label: t("kv_sr_tab_mil"), icon: "gauge", show: showMileageSection && !isPendingManual, badge: mileageRollback ? "1" : null, tone: mileageRollback ? "r" : "n" },
-          { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection && !isPendingManual, badge: data?.ownerCount ?? null, tone: isHighOwnerCount(data?.ownerCount) ? "r" : "n" },
+          { id: "vin-report-ownership", label: t("kv_sr_tab_own"), icon: "plate", show: showOwnershipSection && !isPendingManual, badge: shownOwnerCount, tone: isHighOwnerCount(shownOwnerCount) ? "r" : "n" },
           { id: "vin-report-safety", label: t("kv_sr_tab_chk"), icon: "drop", show: !isPendingManual && showSafetySection, badge: (data?.isSalvage || data?.isStolen) ? "!" : "✓", tone: (data?.isSalvage || data?.isStolen) ? "r" : "g" },
         ];
         const sideFacts = [
@@ -1116,7 +1117,7 @@ export default function VinResult({ params }: Props) {
                 valueClass: mileageRollback ? "text-[#FF8A94]" : odoCol?.textOnDark,
               }
             : null,
-          data?.ownerCount != null ? { label: t("kv_sr_f_owners"), value: String(data.ownerCount) } : null,
+          { label: t("kv_sr_f_owners"), value: String(shownOwnerCount) },
           data?.fuelType ? { label: t("kv_sr_f_fuel"), value: translateFuelType(t, data.fuelType) ?? cleanLabel(data.fuelType) ?? String(data.fuelType) } : null,
           data?.year ? { label: t("year"), value: String(data.year) } : null,
         ].filter((f): f is { label: string; value: string } => f != null);
@@ -1544,16 +1545,14 @@ export default function VinResult({ params }: Props) {
               trailing={showHighOwnerHint ? <HighOwnerCountHint /> : null}
             />
           <div className="py-2">
-            {(ownerHistory && ownerHistory.length > 0) || data?.ownerCount != null ? (
-              <OwnerHistoryTimeline
-                history={ownerHistory ?? []}
-                t={t}
-                language={language}
-                vehicleYear={data?.year}
-                vehicleCountry={data?.country}
-                ownerCount={data?.ownerCount}
-              />
-            ) : null}
+            <OwnerHistoryTimeline
+              history={ownerHistory ?? []}
+              t={t}
+              language={language}
+              vehicleYear={data?.year}
+              vehicleCountry={data?.country}
+              ownerCount={shownOwnerCount}
+            />
           </div>
           </VinReportSection>
           </div>
@@ -1793,7 +1792,7 @@ export default function VinResult({ params }: Props) {
           thumbnailUrl: photos[0] ?? null,
           odometer,
           accidentCount: accidentSignals,
-          ownerCount: data?.ownerCount ?? null,
+          ownerCount: shownOwnerCount,
         }}
         basePath={basePath}
       />

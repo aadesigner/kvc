@@ -111,7 +111,9 @@ export function ReportHead({
             {facts.map((f) => (
               <div key={f.label} className={cn(f.tone)}>
                 <dt>{f.label}</dt>
-                <dd className={f.valueClass}>{f.value}</dd>
+                <dd className={f.valueClass}>
+                  {f.label === t("kv_rp_f_owners") && !(Number(f.value) >= 1) ? "1" : f.value}
+                </dd>
               </div>
             ))}
           </dl>

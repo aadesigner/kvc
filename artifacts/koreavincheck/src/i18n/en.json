@@ -1905,7 +1905,7 @@
   "live_city_nagoya": "Nagoya",
   "live_city_yokohama": "Yokohama",
   "live_city_fukuoka": "Fukuoka",
-  "report_no_photo_archive": "No photo archive found",
+  "report_no_photo_archive": "No photos available for this vehicle",
   "report_no_photo_archive_hint": "No vehicle photos are available for this VIN",
   "damage_diagram_title": "Body damage diagram",
   "damage_diagram_note": "Panels marked from repair records (paint, repair, replace).",

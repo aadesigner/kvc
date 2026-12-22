@@ -180,38 +180,17 @@ function HeroPhotoPlaceholder({
   return (
     <div
       className={cn(
-        "absolute inset-0 flex flex-col items-center justify-center gap-2 sm:gap-3 px-4 sm:px-5",
-        "bg-[var(--soft)]",
+        "ov-photo-empty absolute inset-0 flex flex-row items-center justify-center gap-2.5 px-4 sm:px-5",
         className,
       )}
     >
-      <div
-        aria-hidden
-        className={cn(
-          "pointer-events-none absolute border border-dashed border-[var(--line)] rounded-[14px]",
-          compact ? "inset-2" : "inset-2.5 sm:inset-4",
-        )}
-      />
-      <div
-        className={cn(
-          "relative flex items-center justify-center rounded-[14px] bg-white border border-[var(--line)] shadow-[var(--shadow-sm)]",
-          compact ? "h-8 w-8 sm:h-14 sm:w-14" : "h-9 w-9 sm:h-14 sm:w-14",
-        )}
-      >
-        <ImageOff
-          className={cn(
-            "text-[var(--faint)]",
-            compact ? "h-4 w-4 sm:h-7 sm:w-7" : "h-[1.125rem] w-[1.125rem] sm:h-7 sm:w-7",
-          )}
-          aria-hidden
-        />
+      <div className="ov-photo-empty-art" aria-hidden="true">
+        <Car className="ov-photo-empty-car" />
+        <span className="ov-photo-empty-badge">
+          <ImageOff className="h-3.5 w-3.5" />
+        </span>
       </div>
-      <p
-        className={cn(
-          "relative max-w-[16rem] text-center font-semibold text-[var(--muted)] tracking-tight leading-snug",
-          compact ? "text-[11px] sm:text-sm" : "text-[11px] sm:text-sm",
-        )}
-      >
+      <p className="ov-photo-empty-title relative max-w-[18rem] text-center tracking-tight leading-snug">
         {title}
       </p>
       <span className="sr-only">{vehicleTitle}</span>
@@ -342,7 +321,7 @@ function HeroPhotoGallery({
   const showNav = photos.length > 1 && !locked;
   const emptyCompact = photos.length === 0 && !pendingPhotoScan;
   const photoFrameClass = emptyCompact
-    ? "aspect-[2.4/1] max-h-[120px] sm:aspect-[16/10] sm:max-h-none"
+    ? "ov-photo-empty-frame h-12 min-h-0 max-h-12"
     : hideCaption
       ? "aspect-[2/1] sm:aspect-[16/9] min-h-[160px] sm:min-h-[200px] max-h-[min(36vh,360px)]"
       : "aspect-[16/10] min-h-[180px] sm:min-h-[240px] max-h-[min(42vh,420px)]";

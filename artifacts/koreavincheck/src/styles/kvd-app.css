@@ -1534,3 +1534,233 @@ html.admin-theme-active[data-admin-theme="studio"] .admin-main .admin-table-scro
 .kvd .vin-report-screen .text-red-800,
 .kvd .vin-report-screen .text-red-700,
 .kvd .vin-report-screen .text-red-600{color:var(--red-d)!important}
+
+/* Generated VIN report overview: status banner, finding cards, key facts */
+.kvd .ov-summary{display:flex;flex-direction:column;gap:14px}
+.kvd .ov-status{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) minmax(190px,250px);
+  gap:16px;
+  align-items:center;
+  padding:16px 18px;
+  border-radius:18px;
+  border:1px solid #F1D49A;
+  background:
+    radial-gradient(420px 140px at 100% 0, rgba(245,184,61,.20), transparent 70%),
+    linear-gradient(135deg, #FFF8EA 0%, #FFF3D8 100%);
+  box-shadow:0 10px 28px -22px rgba(138,90,0,.45);
+}
+.kvd .ov-status-ic{
+  display:grid;place-items:center;width:46px;height:46px;border-radius:14px;
+  background:#fff;color:#B57A00;
+  box-shadow:0 6px 16px -10px rgba(138,90,0,.55);
+  border:1px solid #F6E2B8;
+}
+.kvd .ov-status-txt b{display:block;font-size:17px;line-height:1.25;letter-spacing:-.015em;color:#3D2A05}
+.kvd .ov-status-txt span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:#76551A}
+.kvd .ov-status-meter{display:flex;flex-direction:column;gap:8px}
+.kvd .ov-meter{display:flex;gap:5px}
+.kvd .ov-meter i{flex:1;height:8px;border-radius:99px;background:#D9F1E4}
+.kvd .ov-meter i.issue{background:linear-gradient(90deg,#F5B83D,#E89B16)}
+.kvd .ov-meter i.clear{background:linear-gradient(90deg,#45C98C,#1FA56B)}
+.kvd .ov-meter-l{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:700}
+.kvd .ov-meter-l .issue{color:#9A6200}
+.kvd .ov-meter-l .clear{color:#15804F}
+.kvd .ov-status-ok{
+  grid-template-columns:auto minmax(0,1fr) auto;
+  border-color:#BFE8D1;
+  background:
+    radial-gradient(420px 140px at 100% 0, rgba(31,165,107,.14), transparent 70%),
+    linear-gradient(135deg, #F3FBF7 0%, #E8F7EF 100%);
+  box-shadow:0 10px 28px -22px rgba(21,128,79,.4);
+}
+.kvd .ov-status-ok .ov-status-ic{color:#15804F;border-color:#C6EBD7}
+.kvd .ov-status-ok .ov-status-txt b{color:#0E4A2F}
+.kvd .ov-status-ok .ov-status-txt span{color:#2F6B4E}
+
+.kvd .ov-findings{display:flex;flex-direction:column;gap:10px}
+.kvd .ov-finding{
+  position:relative;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  align-items:center;
+  gap:14px;
+  width:100%;
+  padding:14px 16px 14px 18px;
+  border-radius:16px;
+  border:1px solid #F0DDB4;
+  background:#fff;
+  text-align:start;
+  color:inherit;
+  font:inherit;
+  overflow:hidden;
+  box-shadow:0 8px 22px -18px rgba(20,28,60,.35);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.kvd .ov-finding::before{
+  content:"";position:absolute;inset-block:10px;inset-inline-start:0;width:4px;border-radius:99px;
+  background:#F5B83D;
+}
+.kvd .ov-finding.high::before{background:linear-gradient(180deg,#F06A75,#E63946)}
+.kvd .ov-finding.high{border-color:#F4CDD1}
+button.ov-finding{cursor:pointer}
+button.ov-finding:hover{
+  transform:translateY(-1px);
+  border-color:#E7C98A;
+  box-shadow:0 16px 30px -18px rgba(20,28,60,.4);
+}
+button.ov-finding.high:hover{border-color:#EEB4BA}
+button.ov-finding:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.kvd .ov-finding-ic{
+  display:grid;place-items:center;width:46px;height:46px;border-radius:14px;
+  background:#FFF4DC;color:#A86D00;
+}
+.kvd .ov-finding.high .ov-finding-ic{background:#FDECEE;color:#D32F3C}
+.kvd .ov-finding-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.kvd .ov-finding-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px}
+.kvd .ov-finding-top b{font-size:16px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+.kvd .ov-finding-copy small{font-size:12.5px;color:var(--muted)}
+.kvd .ov-finding-go{
+  display:inline-flex;align-items:center;gap:6px;
+  height:36px;padding:0 14px;border-radius:999px;
+  background:#F4F6FC;color:var(--blue);
+  font-size:13px;font-weight:800;white-space:nowrap;
+  transition:background .18s ease, color .18s ease;
+}
+button.ov-finding:hover .ov-finding-go{background:var(--blue);color:#fff}
+[dir="rtl"] .kvd .ov-finding-go svg{transform:scaleX(-1)}
+
+.kvd .ov-facts{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+}
+.kvd .ov-fact{
+  display:flex;align-items:center;gap:12px;min-width:0;
+  padding:12px 14px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:linear-gradient(180deg,#fff 0%,#F8F9FD 100%);
+}
+.kvd .ov-fact-ic{
+  display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:12px;
+  background:#EEF2FF;color:var(--blue);
+}
+.kvd .ov-fact.ok .ov-fact-ic{background:#E7F7EF;color:#15804F}
+.kvd .ov-fact.warn{border-color:#F3D3A8;background:linear-gradient(180deg,#fff 0%,#FFF8EE 100%)}
+.kvd .ov-fact.warn .ov-fact-ic{background:#FFF1D6;color:#A86D00}
+.kvd .ov-fact-copy{display:flex;flex-direction:column;min-width:0;gap:2px}
+.kvd .ov-fact-copy small{font-size:12px;font-weight:600;color:var(--muted);line-height:1.3}
+.kvd .ov-fact-copy b{font-size:15px;font-weight:800;color:var(--ink);line-height:1.3;overflow-wrap:anywhere}
+.kvd .ov-fact-copy b.g{color:var(--green-d)}
+.kvd .ov-fact-copy b.bad{color:#B45309}
+.kvd .ov-clear,.kvd .ov-flag{display:inline-flex;align-items:center;gap:5px}
+.kvd .ov-flag{color:#B4232F}
+
+/* Generated VIN report header: soft gradient like the homepage hero. */
+.kvd.page-report .rp-head {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(520px 260px at 92% -20%, rgba(124, 77, 255, .20), transparent 70%),
+    radial-gradient(420px 220px at 68% 110%, rgba(255, 90, 106, .10), transparent 70%),
+    radial-gradient(460px 240px at 8% 0%, rgba(61, 123, 255, .14), transparent 70%),
+    linear-gradient(180deg, #F7F8FC 0%, #FFFFFF 100%);
+}
+.kvd.page-report .rp-head::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  opacity: .35;
+  -webkit-mask-image: radial-gradient(80% 80% at 60% 20%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(80% 80% at 60% 20%, #000 20%, transparent 75%);
+}
+.kvd.page-report .rp-head .rp-facts > div:not(.bad):not(.ok) {
+  background: rgba(255, 255, 255, .88);
+}
+
+/* Mobile section bar on generated VIN pages: the site navbar is static here, so stick to the top. */
+@media (max-width: 860px) {
+  .kvd.page-report .rx-mnav,
+  .kvd.page-report .rx-full .rx-mnav {
+    top: 0;
+  }
+}
+
+/* Empty photo state on generated reports */
+.kvd.page-report .ov-photo-empty{
+  background:
+    radial-gradient(320px 160px at 50% 30%, rgba(47,91,234,.10), transparent 70%),
+    linear-gradient(180deg,#F7F9FE 0%,#EEF2FA 100%);
+}
+.kvd.page-report .ov-photo-empty-frame{
+  height:48px !important;
+  min-height:0 !important;
+  max-height:48px !important;
+  aspect-ratio:auto !important;
+}
+.kvd.page-report .ov-photo-empty{
+  flex-direction:row;
+  gap:10px;
+}
+.kvd.page-report .ov-photo-empty-art{
+  position:relative;
+  display:grid;place-items:center;
+  flex:none;
+  width:30px;height:30px;border-radius:9px;
+  background:#fff;
+  border:1px solid #E1E6F2;
+  box-shadow:0 4px 10px -6px rgba(30,45,100,.35);
+  color:#7D8AB0;
+}
+.kvd.page-report .ov-photo-empty-car{width:18px;height:18px}
+.kvd.page-report .ov-photo-empty-badge{
+  position:absolute;right:-5px;bottom:-4px;
+  display:grid;place-items:center;width:15px;height:15px;border-radius:50%;
+  background:#fff;color:#8A94AE;
+  border:1px solid #E1E6F2;
+}
+.kvd.page-report .ov-photo-empty-badge svg{width:9px;height:9px}
+.kvd.page-report .ov-photo-empty-title{font-size:13px;font-weight:650;color:#5C6785;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+@media (max-width:1080px){
+  .kvd .ov-status{grid-template-columns:auto minmax(0,1fr)}
+  .kvd .ov-status-meter{grid-column:1 / -1}
+  .kvd .ov-status-ok{grid-template-columns:auto minmax(0,1fr) auto}
+}
+@media (max-width:760px){
+  .kvd .ov-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .kvd .ov-summary{gap:12px}
+  .kvd .ov-status{gap:12px;padding:14px;border-radius:16px}
+  .kvd .ov-status-ic{width:40px;height:40px;border-radius:12px}
+  .kvd .ov-status-txt b{font-size:15.5px}
+  .kvd .ov-status-txt span{font-size:13px}
+  .kvd .ov-finding{
+    grid-template-columns:auto minmax(0,1fr);
+    gap:12px;
+    padding:13px 14px 13px 16px;
+  }
+  .kvd .ov-finding-ic{width:42px;height:42px;border-radius:13px}
+  .kvd .ov-finding-top b{font-size:15px}
+  .kvd .ov-finding-go{grid-column:1 / -1;justify-content:center;width:100%;height:38px}
+  .kvd .ov-fact{gap:9px;padding:10px 11px}
+  .kvd .ov-fact-ic{width:32px;height:32px;border-radius:10px}
+  .kvd .ov-fact-copy b{font-size:14px}
+  .kvd .ov-fact-copy small{font-size:11.5px}
+  .kvd.page-report .ov-photo-empty-frame{
+    height:44px !important;
+    max-height:44px !important;
+  }
+  .kvd.page-report .ov-photo-empty-art{width:28px;height:28px;border-radius:8px}
+  .kvd.page-report .ov-photo-empty-car{width:16px;height:16px}
+  .kvd.page-report .ov-photo-empty-title{font-size:12.5px}
+}

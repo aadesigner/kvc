@@ -4,7 +4,7 @@ import { sliceForHistoryPreview } from "@/lib/history-section-limit";
 import { sortHistoryNewestFirst } from "@/lib/history-sort";
 import { translateKoreanProviderPhrase, localizeProviderDate } from "@/lib/korean-provider-text";
 import { translateLotStatus } from "@/lib/translate-lot-status";
-import { cleanDisplayStr, type OwnerHistoryLike } from "@/lib/report-display";
+import { cleanDisplayStr, displayOwnerCount, type OwnerHistoryLike } from "@/lib/report-display";
 import { formatLocationLabel, countryLabelsFromT } from "@/lib/format-country-name";
 import type { Language } from "@/i18n/context";
 import { cn } from "@/lib/utils";
@@ -46,7 +46,7 @@ export function OwnerHistoryTimeline({
   const countryLabels = countryLabelsFromT(t);
   const sorted = sortHistoryNewestFirst(history);
   const visible = sliceForHistoryPreview(sorted, expanded);
-  const summaryCount = ownerCount ?? (sorted.length > 0 ? sorted.length : null);
+  const summaryCount = displayOwnerCount(ownerCount);
 
   const barWeights = useMemo(() => {
     if (sorted.length === 0) return [];
@@ -56,17 +56,13 @@ export function OwnerHistoryTimeline({
 
   return (
     <div className="own-tl !mt-0">
-      {summaryCount != null ? (
-        <div className={cn("own-sum", ownerTone(summaryCount))}>
-          <span className="own-sum-n tabular-nums">{summaryCount}</span>
-          <div className="own-sum-copy">
-            <b>{ownerSummaryLabel(summaryCount, t)}</b>
-            <small>{t("owner_privacy_note")}</small>
-          </div>
+      <div className={cn("own-sum", ownerTone(summaryCount))}>
+        <span className="own-sum-n tabular-nums">{summaryCount}</span>
+        <div className="own-sum-copy">
+          <b>{ownerSummaryLabel(summaryCount, t)}</b>
+          <small>{t("owner_privacy_note")}</small>
         </div>
-      ) : (
-        <p className="own-note !mt-0">{t("owner_privacy_note")}</p>
-      )}
+      </div>
 
       {sorted.length > 1 ? (
         <div className="otl" aria-hidden="true">

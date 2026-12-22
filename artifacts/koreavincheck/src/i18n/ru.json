@@ -1850,7 +1850,7 @@
   "live_city_nagoya": "Нагоя",
   "live_city_yokohama": "Иокогама",
   "live_city_fukuoka": "Фукуока",
-  "report_no_photo_archive": "Фотоархив не найден",
+  "report_no_photo_archive": "Для этого автомобиля нет доступных фотографий",
   "report_no_photo_archive_hint": "Для этого VIN нет фотографий автомобиля",
   "damage_diagram_title": "Карта повреждений",
   "damage_diagram_note": "Панели отмечены по записям о ремонте (покраска, ремонт, замена).",
