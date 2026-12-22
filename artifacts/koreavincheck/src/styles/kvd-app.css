@@ -30,26 +30,56 @@
   /* Homepage sample report: the active photo needs its own height so the large image shows above the thumbnails. */
   .kvd.page-home .rx .ph-stage { aspect-ratio: 16 / 10; }
 
-  /* Generated VIN report sections: keep the top divider farther from the section heading. */
-  .kvd.page-report .vin-report-section--decorated { padding-top: 18px; }
+  /* Homepage desktop: hide the two trust lines under the VIN form. Mobile keeps them. */
+  @media (min-width: 901px) {
+    .kvd.page-home .hero .trust { display: none; }
 
-  /* More room between generated VIN report sections.
-     Sections wrapped by reveal animations are each the last panel in their wrapper,
-     so the gap is applied to the blocks that sit next to each other. */
-  @media screen {
-    .kvd.page-report .rx-full .rx-main > * + *,
-    .kvd.page-report .rx-full .rx-main .space-y-8 > * + *,
-    .kvd.page-report .vin-report-screen > * + *,
-    .kvd.page-report .vin-report-screen .space-y-8 > * + * {
-      margin-top: 44px;
+    /* Move the road and city scene a little farther below the hero content. */
+    .kvd.page-home .hero { padding-bottom: 236px; }
+
+    /* City skyline: gentle rise on load, slightly clearer buildings, softer window lights. */
+    .kvd.page-home .hero-skyline {
+      animation: kvd-skyline-in 1.4s cubic-bezier(.22, 1, .36, 1) both;
     }
-    .kvd.page-report .rx-full .rx-main .rx-panel {
-      padding-bottom: 44px;
+    .kvd.page-home .hero-skyline .sk-far { fill: #D9E0F2 !important; }
+    .kvd.page-home .hero-skyline .sk-near { fill: #C7D1EC !important; }
+    .kvd.page-home .hero-skyline .sk-hill { fill: #CFE0E8 !important; }
+    .kvd.page-home .hero-skyline .sk-lit {
+      animation-duration: 4.2s;
+      filter: drop-shadow(0 0 1.5px rgba(246, 185, 75, .55));
     }
-    .kvd.page-report .rx-full .rx-main > .rx-mnav + * {
-      margin-top: 14px;
+
+    /* Road: softer asphalt edge and a little depth under the cars. */
+    .kvd.page-home .hero-road {
+      animation: kvd-road-in 1.2s cubic-bezier(.22, 1, .36, 1) .15s both;
+    }
+    .kvd.page-home .hero-road > path:first-of-type {
+      stroke: #DDE2EC;
+      filter: drop-shadow(0 3px 4px rgba(40, 52, 90, .08));
+    }
+    .kvd.page-home .hero-road .lane {
+      stroke: #fff;
+      stroke-width: 1.8;
+    }
+    .kvd.page-home .hero-road .car-in {
+      filter: drop-shadow(0 1.5px 1.5px rgba(11, 16, 32, .18));
     }
   }
+  @keyframes kvd-skyline-in {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes kvd-road-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .kvd.page-home .hero-skyline,
+    .kvd.page-home .hero-road { animation: none; }
+  }
+
+  /* Generated VIN report sections: a little space between the top divider and the section heading. */
+  .kvd.page-report .vin-report-section--decorated { padding-top: 10px; }
 
   /* On generated VIN pages the top navbar scrolls away with the page. */
   .kvd.page-report .header {
@@ -1146,8 +1176,9 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
 .kvd .pc-apay{background:#000!important;border-color:#000!important}
 .kvd .pc-apay svg{fill:#fff;margin-top:-1px;flex:none}
 .kvd .pc-apay b{font-weight:600;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",var(--sans)}
-.kvd .pc-gpay{padding:0 14px}
-.kvd .pc-gpay svg{display:block;flex:none}
+.kvd .pc-gpay{padding:0 14px;gap:6px}
+.kvd .pc-gpay svg{display:block;flex:none;width:20px;height:20px}
+.kvd .pc-gpay b{font-weight:500;color:#5F6368;font-size:18px;font-family:"Google Sans","Product Sans",Roboto,Arial,sans-serif}
 .kvd .pc-spay{gap:4px}
 .kvd .pc-spay b{font-size:13px;font-weight:800;letter-spacing:.02em;color:#1428A0;text-transform:none}
 .kvd .pc-spay i{font-style:normal;font-size:15px;font-weight:700;color:#1428A0;letter-spacing:-.01em}
@@ -1156,7 +1187,8 @@ body:has(.kvm-root) div[data-state="open"][class*="bg-black/80"]{background:rgba
   .kvd .pc-pay span{min-width:0;flex:1 1 calc(50% - 8px);height:44px;padding:0 12px;border-radius:11px}
   .kvd .pc-pay img{height:22px;max-width:78px}
   .kvd .pc-w b{font-size:15px}
-  .kvd .pc-gpay svg{width:52px;height:20px}
+  .kvd .pc-gpay svg{width:18px;height:18px}
+  .kvd .pc-gpay b{font-size:16px}
   .kvd .pc-spay b{font-size:12px}
   .kvd .pc-spay i{font-size:14px}
 }
