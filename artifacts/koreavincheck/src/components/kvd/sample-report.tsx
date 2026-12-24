@@ -3,10 +3,20 @@ import { useTranslation } from "@/i18n/context";
 import { KvdIcon, type KvdIconName } from "@/components/kvd/sprite";
 import { KvdCarSvg } from "@/components/kvd/car-svg";
 import { focusVinForm } from "@/components/kvd/vin-focus";
+import { useHomepageSampleCar } from "@/hooks/use-homepage-sample-car";
+import {
+  homepageSampleAlt,
+  homepageSampleAsset,
+  homepageSampleEngine,
+  homepageSampleTransmission,
+  type HomepageSampleCar,
+  type HomepageSamplePhoto,
+  type HomepageSamplePin,
+} from "@/lib/homepage-sample-car";
 import { cn } from "@/lib/utils";
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-const img = (name: string) => `${BASE}/kvd/cars/${name}.webp`;
+const asset = (path: string) => homepageSampleAsset(path, BASE);
 
 type Tone = "r" | "n" | "g";
 const TABS: { id: string; icon: KvdIconName; n?: string; tone?: Tone }[] = [
@@ -20,37 +30,14 @@ const TABS: { id: string; icon: KvdIconName; n?: string; tone?: Tone }[] = [
   { id: "spec", icon: "car" },
 ];
 
-type Pin = { tone: "r" | "b" | "a"; x: string; y: string; no: number; label: string };
-type Photo = { key: string; sm: string; full: string; pins: Pin[]; main?: boolean };
-
-const PHOTOS: Photo[] = [
-  {
-    key: "p1", sm: "audi-a6-sm", full: "audi-a6", main: true,
-    pins: [
-      { tone: "r", x: "20%", y: "80%", no: 1, label: "kv_sr_pin1" },
-      { tone: "b", x: "36%", y: "36%", no: 2, label: "kv_sr_pin2" },
-      { tone: "a", x: "92%", y: "36%", no: 4, label: "kv_sr_pin4" },
-    ],
-  },
-  {
-    key: "p2", sm: "audi-a6-front-sm", full: "audi-a6-front",
-    pins: [
-      { tone: "r", x: "50%", y: "84%", no: 1, label: "kv_sr_pin1" },
-      { tone: "b", x: "50%", y: "40%", no: 2, label: "kv_sr_pin2" },
-    ],
-  },
-  { key: "p3", sm: "audi-a6-rear-sm", full: "audi-a6-rear", pins: [{ tone: "b", x: "50%", y: "76%", no: 5, label: "kv_sr_pin5" }] },
-  { key: "p4", sm: "audi-a6-trunk-sm", full: "audi-a6-trunk", pins: [] },
-  { key: "p5", sm: "audi-a6-odo-sm", full: "audi-a6-odo", pins: [] },
-  { key: "p6", sm: "audi-a6-interior-sm", full: "audi-a6-interior", pins: [] },
-];
-
-function PhotoView({ p, alt, stage = false }: { p: Photo; alt: string; stage?: boolean }) {
+function PhotoView({ p, alt, stage = false }: { p: HomepageSamplePhoto; alt: string; stage?: boolean }) {
+  const sm = asset(p.sm);
+  const full = asset(p.full);
   return (
     <div className={cn("photo-real", p.main && stage && "pinned")}>
       <img
-        src={stage ? img(p.full) : img(p.sm)}
-        srcSet={p.main ? `${img("audi-a6-sm")} 480w, ${img("audi-a6")} 1200w` : undefined}
+        src={stage ? full : sm}
+        srcSet={p.main && sm !== full ? `${sm} 480w, ${full} 1200w` : undefined}
         sizes={p.main ? "(max-width:600px) 90vw, 640px" : undefined}
         alt={alt}
         loading="lazy"
@@ -67,7 +54,7 @@ function PhotoView({ p, alt, stage = false }: { p: Photo; alt: string; stage?: b
   );
 }
 
-function PinList({ pins }: { pins: Pin[] }) {
+function PinList({ pins }: { pins: HomepageSamplePin[] }) {
   const { t } = useTranslation();
   return (
     <>
@@ -91,6 +78,7 @@ const DMG = [
 
 export const SampleReport = memo(function SampleReport() {
   const { t, language } = useTranslation();
+  const { car, reportNo } = useHomepageSampleCar();
   const [active, setActive] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const [photo, setPhoto] = useState(0);
@@ -100,11 +88,12 @@ export const SampleReport = memo(function SampleReport() {
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const swipe = useRef({ x: 0, y: 0 });
   const focus = hover ?? pinned;
+  const tabs = TABS.map((tab) => (tab.id === "pho" ? { ...tab, n: String(Math.max(car.photos.length, 1)) } : tab));
 
-  const label = (i: number) => t(`kv_sr_tab_${TABS[i].id}`);
+  const label = (i: number) => t(`kv_sr_tab_${tabs[i].id}`);
 
   const select = useCallback((i: number, opts: { focusTab?: boolean; scroll?: boolean } = {}) => {
-    const next = (i + TABS.length) % TABS.length;
+    const next = (i + tabs.length) % tabs.length;
     setActive(next);
     setMenuOpen(false);
     if (opts.focusTab) tabRefs.current[next]?.focus();
@@ -115,7 +104,11 @@ export const SampleReport = memo(function SampleReport() {
         window.scrollTo({ top: window.scrollY + top - hh - 8, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
       }
     }
-  }, []);
+  }, [tabs.length]);
+
+  useEffect(() => {
+    setPhoto(0);
+  }, [car.id]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -131,7 +124,7 @@ export const SampleReport = memo(function SampleReport() {
     if (e.key === "ArrowDown" || e.key === "ArrowRight") n = i + 1;
     else if (e.key === "ArrowUp" || e.key === "ArrowLeft") n = i - 1;
     else if (e.key === "Home") n = 0;
-    else if (e.key === "End") n = TABS.length - 1;
+    else if (e.key === "End") n = tabs.length - 1;
     if (n !== null) {
       e.preventDefault();
       select(n, { focusTab: true });
@@ -139,11 +132,12 @@ export const SampleReport = memo(function SampleReport() {
   };
 
   const goto = (id: string) => {
-    const i = TABS.findIndex((x) => x.id === id);
+    const i = tabs.findIndex((x) => x.id === id);
     if (i >= 0) select(i, { focusTab: true });
   };
 
   const dmgOn = (id: string) => focus === id;
+  const hero = car.photos[0]!;
 
   return (
     <div className="rx reveal">
@@ -152,7 +146,7 @@ export const SampleReport = memo(function SampleReport() {
           <KvdIcon name="logo" size={26} />
           <div>
             <b>{t("kv_rc_title")}</b>
-            <small>No. KVC-250418-7731 · {t("kv_sr_issued")}</small>
+            <small>No. {reportNo} · {t("kv_sr_issued")}</small>
           </div>
         </div>
         <div className="rx-actions" aria-hidden="true">
@@ -169,10 +163,10 @@ export const SampleReport = memo(function SampleReport() {
           <div className="rx-photo">
             <div className="photo-real">
               <img
-                src={img("audi-a6-sm")}
-                srcSet={`${img("audi-a6-sm")} 480w, ${img("audi-a6")} 1200w`}
+                src={asset(hero.sm)}
+                srcSet={hero.sm !== hero.full ? `${asset(hero.sm)} 480w, ${asset(hero.full)} 1200w` : undefined}
                 sizes="(max-width:600px) 90vw, 480px"
-                alt="White Audi A6 sedan, front left view"
+                alt={homepageSampleAlt(car, t)}
                 loading="lazy"
                 decoding="async"
                 width={480}
@@ -180,18 +174,18 @@ export const SampleReport = memo(function SampleReport() {
               />
             </div>
           </div>
-          <span className="kplate">34나 7812</span>
-          <b>Audi A6 <span>2020</span></b>
-          <small>VIN WAUZZZF2XLN012845</small>
+          <span className="kplate">{car.plate}</span>
+          <b>{car.makeModel} <span>{car.year}</span></b>
+          <small>VIN {car.vin}</small>
           <dl className="rx-facts">
             <div><dt>{t("kv_sr_f_mileage")}</dt><dd>117,319 km</dd></div>
-            <div><dt>{t("kv_sr_f_first")}</dt><dd>{t("kv_sr_jan2020")}</dd></div>
+            <div><dt>{t("kv_sr_f_first")}</dt><dd>{car.year}</dd></div>
             <div><dt>{t("kv_sr_f_owners")}</dt><dd>2</dd></div>
-            <div><dt>{t("kv_sr_f_fuel")}</dt><dd>{t("kv_sr_diesel")}</dd></div>
+            <div><dt>{t("kv_sr_f_fuel")}</dt><dd>{t(car.fuelKey)}</dd></div>
           </dl>
         </div>
         <div className="rx-tabs" role="tablist" aria-label={t("kv_sr_sections")} aria-orientation="vertical">
-          {TABS.map((tab, i) => (
+          {tabs.map((tab, i) => (
             <button
               key={tab.id}
               ref={(el) => {
@@ -239,7 +233,7 @@ export const SampleReport = memo(function SampleReport() {
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
           <button type="button" className="mn-cur" aria-expanded={menuOpen} aria-haspopup="true" onClick={() => setMenuOpen((v) => !v)}>
-            <span className="mn-n">{active + 1}/{TABS.length}</span>
+            <span className="mn-n">{active + 1}/{tabs.length}</span>
             <b className="mn-t">{label(active)}</b>
             <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
@@ -247,7 +241,7 @@ export const SampleReport = memo(function SampleReport() {
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
           <div className="mn-menu" hidden={!menuOpen}>
-            {TABS.map((tab, i) => (
+            {tabs.map((tab, i) => (
               <button key={tab.id} type="button" className={cn(active === i && "on")} onClick={() => select(i, { scroll: true })}>
                 <KvdIcon name={tab.icon} size={18} />
                 <span>{label(i)}</span>
@@ -255,24 +249,24 @@ export const SampleReport = memo(function SampleReport() {
               </button>
             ))}
           </div>
-          <div className="mn-prog" aria-hidden="true"><i style={{ width: `${((active + 1) / TABS.length) * 100}%` }} /></div>
+          <div className="mn-prog" aria-hidden="true"><i style={{ width: `${((active + 1) / tabs.length) * 100}%` }} /></div>
         </div>
 
-        {TABS.map((tab, i) => (
+        {tabs.map((tab, i) => (
           <div key={tab.id} className="rx-panel" id={`rp-${tab.id}`} role="tabpanel" aria-labelledby={`rt-${tab.id}`} hidden={active !== i}>
-            {tab.id === "sum" && <SummaryPanel goto={goto} />}
-            {tab.id === "tl" && <TimelinePanel />}
+            {tab.id === "sum" && <SummaryPanel goto={goto} photoCount={car.photos.length} />}
+            {tab.id === "tl" && <TimelinePanel car={car} />}
             {tab.id === "acc" && (
               <AccidentsPanel focus={focus} dmgOn={dmgOn} setHover={setHover} pinned={pinned} setPinned={setPinned} />
             )}
-            {tab.id === "pho" && <PhotosPanel photo={photo} setPhoto={setPhoto} />}
-            {tab.id === "mil" && <MileagePanel replay={active === i} />}
-            {tab.id === "own" && <OwnersPanel />}
+            {tab.id === "pho" && <PhotosPanel car={car} photo={photo} setPhoto={setPhoto} />}
+            {tab.id === "mil" && <MileagePanel car={car} replay={active === i} />}
+            {tab.id === "own" && <OwnersPanel car={car} />}
             {tab.id === "chk" && <ChecksPanel />}
-            {tab.id === "spec" && <SpecPanel />}
+            {tab.id === "spec" && <SpecPanel car={car} />}
             <button type="button" className="rx-next" onClick={() => select(i + 1, { scroll: true })}>
               <span>{t("kv_sr_next")}</span>
-              <b>{label((i + 1) % TABS.length)}</b>
+              <b>{label((i + 1) % tabs.length)}</b>
               <KvdIcon name="arrow" size={18} />
             </button>
           </div>
@@ -296,7 +290,7 @@ function Head({ n, title, sub, pill }: { n: number; title: string; sub: string; 
   );
 }
 
-function SummaryPanel({ goto }: { goto: (id: string) => void }) {
+function SummaryPanel({ goto, photoCount }: { goto: (id: string) => void; photoCount: number }) {
   const { t } = useTranslation();
   return (
     <>
@@ -342,21 +336,21 @@ function SummaryPanel({ goto }: { goto: (id: string) => void }) {
         <div><small>{t("kv_sr_k_acc")}</small><b>4</b></div>
         <div><small>{t("kv_sr_k_owner")}</small><b>1</b></div>
         <div><small>{t("kv_sr_k_plate")}</small><b>1</b></div>
-        <div><small>{t("kv_sr_k_photos")}</small><b>12</b></div>
+        <div><small>{t("kv_sr_k_photos")}</small><b>{photoCount > 1 ? 12 : photoCount}</b></div>
       </div>
       <p className="rx-src">{t("kv_sr_sum_src")}</p>
     </>
   );
 }
 
-function TimelinePanel() {
+function TimelinePanel({ car }: { car: HomepageSampleCar }) {
   const { t } = useTranslation();
   const ev: { tone: "blue" | "red"; flag?: boolean; n: number; side: string }[] = [
-    { tone: "blue", n: 1, side: "plate:12가 3456" },
+    { tone: "blue", n: 1, side: `plate:${car.prevPlate}` },
     { tone: "red", n: 2, side: "amt:₩638,900" },
     { tone: "red", n: 3, side: "" },
     { tone: "red", n: 4, side: "amt:₩2,106,300" },
-    { tone: "blue", n: 5, side: "plate:34나 7812" },
+    { tone: "blue", n: 5, side: `plate:${car.plate}` },
     { tone: "red", flag: true, n: 6, side: "amt:−36,810 km" },
     { tone: "red", n: 7, side: "amt:₩1,284,500" },
   ];
@@ -444,31 +438,34 @@ function AccidentsPanel({
   );
 }
 
-function PhotosPanel({ photo, setPhoto }: { photo: number; setPhoto: (i: number) => void }) {
+function PhotosPanel({ car, photo, setPhoto }: { car: HomepageSampleCar; photo: number; setPhoto: (i: number) => void }) {
   const { t } = useTranslation();
-  const cur = PHOTOS[photo];
+  const photos = car.photos;
+  const cur = photos[Math.min(photo, photos.length - 1)] ?? photos[0]!;
+  const gallery = photos.length > 1;
+  const cap = (i: number) => (gallery ? t(`kv_sr_cap${i + 1}`) : t("kv_sr_cap_sample"));
   return (
     <>
-      <Head n={4} title={t("kv_sr_tab_pho")} sub={t("kv_sr_pho_s")} pill={{ cls: "info", text: t("kv_sr_feb2025") }} />
+      <Head n={4} title={t("kv_sr_tab_pho")} sub={gallery ? t("kv_sr_pho_s") : t("kv_sr_pho_one")} pill={{ cls: "info", text: t("kv_sr_feb2025") }} />
       <div className="gallery" data-gallery>
         <figure className="ph-main">
-          <div className="ph-stage"><PhotoView p={cur} alt={t(`kv_sr_cap${photo + 1}`)} stage /></div>
-          <figcaption><span className="ph-cap">{t(`kv_sr_cap${photo + 1}`)}</span><span className="ph-n">{photo + 1} / 12</span></figcaption>
+          <div className="ph-stage"><PhotoView p={cur} alt={cap(photo)} stage /></div>
+          <figcaption><span className="ph-cap">{cap(photo)}</span><span className="ph-n">{photo + 1} / {gallery ? 12 : photos.length}</span></figcaption>
         </figure>
         <div className="ph-thumbs">
-          {PHOTOS.map((p, i) => (
-            <button key={p.key} type="button" className={cn("ph-thumb", photo === i && "on")} aria-label={t(`kv_sr_cap${i + 1}`)} aria-pressed={photo === i} onClick={() => setPhoto(i)}>
+          {photos.map((p, i) => (
+            <button key={p.key} type="button" className={cn("ph-thumb", photo === i && "on")} aria-label={cap(i)} aria-pressed={photo === i} onClick={() => setPhoto(i)}>
               <PhotoView p={p} alt="" />
             </button>
           ))}
-          <span className="ph-more">+6</span>
+          {gallery ? <span className="ph-more">+6</span> : null}
         </div>
       </div>
     </>
   );
 }
 
-function MileagePanel({ replay }: { replay: boolean }) {
+function MileagePanel({ car, replay }: { car: HomepageSampleCar; replay: boolean }) {
   const { t } = useTranslation();
   return (
     <>
@@ -497,15 +494,17 @@ function MileagePanel({ replay }: { replay: boolean }) {
           <tr><th scope="row" style={{ color: "var(--red-d)" }}>{t("kv_sr_hidden")}</th><td className="mono" style={{ color: "var(--red-d)", fontWeight: 800 }}>≥ 14,321 km</td></tr>
         </tbody>
       </table>
-      <figure className="odo-fig">
-        <div className="photo-real"><img src={img("audi-a6-odo-sm")} alt={t("kv_sr_cap5")} loading="lazy" decoding="async" width={480} height={360} /></div>
-        <figcaption><b>{t("kv_sr_odo_t")}</b><span>{t("kv_sr_odo_s")}</span></figcaption>
-      </figure>
+      {car.odoPhoto ? (
+        <figure className="odo-fig">
+          <div className="photo-real"><img src={asset(car.odoPhoto)} alt={t("kv_sr_cap5")} loading="lazy" decoding="async" width={480} height={360} /></div>
+          <figcaption><b>{t("kv_sr_odo_t")}</b><span>{t("kv_sr_odo_s")}</span></figcaption>
+        </figure>
+      ) : null}
     </>
   );
 }
 
-function OwnersPanel() {
+function OwnersPanel({ car }: { car: HomepageSampleCar }) {
   const { t } = useTranslation();
   return (
     <>
@@ -514,8 +513,8 @@ function OwnersPanel() {
         <div className="mini">
           <h4>{t("kv_sr_plates")}</h4>
           <ul className="plates">
-            <li><span className="kplate">34나 7812</span><div><strong>{t("kv_sr_pl1")}</strong><small>{t("kv_sr_pl1_d")}</small></div></li>
-            <li><span className="kplate">12가 3456</span><div><strong>{t("kv_sr_pl2")}</strong><small>{t("kv_sr_pl2_d")}</small></div></li>
+            <li><span className="kplate">{car.plate}</span><div><strong>{t("kv_sr_pl1")}</strong><small>{t("kv_sr_pl1_d")}</small></div></li>
+            <li><span className="kplate">{car.prevPlate}</span><div><strong>{t("kv_sr_pl2")}</strong><small>{t("kv_sr_pl2_d")}</small></div></li>
           </ul>
         </div>
         <div className="mini">
@@ -564,16 +563,16 @@ function ChecksPanel() {
   );
 }
 
-function SpecPanel() {
-  const { t } = useTranslation();
-  const rows: [string, string, boolean?][] = [
-    ["kv_sr_sp1", "Audi A6 40 TDI"],
-    ["kv_sr_sp2", "2020"],
-    ["kv_sr_sp3", "kv_sr_sp3_v"],
-    ["kv_sr_sp4", "kv_sr_sp4_v"],
-    ["kv_sr_sp5", "kv_sr_sp5_v"],
-    ["kv_sr_sp6", "kv_sr_sp6_v"],
-    ["kv_sr_sp7", "kv_sr_sp7_v"],
+function SpecPanel({ car }: { car: HomepageSampleCar }) {
+  const { t, language } = useTranslation();
+  const rows: [string, string][] = [
+    [t("kv_sr_sp1"), car.trim],
+    [t("kv_sr_sp2"), String(car.year)],
+    [t("kv_sr_sp3"), homepageSampleEngine(car, language, t)],
+    [t("kv_sr_sp4"), homepageSampleTransmission(car, t)],
+    [t("kv_sr_sp5"), t(car.colorKey)],
+    [t("kv_sr_sp6"), t(car.bodyKey)],
+    [t("kv_sr_sp7"), String(car.year)],
   ];
   return (
     <>
@@ -581,9 +580,9 @@ function SpecPanel() {
       <table className="specs">
         <tbody>
           {rows.map(([k, v]) => (
-            <tr key={k}><th scope="row">{t(k)}</th><td>{v.startsWith("kv_") ? t(v) : v}</td></tr>
+            <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>
           ))}
-          <tr><th scope="row">VIN</th><td className="mono">WAUZZZF2XLN012845</td></tr>
+          <tr><th scope="row">VIN</th><td className="mono">{car.vin}</td></tr>
         </tbody>
       </table>
     </>

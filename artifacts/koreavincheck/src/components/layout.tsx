@@ -46,7 +46,7 @@ function routeClasses(path: string, lang: string): { page: string; float: boolea
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
-  const { language } = useTranslation();
+  const { language, t } = useTranslation();
   const { resolvedTheme } = useTheme();
   const [location] = useLocation();
   const [announcementHeight, setAnnouncementHeight] = useState(0);
@@ -70,6 +70,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
       root.style.colorScheme = resolvedTheme;
     };
   }, [resolvedTheme]);
+
+  useLayoutEffect(() => {
+    if (page !== "page-report") return;
+    document.documentElement.style.setProperty("--rp-sec-label", `"${t("kv_rp_sec_word")}"`);
+    return () => {
+      document.documentElement.style.removeProperty("--rp-sec-label");
+    };
+  }, [page, t]);
 
   // The announcement bar now sits in normal flow above the sticky header.
   useLayoutEffect(() => {

@@ -1,5 +1,5 @@
 import { TrendingUp } from "lucide-react";
-import { useMemo, type ReactNode } from "react";
+import { useMemo } from "react";
 import type { Language } from "@/i18n/context";
 import { ReportReveal } from "@/components/report-reveal";
 import { VinReportSection, VinReportSectionHeader } from "@/components/vin-report-section";
@@ -82,30 +82,6 @@ function MoneyValue({
   );
 }
 
-function Stat({
-  label,
-  children,
-  labelClassName,
-}: {
-  label: string;
-  children: ReactNode;
-  labelClassName?: string;
-}) {
-  return (
-    <div className="min-w-0 flex flex-col gap-0.5">
-      <span
-        className={cn(
-          "text-[10px] sm:text-[11px] text-muted-foreground leading-none truncate",
-          labelClassName,
-        )}
-      >
-        {label}
-      </span>
-      <div className="min-w-0 leading-snug">{children}</div>
-    </div>
-  );
-}
-
 export function VinMarketDataSection({
   marketData,
   auctionHistory,
@@ -164,74 +140,63 @@ export function VinMarketDataSection({
   );
 
   const stats = hasStats ? (
-    <div
-      className={cn(
-        "flex flex-wrap items-stretch gap-2.5 sm:gap-3",
-        hasChart && "pt-3.5 border-t border-border/60",
-      )}
-    >
+    <div className={cn("kfacts mkt-facts", hasChart && "mkt-facts-after")}>
       {hasRange ? (
-        <div className="min-w-0 flex-1 basis-[8.5rem] rounded-xl border border-sky-500/25 bg-sky-500/[0.06] px-3 py-2.5">
-          <Stat label={lowLabel} labelClassName="font-medium text-sky-700 dark:text-sky-400">
+        <div>
+          <small>{lowLabel}</small>
+          <b>
             <MoneyValue
               amount={priceRange!.low}
               currency={currency}
               vehicleCountry={vehicleCountry}
               krwPerUsd={krwPerUsd}
             />
-          </Stat>
+          </b>
         </div>
       ) : null}
       {hasEstimate ? (
-        <div className="min-w-0 flex-1 basis-[8.5rem] rounded-xl border border-border/50 bg-muted/20 px-3 py-2.5">
-          <Stat label={estLabel}>
+        <div>
+          <small>{estLabel}</small>
+          <b>
             <MoneyValue
               amount={estimated!}
               currency={currency}
               vehicleCountry={vehicleCountry}
               krwPerUsd={krwPerUsd}
             />
-          </Stat>
+          </b>
         </div>
       ) : null}
       {hasRange ? (
-        <div className="min-w-0 flex-1 basis-[8.5rem] rounded-xl border border-emerald-500/25 bg-emerald-500/[0.06] px-3 py-2.5 dark:border-emerald-400/20 dark:bg-emerald-400/[0.08]">
-          <Stat label={highLabel} labelClassName="font-medium text-emerald-700 dark:text-emerald-400">
+        <div>
+          <small>{highLabel}</small>
+          <b>
             <MoneyValue
               amount={priceRange!.high}
               currency={currency}
               vehicleCountry={vehicleCountry}
               krwPerUsd={krwPerUsd}
             />
-          </Stat>
+          </b>
         </div>
       ) : null}
       {hasAuction ? (
-        <div className="min-w-0 flex-1 basis-[9.5rem] rounded-xl border border-emerald-500/25 bg-emerald-500/[0.06] px-3 py-2.5 dark:border-emerald-400/20 dark:bg-emerald-400/[0.08]">
-          <Stat
-            label={auctionLabel}
-            labelClassName="font-medium text-emerald-700 dark:text-emerald-400"
-          >
+        <div>
+          <small>{auctionLabel}</small>
+          <b>
             <MoneyValue
               amount={marketData.lastAuctionPrice!}
               currency={marketData.currency}
               vehicleCountry={vehicleCountry}
               krwPerUsd={krwPerUsd}
-              className="text-foreground"
             />
-          </Stat>
+          </b>
         </div>
       ) : null}
       {auctionDate ? (
-        <div className="min-w-0 flex-1 basis-[8rem] rounded-xl border border-emerald-500/25 bg-emerald-500/[0.06] px-3 py-2.5 dark:border-emerald-400/20 dark:bg-emerald-400/[0.08]">
-          <Stat
-            label={dateLabel}
-            labelClassName="font-medium text-emerald-700 dark:text-emerald-400"
-          >
-            <span className="text-sm font-semibold tracking-tight text-foreground">
-              {auctionDate}
-            </span>
-          </Stat>
+        <div>
+          <small>{dateLabel}</small>
+          <b>{auctionDate}</b>
         </div>
       ) : null}
     </div>
@@ -246,7 +211,7 @@ export function VinMarketDataSection({
         title={title}
       />
 
-      <div className="px-4 sm:px-6 py-4 sm:py-5 space-y-0">
+      <div className="py-2">
         {hasChart ? (
           <MarketValueChart
             marketData={marketData}

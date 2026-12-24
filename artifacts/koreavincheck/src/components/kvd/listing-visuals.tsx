@@ -12,18 +12,18 @@ const lg = (n: string) => `${BASE}/kvd/cars/${n}.webp`;
 
 function Stack() {
   const { t } = useTranslation();
-  const rows: { km: string; w: string; tone: "r" | "g" | "a"; key: string; style?: React.CSSProperties }[] = [
-    { km: "74,200 km · ₩31.9M", w: "", tone: "r", key: "kv_lv_stack_b1" },
-    { km: "71,800 km · ₩32.4M", w: "", tone: "g", key: "kv_lv_stack_b2", style: { transform: "scaleX(-1)" } },
-    { km: "76,500 km · ₩31.5M", w: "", tone: "a", key: "kv_lv_stack_b3", style: { objectPosition: "30% 60%", transform: "scale(1.35)" } },
+  const rows: { car: string; title: string; meta: string; tone: "r" | "g" | "a"; key: string }[] = [
+    { car: "kia-sportage", title: "Kia Sportage 2.0 · 2016", meta: "kv_lv_stack_m1", tone: "r", key: "kv_lv_stack_b1" },
+    { car: "renault-qm6", title: "Renault QM6 2.0 · 2018", meta: "kv_lv_stack_m2", tone: "g", key: "kv_lv_stack_b2" },
+    { car: "mb-glc", title: "Mercedes-Benz GLC 300 · 2018", meta: "kv_lv_stack_m3", tone: "a", key: "kv_lv_stack_b3" },
   ];
   return (
     <figure className="lv lv-stack">
       <figcaption className="lv-cap"><span className="lv-dot" />{t("kv_lv_stack_cap")}</figcaption>
       {rows.map((r, i) => (
-        <div className="st-row" style={{ ["--i" as string]: i }} key={r.key}>
-          <div className="st-ph"><img src={sm("bmw-5")} alt="" loading="lazy" width={480} height={285} style={r.style} /></div>
-          <div className="st-t"><b>BMW 520d Luxury · 2019</b><small>{r.km}</small></div>
+        <div className="st-row" style={{ ["--i" as string]: i }} key={r.car}>
+          <div className="st-ph"><img src={sm(r.car)} alt="" loading="lazy" width={480} height={285} /></div>
+          <div className="st-t"><b>{r.title}</b><small>{t(r.meta)}</small></div>
           <span className={`st-b ${r.tone}`}>{t(r.key)}</span>
         </div>
       ))}

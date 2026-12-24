@@ -80,11 +80,8 @@ type VinMileageGaugeProps = {
 /** Bar grows from the left while the km readout counts up. */
 export function VinMileageGauge({
   odometer,
-  odoMax = 300_000,
   t,
   className,
-  size = "lg",
-  showScale = true,
   showMiles = true,
   recordedDate,
 }: VinMileageGaugeProps) {
@@ -92,59 +89,23 @@ export function VinMileageGauge({
   const light = useLightMotion();
   const skipMotion = !!(reduced || light);
   const odoCol = mileageColor(odometer);
-  const odoPct = Math.min(100, (odometer / odoMax) * 100);
   const displayKm = useCountUp(odometer);
-  const isLg = size === "lg";
 
   return (
     <motion.div
-      className={cn(className)}
-      initial={skipMotion ? false : { opacity: 0, x: -24 }}
-      animate={{ opacity: 1, x: 0 }}
-      transition={{ duration: 0.48, ease: EASE_OUT }}
+      className={cn("odo-read", className)}
+      initial={skipMotion ? false : { opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.42, ease: EASE_OUT }}
     >
-      <div className={cn("flex items-end justify-between gap-3", isLg ? "mb-4" : "mb-3")}>
-        <div className="flex items-baseline gap-2 min-w-0 flex-wrap">
-          <span className={cn("font-black tabular-nums", odoCol.text, isLg ? "text-3xl" : "text-2xl")}>
-            {displayKm.toLocaleString()}
-          </span>
-          {recordedDate ? (
-            <span
-              className={cn(
-                "font-medium text-muted-foreground/55 tabular-nums leading-tight",
-                isLg ? "text-sm" : "text-xs",
-              )}
-            >
-              {recordedDate}
-            </span>
-          ) : null}
-        </div>
-        <div className="text-right mb-0.5">
-          <span className={cn("text-muted-foreground block", isLg ? "text-sm" : "text-xs")}>km</span>
-          {showMiles ? (
-            <span className="text-xs text-muted-foreground tabular-nums">
-              {formatMilesInParens(odometer, t)}
-            </span>
-          ) : null}
-        </div>
+      <small>{t("kv_rp_odo_latest")}</small>
+      <div className="odo-plate">
+        <span>KM</span>
+        <b className={odoCol.text}>{displayKm.toLocaleString()}</b>
       </div>
-      <div className="space-y-1.5 overflow-hidden">
-        <div className={cn("w-full rounded-full bg-muted overflow-hidden", isLg ? "h-2.5" : "h-2")}>
-          <motion.div
-            className={cn("h-full rounded-full origin-left", odoCol.bar)}
-            initial={skipMotion ? { scaleX: odoPct / 100 } : { scaleX: 0 }}
-            animate={{ scaleX: odoPct / 100 }}
-            transition={{ duration: 0.95, ease: EASE_OUT, delay: skipMotion ? 0 : 0.1 }}
-            style={{ width: "100%" }}
-          />
-        </div>
-        {showScale && (
-          <div className="flex justify-between text-xs text-muted-foreground">
-            <span>0 km</span>
-            <span>150,000 km</span>
-            <span>300,000 km</span>
-          </div>
-        )}
+      <div className="odo-read-row">
+        {showMiles ? <em>{formatMilesInParens(odometer, t)}</em> : <em />}
+        {recordedDate ? <i>{recordedDate}</i> : null}
       </div>
     </motion.div>
   );

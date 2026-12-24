@@ -8,7 +8,7 @@ const MarketValueChart = lazyWithRetry(() =>
 
 type Props = ComponentProps<typeof MarketValueChart>;
 
-/** Loads recharts only when market chart is rendered. */
+/** Loads the market value board only when that section is rendered. */
 export function LazyMarketValueChart(props: Props) {
   return (
     <Suspense fallback={null}>

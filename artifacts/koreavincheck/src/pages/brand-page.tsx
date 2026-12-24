@@ -9,6 +9,7 @@ import type { SeoPageKey } from "@/lib/seo-pages";
 import { Crumbs, FaqList, KvdCta } from "@/components/kvd/blocks";
 import { KvdIcon, type KvdIconName } from "@/components/kvd/sprite";
 import { rich } from "@/components/kvd/rich";
+import { CarMakeLogo } from "@/components/car-make-logo";
 import { INDEXED_BRANDS, brandMeta, brandSeoKey, brandText } from "@/content/korea-brands";
 import { brandDeep } from "@/content/brands/deep";
 import { GUIDE_SLUGS, guideLabel } from "@/content/korea-guides";
@@ -28,6 +29,14 @@ function withLink(text: string, node: ReactNode): ReactNode {
 }
 
 const CHECK_ICONS: KvdIconName[] = ["car", "gauge", "wreck"];
+
+/** Dataset names that differ from the brand-page labels. */
+function brandLogoMake(slug: string, name: string): string {
+  if (slug.startsWith("kgm-")) return "KGM";
+  if (slug.startsWith("renault-")) return "Renault";
+  if (slug.startsWith("chevrolet-")) return "Chevrolet";
+  return name;
+}
 
 /** One car brand (Hyundai, Kia, BMW, …) — design reference `templates/brand.html`. */
 export default function BrandPage({ params, slug }: { params: { lang: string }; slug: string }) {
@@ -77,7 +86,7 @@ export default function BrandPage({ params, slug }: { params: { lang: string }; 
   const guideLink = <PrefetchLink href={`/${language}/korean-vin-check`}>{t("kv_br_guide_link")}</PrefetchLink>;
 
   return (
-    <div>
+    <div className="brand-page">
       <SEOHead
         title={seo.title}
         description={seo.description}
@@ -89,9 +98,10 @@ export default function BrandPage({ params, slug }: { params: { lang: string }; 
         noIndex={seo.noIndex}
       />
 
-      <section className="seo-hero">
+      <section className="seo-hero brand-hero">
         <div className="aurora a1" aria-hidden="true" />
         <div className="aurora a2" aria-hidden="true" />
+        <span className="gx-glyph" aria-hidden="true" lang="ko">{m.kr}</span>
         <div className="wrap">
           <Crumbs
             items={[
@@ -100,28 +110,39 @@ export default function BrandPage({ params, slug }: { params: { lang: string }; 
               { label: m.name },
             ]}
           />
-          <span className="site-chip" style={{ marginTop: 18 }}>
-            <i style={{ background: "var(--blue)" }} />
-            {m.name} · <span className="kr">{m.kr}</span>
-          </span>
-          <h1>{rich(x.h1)}</h1>
-          <p className="lead">{x.intro}</p>
-          <div id="vin">
-            <HeroVinForm
-              vin={v.vin}
-              onVinChange={v.setVin}
-              onSubmit={v.submit}
-              error={v.error}
-              disabled={v.disabled}
-              placeholder={placeholder}
-              plateLabel={fill(t("kv_br_plate"), { name: m.name.toUpperCase() })}
-              helpVariant="default"
+          <div className="bh-head">
+            <CarMakeLogo
+              make={brandLogoMake(slug, m.name)}
+              alt=""
+              className="bh-logo"
+              plain
+              priority
+              showFallback={false}
             />
+            <span className="site-chip">
+              <i style={{ background: "var(--blue)" }} />
+              {m.name} · <span className="kr">{m.kr}</span>
+              <span className="bh-origin">{isKr ? t("kv_made_in_korea") : t("kv_imported")}</span>
+            </span>
+            <h1>{rich(x.h1)}</h1>
+            <p className="lead">{x.intro}</p>
+            <div id="vin">
+              <HeroVinForm
+                vin={v.vin}
+                onVinChange={v.setVin}
+                onSubmit={v.submit}
+                error={v.error}
+                disabled={v.disabled}
+                placeholder={placeholder}
+                plateLabel={fill(t("kv_br_plate"), { name: m.name.toUpperCase() })}
+                helpVariant="default"
+              />
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="sec" aria-labelledby="shows-title">
+      <section className="sec brand-sec" aria-labelledby="shows-title">
         <div className="wrap">
           <span className="kicker reveal">{t("kv_br_chk_k")}</span>
           <h2 className="h2 reveal" id="shows-title">{fill(t("kv_br_chk_h"), vars)}</h2>
@@ -137,7 +158,7 @@ export default function BrandPage({ params, slug }: { params: { lang: string }; 
         </div>
       </section>
 
-      <section className="sec bg-soft" id="models" aria-labelledby="models-title">
+      <section className="sec bg-soft brand-sec" id="models" aria-labelledby="models-title">
         <div className="wrap">
           <div className="sec-head">
             <div>

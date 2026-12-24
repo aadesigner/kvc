@@ -81,9 +81,11 @@
   /* Generated VIN report sections: a little space between the top divider and the section heading. */
   .kvd.page-report .vin-report-section--decorated { padding-top: 10px; }
 
-  /* On generated VIN pages the top navbar scrolls away with the page. */
-  .kvd.page-report .header {
-    position: static;
+  /* Generated VIN pages: sticky site navbar on desktop. Mobile keeps the navbar in document flow so the section bar can sit at the top. */
+  @media (max-width: 860px) {
+    .kvd.page-report .header {
+      position: static;
+    }
   }
   .kvd .nav-m .btn { justify-content: center; }
   .kvd .langpick a img { border-radius: 2px; }
@@ -1764,3 +1766,299 @@ button.ov-finding:hover .ov-finding-go{background:var(--blue);color:#fff}
   .kvd.page-report .ov-photo-empty-car{width:16px;height:16px}
   .kvd.page-report .ov-photo-empty-title{font-size:12.5px}
 }
+
+/* Generated VIN reports: Korea dossier graphs, plates, ledgers, market board. */
+.kvd.page-report .rx-full { counter-reset: rp-sec; }
+.kvd.page-report .rx-full .rx-panel { counter-increment: rp-sec; }
+.kvd.page-report .rp-auto-sec::before {
+  content: var(--rp-sec-label, "Section") " " counter(rp-sec);
+}
+.kvd.page-report .rp-auto-sec:empty { display: inline; }
+.kvd.page-report .rx-full .rx-main .rx-panel:not(:has(*)) {
+  display: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.kvd .odo-read {
+  padding: 16px 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #fff 0%, #F7F8FC 100%);
+}
+.kvd .odo-read small {
+  display: block;
+  font: 700 10.5px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.kvd .odo-plate {
+  display: inline-flex;
+  align-items: stretch;
+  margin-top: 10px;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgba(11,16,32,.04);
+}
+.kvd .odo-plate span {
+  display: grid;
+  place-items: center;
+  padding: 0 8px;
+  background: #E63946;
+  color: #fff;
+  font: 800 11px var(--mono);
+  letter-spacing: .08em;
+}
+.kvd .odo-plate b {
+  padding: 6px 12px 5px;
+  font: 800 28px var(--mono);
+  letter-spacing: -.04em;
+  line-height: 1.1;
+}
+.kvd .odo-read-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+.kvd .odo-read em { font: 600 13px var(--sans); font-style: normal; color: var(--muted); }
+.kvd .odo-read i { font: 600 12.5px var(--mono); font-style: normal; color: var(--faint); }
+.kvd .mil-chart {
+  margin-top: 4px;
+  padding: 14px 14px 10px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+}
+.kvd .mil-chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.kvd .mil-plate {
+  height: 30px;
+  padding: 0 10px;
+  font: 800 14px var(--mono);
+}
+.kvd .mil-chart-head small {
+  font: 700 10.5px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.kvd .mil-chart-axis { padding-inline-start: 46px; }
+.kvd .mil-ledger { margin-top: 16px; }
+.kvd .mil-ledger thead th {
+  width: auto;
+  padding: 0 10px 10px 0;
+  font: 700 10.5px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--faint);
+  border-bottom: 1px solid var(--line);
+}
+.kvd .mil-ledger tbody th,
+.kvd .mil-ledger tbody td {
+  width: auto;
+  padding: 12px 10px 12px 0;
+  vertical-align: top;
+}
+.kvd .mil-ledger tbody td:last-child,
+.kvd .mil-ledger thead th:last-child { text-align: end; padding-inline-end: 0; }
+.kvd .mil-ledger tbody td:nth-child(2) {
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 13px;
+}
+.kvd .mil-ledger tr.mil-drop th { color: var(--red-d); }
+.kvd .acc-detail { margin-top: 10px; }
+.kvd .acc-detail td { font-weight: 650; }
+.kvd .mkt-board {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+}
+.kvd .mkt-stripe {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, #E63946, #7C4DFF 52%, #2F5BEA);
+}
+.kvd .mkt-board-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kvd .mkt-board-top small,
+.kvd .mkt-stamp small {
+  display: block;
+  font: 700 10.5px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.kvd .mkt-board-top b {
+  display: block;
+  margin-top: 4px;
+  font: 800 28px var(--sans);
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+}
+.kvd .mkt-stamp {
+  padding: 8px 10px;
+  border: 1.5px dashed #C9D0E3;
+  border-radius: 12px;
+  text-align: end;
+  background: #F7F8FC;
+}
+.kvd .mkt-stamp b { font-size: 14px; margin-top: 2px; font-family: var(--sans); font-variant-numeric: tabular-nums; }
+.kvd .mkt-track {
+  position: relative;
+  height: 10px;
+  margin: 22px 8px 12px;
+  border-radius: 999px;
+  background: var(--soft-2, #EEF1F7);
+}
+.kvd .mkt-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #E63946, #7C4DFF 52%, #2F5BEA);
+}
+.kvd .mkt-est, .kvd .mkt-auc {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #2F5BEA;
+}
+.kvd .mkt-est span {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font: 700 10px var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--blue-d, #2F5BEA);
+}
+.kvd .mkt-auc { width: 10px; height: 10px; margin: -5px 0 0 -5px; border-color: #7C4DFF; }
+.kvd .mkt-scale { display: flex; justify-content: space-between; gap: 12px; }
+.kvd .mkt-scale small { display: block; font: 700 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.kvd .mkt-scale b { display: block; margin-top: 3px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.kvd .mkt-facts { margin-top: 14px; }
+.kvd .mkt-facts-after { margin-top: 16px; }
+@media (max-width: 600px) {
+  .kvd .odo-plate b { font-size: 24px; }
+  .kvd .mkt-board-top { flex-direction: column; }
+  .kvd .mkt-board-top b { font-size: 22px; }
+  .kvd .mil-ledger thead { display: none; }
+  .kvd .mil-ledger tbody tr { display: grid; grid-template-columns: 1fr auto; }
+  .kvd .mil-ledger tbody td:nth-child(2) { grid-column: 1 / -1; padding-top: 0; }
+}
+
+/* Brand / make pages: centred hero with the manufacturer mark. */
+.kvd .brand-hero {
+  text-align: center;
+  background:
+    radial-gradient(58% 82% at 50% -8%, rgba(47, 91, 234, .12), transparent 64%),
+    radial-gradient(42% 54% at 8% 108%, rgba(124, 77, 255, .08), transparent 72%),
+    radial-gradient(36% 48% at 96% 18%, rgba(47, 91, 234, .07), transparent 70%),
+    #F7F8FC;
+}
+.kvd .brand-hero .crumbs { justify-content: center; }
+.kvd .brand-hero .bh-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.kvd .brand-hero .bh-logo {
+  width: 78px;
+  height: 78px;
+  margin-top: 22px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.kvd .brand-hero .bh-logo img {
+  max-height: 58%;
+  max-width: 70%;
+  object-fit: contain;
+}
+.kvd .brand-hero .site-chip { margin-top: 16px; }
+.kvd .brand-hero .bh-origin {
+  margin-inline-start: 2px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--blue-bg, #EEF2FF);
+  color: var(--blue-d, #2F5BEA);
+  font: 700 10.5px var(--mono);
+  letter-spacing: .06em;
+}
+.kvd .brand-hero h1 {
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.04;
+}
+.kvd .brand-hero .lead {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.kvd .brand-hero #vin,
+.kvd .brand-hero .vin-form {
+  width: 100%;
+  max-width: 560px;
+}
+.kvd .brand-hero .vin-help { text-align: center; }
+.kvd .brand-hero .gx-glyph {
+  inset-inline-end: auto;
+  left: 50%;
+  top: 62%;
+  transform: translate(-50%, -50%);
+  opacity: .045;
+}
+.kvd .brand-page .brand-sec { text-align: center; }
+.kvd .brand-page .brand-sec .kicker { margin-inline: auto; }
+.kvd .brand-page .brand-sec .h2 {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.kvd .brand-page .brand-sec .sec-head {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.kvd .brand-page .brand-sec .sec-head .sub {
+  max-width: 520px;
+  margin-inline: auto;
+}
+.kvd .brand-page .brand-sec .card,
+.kvd .brand-page .brand-sec .model { text-align: start; }
+@media (max-width: 700px) {
+  .kvd .brand-hero .bh-logo {
+    width: 64px;
+    height: 64px;
+    margin-top: 16px;
+    border-radius: 18px;
+  }
+  .kvd .brand-hero .gx-glyph { opacity: .035; top: 68%; }
+}
+[dir=rtl] .kvd .brand-hero .bh-origin { letter-spacing: 0; font-family: inherit; }

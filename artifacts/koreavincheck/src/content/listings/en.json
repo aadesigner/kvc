@@ -7,7 +7,7 @@
     "lead": "Encar has thousands of near-identical cars. Same model, same year, same price. The VIN tells you which one has the clean past.",
     "hub": "Korea’s biggest used car marketplace. Endless choice, so shortlist by history.",
     "angleK": "Shopping on Encar",
-    "angleH": "Three 520ds, one price. Only one is worth flying for.",
+    "angleH": "Three listings, three histories. Only one is worth flying for.",
     "angleP": "Big marketplaces are great for choice and terrible for telling look-alikes apart. Run each VIN on your shortlist and let the records rank them.",
     "cards": [
       {
@@ -96,8 +96,8 @@
       "Why was the car sold twice in a year?",
       "Can you share the last service invoice?"
     ],
-    "carName": "BMW 520d Luxury · 2019",
-    "carSub": "Listed at ₩31,900,000 · 74,200 km"
+    "carName": "Audi A6 40 TDI · 2020",
+    "carSub": "Listed at ₩27,400,000 · 98,600 km"
   },
   "kb-chachacha-vin-check": {
     "type": "Marketplace",

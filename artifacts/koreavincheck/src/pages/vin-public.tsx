@@ -6,7 +6,6 @@ import { Link, useLocation } from "wouter";
 import { AUTH_RETURN_PATH_KEY } from "@/lib/checkout-vin-flow";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Badge } from "@/components/ui/badge";
 import { motion, AnimatePresence } from "framer-motion";
 import { ReportReveal } from "@/components/report-reveal";
 import {
@@ -51,11 +50,11 @@ import {
 import { VinPhoto360Viewer } from "@/components/vin-photo-360-viewer";
 import { PhotoLightbox } from "@/components/photo-lightbox";
 import { mileageColor } from "@/lib/mileage-color";
-import {
-  AnimatedMileageBadge,
-  AnimatedMileageKm,
-  VinMileageGauge,
-} from "@/components/vin-mileage-animated";
+import { VinMileageGauge } from "@/components/vin-mileage-animated";
+import { VinMileageChart } from "@/components/vin-mileage-chart";
+import { MileageHistoryTable, mileageChartInputs } from "@/components/mileage-history-table";
+import { AccidentStatsStrip, highestAccidentSeverity } from "@/components/accident-stats-strip";
+import { AccidentClaimDetails } from "@/components/accident-claim-details";
 import { createVinReportFetchError } from "@/lib/api-error";
 import { VinReportErrorView, resolveVinReportErrorKind } from "@/components/vin-report-error";
 import { VinStateCard } from "@/components/kvd/vin-state";
@@ -144,7 +143,6 @@ import {
   ensureExportRegistryEvent,
   resolveFirstRegistrationDate,
   resolveFirstRegistrationDisplay,
-  formatMileageHistorySource,
   sanitizeOwnerHistory,
   sanitizeServiceHistory,
   enrichRegistryHistoryDates,
@@ -362,72 +360,6 @@ function cleanLabel(v: string | null | undefined, tMap?: Record<string, string>)
   return v.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
 }
 
-// ── Mileage Timeline (kvd `.specs` table) ─────────────────────────────────────
-function MileageTimeline({
-  history,
-  t,
-  language,
-  vehicleYear,
-  vehicleCountry,
-}: {
-  history: MileageEntry[];
-  t: (k: string) => string;
-  language: import("@/i18n/context").Language;
-  vehicleYear?: number | null;
-  vehicleCountry?: string | null;
-}) {
-  const sorted = sortHistoryNewestFirst(
-    history.filter((e) => e.odometer),
-  );
-  if (sorted.length === 0) return null;
-
-  const dropAt = new Set<number>();
-  for (let i = 0; i < sorted.length - 1; i++) {
-    const newer = sorted[i]!.odometer!;
-    const older = sorted[i + 1]!.odometer!;
-    if (newer < older) dropAt.add(i);
-  }
-
-  return (
-    <table className="specs">
-      <tbody>
-        {sorted.map((entry, i) => {
-          const km = entry.odometer!;
-          const isDrop = dropAt.has(i);
-          const when = entry.date
-            ? localizeProviderDate(entry.date, language, vehicleYear, vehicleCountry)
-            : t("latest");
-          const sourceLabel = formatMileageHistorySource(entry.source, t, { isLatest: i === 0 });
-          const locationLabel = entry.location
-            ? (formatLocationLabel(entry.location, language, countryLabelsFromT(t)) || cleanStr(entry.location))
-            : null;
-          const meta = [sourceLabel, locationLabel].filter(Boolean).join(" · ");
-          return (
-            <tr key={i}>
-              <th scope="row">
-                {when}
-                {meta ? (
-                  <span className="mt-0.5 block font-medium normal-case tracking-normal text-[12px] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
-                    {meta}
-                  </span>
-                ) : null}
-              </th>
-              <td
-                className="mono"
-                style={isDrop ? { color: "var(--red-d)", fontWeight: 800 } : undefined}
-              >
-                {i === 0 ? <AnimatedMileageKm value={km} /> : km.toLocaleString()}
-                {" "}
-                {entry.unit ?? "km"}
-                {isDrop ? ` · ↓` : ""}
-              </td>
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
-  );
-}
 
 // ── Owner Timeline ─────────────────────────────────────────────────────────────
 // (see components/owner-history-timeline.tsx)
@@ -852,8 +784,6 @@ export default function VinPublic({ params }: Props) {
   const showRecallSection = data.isUnlocked && recallHistory.length > 0;
   const showMarketDataSection = data.isUnlocked && shouldShowMarketDataSection(marketData, vehicleExtras);
 
-  const odoMax = 300000;
-  const odoPct = odometer ? Math.min(100, (odometer / odoMax) * 100) : 0;
   const odoCol = odometer ? mileageColor(odometer) : null;
   const mileageRollback = hasMileageRollback(mileageHistory);
   const titleHintKind = titleBrandHintKind(data.titleStatus);
@@ -1250,176 +1180,138 @@ export default function VinPublic({ params }: Props) {
                   icon={AlertTriangle}
                   accent="rose"
                   title={t("vin_public_accidents_section")}
+                  trailing={<PassPill ok={false} labelOk="" labelFail={formatAccidentCount(t, accidents.length)} />}
                 />
               <div className="py-2">
-                <div className="space-y-3">
-                  {accidents.map((acc, i) => {
-                        const style = accidentSeverityStyle(acc.severity);
-                        const isExpanded = expandedAccidents.has(i);
-                        const sevKey = (acc.severity ?? "").toLowerCase().trim();
-                        const isTierSev = ["minor", "light", "moderate", "major", "severe", "total_loss", "unknown"].includes(sevKey);
-                        const tierLabel = isTierSev
-                          ? (translateValue(acc.severity, SEVERITY_KEYS, t) ?? acc.severity)
-                          : null;
-                        const moneyCode = resolveAmountDisplayCurrency({
+                <AccidentStatsStrip
+                  count={accidents.length}
+                  repairLabel={(() => {
+                    const totals = accidents
+                      .map((acc) => resolveAccidentCostBreakdown(acc, insuranceClaims, {
+                        currency: resolveAmountDisplayCurrency({
                           currency: acc.currency,
                           vehicleCountry: data.country,
                           accidentType: acc.type,
                           accidentCountry: acc.country,
                           hasKoreanInsuranceClaims: insuranceClaims.length > 0,
-                        });
-                        const costs = resolveAccidentCostBreakdown(acc, insuranceClaims, {
-                          currency: moneyCode,
-                          krwPerUsd,
-                        });
-                        const narrative = formatAccidentNarrativeDescription(t, language, acc.description);
-                        const headerLabel = tierLabel
-                          || narrative
-                          || (acc.type ? formatAccidentType(t, acc.type) : null)
-                          || (!isTierSev && acc.severity
-                            ? acc.severity.replace(/_/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase())
-                            : null)
-                          || t("sev_unknown");
-                        const renderMoney = (amount: number) =>
-                          moneyCode === "KRW" ? (
-                            <KoreanWonAmount krw={amount} krwPerUsd={krwPerUsd} />
-                          ) : (
-                            formatAmountPlain(amount, moneyCode)
-                          );
-                        const hasExtra = Boolean(
-                          acc.type
-                          || acc.primaryDamage
-                          || acc.secondaryDamage
-                          || acc.airbagDeployed != null
-                          || acc.odometerAtLoss != null
-                          || costs.lossAmount != null
-                          || costs.partCost != null
-                          || costs.laborCost != null
-                          || costs.paintingCost != null,
-                        );
-                        return (
-                          <div key={i} className={`rounded-xl border ${style.card}`}>
-                            <div className="p-4">
-                              <div className="flex items-start gap-3">
-                                <div className={`h-2.5 w-2.5 rounded-full mt-1.5 shrink-0 ${style.dot}`} />
-                                <div className="flex-1 space-y-0.5 min-w-0">
-                                  <div className="flex items-center justify-between gap-2 flex-wrap">
-                                    <p className={style.text}>
-                                      {headerLabel}
-                                    </p>
-                                    {hasExtra && (
-                                      <button
-                                        onClick={() => toggleAccident(i)}
-                                        className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors"
-                                      >
-                                        {t("report_details")}
-                                        <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", isExpanded && "rotate-180")} />
-                                      </button>
-                                    )}
-                                  </div>
-                                  {acc.date && (
-                                    <p className="text-xs text-muted-foreground">
-                                      {localizeAccidentDate(acc.date, language, data.year, data.country)}
-                                    </p>
-                                  )}
-                                  {(acc.location || acc.country) && (
-                                    <p className="text-xs text-muted-foreground flex items-center gap-1">
-                                      <MapPin className="h-3 w-3 shrink-0" />
-                                      {acc.location
-                                        ? (formatLocationLabel(acc.location, language, countryLabels) || acc.location)
-                                        : fmtCountry(acc.country)}
-                                    </p>
-                                  )}
-                                  {costs.lossAmount != null && (
-                                    <p className="text-sm font-semibold tabular-nums mt-1">
-                                      {renderMoney(costs.lossAmount)}
-                                    </p>
-                                  )}
-                                </div>
-                              </div>
-                              <AnimatePresence>
-                                {isExpanded && hasExtra && (
-                                  <motion.div
-                                    initial={{ height: 0, opacity: 0 }}
-                                    animate={{ height: "auto", opacity: 1 }}
-                                    exit={{ height: 0, opacity: 0 }}
-                                    transition={{ duration: 0.2 }}
-                                    className="overflow-hidden"
-                                  >
-                                    <div className="mt-3 pt-3 border-t border-current/10 grid grid-cols-2 gap-x-6 gap-y-2">
-                                      {acc.type && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("accident_type")}</p>
-                                          <p className="text-xs font-medium">
-                                            {formatAccidentType(t, acc.type)}
-                                          </p>
-                                        </div>
-                                      )}
-                                      {acc.primaryDamage && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("primary_damage")}</p>
-                                          <p className="text-xs font-medium">{translateDamageLabel(t, acc.primaryDamage)}</p>
-                                        </div>
-                                      )}
-                                      {acc.secondaryDamage && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("secondary_damage")}</p>
-                                          <p className="text-xs font-medium">{translateDamageLabel(t, acc.secondaryDamage)}</p>
-                                        </div>
-                                      )}
-                                      {acc.odometerAtLoss != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("odometer_at_loss")}</p>
-                                          <p className="text-xs font-medium">{acc.odometerAtLoss.toLocaleString()} km</p>
-                                        </div>
-                                      )}
-                                      {costs.lossAmount != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("loss_amount")}</p>
-                                          <p className="text-xs font-medium">{renderMoney(costs.lossAmount)}</p>
-                                        </div>
-                                      )}
-                                      {costs.partCost != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_part_cost")}</p>
-                                          <p className="text-xs font-medium">{renderMoney(costs.partCost)}</p>
-                                        </div>
-                                      )}
-                                      {costs.laborCost != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_labor_cost")}</p>
-                                          <p className="text-xs font-medium">{renderMoney(costs.laborCost)}</p>
-                                        </div>
-                                      )}
-                                      {costs.paintingCost != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("insurance_claim_painting_cost")}</p>
-                                          <p className="text-xs font-medium">{renderMoney(costs.paintingCost)}</p>
-                                        </div>
-                                      )}
-                                      {acc.airbagDeployed != null && (
-                                        <div>
-                                          <p className="text-[10px] text-muted-foreground uppercase tracking-wide">{t("airbag_deployed")}</p>
-                                          <Badge
-                                            variant="outline"
-                                            className={cn("text-[10px] mt-0.5", acc.airbagDeployed
-                                              ? "border-red-300 text-red-700 dark:text-red-400"
-                                              : "border-green-300 text-green-700 dark:text-green-400"
-                                            )}
-                                          >
-                                            {acc.airbagDeployed ? t("airbag_yes") : t("airbag_no")}
-                                          </Badge>
-                                        </div>
-                                      )}
-                                    </div>
-                                  </motion.div>
-                                )}
-                              </AnimatePresence>
-                            </div>
-                          </div>
-                        );
-                      })}
-                    </div>
+                        }),
+                        krwPerUsd,
+                      }).lossAmount)
+                      .filter((n): n is number => n != null && n > 0);
+                    if (totals.length === 0) return null;
+                    const sum = totals.reduce((a, b) => a + b, 0);
+                    const moneyCode = resolveAmountDisplayCurrency({
+                      currency: accidents[0]?.currency,
+                      vehicleCountry: data.country,
+                      hasKoreanInsuranceClaims: insuranceClaims.length > 0,
+                    });
+                    return moneyCode === "KRW" ? `₩${sum.toLocaleString()}` : formatAmountPlain(sum, moneyCode);
+                  })()}
+                  spanLabel={(() => {
+                    const dates = accidents
+                      .map((acc) => acc.date ? localizeAccidentDate(acc.date, language, data.year, data.country) : null)
+                      .filter((d): d is string => !!d);
+                    if (dates.length === 0) return null;
+                    return dates.length === 1 ? dates[0]! : `${dates[dates.length - 1]} – ${dates[0]}`;
+                  })()}
+                  airbagOk={
+                    accidents.some((acc) => acc.airbagDeployed === true)
+                      ? false
+                      : accidents.some((acc) => acc.airbagDeployed === false)
+                        ? true
+                        : null
+                  }
+                  airbagLabel={
+                    accidents.some((acc) => acc.airbagDeployed === true)
+                      ? t("airbag_yes")
+                      : accidents.some((acc) => acc.airbagDeployed === false)
+                        ? t("kv_sr_as4_s")
+                        : null
+                  }
+                  severityLabel={(() => {
+                    const key = highestAccidentSeverity(accidents);
+                    return key ? (translateValue(key, SEVERITY_KEYS, t) ?? key) : null;
+                  })()}
+                />
+                <ol className="dmg-list">
+                  {accidents.map((acc, i) => {
+                    const sty = accidentSeverityStyle(acc.severity);
+                    const isOpen = expandedAccidents.has(i);
+                    const sevKey = (acc.severity ?? "").toLowerCase().trim();
+                    const isTierSev = ["minor", "light", "moderate", "major", "severe", "total_loss", "unknown"].includes(sevKey);
+                    const tierLabel = isTierSev
+                      ? (translateValue(acc.severity, SEVERITY_KEYS, t) ?? acc.severity)
+                      : null;
+                    const moneyCode = resolveAmountDisplayCurrency({
+                      currency: acc.currency,
+                      vehicleCountry: data.country,
+                      accidentType: acc.type,
+                      accidentCountry: acc.country,
+                      hasKoreanInsuranceClaims: insuranceClaims.length > 0,
+                    });
+                    const costs = resolveAccidentCostBreakdown(acc, insuranceClaims, {
+                      currency: moneyCode,
+                      krwPerUsd,
+                    });
+                    const headerLabel = tierLabel
+                      || formatAccidentNarrativeDescription(t, language, acc.description)
+                      || (acc.type ? formatAccidentType(t, acc.type) : null)
+                      || (!isTierSev && acc.severity
+                        ? acc.severity.replace(/_/g, " ").replace(/\b\w/g, (c: string) => c.toUpperCase())
+                        : null)
+                      || t("sev_unknown");
+                    const when = acc.date
+                      ? localizeAccidentDate(acc.date, language, data.year, data.country)
+                      : null;
+                    const where = acc.location
+                      ? (formatLocationLabel(acc.location, language, countryLabels) || acc.location)
+                      : fmtCountry(acc.country);
+                    const renderMoney = (amount: number) =>
+                      moneyCode === "KRW" ? (
+                        <KoreanWonAmount krw={amount} krwPerUsd={krwPerUsd} />
+                      ) : (
+                        formatAmountPlain(amount, moneyCode)
+                      );
+                    const pillTone =
+                      sevKey.includes("major") || sevKey.includes("severe") || sevKey.includes("total")
+                        ? "warn"
+                        : sevKey.includes("moderate")
+                          ? "amber"
+                          : "info";
+                    return (
+                      <li key={i}>
+                        <button type="button" className={cn(isOpen && "on")} onClick={() => toggleAccident(i)}>
+                          <span className="no">{i + 1}</span>
+                          <span>
+                            <b className={sty.text}>{headerLabel}</b>
+                            <small>{[when, where].filter(Boolean).join(" · ")}</small>
+                          </span>
+                          <span className="dmg-r">
+                            {tierLabel ? <span className={cn("pill", pillTone)}>{tierLabel}</span> : null}
+                            {costs.lossAmount != null ? <em>{renderMoney(costs.lossAmount)}</em> : null}
+                          </span>
+                        </button>
+                        {isOpen ? (
+                          <AccidentClaimDetails
+                            rows={[
+                              acc.type ? { label: t("accident_type"), value: formatAccidentType(t, acc.type) } : null,
+                              acc.primaryDamage ? { label: t("primary_damage"), value: translateDamageLabel(t, acc.primaryDamage) } : null,
+                              acc.secondaryDamage ? { label: t("secondary_damage"), value: translateDamageLabel(t, acc.secondaryDamage) } : null,
+                              acc.airbagDeployed != null ? {
+                                label: t("airbag_deployed"),
+                                value: <KvdPassPill ok={!acc.airbagDeployed} labelOk={t("airbag_no")} labelFail={t("airbag_yes")} />,
+                              } : null,
+                              acc.odometerAtLoss != null ? { label: t("odometer_at_loss"), value: `${acc.odometerAtLoss.toLocaleString()} km` } : null,
+                              costs.partCost != null ? { label: t("insurance_claim_part_cost"), value: renderMoney(costs.partCost) } : null,
+                              costs.laborCost != null ? { label: t("insurance_claim_labor_cost"), value: renderMoney(costs.laborCost) } : null,
+                              costs.paintingCost != null ? { label: t("insurance_claim_painting_cost"), value: renderMoney(costs.paintingCost) } : null,
+                            ]}
+                          />
+                        ) : null}
+                      </li>
+                    );
+                  })}
+                </ol>
               </div>
               </VinReportSection>
               </div>
@@ -1593,6 +1485,7 @@ export default function VinPublic({ params }: Props) {
             {/* Auction History */}
             {showAuctionSection && (
             <ReportReveal delay={0.19} y={12}>
+              <div className="rx-panel scroll-mt-24">
               <VinReportSection accent="slate">
                 <VinReportSectionHeader
                   variant="public"
@@ -1600,15 +1493,14 @@ export default function VinPublic({ params }: Props) {
                   accent="slate"
                   title={t("auction_history")}
                   trailing={
-                    <Badge variant="secondary" className="text-xs tabular-nums">
-                      {auctionHistory.length}
-                    </Badge>
+                    <span className="pill info tabular-nums">{auctionHistory.length}</span>
                   }
                 />
-              <div className="px-4 py-4 sm:px-6 sm:py-5">
+              <div className="py-2">
                 <AuctionHistoryTimeline history={auctionHistory} t={t} language={language} vehicleYear={data.year} vehicleCountry={data.country} />
               </div>
               </VinReportSection>
+              </div>
             </ReportReveal>
             )}
 
@@ -1622,36 +1514,23 @@ export default function VinPublic({ params }: Props) {
                   accent="orange"
                   title={t("vin_public_mileage_section")}
                   trailing={
-                    odometer != null && odoCol ? (
-                      <div
-                        className={cn(
-                          "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-white shadow-sm shrink-0",
-                          odoCol.bar,
-                        )}
-                      >
-                        <Gauge className="h-3 w-3 shrink-0 opacity-90" />
-                        <AnimatedMileageBadge
-                          odometer={odometer}
-                          className="text-[11px] font-semibold tabular-nums"
-                        />
-                      </div>
+                    mileageRollback ? (
+                      <span className="pill warn">{t("kv_sr_mil_pill")}</span>
+                    ) : odometer != null ? (
+                      <span className="pill info">{odometer.toLocaleString()} km</span>
                     ) : null
                   }
                 />
               <div className="py-2">
-                {odometer != null && odoCol ? (
-                  <VinMileageGauge
-                    odometer={odometer}
-                    odoMax={odoMax}
-                    t={t}
-                    size="sm"
-                    showScale={mileageHistory.length <= 1}
-                    recordedDate={mileageRecordedDate}
-                    className={mileageHistory.length > 1 ? "mb-4 pb-3 border-b border-border/60" : "mb-4"}
+                {mileageHistory.length > 1 ? (
+                  <VinMileageChart
+                    history={mileageChartInputs(mileageHistory, language, data.year, data.country)}
                   />
+                ) : odometer != null && odoCol ? (
+                  <VinMileageGauge odometer={odometer} t={t} recordedDate={mileageRecordedDate} />
                 ) : null}
                 {mileageRollback ? (
-                  <div className="status !mb-4">
+                  <div className="status !mb-4 !mt-4">
                     <div className="status-ic"><AlertTriangle className="h-5 w-5" /></div>
                     <div className="status-txt">
                       <b>{t("mileage_rollback_warning")}</b>
@@ -1661,7 +1540,7 @@ export default function VinPublic({ params }: Props) {
                     </div>
                   </div>
                 ) : null}
-                <MileageTimeline history={mileageHistory} t={t} language={language} vehicleYear={data.year} vehicleCountry={data.country} />
+                <MileageHistoryTable history={mileageHistory} t={t} language={language} vehicleYear={data.year} vehicleCountry={data.country} />
               </div>
               </VinReportSection>
               </div>
@@ -1699,6 +1578,7 @@ export default function VinPublic({ params }: Props) {
 
             {data.isUnlocked && data.flooded != null ? (
               <ReportReveal y={16} inView>
+                <div className="rx-panel scroll-mt-24">
                 <FloodDamageSection
                   isFlooded={data.flooded}
                   floodCount={data.floodCount}
@@ -1709,6 +1589,7 @@ export default function VinPublic({ params }: Props) {
                   language={language}
                   variant="public"
                 />
+                </div>
               </ReportReveal>
             ) : null}
 
@@ -1789,6 +1670,7 @@ export default function VinPublic({ params }: Props) {
 
             {data.isUnlocked && (
               <>
+            <div className="rx-panel scroll-mt-24">
             <InsuranceClaimsSection
               claims={insuranceClaims}
               country={data.country}
@@ -1811,7 +1693,9 @@ export default function VinPublic({ params }: Props) {
               kind={isEventsLayout ? "events" : "registry"}
               delay={0.115}
             />
+            </div>
 
+            <div className="rx-panel scroll-mt-24">
             <ServiceHistorySection
               events={serviceHistory}
               vehicleYear={data.year}
@@ -1833,8 +1717,10 @@ export default function VinPublic({ params }: Props) {
               excludeCategories={["repair_parts"]}
               krwPerUsd={krwPerUsd}
             />
+            </div>
 
             {showMarketDataSection && (
+              <div className="rx-panel scroll-mt-24">
               <VinMarketDataSection
                 marketData={marketData ?? {}}
                 auctionHistory={auctionHistory}
@@ -1847,6 +1733,7 @@ export default function VinPublic({ params }: Props) {
                 variant="public"
                 reveal={{ delay: 0.12 }}
               />
+              </div>
             )}
 
               </>

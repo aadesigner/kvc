@@ -87,11 +87,11 @@ import { formatAccidentCount } from "@/lib/format-accident-count";
 import { buildVinHeroSummaryItems } from "@/lib/vin-hero-summary";
 import { countAccidentSignals } from "@/lib/accident-signals";
 import { formatMilesInParens, kmToMiles } from "@/lib/format-km-with-miles";
-import {
-  AnimatedMileageBadge,
-  AnimatedMileageKm,
-  VinMileageGauge,
-} from "@/components/vin-mileage-animated";
+import { VinMileageGauge } from "@/components/vin-mileage-animated";
+import { VinMileageChart } from "@/components/vin-mileage-chart";
+import { MileageHistoryTable, mileageChartInputs } from "@/components/mileage-history-table";
+import { AccidentStatsStrip, highestAccidentSeverity } from "@/components/accident-stats-strip";
+import { AccidentClaimDetails } from "@/components/accident-claim-details";
 import { translateFuelType } from "@/lib/translate-fuel-type";
 import {
   BODY_I18N_KEYS as BODY_KEYS,
@@ -141,7 +141,6 @@ import {
   ensureExportRegistryEvent,
   resolveFirstRegistrationDate,
   resolveFirstRegistrationDisplay,
-  formatMileageHistorySource,
   sanitizeOwnerHistory,
   sanitizeServiceHistory,
   enrichRegistryHistoryDates,
@@ -403,73 +402,6 @@ function mileageStatusMessage(
       .replace("{miles}", kmToMiles(odometer).toLocaleString()),
     warn: false,
   };
-}
-
-function MileageTimeline({
-  history,
-  t,
-  language,
-  vehicleYear,
-  vehicleCountry,
-}: {
-  history: MileageEntry[];
-  t: (k: string) => string;
-  language: import("@/i18n/context").Language;
-  vehicleYear?: number | null;
-  vehicleCountry?: string | null;
-}) {
-  const sorted = sortHistoryNewestFirst(
-    history.filter((e) => e.odometer),
-  );
-  if (sorted.length === 0) return null;
-
-  // Detect drop vs previous (older) reading for sample-style red rows.
-  const dropAt = new Set<number>();
-  for (let i = 0; i < sorted.length - 1; i++) {
-    const newer = sorted[i]!.odometer!;
-    const older = sorted[i + 1]!.odometer!;
-    if (newer < older) dropAt.add(i);
-  }
-
-  return (
-    <table className="specs">
-      <tbody>
-        {sorted.map((entry, i) => {
-          const km = entry.odometer!;
-          const isDrop = dropAt.has(i);
-          const when = entry.date
-            ? localizeProviderDate(entry.date, language, vehicleYear, vehicleCountry)
-            : t("latest");
-          const sourceLabel = formatMileageHistorySource(entry.source, t, { isLatest: i === 0 });
-          const locationLabel = entry.location
-            ? (formatLocationLabel(entry.location, language, countryLabelsFromT(t)) || cleanStr(entry.location))
-            : null;
-          const meta = [sourceLabel, locationLabel].filter(Boolean).join(" · ");
-          return (
-            <tr key={i}>
-              <th scope="row">
-                {when}
-                {meta ? (
-                  <span className="mt-0.5 block font-medium normal-case tracking-normal text-[12px] text-[var(--muted)]" style={{ fontFamily: "var(--mono)" }}>
-                    {meta}
-                  </span>
-                ) : null}
-              </th>
-              <td
-                className="mono"
-                style={isDrop ? { color: "var(--red-d)", fontWeight: 800 } : undefined}
-              >
-                {i === 0 ? <AnimatedMileageKm value={km} /> : km.toLocaleString()}
-                {" "}
-                {entry.unit ?? "km"}
-                {isDrop ? ` · ↓` : ""}
-              </td>
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
-  );
 }
 
 // ── Owner Timeline ────────────────────────────────────────────────────────────
@@ -861,8 +793,6 @@ export default function VinResult({ params }: Props) {
     : null;
   const marketData = data?.marketData;
 
-  const odoMax = 300000;
-  const odoPct = odometer ? Math.min(100, (odometer / odoMax) * 100) : 0;
   const odoCol = odometer ? mileageColor(odometer) : null;
   const mileageStatus = odometer ? mileageStatusMessage(odometer, mileageHistory, t) : null;
   const mileageRollback = hasMileageRollback(mileageHistory);
@@ -1288,6 +1218,58 @@ export default function VinResult({ params }: Props) {
               trailing={<PassPill ok={false} labelOk="" labelFail={formatAccidentCount(t, accidents.length)} />}
             />
           <div className="py-2">
+              <AccidentStatsStrip
+                count={accidents.length}
+                repairLabel={(() => {
+                  const totals = accidents
+                    .map((acc) => resolveAccidentCostBreakdown(acc, insuranceClaims, {
+                      currency: resolveAmountDisplayCurrency({
+                        currency: acc.currency,
+                        vehicleCountry: data?.country,
+                        accidentType: acc.type,
+                        accidentCountry: acc.country,
+                        hasKoreanInsuranceClaims: insuranceClaims.length > 0,
+                      }),
+                      krwPerUsd,
+                    }).lossAmount)
+                    .filter((n): n is number => n != null && n > 0);
+                  if (totals.length === 0) return null;
+                  const sum = totals.reduce((a, b) => a + b, 0);
+                  const moneyCode = resolveAmountDisplayCurrency({
+                    currency: accidents[0]?.currency,
+                    vehicleCountry: data?.country,
+                    hasKoreanInsuranceClaims: insuranceClaims.length > 0,
+                  });
+                  return moneyCode === "KRW"
+                    ? `₩${sum.toLocaleString()}`
+                    : formatAmountPlain(sum, moneyCode);
+                })()}
+                spanLabel={(() => {
+                  const dates = accidents
+                    .map((acc) => acc.date ? localizeAccidentDate(acc.date, language, data?.year, data?.country) : null)
+                    .filter((d): d is string => !!d);
+                  if (dates.length === 0) return null;
+                  return dates.length === 1 ? dates[0]! : `${dates[dates.length - 1]} – ${dates[0]}`;
+                })()}
+                airbagOk={
+                  accidents.some((acc) => acc.airbagDeployed === true)
+                    ? false
+                    : accidents.some((acc) => acc.airbagDeployed === false)
+                      ? true
+                      : null
+                }
+                airbagLabel={
+                  accidents.some((acc) => acc.airbagDeployed === true)
+                    ? t("airbag_yes")
+                    : accidents.some((acc) => acc.airbagDeployed === false)
+                      ? t("kv_sr_as4_s")
+                      : null
+                }
+                severityLabel={(() => {
+                  const key = highestAccidentSeverity(accidents);
+                  return key ? (translateValue(key, SEVERITY_KEYS, t) ?? key) : null;
+                })()}
+              />
               <ol className="dmg-list">
                 {accidents.map((acc, i) => {
                       const sty = accidentSeverityStyle(acc.severity);
@@ -1353,39 +1335,21 @@ export default function VinResult({ params }: Props) {
                             </span>
                           </button>
                           {isOpen ? (
-                            <div className="own-note !mt-2 space-y-1.5">
-                              {acc.type && !/^\d+$/.test(acc.type) ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("accident_type")}: </span>{formatAccidentType(t, acc.type)}</p>
-                              ) : null}
-                              {acc.primaryDamage ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("primary_damage")}: </span>{translateDamageLabel(t, acc.primaryDamage)}</p>
-                              ) : null}
-                              {acc.secondaryDamage ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("secondary_damage")}: </span>{translateDamageLabel(t, acc.secondaryDamage)}</p>
-                              ) : null}
-                              {acc.airbagDeployed != null ? (
-                                <p className="m-0 text-[13px] flex items-center gap-2">
-                                  <span className="text-[var(--muted)]">{t("airbag_deployed")}:</span>
-                                  <KvdPassPill
-                                    ok={!acc.airbagDeployed}
-                                    labelOk={t("airbag_no")}
-                                    labelFail={t("airbag_yes")}
-                                  />
-                                </p>
-                              ) : null}
-                              {acc.odometerAtLoss != null ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("odometer_at_loss")}: </span>{acc.odometerAtLoss.toLocaleString()} km</p>
-                              ) : null}
-                              {costs.partCost != null ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_part_cost")}: </span>{renderMoney(costs.partCost)}</p>
-                              ) : null}
-                              {costs.laborCost != null ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_labor_cost")}: </span>{renderMoney(costs.laborCost)}</p>
-                              ) : null}
-                              {costs.paintingCost != null ? (
-                                <p className="m-0 text-[13px]"><span className="text-[var(--muted)]">{t("insurance_claim_painting_cost")}: </span>{renderMoney(costs.paintingCost)}</p>
-                              ) : null}
-                            </div>
+                            <AccidentClaimDetails
+                              rows={[
+                                acc.type && !/^\d+$/.test(acc.type) ? { label: t("accident_type"), value: formatAccidentType(t, acc.type) } : null,
+                                acc.primaryDamage ? { label: t("primary_damage"), value: translateDamageLabel(t, acc.primaryDamage) } : null,
+                                acc.secondaryDamage ? { label: t("secondary_damage"), value: translateDamageLabel(t, acc.secondaryDamage) } : null,
+                                acc.airbagDeployed != null ? {
+                                  label: t("airbag_deployed"),
+                                  value: <KvdPassPill ok={!acc.airbagDeployed} labelOk={t("airbag_no")} labelFail={t("airbag_yes")} />,
+                                } : null,
+                                acc.odometerAtLoss != null ? { label: t("odometer_at_loss"), value: `${acc.odometerAtLoss.toLocaleString()} km` } : null,
+                                costs.partCost != null ? { label: t("insurance_claim_part_cost"), value: renderMoney(costs.partCost) } : null,
+                                costs.laborCost != null ? { label: t("insurance_claim_labor_cost"), value: renderMoney(costs.laborCost) } : null,
+                                costs.paintingCost != null ? { label: t("insurance_claim_painting_cost"), value: renderMoney(costs.paintingCost) } : null,
+                              ]}
+                            />
                           ) : null}
                         </li>
                       );
@@ -1436,38 +1400,21 @@ export default function VinResult({ params }: Props) {
               accent="orange"
               title={mileageHistory.length > 1 ? t("mileage_history") : t("report_mileage")}
               trailing={
-                odometer && odoCol ? (
-                  <div
-                    className={cn(
-                      "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-white shadow-sm",
-                      odoCol.bar,
-                    )}
-                  >
-                    <div className="h-2 w-2 rounded-full shrink-0 bg-white/90" />
-                    <AnimatedMileageBadge
-                      odometer={odometer}
-                      className="text-xs font-semibold tabular-nums"
-                    />
-                  </div>
+                mileageRollback ? (
+                  <span className="pill warn">{t("kv_sr_mil_pill")}</span>
+                ) : odometer ? (
+                  <span className="pill info">{odometer.toLocaleString()} km</span>
                 ) : null
               }
             />
-          <div className="px-6 py-5">
+          <div className="py-2">
             {mileageHistory.length > 1 ? (
               <>
-                {odometer && odoCol ? (
-                  <VinMileageGauge
-                    odometer={odometer}
-                    odoMax={odoMax}
-                    t={t}
-                    size="sm"
-                    showScale={false}
-                    recordedDate={mileageRecordedDate}
-                    className="mb-5 pb-4 border-b border-[var(--line)]"
-                  />
-                ) : null}
+                <VinMileageChart
+                  history={mileageChartInputs(mileageHistory, language, data?.year, data?.country)}
+                />
                 {mileageRollback ? (
-                  <div className="status !mb-4">
+                  <div className="status !mb-4 !mt-4">
                     <div className="status-ic"><AlertTriangle className="h-5 w-5" /></div>
                     <div className="status-txt">
                       <b>{t("mileage_rollback_warning")}</b>
@@ -1477,11 +1424,11 @@ export default function VinResult({ params }: Props) {
                     </div>
                   </div>
                 ) : null}
-                <MileageTimeline history={mileageHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
+                <MileageHistoryTable history={mileageHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
               </>
             ) : odometer && odoCol ? (
               <>
-                <VinMileageGauge odometer={odometer} odoMax={odoMax} t={t} recordedDate={mileageRecordedDate} />
+                <VinMileageGauge odometer={odometer} t={t} recordedDate={mileageRecordedDate} />
                 <p className={cn("own-note !mt-4", mileageStatus?.warn && "!bg-[var(--amber-bg)]")}>
                   {mileageStatus?.text}
                   {mileageStatus?.warn ? (
@@ -1672,6 +1619,7 @@ export default function VinResult({ params }: Props) {
         {/* Auction History */}
         {showAuctionSection && (
         <ReportReveal y={16} inView>
+          <div className="rx-panel scroll-mt-24">
           <VinReportSection accent="slate">
             <VinReportSectionHeader
               icon={Gavel}
@@ -1687,11 +1635,13 @@ export default function VinResult({ params }: Props) {
             <AuctionHistoryTimeline history={auctionHistory} t={t} language={language} vehicleYear={data?.year} vehicleCountry={data?.country} />
           </div>
           </VinReportSection>
+          </div>
         </ReportReveal>
         )}
 
           {!isPendingManual && data?.isFlooded != null ? (
             <ReportReveal y={16} inView>
+              <div className="rx-panel scroll-mt-24">
               <FloodDamageSection
                 isFlooded={data.isFlooded}
                 floodCount={data.floodCount}
@@ -1702,6 +1652,7 @@ export default function VinResult({ params }: Props) {
                 language={language}
                 variant="report"
               />
+              </div>
             </ReportReveal>
           ) : null}
 
@@ -1718,6 +1669,7 @@ export default function VinResult({ params }: Props) {
 
           {!isPendingManual ? (
           <>
+          <div className="rx-panel scroll-mt-24">
           <InsuranceClaimsSection
             claims={insuranceClaims}
             country={data?.country}
@@ -1740,9 +1692,11 @@ export default function VinResult({ params }: Props) {
             kind={isEventsLayout ? "events" : "registry"}
             delay={0.09}
           />
+          </div>
           </>
           ) : null}
 
+          <div className="rx-panel scroll-mt-24">
           <ServiceHistorySection
             events={serviceHistory}
             vehicleYear={data?.year}
@@ -1764,8 +1718,10 @@ export default function VinResult({ params }: Props) {
             excludeCategories={["repair_parts"]}
             krwPerUsd={krwPerUsd}
           />
+          </div>
 
           {showMarketDataSection && !isPendingManual && (
+            <div className="rx-panel scroll-mt-24">
             <VinMarketDataSection
               marketData={marketData ?? {}}
               auctionHistory={auctionHistory}
@@ -1778,6 +1734,7 @@ export default function VinResult({ params }: Props) {
               variant="report"
               reveal={{ inView: true }}
             />
+            </div>
           )}
 
         </div>

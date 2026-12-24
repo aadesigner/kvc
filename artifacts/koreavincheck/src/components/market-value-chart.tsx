@@ -1,21 +1,8 @@
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  Tooltip,
-  ResponsiveContainer,
-  CartesianGrid,
-  Cell,
-} from "recharts";
 import { cn } from "@/lib/utils";
 import type { Language } from "@/i18n/context";
 import {
-  buildMarketChartPoints,
   formatMarketCurrency,
-  marketCurrencySymbol,
   marketValuesAreKrw,
-  type MarketChartPoint,
   type MarketPriceRange,
 } from "@/lib/market-chart-data";
 
@@ -40,156 +27,97 @@ type MarketValueChartProps = {
   vehicleCountry?: string | null;
   krwPerUsd?: number | null;
   className?: string;
-  /** Richer bars / tooltip for the premium market section. */
   premium?: boolean;
 };
 
-function tooltipLabel(kind: MarketChartPoint["kind"], t: (key: string) => string): string {
-  if (kind === "estimated") return t("estimated_value");
-  if (kind === "range_low") return t("market_price_low");
-  if (kind === "range_high") return t("market_price_high");
-  return t("last_auction_price");
+function displayCurrency(
+  currency: string | null | undefined,
+  vehicleCountry: string | null | undefined,
+  sample: number,
+): string {
+  if (marketValuesAreKrw(currency, vehicleCountry, sample)) return "KRW";
+  return currency ?? "USD";
 }
 
+/** Korea appraisal board: low / estimate / high with auction stamps on one KRW track. */
 export function MarketValueChart({
   marketData,
   auctionHistory,
   priceRange,
   t,
-  language,
   vehicleCountry,
-  krwPerUsd,
   className,
-  premium = false,
 }: MarketValueChartProps) {
-  const points = buildMarketChartPoints(
-    marketData,
-    auctionHistory,
-    t,
-    language,
-    vehicleCountry,
-    krwPerUsd,
-    priceRange,
-  );
-  if (points.length === 0) return null;
+  const estimate =
+    marketData?.estimatedValue != null && marketData.estimatedValue > 0
+      ? marketData.estimatedValue
+      : priceRange?.mid != null && priceRange.mid > 0
+        ? priceRange.mid
+        : null;
+  const auction =
+    marketData?.lastAuctionPrice != null && marketData.lastAuctionPrice > 0
+      ? marketData.lastAuctionPrice
+      : null;
+  const history = (auctionHistory ?? [])
+    .map((row) => row.finalPrice)
+    .filter((value): value is number => value != null && value > 0);
+  const low = priceRange?.low != null && priceRange.low > 0 ? priceRange.low : null;
+  const high = priceRange?.high != null && priceRange.high > 0 ? priceRange.high : null;
 
-  const sample =
-    marketData?.estimatedValue
-    ?? priceRange?.mid
-    ?? priceRange?.high
-    ?? marketData?.lastAuctionPrice
-    ?? auctionHistory?.find((a) => a.finalPrice != null)?.finalPrice
-    ?? null;
-  const sourceCurrency = priceRange?.currency ?? marketData?.currency;
-  // Korean market figures are converted to USD for the chart.
-  const displayCurrency = marketValuesAreKrw(sourceCurrency, vehicleCountry, sample)
-    ? "USD"
-    : (sourceCurrency ?? "USD");
-  const symbol = marketCurrencySymbol(displayCurrency);
+  const marks = [low, high, estimate, auction, ...history].filter((v): v is number => v != null && v > 0);
+  if (marks.length === 0) return null;
+
+  const min = Math.min(...marks);
+  const max = Math.max(...marks);
+  const span = Math.max(max - min, 1);
+  const sample = estimate ?? auction ?? max;
+  const currency = displayCurrency(priceRange?.currency ?? marketData?.currency, vehicleCountry, sample);
+  const markPct = (value: number) => Math.min(100, Math.max(0, ((value - min) / span) * 100));
+  const scaleLow = low ?? min;
+  const scaleHigh = high ?? max;
+  const auctionMarks = [...new Set([auction, ...history].filter((v): v is number => v != null))];
 
   return (
-    <div className={cn(premium ? "h-36 sm:h-40" : "h-36", "print-hide-chart", className)}>
-      <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={points} margin={{ top: 8, right: 6, left: -16, bottom: 0 }}>
-          {premium ? (
-            <defs>
-              <linearGradient id="mktBarEst" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#94a3b8" stopOpacity={0.95} />
-                <stop offset="100%" stopColor="#64748b" stopOpacity={0.85} />
-              </linearGradient>
-              <linearGradient id="mktBarAuction" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#34d399" stopOpacity={0.95} />
-                <stop offset="100%" stopColor="#059669" stopOpacity={0.85} />
-              </linearGradient>
-              <linearGradient id="mktBarHistory" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#6ee7b7" stopOpacity={0.85} />
-                <stop offset="100%" stopColor="#10b981" stopOpacity={0.75} />
-              </linearGradient>
-              <linearGradient id="mktBarLow" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#7dd3fc" stopOpacity={0.95} />
-                <stop offset="100%" stopColor="#0ea5e9" stopOpacity={0.8} />
-              </linearGradient>
-              <linearGradient id="mktBarHigh" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#6ee7b7" stopOpacity={0.95} />
-                <stop offset="100%" stopColor="#059669" stopOpacity={0.85} />
-              </linearGradient>
-            </defs>
-          ) : null}
-          <CartesianGrid
-            strokeDasharray="3 3"
-            stroke="hsl(var(--border))"
-            strokeOpacity={0.4}
-            vertical={false}
+    <div className={cn("mkt-board print-hide-chart", className)}>
+      <div className="mkt-stripe" aria-hidden="true" />
+      <div className="mkt-board-top">
+        <div>
+          <small>{t("kv_rp_mkt_range")}</small>
+          <b>{formatMarketCurrency(estimate ?? auction ?? scaleHigh, currency)}</b>
+        </div>
+        {auction != null ? (
+          <span className="mkt-stamp">
+            <small>{t("kv_rp_mkt_auction")}</small>
+            <b>{formatMarketCurrency(auction, currency)}</b>
+          </span>
+        ) : null}
+      </div>
+      <div className="mkt-track" aria-hidden="true">
+        <i className="mkt-fill" />
+        {estimate != null ? (
+          <em className="mkt-est" style={{ left: `${markPct(estimate)}%` }}>
+            <span>{t("kv_rp_mkt_est")}</span>
+          </em>
+        ) : null}
+        {auctionMarks.map((value, i) => (
+          <span
+            key={`${value}-${i}`}
+            className="mkt-auc"
+            style={{ left: `${markPct(value)}%` }}
+            title={formatMarketCurrency(value, currency)}
           />
-          <XAxis
-            dataKey="label"
-            tick={{ fontSize: 9, fill: "hsl(var(--muted-foreground))" }}
-            tickLine={false}
-            axisLine={false}
-          />
-          <YAxis
-            tick={{ fontSize: 9, fill: "hsl(var(--muted-foreground))" }}
-            tickLine={false}
-            axisLine={false}
-            tickFormatter={(v: number) => `${symbol}${(v / 1000).toFixed(0)}k`}
-          />
-          <Tooltip
-            cursor={{ fill: "hsl(var(--foreground) / 0.07)" }}
-            formatter={(v: number, _name, item) => {
-              const kind = (item.payload as MarketChartPoint).kind;
-              return [formatMarketCurrency(v, displayCurrency), tooltipLabel(kind, t)];
-            }}
-            contentStyle={{
-              fontSize: 11,
-              borderRadius: 8,
-              border: "1px solid hsl(var(--border))",
-              background: "hsl(var(--popover))",
-              color: "hsl(var(--foreground))",
-              boxShadow: "0 10px 28px -14px rgba(0,0,0,0.45)",
-            }}
-            labelStyle={{ color: "hsl(var(--muted-foreground))" }}
-            itemStyle={{ color: "hsl(var(--foreground))" }}
-          />
-          <Bar
-            dataKey="value"
-            fill="hsl(var(--muted-foreground) / 0.55)"
-            radius={[4, 4, 0, 0]}
-            maxBarSize={premium ? 40 : 36}
-          >
-                {premium
-              ? points.map((p, i) => (
-                  <Cell
-                    key={`${p.kind}-${i}`}
-                    fill={
-                      p.kind === "estimated"
-                        ? "url(#mktBarEst)"
-                        : p.kind === "range_low"
-                          ? "url(#mktBarLow)"
-                          : p.kind === "range_high"
-                            ? "url(#mktBarHigh)"
-                            : p.kind === "last_auction"
-                              ? "url(#mktBarAuction)"
-                              : "url(#mktBarHistory)"
-                    }
-                  />
-                ))
-              : points.map((p, i) => (
-                  <Cell
-                    key={`${p.kind}-${i}`}
-                    fill={
-                      p.kind === "estimated"
-                        ? "hsl(215 16% 52%)"
-                        : p.kind === "range_low"
-                          ? "hsl(199 89% 48%)"
-                          : p.kind === "range_high"
-                            ? "hsl(160 84% 39%)"
-                            : "hsl(var(--primary))"
-                    }
-                  />
-                ))}
-          </Bar>
-        </BarChart>
-      </ResponsiveContainer>
+        ))}
+      </div>
+      <div className="mkt-scale">
+        <span>
+          <small>{t("market_price_low")}</small>
+          <b>{formatMarketCurrency(scaleLow, currency)}</b>
+        </span>
+        <span>
+          <small>{t("market_price_high")}</small>
+          <b>{formatMarketCurrency(scaleHigh, currency)}</b>
+        </span>
+      </div>
     </div>
   );
 }

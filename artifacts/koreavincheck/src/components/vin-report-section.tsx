@@ -113,9 +113,9 @@ export function VinReportSectionHeader({
       )}
     >
       <div className="min-w-0 flex-1">
-        {sectionLabel ? <span className="rx-sec">{sectionLabel}</span> : null}
+        {sectionLabel ? <span className="rx-sec">{sectionLabel}</span> : <span className="rx-sec rp-auto-sec" aria-hidden="true" />}
         {variant === "public" ? (
-          <h2 className="m-0 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--muted)] sm:text-xs">
+          <h2 className="m-0 text-[21px] font-extrabold leading-tight tracking-[-0.02em] text-[var(--ink)] sm:text-[24px]">
             {title}
           </h2>
         ) : (

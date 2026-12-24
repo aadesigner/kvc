@@ -1,9 +1,15 @@
 import { memo, useEffect, useRef, useState } from "react";
 import { useTranslation } from "@/i18n/context";
 import { KvdIcon } from "@/components/kvd/sprite";
+import { useHomepageSampleCar } from "@/hooks/use-homepage-sample-car";
+import {
+  formatHomepageSampleKm,
+  homepageSampleAlt,
+  homepageSampleEngineShort,
+  homepageSampleAsset,
+} from "@/lib/homepage-sample-car";
 import { cn } from "@/lib/utils";
 
-const VIN = "WAUZZZF2XLN012845";
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
 
 type RowState = "" | "busy" | "ok";
@@ -24,7 +30,10 @@ const FINDS = [
 
 /** Hero "report being assembled" card; the animation is a small state machine (no layout work per frame). */
 export const KvdReportCard = memo(function KvdReportCard() {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const { car, reportNo } = useHomepageSampleCar();
+  const VIN = car.vin;
+  const hero = car.photos[0]!;
   const [vin, setVin] = useState("");
   const [typing, setTyping] = useState(false);
   const [rows, setRows] = useState<RowState[]>(["", "", "", ""]);
@@ -134,16 +143,16 @@ export const KvdReportCard = memo(function KvdReportCard() {
       cancelled = true;
       io?.disconnect();
     };
-  }, []);
+  }, [VIN]);
 
   return (
     <div className="reveal rc-wrap" style={{ ["--d" as string]: ".2s" }}>
-      <article ref={cardRef} className={cn("rc", typing && "typing", scored && "scored", ready && "ready", photoState === "busy" && "photo-busy", photoState === "ok" && "photo-ok")} id="rcard" aria-label={t("kv_rc_aria")}>
+      <article ref={cardRef} className={cn("rc", typing && "typing", scored && "scored", ready && "ready", photoState === "busy" && "photo-busy", photoState === "ok" && "photo-ok")} id="rcard" aria-label={t("kv_rc_aria").replace("{car}", car.makeModel).replace("{year}", String(car.year))}>
         <header className="rc-hd">
           <KvdIcon name="logo" size={26} className="rc-logo" />
           <div className="rc-ttl">
             <b>{t("kv_rc_title")}</b>
-            <small>No. KVC-250418-7731</small>
+            <small>No. {reportNo}</small>
           </div>
           <span className="rc-state" aria-live="polite">
             <i aria-hidden="true" />
@@ -155,10 +164,10 @@ export const KvdReportCard = memo(function KvdReportCard() {
             <div className="rc-photo">
               <div className="photo-real">
                 <img
-                  src={`${BASE}/kvd/cars/audi-a6-sm.webp`}
-                  srcSet={`${BASE}/kvd/cars/audi-a6-sm.webp 480w, ${BASE}/kvd/cars/audi-a6.webp 1200w`}
+                  src={homepageSampleAsset(hero.sm, BASE)}
+                  srcSet={hero.sm !== hero.full ? `${homepageSampleAsset(hero.sm, BASE)} 480w, ${homepageSampleAsset(hero.full, BASE)} 1200w` : undefined}
                   sizes="(max-width:600px) 90vw, 480px"
-                  alt="White Audi A6 sedan, front left view"
+                  alt={homepageSampleAlt(car, t)}
                   decoding="async"
                   width={480}
                   height={315}
@@ -173,12 +182,12 @@ export const KvdReportCard = memo(function KvdReportCard() {
               </span>
             </div>
             <div className="rc-id">
-              <b>Audi A6 <span>2020</span></b>
-              <small>{t("kv_rc_meta")}</small>
+              <b>{car.makeModel} <span>{car.year}</span></b>
+              <small>{homepageSampleEngineShort(car, language, t)} · {t(car.bodyKey)} · {formatHomepageSampleKm(117319, language, t)}</small>
               <div className="rc-vin">
                 <span className="lbl">VIN</span>
                 <span className="v" aria-label={`VIN ${VIN}`}>{vin}</span>
-                <span className="kplate">34나 7812</span>
+                <span className="kplate">{car.plate}</span>
               </div>
             </div>
           </div>
