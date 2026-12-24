@@ -38,6 +38,19 @@ function brandLogoMake(slug: string, name: string): string {
   return name;
 }
 
+/** Tightly cropped marks for the brand-page hero, so the plate has little empty padding. */
+function brandHeroLogoSrc(slug: string): string {
+  const file = slug.startsWith("kgm-")
+    ? "kgm"
+    : slug.startsWith("renault-")
+      ? "renault"
+      : slug.startsWith("chevrolet-")
+        ? "chevrolet"
+        : slug.replace(/-vin-check$/, "");
+  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+  return `${base}/kvd/makes/${file}.png?v=4`;
+}
+
 /** One car brand (Hyundai, Kia, BMW, …) — design reference `templates/brand.html`. */
 export default function BrandPage({ params, slug }: { params: { lang: string }; slug: string }) {
   const { t, language } = useTranslation();
@@ -113,6 +126,7 @@ export default function BrandPage({ params, slug }: { params: { lang: string }; 
           <div className="bh-head">
             <CarMakeLogo
               make={brandLogoMake(slug, m.name)}
+              src={brandHeroLogoSrc(slug)}
               alt=""
               className="bh-logo"
               plain

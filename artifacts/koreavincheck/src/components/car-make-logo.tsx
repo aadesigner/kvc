@@ -19,6 +19,8 @@ type CarMakeLogoProps = {
   showFallback?: boolean;
   /** Skip the built-in light plate (parent provides the background). */
   plain?: boolean;
+  /** Optional image URL. When set, it is used instead of the remote make logo. */
+  src?: string | null;
 };
 
 /** Light plate in both themes — dark OEM marks stay readable at night. */
@@ -62,8 +64,9 @@ export function CarMakeLogo({
   priority = false,
   showFallback = true,
   plain = false,
+  src: srcOverride,
 }: CarMakeLogoProps) {
-  const src = resolveCarMakeLogoUrl(make);
+  const src = srcOverride || resolveCarMakeLogoUrl(make);
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
 
   const dead =
